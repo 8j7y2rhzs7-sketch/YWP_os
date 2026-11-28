@@ -1,0 +1,95 @@
+NBA ONLY — 2026-11-28 ~17:40 ET
+GATE PASS 20261128 sheets_ok=3221/3221
+Slate 5: ORL@WSH LIVE (end Q1) · BKN@CHA 6pm · IND@CHI 8pm · OKC@MIL 8pm · PHI@HOU 8:30pm
+Venues indoor: Capital One · Spectrum · United Center · Fiserv · Toyota Center
+Scrub: OUT/GTD demoted · binary STL/BLK/O0.5 3PT add-only · hook cush<1 not SAFE spine
+
+=== STATUS / INJ (ESPN summary — verify tip) ===
+ORL@WSH LIVE — BAN new props. AD OUT WSH · Black/KPJ/Isaac OUT ORL
+BKN@CHA — CHA: Knueppel OUT · Schroder OUT · Ajayi DTD | BKN: M.Wagner OUT
+IND@CHI — CHI: Giddey GTD · Powell OUT · Jalen Smith GTD | IND: Hali OUT · McConnell OUT · Sheppard OUT
+OKC@MIL — OKC: Jalen Williams OUT · Jaylin Williams OUT | MIL feed noisy (Herro/Kuzma/Jaquez tags look MIA bleed — verify Bucks actives)
+PHI@HOU — PHI: Embiid OUT · Barlow OUT · KCP GTD | HOU: Adams OUT
+
+=== SAFE ===
+(no posted-main cush≥1 KEEP after scrub — slate is ML + soft PRIMARY)
+1. OKC ML — @ MIL — Fiserv · board OKC -12.5 → ML only (BAN -12.5 SAFE spine) · Jalen Williams OUT OKC still chalk
+2. HOU ML — vs PHI — Toyota · board HOU -13.5 → ML only · Embiid OUT
+3. CHA -6.5 / CHA ML — vs BKN — Spectrum · Knueppel/Schroder OUT CHA still home chalk vs thin BKN
+
+=== PRIMARY ===
+1. 7/7 Moussa Diabate O1.5 AST HOOK — CHA vs BKN — id=4433249 — L=[2,3,2,2,2,2,2] cush0.5 — Spectrum · PRIMARY max not SAFE3
+   full: MIN L7 [38,35,30,38,26,32,29] PTS[14,10,21,5,12,7,7] REB[14,10,15,16,12,13,6] AST[2,3,2,2,2,2,2] STL[1,2,1,0,0,0,0] BLK[0,2,0,1,3,1,0]
+2. 6/7 Diabate O9.5 REB — miss=[6] — same id · REB L7 avg 12.3
+3. 6/7 VJ Edgecombe O4.5 AST — PHI @ HOU — id=5124612 — miss=[4] · Embiid OUT · Toyota
+   full: MIN[32,36,35,38,43,33,31] PTS[9,18,12,16,24,14,11] REB[5,6,7,3,8,9,4] AST[7,5,7,6,6,4,6] STL[1,2,2,2,2,2,1] BLK[1,0,0,1,0,0,0]
+4. 6/7 Tre Jones O9.5 PTS — CHI vs IND — id=4395626 — miss=[9] · Giddey GTD (HOLD bump narrative until confirmed) · United Center · IND -1.5
+   full: MIN[20,27,12,25,16,23,24] PTS[10,16,9,12,10,16,16] REB[4,4,2,1,2,2,0] AST[8,9,4,7,6,6,4]
+5. 6/7 Kelly Oubre Jr. O13.5 PTS — IND @ CHI — id=3133603 — miss=[8] thin role · Hali OUT IND
+6. 5/7 Tyrese Maxey O5.5 AST — PHI @ HOU — id=4431678 — RISK · Embiid OUT usage
+
+=== BANGERS ===
+1. 6/7 Julius Randle O20.5 PTS — BKN @ CHA — id=3064514 — miss=[17] · CHA short · Spectrum
+   full: MIN[31,39,35,39,27,34,31] PTS[21,28,29,27,17,33,22] REB[5,9,4,9,0,6,4] AST[5,3,4,6,4,1,5]
+2. OKC ML — @ MIL (see SAFE)
+3. HOU ML — vs PHI (see SAFE)
+4. 5/7 Kevin Durant O20.5 PTS — HOU vs PHI — id=3202 — RISK miss=[20,16]
+5. 5/7 Amen Thompson O15.5 PTS — HOU — id=4684740 — RISK
+6. 6/7 Amen Thompson O0.5 BLK — add-only binary — never CLEAN identity
+7. Soft dual: Randle PTS + CHA ML (opposite sides risk — prefer Randle + OKC/HOU ML mix)
+
+=== STL / BINARY (add only) ===
+BAN as SAFE/CLEAN: Sharpe/Porter/Allen/VanVleet O0.5 STL · Amen/George O0.5 BLK · Edgecombe O1.5 STL
+OK as add-on juice only after spine locked
+
+=== BY GAME ===
+ORL@WSH Capital One — LIVE end Q1 ORL 30-21 — BAN new props (Wagner O6.5 REB was PRIMARY pre-tip only)
+BKN@CHA Spectrum CHA -6.5 / 212.5 — Diabate AST/REB · Randle PTS bang · Allen CLEAR in grade · Knueppel/Schroder OUT
+IND@CHI United Center IND -1.5 / 231.5 — Tre Jones · Oubre · Giddey HOLD · Hali OUT
+OKC@MIL Fiserv OKC -12.5 / 222.5 — OKC ML > cover · Jalen Williams OUT
+PHI@HOU Toyota HOU -13.5 / 220.5 — Edgecombe AST · Maxey AST RISK · HOU ML · Embiid OUT · Amen BLK add
+
+=== BAN ===
+ORL@WSH new props (LIVE)
+AD / Black / Embiid / Barlow / Hali / McConnell / Giddey+Smith until ACTIVE / KCP until ACTIVE
+OKC -12.5 / HOU -13.5 as SAFE spines (ML only)
+Diabate O1.5 AST as SAFE3 (hook cush0.5)
+Binary STL/BLK as slip identity
+Naz Reid / Coby-as-CHA / Herro-on-MIL sheet bleed — ignore bad matches
+
+=== LIST 1 DIFFICULT ===
+| Leg | Why |
+|-----|-----|
+| Wagner O6.5 REB now | LIVE — don't chase |
+| Diabate O1.5 as SAFE | hook cush 0.5 |
+| Tre Jones O9.5 if Giddey ACTIVE | minutes/role not bumped |
+| Oubre O13.5 | one 8-pt dud; thin |
+| OKC -12.5 / HOU -13.5 | cover tax |
+| Amen/Sharpe STL-BLK spines | binary |
+| Maxey/KD posted mains | 5/7 RISK only |
+
+=== LIST 2 BETTER ===
+| Leg | Why |
+|-----|-----|
+| OKC ML · HOU ML | chalk, no cover |
+| CHA -6.5 / CHA ML | home vs thin BKN |
+| Diabate O9.5 REB | 6/7 floor (PRIMARY) |
+| Edgecombe O4.5 AST | 6/7 Embiid OUT |
+| Diabate O1.5 AST | 7/7 hook PRIMARY |
+| Randle O20.5 | bang usage |
+| Tre Jones O9.5 | if Giddey OUT confirmed |
+
+=== CLEAN SLIPS ===
+SAFE3: OKC ML · HOU ML · CHA ML (or CHA -6.5)
+MIX4: SAFE3 + Diabate O9.5 REB
+PRIMARY3: Diabate O1.5 AST · Edgecombe O4.5 AST · Tre Jones O9.5 (Giddey check)
+UPSIDE3: Randle O20.5 · OKC ML · HOU ML
+
+DONE CHECK
+- require_gate: PASS date=20261128 sheets_ok=3221/3221
+- GATE_TODAY.json date=20261128 status=PASS
+- sheets_path=/cursor/stores/self/betting/GATE_SHEETS_20261128.json
+- game_conditions: N/A (NBA indoor)
+- BANGERS section: yes
+- athlete_ids shown: yes
+- task shape matched user ask: yes (NBA only)
