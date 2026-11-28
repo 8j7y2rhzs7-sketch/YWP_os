@@ -1,0 +1,84 @@
+PACERS @ BULLS — 2026-11-28 8:00 PM ET
+GATE PASS 20261128 sheets_ok=3221/3221
+Venue: United Center · Chicago · INDOOR
+Board: IND -2.5 / O/U 231.5 (pickcenter)
+
+=== INJ / ROLE ===
+CHI OUT: Josh Giddey · Norman Powell · Caleb Wilson  → Tre Jones / Buzelis / Hield usage UP
+CHI: Jalen Smith not on current ESPN OUT list (earlier GTD) — treat ACTIVE unless tip says else
+IND OUT: Haliburton · McConnell · Sheppard · Furphy · Quenton Jackson → Nembhard / Siakam / Oubre primary creation
+
+=== SAFE ===
+1. 7/7 Tre Jones O8.5 PTS soft (posted O9.5 = 6/7 RISK-KEEP) — CHI vs IND — id=4395626 — Giddey OUT bump
+   L7 MIN[20,27,12,25,16,23,24] PTS[10,16,9,12,10,16,16] REB[4,4,2,1,2,2,0] AST[8,9,4,7,6,6,4] STL[1,2,0,1,0,4,0] BLK[0,0,0,0,0,0,2]
+2. 6/7 Buddy Hield O2.5 REB soft (posted O3.5 = 6/7) — CHI — id=2990984 — REB L7 [4,5,7,4,1,4,4]
+3. IND ML lean only if taking a side — Hali OUT makes -2.5 cover RISK; prefer ML or pass side
+
+=== PRIMARY ===
+1. 6/7 Tre Jones O9.5 PTS — miss=[9] — Giddey OUT upgrades form floor — United Center
+2. 6/7 Buddy Hield O3.5 REB — miss=[1] — RISK-KEEP posted
+3. Soft: Tre Jones O4.5/O5.5 AST — 5/7 form; Giddey OUT → minutes/AST bump (PRIMARY, confirm line)
+4. Soft: Andrew Nembhard O5.5 AST — 6/7 — id=4395712 — Hali/McConnell OUT creation
+   L7 AST[3,6,8,8,6,10,12] PTS[14,15,16,12,12,17,12]
+5. Soft: Andrew Nembhard O11.5 PTS — 7/7 floor
+6. 6/7 Kelly Oubre Jr. O13.5 PTS — id=3133603 — miss=[8] thin — Hali OUT IND
+7. Soft: Matas Buzelis O14.5 PTS / O4.5 REB — 6/7 — id=4711294 — Giddey OUT CHI wing load
+   L7 PTS[24,15,21,9,25,23,18] REB[5,6,5,5,5,3,9]
+
+=== BANGERS ===
+1. Soft Pascal Siakam O18.5 PTS — 6/7 — id=3149673 — L7 [11,20,25,21,24,31,19] — one 11 dud
+2. Buzelis O18.5 PTS posted = 4/7 CUT — prefer soft O14.5
+3. 5/7 Siakam O1.5 3PT — RISK
+4. Over 231.5 — pace/short benches both sides (BANGERS total only)
+5. CHI ML dog — only if fading IND without Hali (alt ticket)
+
+=== STL / BINARY ===
+Hield/Okoro/Tre O0.5 STL = add-only · never CLEAN spine
+
+=== BY GAME ===
+IND@CHI United Center indoor · IND -2.5 / 231.5
+CHI: Giddey OUT · Powell OUT → Tre / Buzelis / Hield
+IND: Hali OUT · McConnell OUT → Nembhard / Siakam / Oubre
+No outdoor/weather
+
+=== BAN ===
+Giddey all props (OUT) · Hali/McConnell/Sheppard/Furphy/Jackson props
+Jalen Smith HOLD if re-listed GTD/Q
+Posted Buzelis O18.5 · Okoro O10.5 · Claxton O8.5 as SAFE (CUT form)
+Binary STL as SAFE identity
+IND -2.5 as SAFE spine (cover tax / Hali OUT) — ML only if side
+
+=== LIST 1 DIFFICULT ===
+| Leg | Why |
+|-----|-----|
+| IND -2.5 | Hali OUT · cover |
+| Buzelis O18.5 | 4/7 CUT |
+| Oubre O13.5 | one 8-pt miss · thin |
+| Siakam O18.5 | one 11 dud |
+| Hield O3.5 REB | one 1-reb dud |
+| Any Giddey | OUT |
+
+=== LIST 2 BETTER ===
+| Leg | Why |
+|-----|-----|
+| Tre O8.5 PTS soft | 7/7 + Giddey OUT |
+| Tre O9.5 PTS | 6/7 + role bump |
+| Hield O2.5 REB soft | 6/7 |
+| Nembhard O5.5 AST / O11.5 PTS soft | creation vacuum |
+| Buzelis O14.5 PTS / O4.5 REB soft | Giddey OUT |
+| Tre AST soft O4.5 | minutes bump |
+
+=== CLEAN SLIPS ===
+SAFE2: Tre O8.5 PTS · Hield O2.5 REB
+PRIMARY3: Tre O9.5 PTS · Nembhard O5.5 AST · Hield O3.5 REB
+UPSIDE3: Tre O9.5 · Buzelis O14.5 PTS · Siakam O18.5 soft
+MIX w/ side: Tre O9.5 · Nembhard O11.5 PTS · IND ML (not -2.5)
+
+DONE CHECK
+- require_gate: PASS date=20261128 sheets_ok=3221/3221
+- GATE_TODAY.json date=20261128 status=PASS
+- sheets_path=/cursor/stores/self/betting/GATE_SHEETS_20261128.json
+- game_conditions: N/A (NBA indoor United Center)
+- BANGERS section: yes
+- athlete_ids shown: yes
+- task shape matched user ask: yes (Pacers vs Bulls only)
