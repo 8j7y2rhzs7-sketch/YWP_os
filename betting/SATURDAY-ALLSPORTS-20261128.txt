@@ -1,0 +1,111 @@
+SATURDAY ALL-SPORTS 2026-11-28 16:40 ET
+GATE PASS 20261128 sheets 3221/3221 exhaustive
+NBA5 NHL13 NCAAF53 NFL0 NCAAM76 · no skips (early CFB mostly LIVE/FINAL — board remaining + status all)
+
+YDAY TRACK (Fri tickets): Main7 LOST (DEN ML) · NCAAM4 LOST (BAY -3.5); weather/SOG/Warren HIT
+
+=== GAME CONDITIONS ===
+PASS_HOSTILE (CUT pass/rec): UCF@COLO · ARMY@RICE (gust) · SHSU@FIU · CIN@BYU · TULN@USF · BOIS@CSU (36F precip65 gust35) · TXST@USU (37F)
+WEATHER_MISSING on some evening boards — do not spine pass/rec those until filled; sides/ML OK with venue
+NFL: none today
+
+=== SAFE ===
+1. Brayden Point O1.5 SOG — TB @ FLA — id=3151187 — 9/10 L=[2,2,2,3,3,2,2,0,4,3] — Amerant Bank indoor
+2. Timo Meier O1.5 SOG (soft; CUT posted O3.5) — WPG @ NJ — id=3899978 — 10/10 min2 — Prudential
+3. Kyle Connor O1.5 SOG soft — WPG @ NJ — id=3899952 — 10/10 min2
+4. Jakob Chychrun O1.5 SOG soft — WSH @ STL — id=4024950 — 10/10 min2
+5. IU ML — vs PUR — Memorial Stadium Bloomington · board IU -23.5 → ML only (BAN cover)
+6. BOIS ML — @ CSU — Canvas PASS_HOSTILE 36F precip65 gust35 · board -21.5 → ML only · CUT pass overs · lean Under 77.5 weather
+
+=== PRIMARY ===
+NBA (scrubbed — no playable cush≥1 KEEP):
+- 7/7 Moussa Diabate O1.5 AST HOOK — CHA vs BKN — id=4433249 — L=[2,3,2,2,2,2,2] cush0.5 — Spectrum · Allen OUT CHA
+- 6/7 Franz Wagner O6.5 REB — ORL @ WSH — id=4566434 — miss=[5] · AD OUT WSH (verify) · Capital One · ORL -6.5
+- 6/7 Diabate O9.5 REB RISK-KEEP — CHA — miss=[6]
+- 6/7 Edgecombe O4.5 AST — PHI @ HOU — id=5124612 — miss=[4] · Embiid OUT · HOU -13.5
+- 6/7 Tre Jones O9.5 PTS — CHI vs IND — id=4395626 — miss=[9] · Giddey GTD · IND -1.5
+- 6/7 Amen Thompson O0.5 BLK add-only binary — HOU — id=4684740
+NCAAF remaining:
+- HOU -3.5 / HOU ML — vs BAY — TDECU · O/U 56.5 soft
+- WSU -3.5 — vs SDSU — Martin Stadium · O/U 46.5
+- UNLV -4.5 — vs NEV — Allegiant INDOOR · O/U 44.5
+- FRES -1.5 — vs ORST · O/U 59.5
+- OKST -6 — vs KU · O/U 65.5
+- TXST -7.5 — @ USU PASS_HOSTILE cold 37F · CUT pass/rec · rush/Under lean
+- ALA -14 RISK cover / ALA ML — vs AUB · Bryant-Denny
+- ORE -13.5 / ORE ML — vs WASH · Autzen
+- TENN -13.5 / TENN ML — @ VAN · FirstBank · O/U 43.5
+NHL: Point O1.5 · Meier/Connor O1.5 · Chychrun/Leonard O1.5 · Hutson O1.5 · Forsberg O1.5
+
+=== BANGERS ===
+1. Julius Randle O20.5 PTS — BKN @ CHA — id=3064514 — 6/7 · CHA short-handed
+2. Kelly Oubre O13.5 PTS — IND @ CHI — id=3133603 — 6/7 thin
+3. OKC -12.5 / OKC ML — @ MIL — Fiserv · MIL missing Herro/Kuzma/Jaquez (verify feed)
+4. HOU -13.5 RISK / HOU ML — vs PHI — Embiid OUT
+5. McDavid/Draisaitl O1.5 SOG soft — EDM @ SEA — ids 3895074 / 3114727 — cap ≤2 SOG/ticket
+6. Celebrini O1.5 SOG — SJ @ COL · Gauthier O1.5 — ANA @ LA
+7. NCAAF: ORE ML · ALA ML · PITT -9.5 @ CAL · ARIZ -9.5 · HAW -13.5
+8. NCAAM soft: SDST -1.5 · UCSD -1.5 · DRKE -4.5 · LOU -6.5 vs CREI · MINN -6.5 vs CAL
+
+=== STL / NHL SOG ===
+- BAN binary STL as SAFE (Sharpe/VanVleet/Porter O0.5 = add only)
+- SAFE SOG O1.5 soft: Point · Meier · Connor · Chychrun · Leonard · Hutson (posted O2.5/O3.5 = CUT climbs)
+- Cap ≤2 SOG on mix · BAN goalie SOG
+
+=== BY GAME (actionable) ===
+NBA indoor:
+- ORL@WSH Capital One ORL -6.5/218.5 — Wagner REB · AD OUT WSH · Black OUT ORL
+- BKN@CHA Spectrum CHA -6.5/212.5 — Diabate · Randle bang · Allen OUT CHA
+- IND@CHI United Center IND -1.5/231.5 — Tre Jones · Giddey GTD · Hali OUT
+- OKC@MIL Fiserv OKC -12.5/222.5 — chalk ML > cover
+- PHI@HOU Toyota HOU -13.5/219.5 — Edgecombe · Amen · Embiid OUT
+NHL indoor: TB@FLA Point · WPG@NJ Meier/Connor · WSH@STL Chychrun · CGY@NYR · TOR@PIT · OTT@CAR · NYI@PHI · UTA@DAL · SJ@COL · ANA@LA · EDM@SEA · MTL@VGK · NSH@DET
+NCAAF remaining + weather:
+- BOIS@CSU Canvas HOSTILE 36F/65%/gust35 — BOIS ML · U77.5 · CUT pass
+- TXST@USU Maverik cold 37F — TXST -7.5 rush lean · CUT pass
+- IU vs PUR — IU ML only
+- ALA/ORE/TENN/HOU/WSU/UNLV/FRES/OKST/ARIZ/PITT/HAW as above
+- Early slate LIVE/FINAL (UCF/COLO, BYU, UGA, UCLA, MICH/OSU, ND/SYR, etc.) — no new tickets; grade later if needed
+NCAAM: ND -29.5 BAN→ML · soft SDST/UCSD/DRKE · LOU -6.5 · MINN -6.5 · no player props boarded (Fri lesson optional)
+
+=== BAN ===
+Pass/rec overs in PASS_HOSTILE (COLO/CSU/USU/FIU/BYU/USF/RICE gust)
+Posted SOG O3.5 climbs · binary STL/BLK SAFE spines · OUT/GTD (AD, Embiid, Allen, Herro, Kuzma, Black, Giddey HOLD)
+IU/BOIS/ND -20+ covers · OKC -12.5 / HOU -13.5 as SAFE spines (ML only)
+Diabate O1.5 AST as SAFE3 (hook)
+
+=== LIST 1 DIFFICULT ===
+| Leg | Why |
+|-----|-----|
+| Pass overs @ CSU/COLO/USU | pass-hostile |
+| ALA -14 / ORE -13.5 / TENN -13.5 | cover tax |
+| OKC -12.5 / HOU -13.5 | big NBA numbers |
+| Diabate/Edgecombe/Tre as SAFE | hook/RISK-KEEP |
+| Posted SOG O2.5/O3.5 | juice |
+| Early CFB already live | don't chase |
+| NCAAM soft mid-majors | Troy rule |
+
+=== LIST 2 BETTER ===
+| Leg | Why |
+|-----|-----|
+| Point / Meier / Connor / Chychrun O1.5 | soft SOG floors |
+| IU ML · BOIS ML | chalk no cover |
+| U77.5 BOIS/CSU | weather total |
+| HOU -3.5 · WSU -3.5 · FRES -1.5 | soft CFB |
+| UNLV -4.5 dome | indoor |
+| Wagner O6.5 REB · Diabate REB | PRIMARY hooks |
+| OKC ML · HOU ML | NBA chalk |
+| SDST -1.5 / UCSD -1.5 | soft NCAAM |
+
+=== CLEAN SLIPS ===
+SAFE3: Point O1.5 SOG · Meier O1.5 SOG · IU ML
+MIX5: SAFE3 + BOIS ML + U77.5 BOIS/CSU (or HOU -3.5)
+UPSIDE4: Randle O20.5 · OKC ML · ORE ML · Celebrini O1.5
+NCAAF weather ticket: BOIS ML · U77.5 · TXST -7.5 (no pass props)
+
+DONE CHECK
+- require_gate: PASS date=20261128 sheets_ok=3221/3221
+- GATE_TODAY.json date=20261128 status=PASS
+- sheets_path=/cursor/stores/self/betting/GATE_SHEETS_20261128.json
+- game_conditions: PASS pass_hostile=UCF@COLO,ARMY@RICE,SHSU@FIU,CIN@BYU,TULN@USF,BOIS@CSU,TXST@USU (evening WX_MISS flagged — no pass spines)
+- BANGERS: yes · athlete_ids: yes · all sports covered: yes · NFL slate empty: noted
