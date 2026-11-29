@@ -29,6 +29,10 @@ STAT_FIELD = {
     "BLK": "blocks",
     "3PT": "threes",
     "SOG": "shots",
+    "PASS_YD": "passingYards",
+    "RUSH_YD": "rushingYards",
+    "REC_YD": "receivingYards",
+    "REC": "receptions",
 }
 BINARY_STATS = {"STL", "BLK"}
 
@@ -59,7 +63,7 @@ def fetch_injury_map(day: str) -> dict[str, dict]:
                 continue
     games = []
     if meta and meta.get("date") == day.replace("-", ""):
-        for sport in ("NBA", "NHL"):
+        for sport in ("NBA", "NHL", "NFL"):
             games.extend(meta.get("games", {}).get(sport) or [])
     out: dict[str, dict] = {}
     for g in games:
@@ -69,6 +73,8 @@ def fetch_injury_map(day: str) -> dict[str, dict]:
             url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event={eid}"
         elif sport == "nhl":
             url = f"https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/summary?event={eid}"
+        elif sport == "nfl":
+            url = f"https://site.api.espn.com/apis/site/v2/sports/football/nfl/summary?event={eid}"
         else:
             continue
         try:
@@ -253,8 +259,8 @@ def main() -> int:
                 unmatched.append(m)
                 continue
         name, rec = hit
-        # NHL SOG: take L10; NBA counting: L7
-        n = 10 if m["stat"] == "SOG" else 7
+        # NHL SOG / NFL yards: L10; NBA counting: L7
+        n = 10 if m["stat"] in ("SOG", "PASS_YD", "RUSH_YD", "REC_YD", "REC") else 7
         g = grade_one(rec, m["stat"], float(m["line"]), n=n)
         st = status_for(name, inj)
         binary = _is_binary(m["stat"], float(m["line"]))

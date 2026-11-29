@@ -2,12 +2,12 @@ GAME CONDITIONS — 20261129
 pass_hostile: ['NO @ CIN', 'TEN @ JAX', 'SEA @ SF', 'LV @ CLE']
 weather_missing_outdoor: none
 
-  [PASS_HOSTILE] nfl NO @ CIN | Paycor Stadium (Cincinnati, OH) indoor=False | 18 48F precip=80 gust=38 | CIN -9.5 O/U 47.5 | notes=['precip≥40%(80)', 'gust≥20(38)']
-  [INDOOR/NA] nfl NYG @ IND | Lucas Oil Stadium (Indianapolis, IN) indoor=True | 12 47F precip=75 gust=28 | NYG -4.5 O/U 41.5 | notes=[]
-  [OUTDOOR] nfl NYJ @ MIA | Hard Rock Stadium (Miami Gardens, FL) indoor=False | 7 76F precip=25 gust=16 | NYJ -6.5 O/U 39.5 | notes=[]
-  [INDOOR/NA] nfl ATL @ MIN | U.S. Bank Stadium (Minneapolis, MN) indoor=True | 6 37F precip=0 gust=20 | MIN -6.5 O/U 41.5 | notes=[]
-  [PASS_HOSTILE] nfl TEN @ JAX | EverBank Stadium (Jacksonville, FL) indoor=False | 12 66F precip=55 gust=10 | JAX -13.5 O/U 47.5 | notes=['precip≥40%(55)']
-  [INDOOR/NA] nfl BAL @ HOU | Reliant Stadium (Houston, TX) indoor=True | 4 67F precip=13 gust=33 | HOU -6.5 O/U 47.5 | notes=[]
+  [PASS_HOSTILE] nfl NO @ CIN | Paycor Stadium (Cincinnati, OH) indoor=False | Rain 48F precip=80 gust=20 | None O/U None | notes=['precip≥40%(80)', 'gust≥20(20)', 'cond=Rain']
+  [OUTDOOR] nfl NYJ @ MIA | Hard Rock Stadium (Miami Gardens, FL) indoor=False | Mostly cloudy 79F precip=25 gust=10 | None O/U None | notes=[]
+  [INDOOR/NA] nfl ATL @ MIN | U.S. Bank Stadium (Minneapolis, MN) indoor=True | Cloudy 38F precip=0 gust=16 | None O/U None | notes=[]
+  [PASS_HOSTILE] nfl TEN @ JAX | EverBank Stadium (Jacksonville, FL) indoor=False | Cloudy 65F precip=55 gust=14 | None O/U None | notes=['precip≥40%(55)']
+  [INDOOR/NA] nfl BAL @ HOU | Reliant Stadium (Houston, TX) indoor=True | Sunny 63F precip=13 gust=32 | None O/U None | notes=[]
+  [INDOOR/NA] nfl NYG @ IND | Lucas Oil Stadium (Indianapolis, IN) indoor=True | A shower 47F precip=67 gust=15 | None O/U None | notes=[]
   [OUTDOOR] nfl NE @ LAC | SoFi Stadium (Inglewood, CA) indoor=False | 4 71F precip=0 gust=9 | NE -3 O/U 36.5 | notes=[]
   [INDOOR/NA] nfl WSH @ ARI | State Farm Stadium (Glendale, AZ) indoor=True | 2 75F precip=0 gust=7 | WSH -6.5 O/U 42.5 | notes=[]
   [PASS_HOSTILE] nfl SEA @ SF | Levi's Stadium (Santa Clara, CA) indoor=False | 7 68F precip=49 gust=20 | SEA -1.5 O/U 40.5 | notes=['precip≥40%(49)', 'gust≥20(20)']
@@ -20,10 +20,7 @@ weather_missing_outdoor: none
   [INDOOR/NA] nba ATL @ NY | Madison Square Garden (New York, NY) indoor=True | None NoneF precip=None gust=None | NY -5.5 O/U 217.5 | notes=[]
   [INDOOR/NA] nba DEN @ TOR | Scotiabank Arena (Toronto, ON) indoor=True | None NoneF precip=None gust=None | DEN -2.5 O/U 223.5 | notes=[]
   [INDOOR/NA] nba NO @ POR | Moda Center (Portland, OR) indoor=True | None NoneF precip=None gust=None | POR -10.5 O/U 228.5 | notes=[]
-  [INDOOR/NA] nba LAC @ GS | Chase Center (San Francisco, CA) indoor=True | None NoneF precip=None gust=None | GS -3.5 O/U 215.5 | notes=[]
-  [INDOOR/NA] nba MIN @ SAC | Golden 1 Center (Sacramento, CA) indoor=True | None NoneF precip=None gust=None | MIN -9.5 O/U 220.5 | notes=[]
-  [INDOOR/NA] nhl MIN @ CHI | United Center (Chicago, IL) indoor=True | None NoneF precip=None gust=None | MIN -250 O/U 6.5 | notes=[]
+  [INDOOR/NA] nba LAC @ GS | Chase Center (San Francisco, CA) indoor=True | None NoneF precip=None gust=None | GS -2.5 O/U 216.5 | notes=[]
+  [INDOOR/NA] nba MIN @ SAC | Golden 1 Center (Sacramento, CA) indoor=True | None NoneF precip=None gust=None | MIN -8.5 O/U 220.5 | notes=[]
+  [INDOOR/NA] nhl MIN @ CHI | United Center (Chicago, IL) indoor=True | None NoneF precip=None gust=None | MIN -250 O/U 5.5 | notes=[]
   [INDOOR/NA] nhl VAN @ BOS | TD Garden (Boston, MA) indoor=True | None NoneF precip=None gust=None | BOS -298 O/U 6.5 | notes=[]
-
-wrote /workspace/betting/game-conditions-20261129.json
-WARN: pass-hostile outdoor game(s) — demote pass/rec overs; prefer rush/Under
