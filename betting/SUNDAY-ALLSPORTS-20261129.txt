@@ -1,0 +1,111 @@
+SUNDAY ALL-SPORTS 2026-11-29 ~13:10 ET — FROM SCRATCH NO SKIPS
+GATE PASS 20261129 sheets_ok=2776/2776 exhaustive (+NFL skill sheets unlocked)
+Slate: NFL10 · NBA10 · NHL2 · NCAAF0 · NCAAM50
+1pm NFL LIVE — BAN new tickets on those games; board remaining + status all
+
+=== GAME CONDITIONS ===
+PASS_HOSTILE: NO@CIN (LIVE Rain 48F precip80 gust20) · TEN@JAX (LIVE precip55) · SEA@SF (68F precip49 gust20) · LV@CLE (47F precip66)
+INDOOR: NYG@IND Lucas · WSH@ARI State Farm · ATL@MIN · BAL@HOU
+NE@LAC SoFi outdoor calm 71F precip0 gust9
+CUT pass/rec in PASS_HOSTILE — prefer rush / Under / ML
+
+=== SAFE ===
+1. Matt Boldy O1.5 SOG soft (posted O3.5 CUT climb) — MIN @ CHI — id=4565233 — 10/10 L=[2,3,5,2,3,3,3,5,2,2] — United Center · cap ≤2 SOG/ticket
+2. Connor Bedard O1.5 SOG soft — CHI vs MIN — id=5149125 — 9/10 miss=[1] — United Center
+3. POR ML — vs NO — Moda · board POR -10.5 → ML only (BAN -10.5 SAFE spine)
+4. WSH ML — @ ARI — State Farm INDOOR · board WSH -6.5 → prefer ML (cover RISK)
+5. BOS ML — vs VAN — TD Garden · board BOS -298 chalk NHL
+
+=== PRIMARY ===
+NBA hooks / RISK-KEEP (scrubbed ACTIVE):
+- 7/7 Quentin Grimes O8.5 PTS HOOK — LAL @ MEM — id=4397014 — L=[9,9,13,20,47,22,12] cush0.5 — PRIMARY max not SAFE3
+- 7/7 Saddiq Bey O1.5 AST HOOK — NO @ POR — id=4397136 — L=[3,3,2,3,6,3,4] cush0.5
+- 6/7 Stephon Castle O6.5 AST — SA vs BOS — id=4845367 — miss=[6] · soft O5.5 = 7/7
+- 6/7 Karl-Anthony Towns O3.5 AST — NY vs ATL — id=3136195 — miss=[3] · Hart/Anunoby OUT NY (OG OUT)
+- 6/7 Christian Braun O11.5 PTS — DEN @ TOR — id=4431767 — miss=[10] · Kawhi/RJ OUT TOR
+- 6/7 Dillon Brooks O2.5 AST — PHX @ UTA — id=3155526 — miss=[0]
+- 6/7 Neemias Queta O1.5 AST — BOS @ SA — id=4397424 — miss=[1]
+- Soft: Castle O5.5 AST · Braun O10.5 PTS · Towns O2.5 AST
+NHL: Boldy/Bedard/Ek O1.5 soft · BAN goalie SOG · posted O2.5/O3.5 climbs = CUT
+NFL remaining (not LIVE):
+- WSH ML / WSH -6.5 RISK — @ ARI indoor
+- CLE ML — vs LV — Huntington PASS_HOSTILE precip66 — rush/Under lean · CUT pass/rec
+- SEA@SF PASS_HOSTILE — U40.5 lean · CUT JSN/Kittle high REC · sides only if needed
+- NE ML RISK @ LAC (NE -3) SoFi calm · rush lean > pass
+
+=== BANGERS ===
+1. 6/7 Deni Avdija O25.5 PTS — POR vs NO — id=4683021 — miss=[20]
+2. 6/7 Zion Williamson O21.5 PTS — NO @ POR — id=4395628 — miss=[16]
+3. 6/7 Rui Hachimura O13.5 PTS — LAC @ GS — id=4066648 — miss=[4]
+4. 6/7 De'Andre Hunter O14.5 PTS — SAC vs MIN — id=4065732 — miss=[7]
+5. POR -10.5 RISK cover / POR ML · MIN Wild ML · DEN ML thin (-2.5)
+6. Soft Deni O22.5 · Zion O19.5
+7. NCAAM soft sides only (no player props): UNM -1.5 · DAV -1.5 · FRES -1.5 · UNT -1.5 · HOF -1.5 · SLU -5.5 · JMU -5.5 · COFC -8.5 · YALE -9.5
+8. NCAAM BAN cover→ML: UIC -22.5 · FSU -24.5 · OKST -23.5 · HOU -35.5 · OSU -24.5 · WASH -22.5 · GCU -30.5
+
+=== STL / NHL SOG ===
+- Binary STL/BLK = add only (Larsson/Kessler/Cissoko O0.5)
+- SAFE SOG O1.5 soft: Boldy · Bedard · Eriksson Ek (9/10) · Pastrnak soft
+- Cap ≤2 SOG on mix · BAN goalie SOG (Swayman/Knight/Demko shots = saves misread)
+- Posted Boldy O3.5 / Kaprizov O3.5 = CUT climbs
+
+=== BY GAME (actionable remaining) ===
+NFL LIVE (1pm) — BAN new: CIN/NO · JAX/TEN · NYG/IND · NYJ/MIA · ATL/MIN · BAL/HOU
+NFL later:
+- NE@LAC SoFi 71F calm — NE -3 / 36.5 — NE ML RISK · rush > pass
+- WSH@ARI State Farm indoor — WSH -6.5 / 42.5 — WSH ML
+- SEA@SF Levi's HOSTILE precip49 gust20 — SEA -1.5 / 40.5 — Under/rush · CUT pass/rec
+- LV@CLE Huntington HOSTILE precip66 — CLE -6 / 37.5 — CLE ML · rush · BAN Bowers GTD
+NBA indoor 10: MIA@CLE · LAL@MEM (Grimes) · BOS@SA (Castle/Queta) · PHX@UTA (Brooks) · ORL@DET · ATL@NY (Towns; OG OUT) · DEN@TOR (Braun) · NO@POR (Deni/Zion/Bey) · LAC@GS (Rui) · MIN@SAC (Hunter)
+NHL: MIN@CHI Boldy/Bedard · VAN@BOS BOS ML / Pasta soft
+NCAAM: sides/ML only — Troy rule midmajors · high spreads ML only
+
+=== BAN ===
+Pass/rec overs SEA@SF · LV@CLE · (LIVE CIN/JAX already hostile)
+Tee Higgins OUT · Brock Bowers GTD · OG Anunoby OUT · Ja Morant OUT
+Hart/Quickley/Black/Gobert/LaVine/Stewart/Walter GTD until ACTIVE
+POR -10.5 / MIN -8.5 / big NBA numbers as SAFE spines (ML only)
+Hook cush<1 (Grimes/Bey) as SAFE3
+Binary STL/BLK SAFE spines · goalie SOG
+NCAAM player props (Fri lesson) · Troy midmajor SAFE spines · -20+ covers
+
+=== LIST 1 DIFFICULT ===
+| Leg | Why |
+|-----|-----|
+| Any 1pm NFL chase | already LIVE |
+| Pass/rec @ SF/CLE | pass-hostile |
+| POR -10.5 / MIN -8.5 | cover tax |
+| Boldy/Kaprizov O3.5 | posted climb |
+| NE ML (-3 road) | toss-up |
+| DEN -2.5 | soft road |
+| Grimes/Bey as SAFE3 | hook |
+| Bowers | GTD |
+| NCAAM -20+ covers | BAN |
+
+=== LIST 2 BETTER ===
+| Leg | Why |
+|-----|-----|
+| Boldy / Bedard O1.5 SOG | soft floors |
+| POR ML · WSH ML · BOS ML · CLE ML | chalk / weather ML |
+| Castle O5.5/O6.5 AST · Towns O3.5 AST | PRIMARY |
+| Grimes O8.5 · Bey O1.5 | PRIMARY hooks |
+| Braun O11.5 · U40.5 SEA/SF | role / weather |
+| NCAAM UNM/DAV/FRES/UNT -1.5 | soft sides |
+| Soft Deni 22.5 / Zion 19.5 | bang floors |
+
+=== CLEAN SLIPS ===
+SAFE3: Boldy O1.5 SOG · POR ML · WSH ML
+MIX5: SAFE3 + Bedard O1.5 + CLE ML (or BOS ML)
+PRIMARY3: Castle O6.5 AST · Towns O3.5 AST · Grimes O8.5 PTS
+UPSIDE3: Deni O25.5 · Zion O21.5 · POR ML
+NFL weather: CLE ML · U40.5 SEA/SF · WSH ML (no pass props)
+
+DONE CHECK
+- require_gate: PASS date=20261129 sheets_ok=2776/2776
+- GATE_TODAY.json date=20261129 status=PASS
+- sheets_path=/cursor/stores/self/betting/GATE_SHEETS_20261129.json
+- game_conditions: PASS pass_hostile=NO@CIN,TEN@JAX,SEA@SF,LV@CLE
+- BANGERS section: yes
+- athlete_ids shown: yes
+- NFL sheets: yes (unlocked — no skip)
+- task shape matched user ask: yes (from scratch all sports)

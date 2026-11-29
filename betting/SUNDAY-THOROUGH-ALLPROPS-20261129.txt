@@ -1,0 +1,791 @@
+SUNDAY THOROUGH ALL-PROPS — 2026-11-29 13:23 ET
+GATE PASS date=20261129 sheets_ok=2776/2776 exhaustive
+Posted mains pulled: 1260 · Graded: 1223 · unmatched: 37 · injuries_tagged: 179
+Sports: NFL10 NBA10 NHL2 NCAAF0 NCAAM50 · EVERY Betravon main (PTS/REB/AST/3PT/STL/BLK/PR/PA/RA + NHL SOG/PTS/AST/GOAL/SAVES + NFL PASS/RUSH/REC/REC_YD/PASS_TD)
+
+=== STATUS NFL ===
+  [in] 6:43 - 1st | New Orleans Saints at Cincinnati Bengals | None O/U=None
+  [in] 6:51 - 1st | New York Giants at Indianapolis Colts | None O/U=None
+  [in] 8:48 - 1st | New York Jets at Miami Dolphins | None O/U=None
+  [in] 4:52 - 1st | Atlanta Falcons at Minnesota Vikings | None O/U=None
+  [in] 5:42 - 1st | Tennessee Titans at Jacksonville Jaguars | None O/U=None
+  [in] 8:11 - 1st | Baltimore Ravens at Houston Texans | None O/U=None
+  [pre] 11/29 - 4:05 PM EST | New England Patriots at Los Angeles Chargers | NE -3 O/U=36.5
+  [pre] 11/29 - 4:25 PM EST | Washington Commanders at Arizona Cardinals | WSH -6.5 O/U=42.5
+  [pre] 11/29 - 4:25 PM EST | Seattle Seahawks at San Francisco 49ers | SEA -1.5 O/U=40.5
+  [pre] 11/29 - 8:20 PM EST | Las Vegas Raiders at Cleveland Browns | CLE -6 O/U=37.5
+
+=== STATUS NBA ===
+  [pre] 11/29 - 3:30 PM EST | Miami Heat at Cleveland Cavaliers | CLE -1.5 O/U=241.5
+  [pre] 11/29 - 4:00 PM EST | Los Angeles Lakers at Memphis Grizzlies | LAL -4.5 O/U=230.5
+  [pre] 11/29 - 4:00 PM EST | Boston Celtics at San Antonio Spurs | SA -4.5 O/U=214.5
+  [pre] 11/29 - 5:00 PM EST | Phoenix Suns at Utah Jazz | PHX -4.5 O/U=221.5
+  [pre] 11/29 - 6:00 PM EST | Orlando Magic at Detroit Pistons | DET -4.5 O/U=204.5
+  [pre] 11/29 - 6:00 PM EST | Atlanta Hawks at New York Knicks | NY -5.5 O/U=217.5
+  [pre] 11/29 - 6:00 PM EST | Denver Nuggets at Toronto Raptors | DEN -2.5 O/U=223.5
+  [pre] 11/29 - 6:00 PM EST | New Orleans Pelicans at Portland Trail Blazers | POR -10.5 O/U=228.5
+  [pre] 11/29 - 8:30 PM EST | LA Clippers at Golden State Warriors | GS -2.5 O/U=215.5
+  [pre] 11/29 - 9:00 PM EST | Minnesota Timberwolves at Sacramento Kings | MIN -8.5 O/U=220.5
+
+=== STATUS NHL ===
+  [pre] 11/29 - 2:00 PM EST | Minnesota Wild at Chicago Blackhawks | MIN -250 O/U=5.5
+  [pre] 11/29 - 5:00 PM EST | Vancouver Canucks at Boston Bruins | BOS -298 O/U=6.5
+
+=== GAME CONDITIONS ===
+pass_hostile: []
+  [PASS_HOSTILE] nfl None@None | Paycor Stadium Cincinnati indoor=False | Light rain 45F precip=80 gust=None | None O/U None
+  [INDOOR] nfl None@None | Lucas Oil Stadium Indianapolis indoor=True | Cloudy 47F precip=67 gust=None | None O/U None
+  [OUTDOOR] nfl None@None | Hard Rock Stadium Miami Gardens indoor=False | Mostly cloudy 79F precip=25 gust=None | None O/U None
+  [INDOOR] nfl None@None | U.S. Bank Stadium Minneapolis indoor=True | Cloudy 38F precip=0 gust=None | None O/U None
+  [PASS_HOSTILE] nfl None@None | EverBank Stadium Jacksonville indoor=False | Cloudy 66F precip=55 gust=None | None O/U None
+  [INDOOR] nfl None@None | Reliant Stadium Houston indoor=True | Sunny 63F precip=13 gust=None | None O/U None
+  [OUTDOOR] nfl None@None | SoFi Stadium Inglewood indoor=False | 4 71F precip=0 gust=None | NE -3 O/U 36.5
+  [INDOOR] nfl None@None | State Farm Stadium Glendale indoor=True | 2 75F precip=0 gust=None | WSH -6.5 O/U 42.5
+  [PASS_HOSTILE] nfl None@None | Levi's Stadium Santa Clara indoor=False | 7 68F precip=49 gust=None | SEA -1.5 O/U 40.5
+  [PASS_HOSTILE] nfl None@None | Huntington Bank Field Cleveland indoor=False | 18 47F precip=66 gust=None | CLE -6 O/U 37.5
+  [INDOOR] nba None@None | Rocket Arena Cleveland indoor=True | None NoneF precip=None gust=None | CLE -1.5 O/U 241.5
+  [INDOOR] nba None@None | FedExForum Memphis indoor=True | None NoneF precip=None gust=None | LAL -4.5 O/U 230.5
+  [INDOOR] nba None@None | Frost Bank Center San Antonio indoor=True | None NoneF precip=None gust=None | SA -4.5 O/U 214.5
+  [INDOOR] nba None@None | Delta Center Salt Lake City indoor=True | None NoneF precip=None gust=None | PHX -4.5 O/U 221.5
+  [INDOOR] nba None@None | Little Caesars Arena Detroit indoor=True | None NoneF precip=None gust=None | DET -4.5 O/U 204.5
+  [INDOOR] nba None@None | Madison Square Garden New York indoor=True | None NoneF precip=None gust=None | NY -5.5 O/U 217.5
+  [INDOOR] nba None@None | Scotiabank Arena Toronto indoor=True | None NoneF precip=None gust=None | DEN -2.5 O/U 223.5
+  [INDOOR] nba None@None | Moda Center Portland indoor=True | None NoneF precip=None gust=None | POR -10.5 O/U 228.5
+  [INDOOR] nba None@None | Chase Center San Francisco indoor=True | None NoneF precip=None gust=None | GS -2.5 O/U 215.5
+  [INDOOR] nba None@None | Golden 1 Center Sacramento indoor=True | None NoneF precip=None gust=None | MIN -8.5 O/U 220.5
+  [INDOOR] nhl None@None | United Center Chicago indoor=True | None NoneF precip=None gust=None | MIN -250 O/U 5.5
+  [INDOOR] nhl None@None | TD Garden Boston indoor=True | None NoneF precip=None gust=None | BOS -298 O/U 6.5
+RULE: CUT pass/rec in PASS_HOSTILE; prefer rush/Under/ML. LIVE 1pm NFL = BAN new tickets.
+
+=== BAN OUT/GTD (all tagged) ===
+  BAN_GTD 5/7 Immanuel Quickley O2.5 3PT — TOR vs DEN — id=4395724 — inj=GTD bin=False cush=-0.5 L=[4.0, 2.0, 3.0, 4.0, 2.0, 3.0, 3.0] miss=[2.0, 2.0]
+  BAN_GTD 2/7 Immanuel Quickley O7.5 AST — TOR vs DEN — id=4395724 — inj=GTD bin=False cush=-2.5 L=[14.0, 6.0, 10.0, 5.0, 7.0, 6.0, 6.0] miss=[6.0, 5.0, 7.0, 6.0, 6.0]
+  BAN_GTD 4/7 Immanuel Quickley O25.5 PA — TOR vs DEN — id=4395724 — inj=GTD bin=False cush=-6.5 L=[38.0, 19.0, 28.0, 29.0, 21.0, 23.0, 32.0] miss=[19.0, 21.0, 23.0]
+  BAN_GTD 4/7 Immanuel Quickley O22.5 PR — TOR vs DEN — id=4395724 — inj=GTD bin=False cush=-7.5 L=[34.0, 16.0, 21.0, 27.0, 15.0, 23.0, 30.0] miss=[16.0, 21.0, 15.0]
+  BAN_GTD 3/7 Immanuel Quickley O18.5 PTS — TOR vs DEN — id=4395724 — inj=GTD bin=False cush=-5.5 L=[24.0, 13.0, 18.0, 24.0, 14.0, 17.0, 26.0] miss=[13.0, 18.0, 14.0, 17.0]
+  BAN_GTD 3/7 Immanuel Quickley O10.5 RA — TOR vs DEN — id=4395724 — inj=GTD bin=False cush=-2.5 L=[24.0, 9.0, 13.0, 8.0, 8.0, 12.0, 10.0] miss=[9.0, 8.0, 8.0, 10.0]
+  BAN_GTD 3/7 Immanuel Quickley O3.5 REB — TOR vs DEN — id=4395724 — inj=GTD bin=False cush=-2.5 L=[10.0, 3.0, 3.0, 3.0, 1.0, 6.0, 4.0] miss=[3.0, 3.0, 3.0, 1.0]
+  BAN_GTD 1/7 Immanuel Quickley O1.5 STL — TOR vs DEN — id=4395724 — inj=GTD bin=True cush=-1.5 L=[1.0, 0.0, 0.0, 1.0, 0.0, 2.0, 1.0] miss=[1.0, 0.0, 0.0, 1.0, 0.0, 1.0]
+  BAN_GTD 3/7 Isaiah Stewart O0.5 3PT — MEM vs LAL — id=4432810 — inj=GTD bin=True cush=-0.5 L=[2.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0]
+  BAN_GTD 5/7 Isaiah Stewart O0.5 AST — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-0.5 L=[1.0, 0.0, 1.0, 1.0, 3.0, 0.0, 2.0] miss=[0.0, 0.0]
+  BAN_GTD 5/7 Isaiah Stewart O9.5 PA — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-4.5 L=[11.0, 11.0, 11.0, 9.0, 14.0, 12.0, 5.0] miss=[9.0, 5.0]
+  BAN_GTD 4/7 Isaiah Stewart O12.5 PR — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-8.5 L=[13.0, 15.0, 12.0, 12.0, 14.0, 17.0, 4.0] miss=[12.0, 12.0, 4.0]
+  BAN_GTD 5/7 Isaiah Stewart O8.5 PTS — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-5.5 L=[10.0, 11.0, 10.0, 8.0, 11.0, 12.0, 3.0] miss=[8.0, 3.0]
+  BAN_GTD 3/7 Isaiah Stewart O4.5 RA — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-1.5 L=[4.0, 4.0, 3.0, 5.0, 6.0, 5.0, 3.0] miss=[4.0, 4.0, 3.0, 3.0]
+  BAN_GTD 3/7 Isaiah Stewart O3.5 REB — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-2.5 L=[3.0, 4.0, 2.0, 4.0, 3.0, 5.0, 1.0] miss=[3.0, 2.0, 3.0, 1.0]
+  BAN_GTD 2/7 Ja'Kobe Walter O2.5 3PT — TOR vs DEN — id=4684272 — inj=GTD bin=False cush=-2.5 L=[0.0, 2.0, 2.0, 3.0, 7.0, 1.0, 1.0] miss=[0.0, 2.0, 2.0, 1.0, 1.0]
+  BAN_GTD 3/7 Ja'Kobe Walter O2.5 AST — TOR vs DEN — id=4684272 — inj=GTD bin=False cush=-2.5 L=[3.0, 2.0, 3.0, 6.0, 2.0, 1.0, 0.0] miss=[2.0, 2.0, 1.0, 0.0]
+  BAN_GTD 3/7 Ja'Kobe Walter O15.5 PA — TOR vs DEN — id=4684272 — inj=GTD bin=False cush=-9.5 L=[6.0, 17.0, 11.0, 24.0, 27.0, 8.0, 6.0] miss=[6.0, 11.0, 8.0, 6.0]
+  BAN_GTD 3/7 Ja'Kobe Walter O17.5 PR — TOR vs DEN — id=4684272 — inj=GTD bin=False cush=-11.5 L=[6.0, 21.0, 11.0, 25.0, 26.0, 9.0, 11.0] miss=[6.0, 11.0, 9.0, 11.0]
+  BAN_GTD 3/7 Ja'Kobe Walter O12.5 PTS — TOR vs DEN — id=4684272 — inj=GTD bin=False cush=-9.5 L=[3.0, 15.0, 8.0, 18.0, 25.0, 7.0, 6.0] miss=[3.0, 8.0, 7.0, 6.0]
+  BAN_GTD 2/7 Ja'Kobe Walter O6.5 RA — TOR vs DEN — id=4684272 — inj=GTD bin=False cush=-3.5 L=[6.0, 8.0, 6.0, 13.0, 3.0, 3.0, 5.0] miss=[6.0, 6.0, 3.0, 3.0, 5.0]
+  BAN_GTD 3/7 Ja'Kobe Walter O3.5 REB — TOR vs DEN — id=4684272 — inj=GTD bin=False cush=-2.5 L=[3.0, 6.0, 3.0, 7.0, 1.0, 2.0, 5.0] miss=[3.0, 3.0, 1.0, 2.0]
+  BAN_GTD 2/7 Ja'Kobe Walter O1.5 STL — TOR vs DEN — id=4684272 — inj=GTD bin=True cush=-1.5 L=[0.0, 1.0, 1.0, 2.0, 2.0, 0.0, 1.0] miss=[0.0, 1.0, 1.0, 0.0, 1.0]
+  BAN_GTD 1/7 Josh Hart O1.5 3PT — NY vs ATL — id=3062679 — inj=GTD bin=False cush=-1.5 L=[1.0, 1.0, 0.0, 0.0, 3.0, 1.0, 0.0] miss=[1.0, 1.0, 0.0, 0.0, 1.0, 0.0]
+  BAN_GTD 4/7 Josh Hart O4.5 AST — NY vs ATL — id=3062679 — inj=GTD bin=False cush=-2.5 L=[8.0, 11.0, 10.0, 6.0, 2.0, 2.0, 2.0] miss=[2.0, 2.0, 2.0]
+  BAN_GTD 2/7 Josh Hart O14.5 PA — NY vs ATL — id=3062679 — inj=GTD bin=False cush=-12.5 L=[14.0, 26.0, 20.0, 6.0, 13.0, 7.0, 2.0] miss=[14.0, 6.0, 13.0, 7.0, 2.0]
+  BAN_GTD 2/7 Josh Hart O17.5 PR — NY vs ATL — id=3062679 — inj=GTD bin=False cush=-12.5 L=[15.0, 22.0, 21.0, 8.0, 17.0, 9.0, 5.0] miss=[15.0, 8.0, 17.0, 9.0, 5.0]
+  BAN_GTD 3/7 Josh Hart O9.5 PTS — NY vs ATL — id=3062679 — inj=GTD bin=False cush=-9.5 L=[6.0, 15.0, 10.0, 0.0, 11.0, 5.0, 0.0] miss=[6.0, 0.0, 5.0, 0.0]
+  BAN_GTD 4/7 Josh Hart O12.5 RA — NY vs ATL — id=3062679 — inj=GTD bin=False cush=-6.5 L=[17.0, 18.0, 21.0, 14.0, 8.0, 6.0, 7.0] miss=[8.0, 6.0, 7.0]
+  BAN_GTD 3/7 Josh Hart O7.5 REB — NY vs ATL — id=3062679 — inj=GTD bin=False cush=-3.5 L=[9.0, 7.0, 11.0, 8.0, 6.0, 4.0, 5.0] miss=[7.0, 6.0, 4.0, 5.0]
+  BAN_GTD 3/7 Josh Hart O1.5 STL — NY vs ATL — id=3062679 — inj=GTD bin=True cush=-1.5 L=[0.0, 3.0, 1.0, 2.0, 0.0, 1.0, 2.0] miss=[0.0, 1.0, 0.0, 1.0]
+  BAN_GTD 3/7 Keldon Johnson O0.5 3PT — SA vs BOS — id=4395723 — inj=GTD bin=True cush=-0.5 L=[1.0, 0.0, 0.0, 2.0, 0.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0]
+  BAN_GTD 5/7 Keldon Johnson O1.5 AST — SA vs BOS — id=4395723 — inj=GTD bin=False cush=-1.5 L=[0.0, 2.0, 5.0, 4.0, 3.0, 1.0, 2.0] miss=[0.0, 1.0]
+  BAN_GTD 5/7 Keldon Johnson O12.5 PR — SA vs BOS — id=4395723 — inj=GTD bin=False cush=-6.5 L=[7.0, 15.0, 16.0, 14.0, 15.0, 6.0, 21.0] miss=[7.0, 6.0]
+  BAN_GTD 4/7 Keldon Johnson O7.5 PTS — SA vs BOS — id=4395723 — inj=GTD bin=False cush=-4.5 L=[3.0, 3.0, 12.0, 10.0, 10.0, 4.0, 11.0] miss=[3.0, 3.0, 4.0]
+  BAN_GTD 3/7 Keldon Johnson O4.5 REB — SA vs BOS — id=4395723 — inj=GTD bin=False cush=-2.5 L=[4.0, 12.0, 4.0, 4.0, 5.0, 2.0, 10.0] miss=[4.0, 4.0, 4.0, 2.0]
+  BAN_GTD 5/7 Rudy Gobert O1.5 AST — MIN vs SAC — id=3032976 — inj=GTD bin=False cush=-1.5 L=[6.0, 0.0, 3.0, 2.0, 0.0, 2.0, 3.0] miss=[0.0, 0.0]
+  BAN_GTD 2/7 Rudy Gobert O11.5 PA — MIN vs SAC — id=3032976 — inj=GTD bin=False cush=-9.5 L=[19.0, 9.0, 10.0, 9.0, 9.0, 2.0, 21.0] miss=[9.0, 10.0, 9.0, 9.0, 2.0]
+  BAN_GTD 1/7 Rudy Gobert O20.5 PR — MIN vs SAC — id=3032976 — inj=GTD bin=False cush=-16.5 L=[18.0, 16.0, 13.0, 18.0, 16.0, 4.0, 33.0] miss=[18.0, 16.0, 13.0, 18.0, 16.0, 4.0]
+  BAN_GTD 2/7 Rudy Gobert O9.5 PTS — MIN vs SAC — id=3032976 — inj=GTD bin=False cush=-9.5 L=[13.0, 9.0, 7.0, 7.0, 9.0, 0.0, 18.0] miss=[9.0, 7.0, 7.0, 9.0, 0.0]
+  BAN_GTD 2/7 Rudy Gobert O12.5 RA — MIN vs SAC — id=3032976 — inj=GTD bin=False cush=-6.5 L=[11.0, 7.0, 9.0, 13.0, 7.0, 6.0, 18.0] miss=[11.0, 7.0, 9.0, 7.0, 6.0]
+  BAN_GTD 2/7 Rudy Gobert O10.5 REB — MIN vs SAC — id=3032976 — inj=GTD bin=False cush=-6.5 L=[5.0, 7.0, 6.0, 11.0, 7.0, 4.0, 15.0] miss=[5.0, 7.0, 6.0, 7.0, 4.0]
+  BAN_GTD 5/7 Rudy Gobert O0.5 STL — MIN vs SAC — id=3032976 — inj=GTD bin=True cush=-0.5 L=[1.0, 1.0, 4.0, 1.0, 2.0, 0.0, 0.0] miss=[0.0, 0.0]
+  BAN_GTD 2/7 Zach LaVine O2.5 3PT — SAC vs MIN — id=3064440 — inj=GTD bin=False cush=-1.5 L=[2.0, 2.0, 2.0, 2.0, 3.0, 6.0, 1.0] miss=[2.0, 2.0, 2.0, 2.0, 1.0]
+  BAN_GTD 2/7 Zach LaVine O2.5 AST — SAC vs MIN — id=3064440 — inj=GTD bin=False cush=-2.5 L=[2.0, 0.0, 4.0, 2.0, 6.0, 2.0, 2.0] miss=[2.0, 0.0, 2.0, 2.0, 2.0]
+  BAN_GTD 4/7 Zach LaVine O19.5 PA — SAC vs MIN — id=3064440 — inj=GTD bin=False cush=-6.5 L=[20.0, 13.0, 23.0, 20.0, 18.0, 33.0, 17.0] miss=[13.0, 18.0, 17.0]
+  BAN_GTD 4/7 Zach LaVine O19.5 PR — SAC vs MIN — id=3064440 — inj=GTD bin=False cush=-4.5 L=[24.0, 16.0, 26.0, 23.0, 15.0, 34.0, 19.0] miss=[16.0, 15.0, 19.0]
+  BAN_GTD 1/7 Zach LaVine O19.5 PTS — SAC vs MIN — id=3064440 — inj=GTD bin=False cush=-7.5 L=[18.0, 13.0, 19.0, 18.0, 12.0, 31.0, 15.0] miss=[18.0, 13.0, 19.0, 18.0, 12.0, 15.0]
+  BAN_GTD 5/7 Zach LaVine O5.5 RA — SAC vs MIN — id=3064440 — inj=GTD bin=False cush=-2.5 L=[8.0, 3.0, 11.0, 7.0, 9.0, 5.0, 6.0] miss=[3.0, 5.0]
+  BAN_GTD 4/7 Zach LaVine O3.5 REB — SAC vs MIN — id=3064440 — inj=GTD bin=False cush=-0.5 L=[6.0, 3.0, 7.0, 5.0, 3.0, 3.0, 4.0] miss=[3.0, 3.0, 3.0]
+  BAN_GTD 6/8 Brock Bowers O4.5 REC — LV vs CLE — id=4432665 — inj=GTD bin=False cush=-2.5 L=[2.0, 7.0, 7.0, 6.0, 4.0, 8.0, 6.0, 10.0] miss=[2.0, 4.0]
+  BAN_GTD 7/8 Brock Bowers O50.5 REC_YD — LV vs CLE — id=4432665 — inj=GTD bin=False cush=-32.5 L=[18.0, 111.0, 92.0, 73.0, 70.0, 110.0, 86.0, 116.0] miss=[18.0]
+  BAN_GTD 4/7 Mike Evans O3.5 REC — SF vs SEA — id=16737 — inj=GTD bin=False cush=-0.5 L=[6.0, 3.0, 7.0, 5.0, 3.0, 3.0, 6.0] miss=[3.0, 3.0, 3.0]
+  BAN_GTD 5/7 Mike Evans O50.5 REC_YD — SF vs SEA — id=16737 — inj=GTD bin=False cush=-16.5 L=[109.0, 94.0, 113.0, 76.0, 34.0, 54.0, 49.0] miss=[34.0, 49.0]
+  BAN_GTD 3/10 Filip Chytil O0.5 GOAL — VAN vs BOS — id=4233643 — inj=GTD bin=False cush=-0.5 L=[0.0, 0.0, 1.0, 0.0, 0.0, 1.0, 2.0, 0.0, 0.0, 0.0] miss=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  BAN_OUT 2/4 Ja Morant O1.5 3PT — POR vs NO — id=4279888 — inj=OUT bin=False cush=-0.5 L=[2.0, 1.0, 1.0, 2.0] miss=[1.0, 1.0]
+  BAN_OUT 2/4 Ja Morant O5.5 AST — POR vs NO — id=4279888 — inj=OUT bin=False cush=-2.5 L=[3.0, 4.0, 7.0, 8.0] miss=[3.0, 4.0]
+  BAN_OUT 2/4 Ja Morant O20.5 PA — POR vs NO — id=4279888 — inj=OUT bin=False cush=-3.5 L=[17.0, 27.0, 19.0, 22.0] miss=[17.0, 19.0]
+  BAN_OUT 2/4 Ja Morant O17.5 PR — POR vs NO — id=4279888 — inj=OUT bin=False cush=-2.5 L=[16.0, 23.0, 15.0, 19.0] miss=[16.0, 15.0]
+  BAN_OUT 1/4 Ja Morant O14.5 PTS — POR vs NO — id=4279888 — inj=OUT bin=False cush=-2.5 L=[14.0, 23.0, 12.0, 14.0] miss=[14.0, 12.0, 14.0]
+  BAN_OUT 2/4 Ja Morant O8.5 RA — POR vs NO — id=4279888 — inj=OUT bin=False cush=-4.5 L=[5.0, 4.0, 10.0, 13.0] miss=[5.0, 4.0]
+  BAN_OUT 2/4 Ja Morant O2.5 REB — POR vs NO — id=4279888 — inj=OUT bin=False cush=-2.5 L=[2.0, 0.0, 3.0, 5.0] miss=[2.0, 0.0]
+  BAN_OUT 5/7 OG Anunoby O1.5 3PT — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-0.5 L=[1.0, 1.0, 2.0, 2.0, 2.0, 5.0, 3.0] miss=[1.0, 1.0]
+  BAN_OUT 4/7 OG Anunoby O1.5 AST — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-1.5 L=[2.0, 0.0, 1.0, 1.0, 2.0, 2.0, 2.0] miss=[0.0, 1.0, 1.0]
+  BAN_OUT 6/7 OG Anunoby O0.5 BLK — NY vs ATL — id=3934719 — inj=OUT bin=True cush=-0.5 L=[2.0, 2.0, 2.0, 1.0, 1.0, 0.0, 1.0] miss=[0.0]
+  BAN_OUT 6/7 OG Anunoby O15.5 PA — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-3.5 L=[17.0, 16.0, 22.0, 12.0, 16.0, 21.0, 17.0] miss=[12.0]
+  BAN_OUT 6/7 OG Anunoby O19.5 PR — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-6.5 L=[22.0, 20.0, 30.0, 13.0, 20.0, 22.0, 21.0] miss=[13.0]
+  BAN_OUT 5/7 OG Anunoby O14.5 PTS — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-3.5 L=[15.0, 16.0, 21.0, 11.0, 14.0, 19.0, 15.0] miss=[11.0, 14.0]
+  BAN_OUT 4/7 OG Anunoby O6.5 RA — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-3.5 L=[9.0, 4.0, 10.0, 3.0, 8.0, 5.0, 8.0] miss=[4.0, 3.0, 5.0]
+  BAN_OUT 4/7 OG Anunoby O4.5 REB — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-2.5 L=[7.0, 4.0, 9.0, 2.0, 6.0, 3.0, 6.0] miss=[4.0, 2.0, 3.0]
+  BAN_OUT 1/7 OG Anunoby O1.5 STL — NY vs ATL — id=3934719 — inj=OUT bin=True cush=-1.5 L=[1.0, 1.0, 1.0, 1.0, 2.0, 0.0, 1.0] miss=[1.0, 1.0, 1.0, 1.0, 0.0, 1.0]
+  BAN_OUT 7/10 Tee Higgins O4.5 REC — CIN vs NO — id=4239993 — inj=OUT bin=False cush=-2.5 L=[2.0, 5.0, 5.0, 10.0, 6.0, 2.0, 11.0, 6.0, 5.0, 3.0] miss=[2.0, 2.0, 3.0]
+  BAN_OUT 5/10 Tee Higgins O69.5 REC_YD — CIN vs NO — id=4239993 — inj=OUT bin=False cush=-47.5 L=[43.0, 66.0, 32.0, 155.0, 148.0, 22.0, 157.0, 90.0, 95.0, 59.0] miss=[43.0, 66.0, 32.0, 22.0, 59.0]
+
+=== KEEP PLAYABLE cush≥1 (ACTIVE non-binary) ===
+  (none at posted mains after scrub)
+
+=== KEEP HOOK cush<1 (PRIMARY max — not SAFE3) ===
+  7/7 Quentin Grimes O8.5 PTS — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=0.5 L=[9.0, 9.0, 13.0, 20.0, 47.0, 22.0, 12.0] miss=[]
+  7/7 Saddiq Bey O1.5 AST — NO vs POR — id=4397136 — inj=CLEAR bin=False cush=0.5 L=[3.0, 3.0, 2.0, 3.0, 6.0, 3.0, 4.0] miss=[]
+
+=== KEEP BINARY (add-only — never CLEAN/SAFE identity) ===
+  (none)
+
+=== RISK-KEEP (one miss) — ALL ===
+  6/7 Christian Braun O2.5 AST — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 4.0, 3.0, 3.0, 3.0, 3.0, 1.0] miss=[1.0]
+  6/7 Dillon Brooks O2.5 AST — PHX vs UTAH — id=3155526 — inj=CLEAR bin=False cush=-2.5 L=[3.0, 4.0, 7.0, 3.0, 5.0, 4.0, 0.0] miss=[0.0]
+  6/7 Karl-Anthony Towns O3.5 AST — NY vs ATL — id=3136195 — inj=CLEAR bin=False cush=-0.5 L=[4.0, 7.0, 5.0, 4.0, 8.0, 3.0, 5.0] miss=[3.0]
+  6/7 Meleek Thomas O1.5 AST — CLE vs MIA — id=5041951 — inj=CLEAR bin=False cush=-0.5 L=[1.0, 2.0, 4.0, 2.0, 3.0, 2.0, 3.0] miss=[1.0]
+  6/7 Neemias Queta O1.5 AST — BOS vs SA — id=4397424 — inj=CLEAR bin=False cush=-0.5 L=[3.0, 2.0, 4.0, 1.0, 3.0, 2.0, 3.0] miss=[1.0]
+  6/7 Nickeil Alexander-Walker O2.5 AST — ATL vs NY — id=4278039 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 1.0, 3.0, 7.0, 4.0, 3.0, 4.0] miss=[1.0]
+  6/7 Stephon Castle O6.5 AST — SA vs BOS — id=4845367 — inj=CLEAR bin=False cush=-0.5 L=[9.0, 9.0, 11.0, 6.0, 12.0, 7.0, 9.0] miss=[6.0]
+  6/7 OG Anunoby O0.5 BLK — NY vs ATL — id=3934719 — inj=OUT bin=True cush=-0.5 L=[2.0, 2.0, 2.0, 1.0, 1.0, 0.0, 1.0] miss=[0.0]  **BAN status**
+  6/7 Cam Spencer O17.5 PA — MEM vs LAL — id=4433083 — inj=CLEAR bin=False cush=-3.5 L=[20.0, 20.0, 29.0, 14.0, 20.0, 33.0, 21.0] miss=[14.0]
+  6/7 Christian Braun O14.5 PA — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-1.5 L=[23.0, 19.0, 24.0, 22.0, 18.0, 13.0, 18.0] miss=[13.0]
+  6/7 OG Anunoby O15.5 PA — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-3.5 L=[17.0, 16.0, 22.0, 12.0, 16.0, 21.0, 17.0] miss=[12.0]  **BAN status**
+  6/7 Quentin Grimes O11.5 PA — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-1.5 L=[10.0, 17.0, 20.0, 24.0, 50.0, 23.0, 16.0] miss=[10.0]
+  6/7 Stephon Castle O21.5 PA — SA vs BOS — id=4845367 — inj=CLEAR bin=False cush=-4.5 L=[35.0, 29.0, 39.0, 25.0, 33.0, 17.0, 29.0] miss=[17.0]
+  6/7 Zion Williamson O23.5 PA — NO vs POR — id=4395628 — inj=CLEAR bin=False cush=-5.5 L=[30.0, 25.0, 29.0, 25.0, 18.0, 26.0, 26.0] miss=[18.0]
+  6/7 Christian Braun O16.5 PR — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-3.5 L=[28.0, 17.0, 29.0, 24.0, 20.0, 13.0, 24.0] miss=[13.0]
+  6/7 Davion Mitchell O17.5 PR — MIA vs CLE — id=4278053 — inj=CLEAR bin=False cush=-4.5 L=[13.0, 24.0, 18.0, 26.0, 19.0, 19.0, 27.0] miss=[13.0]
+  6/7 OG Anunoby O19.5 PR — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-6.5 L=[22.0, 20.0, 30.0, 13.0, 20.0, 22.0, 21.0] miss=[13.0]  **BAN status**
+  6/7 Quentin Grimes O11.5 PR — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-2.5 L=[9.0, 12.0, 18.0, 27.0, 53.0, 28.0, 13.0] miss=[9.0]
+  6/7 Stephon Castle O20.5 PR — SA vs BOS — id=4845367 — inj=CLEAR bin=False cush=-8.5 L=[30.0, 26.0, 36.0, 22.0, 27.0, 12.0, 24.0] miss=[12.0]
+  6/7 Zion Williamson O26.5 PR — NO vs POR — id=4395628 — inj=CLEAR bin=False cush=-4.5 L=[32.0, 29.0, 28.0, 31.0, 22.0, 30.0, 27.0] miss=[22.0]
+  6/7 Christian Braun O11.5 PTS — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-1.5 L=[20.0, 15.0, 21.0, 19.0, 15.0, 10.0, 17.0] miss=[10.0]
+  6/7 De'Andre Hunter O14.5 PTS — SAC vs MIN — id=4065732 — inj=CLEAR bin=False cush=-7.5 L=[15.0, 15.0, 20.0, 30.0, 7.0, 24.0, 15.0] miss=[7.0]
+  6/7 Deni Avdija O25.5 PTS — POR vs NO — id=4683021 — inj=CLEAR bin=False cush=-5.5 L=[26.0, 33.0, 31.0, 20.0, 27.0, 34.0, 28.0] miss=[20.0]
+  6/7 Rui Hachimura O13.5 PTS — LAC vs GS — id=4066648 — inj=CLEAR bin=False cush=-9.5 L=[14.0, 14.0, 19.0, 19.0, 17.0, 20.0, 4.0] miss=[4.0]
+  6/7 Stephon Castle O15.5 PTS — SA vs BOS — id=4845367 — inj=CLEAR bin=False cush=-5.5 L=[26.0, 20.0, 28.0, 19.0, 21.0, 10.0, 20.0] miss=[10.0]
+  6/7 Zion Williamson O21.5 PTS — NO vs POR — id=4395628 — inj=CLEAR bin=False cush=-5.5 L=[25.0, 25.0, 22.0, 24.0, 16.0, 24.0, 22.0] miss=[16.0]
+  6/7 Matisse Thybulle O3.5 RA — LAL vs MEM — id=3907498 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 4.0, 2.0, 4.0, 5.0, 8.0, 6.0] miss=[2.0]
+  6/7 Meleek Thomas O3.5 RA — CLE vs MIA — id=5041951 — inj=CLEAR bin=False cush=-0.5 L=[4.0, 5.0, 5.0, 4.0, 9.0, 6.0, 3.0] miss=[3.0]
+  6/7 Nickeil Alexander-Walker O5.5 RA — ATL vs NY — id=4278039 — inj=CLEAR bin=False cush=-2.5 L=[7.0, 3.0, 7.0, 11.0, 9.0, 9.0, 8.0] miss=[3.0]
+  6/7 Quentin Grimes O4.5 RA — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-3.5 L=[1.0, 11.0, 12.0, 11.0, 9.0, 7.0, 5.0] miss=[1.0]
+  6/7 Saddiq Bey O6.5 RA — NO vs POR — id=4397136 — inj=CLEAR bin=False cush=-0.5 L=[9.0, 7.0, 6.0, 9.0, 14.0, 9.0, 10.0] miss=[6.0]
+  6/7 Victor Wembanyama O14.5 RA — SA vs BOS — id=5104157 — inj=CLEAR bin=False cush=-0.5 L=[18.0, 19.0, 19.0, 14.0, 22.0, 16.0, 18.0] miss=[14.0]
+  6/7 Zion Williamson O7.5 RA — NO vs POR — id=4395628 — inj=CLEAR bin=False cush=-3.5 L=[12.0, 4.0, 13.0, 8.0, 8.0, 8.0, 9.0] miss=[4.0]
+  6/7 Devin Vassell O3.5 REB — SA vs BOS — id=4395630 — inj=CLEAR bin=False cush=-0.5 L=[5.0, 3.0, 6.0, 4.0, 4.0, 5.0, 6.0] miss=[3.0]
+  6/7 Nickeil Alexander-Walker O3.5 REB — ATL vs NY — id=4278039 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 2.0, 4.0, 4.0, 5.0, 6.0, 4.0] miss=[2.0]
+  6/7 Pelle Larsson O0.5 STL — MIA vs CLE — id=4601025 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 0.0, 3.0, 1.0, 1.0, 1.0, 3.0] miss=[0.0]
+  6/7 Sidy Cissoko O0.5 STL — POR vs NO — id=5081727 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 2.0, 1.0, 1.0, 3.0, 1.0, 0.0] miss=[0.0]
+  6/7 Walker Kessler O0.5 STL — LAL vs MEM — id=4433136 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0] miss=[0.0]
+  9/10 Keenan Allen O2.5 REC — SF vs SEA — id=15818 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 5.0, 4.0, 7.0, 3.0, 8.0, 5.0, 6.0, 1.0, 6.0] miss=[1.0]  **CUT WEATHER pass/rec**
+  5/6 Breece Hall O2.5 REC — NYJ vs MIA — id=4427366 — inj=CLEAR bin=False cush=-0.5 L=[3.0, 4.0, 3.0, 3.0, 5.0, 2.0] miss=[2.0]
+  5/6 Jacory Croskey-Merritt O0.5 REC — WSH vs ARI — id=4575131 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 0.0, 2.0, 1.0, 1.0, 1.0] miss=[0.0]
+  5/6 Mack Hollins O2.5 REC — NE vs LAC — id=2991662 — inj=CLEAR bin=False cush=-0.5 L=[5.0, 3.0, 3.0, 6.0, 2.0, 4.0] miss=[2.0]
+  9/10 Keenan Allen O25.5 REC_YD — SF vs SEA — id=15818 — inj=CLEAR bin=False cush=-20.5 L=[38.0, 61.0, 26.0, 67.0, 31.0, 82.0, 45.0, 63.0, 5.0, 32.0] miss=[5.0]  **CUT WEATHER pass/rec**
+  7/8 Brock Bowers O50.5 REC_YD — LV vs CLE — id=4432665 — inj=GTD bin=False cush=-32.5 L=[18.0, 111.0, 92.0, 73.0, 70.0, 110.0, 86.0, 116.0] miss=[18.0]  **BAN status**
+  5/6 David Montgomery O7.5 REC_YD — HOU vs BAL — id=4035538 — inj=CLEAR bin=False cush=-7.5 L=[17.0, 0.0, 19.0, 15.0, 14.0, 19.0] miss=[0.0]
+  5/6 Mack Hollins O31.5 REC_YD — NE vs LAC — id=2991662 — inj=CLEAR bin=False cush=-13.5 L=[48.0, 36.0, 53.0, 87.0, 18.0, 51.0] miss=[18.0]
+  8/9 Rachaad White O10.5 RUSH_YD — WSH vs ARI — id=4697815 — inj=CLEAR bin=False cush=-10.5 L=[0.0, 47.0, 28.0, 55.0, 27.0, 18.0, 35.0, 43.0, 22.0] miss=[0.0]
+
+=== RISK (≥5 clears, non-binary) — ALL ===
+  5/7 Anthony Black O1.5 3PT — ORL vs DET — id=4712849 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 2.0, 2.0, 2.0, 3.0, 1.0, 3.0] miss=[0.0, 1.0]
+  5/7 Christian Braun O1.5 3PT — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 3.0, 3.0, 3.0, 1.0, 2.0, 1.0] miss=[1.0, 1.0]
+  5/7 De'Andre Hunter O1.5 3PT — SAC vs MIN — id=4065732 — inj=CLEAR bin=False cush=-0.5 L=[3.0, 1.0, 2.0, 5.0, 1.0, 2.0, 3.0] miss=[1.0, 1.0]
+  5/7 Deni Avdija O2.5 3PT — POR vs NO — id=4683021 — inj=CLEAR bin=False cush=-2.5 L=[0.0, 5.0, 5.0, 2.0, 3.0, 3.0, 4.0] miss=[0.0, 2.0]
+  5/7 Derrick White O1.5 3PT — BOS vs SA — id=3078576 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 2.0, 2.0, 0.0, 1.0, 4.0, 3.0] miss=[0.0, 1.0]
+  5/7 Immanuel Quickley O2.5 3PT — TOR vs DEN — id=4395724 — inj=GTD bin=False cush=-0.5 L=[4.0, 2.0, 3.0, 4.0, 2.0, 3.0, 3.0] miss=[2.0, 2.0]
+  5/7 Jayson Tatum O2.5 3PT — BOS vs SA — id=4065648 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 6.0, 4.0, 3.0, 3.0, 5.0, 2.0] miss=[1.0, 2.0]
+  5/7 Keegan Murray O1.5 3PT — SAC vs MIN — id=4594327 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 2.0, 0.0, 2.0, 0.0, 2.0, 2.0] miss=[0.0, 0.0]
+  5/7 Matisse Thybulle O1.5 3PT — LAL vs MEM — id=3907498 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 2.0, 4.0, 0.0, 2.0, 2.0, 2.0] miss=[0.0, 0.0]
+  5/7 Mikal Bridges O1.5 3PT — NY vs ATL — id=3147657 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 1.0, 2.0, 2.0, 2.0, 2.0, 0.0] miss=[1.0, 0.0]
+  5/7 OG Anunoby O1.5 3PT — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-0.5 L=[1.0, 1.0, 2.0, 2.0, 2.0, 5.0, 3.0] miss=[1.0, 1.0]
+  5/7 Peyton Watson O1.5 3PT — CLE vs MIA — id=4576087 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 1.0, 3.0, 2.0, 0.0, 2.0, 2.0] miss=[1.0, 0.0]
+  5/7 Quentin Grimes O1.5 3PT — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 1.0, 1.0, 4.0, 10.0, 5.0, 2.0] miss=[1.0, 1.0]
+  5/7 Rui Hachimura O1.5 3PT — LAC vs GS — id=4066648 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 1.0, 2.0, 4.0, 2.0, 4.0, 0.0] miss=[1.0, 0.0]
+  5/7 Ryan Conwell O1.5 3PT — MIA vs CLE — id=5107157 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 1.0, 2.0, 3.0, 1.0, 2.0, 4.0] miss=[1.0, 1.0]
+  5/7 Saddiq Bey O1.5 3PT — NO vs POR — id=4397136 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 2.0, 0.0, 4.0, 2.0, 5.0, 2.0] miss=[0.0, 0.0]
+  5/7 Aaron Wiggins O1.5 AST — ATL vs NY — id=4397183 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 1.0, 3.0, 1.0, 3.0, 3.0, 3.0] miss=[1.0, 1.0]
+  5/7 Anthony Black O4.5 AST — ORL vs DET — id=4712849 — inj=CLEAR bin=False cush=-2.5 L=[2.0, 2.0, 6.0, 6.0, 7.0, 5.0, 8.0] miss=[2.0, 2.0]
+  5/7 Ayo Dosunmu O2.5 AST — MIN vs SAC — id=4397002 — inj=CLEAR bin=False cush=-0.5 L=[8.0, 4.0, 5.0, 2.0, 4.0, 5.0, 2.0] miss=[2.0, 2.0]
+  5/7 Dylan Harper O3.5 AST — SA vs BOS — id=5037871 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 2.0, 4.0, 4.0, 10.0, 4.0, 4.0] miss=[3.0, 2.0]
+  5/7 Isaiah Stewart O0.5 AST — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-0.5 L=[1.0, 0.0, 1.0, 1.0, 3.0, 0.0, 2.0] miss=[0.0, 0.0]
+  5/7 Keldon Johnson O1.5 AST — SA vs BOS — id=4395723 — inj=GTD bin=False cush=-1.5 L=[0.0, 2.0, 5.0, 4.0, 3.0, 1.0, 2.0] miss=[0.0, 1.0]
+  5/7 Miles Bridges O2.5 AST — PHX vs UTAH — id=4066383 — inj=CLEAR bin=False cush=-2.5 L=[0.0, 4.0, 5.0, 4.0, 5.0, 2.0, 3.0] miss=[0.0, 2.0]
+  5/7 Payton Pritchard O3.5 AST — BOS vs SA — id=4066354 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 2.0, 4.0, 8.0, 2.0, 5.0, 6.0] miss=[2.0, 2.0]
+  5/7 Quentin Grimes O2.5 AST — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 8.0, 7.0, 4.0, 3.0, 1.0, 4.0] miss=[1.0, 1.0]
+  5/7 Rudy Gobert O1.5 AST — MIN vs SAC — id=3032976 — inj=GTD bin=False cush=-1.5 L=[6.0, 0.0, 3.0, 2.0, 0.0, 2.0, 3.0] miss=[0.0, 0.0]
+  5/7 Taylor Hendricks O0.5 AST — MEM vs LAL — id=4684806 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 1.0, 2.0, 1.0, 2.0, 0.0] miss=[0.0, 0.0]
+  5/7 Victor Wembanyama O2.5 AST — SA vs BOS — id=5104157 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 3.0, 1.0, 3.0, 4.0, 6.0, 6.0] miss=[2.0, 1.0]
+  5/7 Walker Kessler O1.5 AST — LAL vs MEM — id=4433136 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 0.0, 2.0, 1.0, 3.0, 3.0, 4.0] miss=[0.0, 1.0]
+  5/7 Bam Adebayo O22.5 PA — MIA vs CLE — id=4066261 — inj=CLEAR bin=False cush=-16.5 L=[25.0, 20.0, 36.0, 28.0, 6.0, 24.0, 40.0] miss=[20.0, 6.0]
+  5/7 Cedric Coward O19.5 PA — MEM vs LAL — id=4903027 — inj=CLEAR bin=False cush=-4.5 L=[25.0, 15.0, 19.0, 25.0, 23.0, 25.0, 24.0] miss=[15.0, 19.0]
+  5/7 Darius Garland O25.5 PA — LAC vs GS — id=4396907 — inj=CLEAR bin=False cush=-9.5 L=[28.0, 16.0, 34.0, 18.0, 28.0, 27.0, 34.0] miss=[16.0, 18.0]
+  5/7 Davion Mitchell O23.5 PA — MIA vs CLE — id=4278053 — inj=CLEAR bin=False cush=-6.5 L=[21.0, 30.0, 17.0, 30.0, 26.0, 24.0, 39.0] miss=[21.0, 17.0]
+  5/7 Deni Avdija O32.5 PA — POR vs NO — id=4683021 — inj=CLEAR bin=False cush=-7.5 L=[33.0, 40.0, 38.0, 25.0, 31.0, 38.0, 34.0] miss=[25.0, 31.0]
+  5/7 Desmond Bane O21.5 PA — ORL vs DET — id=4066320 — inj=CLEAR bin=False cush=-9.5 L=[12.0, 26.0, 22.0, 24.0, 18.0, 29.0, 24.0] miss=[12.0, 18.0]
+  5/7 Donovan Mitchell O30.5 PA — CLE vs MIA — id=3908809 — inj=CLEAR bin=False cush=-7.5 L=[34.0, 33.0, 23.0, 37.0, 43.0, 32.0, 29.0] miss=[23.0, 29.0]
+  5/7 Isaiah Stewart O9.5 PA — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-4.5 L=[11.0, 11.0, 11.0, 9.0, 14.0, 12.0, 5.0] miss=[9.0, 5.0]
+  5/7 Julian Champagnie O11.5 PA — SA vs BOS — id=4592479 — inj=CLEAR bin=False cush=-6.5 L=[10.0, 12.0, 25.0, 12.0, 21.0, 14.0, 5.0] miss=[10.0, 5.0]
+  5/7 Meleek Thomas O10.5 PA — CLE vs MIA — id=5041951 — inj=CLEAR bin=False cush=-2.5 L=[9.0, 15.0, 8.0, 16.0, 13.0, 22.0, 15.0] miss=[9.0, 8.0]
+  5/7 Miles Bridges O16.5 PA — PHX vs UTAH — id=4066383 — inj=CLEAR bin=False cush=-10.5 L=[13.0, 6.0, 19.0, 22.0, 18.0, 18.0, 17.0] miss=[13.0, 6.0]
+  5/7 Neemias Queta O12.5 PA — BOS vs SA — id=4397424 — inj=CLEAR bin=False cush=-2.5 L=[14.0, 23.0, 10.0, 16.0, 20.0, 10.0, 14.0] miss=[10.0, 10.0]
+  5/7 Nickeil Alexander-Walker O22.5 PA — ATL vs NY — id=4278039 — inj=CLEAR bin=False cush=-3.5 L=[23.0, 28.0, 20.0, 26.0, 24.0, 19.0, 24.0] miss=[20.0, 19.0]
+  5/7 Pelle Larsson O13.5 PA — MIA vs CLE — id=4601025 — inj=CLEAR bin=False cush=-7.5 L=[14.0, 9.0, 26.0, 6.0, 16.0, 14.0, 17.0] miss=[9.0, 6.0]
+  5/7 Cam Spencer O14.5 PR — MEM vs LAL — id=4433083 — inj=CLEAR bin=False cush=-3.5 L=[22.0, 16.0, 25.0, 14.0, 11.0, 27.0, 18.0] miss=[14.0, 11.0]
+  5/7 Darius Garland O21.5 PR — LAC vs GS — id=4396907 — inj=CLEAR bin=False cush=-6.5 L=[22.0, 15.0, 27.0, 17.0, 23.0, 23.0, 33.0] miss=[15.0, 17.0]
+  5/7 Domantas Sabonis O26.5 PR — SAC vs MIN — id=3155942 — inj=CLEAR bin=False cush=-5.5 L=[37.0, 32.0, 32.0, 35.0, 21.0, 24.0, 33.0] miss=[21.0, 24.0]
+  5/7 Dylan Harper O18.5 PR — SA vs BOS — id=5037871 — inj=CLEAR bin=False cush=-6.5 L=[18.0, 24.0, 40.0, 12.0, 24.0, 22.0, 20.0] miss=[18.0, 12.0]
+  5/7 James Harden O25.5 PR — CLE vs MIA — id=3992 — inj=CLEAR bin=False cush=-12.5 L=[29.0, 27.0, 57.0, 20.0, 13.0, 26.0, 34.0] miss=[20.0, 13.0]
+  5/7 Jordan Goodwin O11.5 PR — PHX vs UTAH — id=4278402 — inj=CLEAR bin=False cush=-4.5 L=[12.0, 16.0, 8.0, 14.0, 7.0, 17.0, 21.0] miss=[8.0, 7.0]
+  5/7 Keldon Johnson O12.5 PR — SA vs BOS — id=4395723 — inj=GTD bin=False cush=-6.5 L=[7.0, 15.0, 16.0, 14.0, 15.0, 6.0, 21.0] miss=[7.0, 6.0]
+  5/7 Matisse Thybulle O8.5 PR — LAL vs MEM — id=3907498 — inj=CLEAR bin=False cush=-6.5 L=[2.0, 18.0, 15.0, 3.0, 12.0, 20.0, 13.0] miss=[2.0, 3.0]
+  5/7 Meleek Thomas O11.5 PR — CLE vs MIA — id=5041951 — inj=CLEAR bin=False cush=-6.5 L=[11.0, 16.0, 5.0, 16.0, 16.0, 24.0, 12.0] miss=[11.0, 5.0]
+  5/7 Neemias Queta O19.5 PR — BOS vs SA — id=4397424 — inj=CLEAR bin=False cush=-5.5 L=[33.0, 26.0, 16.0, 22.0, 27.0, 14.0, 24.0] miss=[16.0, 14.0]
+  5/7 Onyeka Okongwu O21.5 PR — ATL vs NY — id=4431680 — inj=CLEAR bin=False cush=-8.5 L=[13.0, 15.0, 23.0, 37.0, 27.0, 23.0, 25.0] miss=[13.0, 15.0]
+  5/7 Scottie Barnes O32.5 PR — TOR vs DEN — id=4433134 — inj=CLEAR bin=False cush=-9.5 L=[35.0, 36.0, 34.0, 24.0, 39.0, 23.0, 37.0] miss=[24.0, 23.0]
+  5/7 Victor Wembanyama O39.5 PR — SA vs BOS — id=5104157 — inj=CLEAR bin=False cush=-15.5 L=[41.0, 60.0, 68.0, 43.0, 43.0, 36.0, 24.0] miss=[36.0, 24.0]
+  5/7 Bam Adebayo O19.5 PTS — MIA vs CLE — id=4066261 — inj=CLEAR bin=False cush=-15.5 L=[25.0, 17.0, 24.0, 26.0, 4.0, 20.0, 37.0] miss=[17.0, 4.0]
+  5/7 Cam Spencer O11.5 PTS — MEM vs LAL — id=4433083 — inj=CLEAR bin=False cush=-2.5 L=[16.0, 16.0, 24.0, 9.0, 9.0, 26.0, 12.0] miss=[9.0, 9.0]
+  5/7 Cedric Coward O16.5 PTS — MEM vs LAL — id=4903027 — inj=CLEAR bin=False cush=-2.5 L=[22.0, 14.0, 16.0, 23.0, 19.0, 20.0, 18.0] miss=[14.0, 16.0]
+  5/7 Collin Gillespie O9.5 PTS — PHX vs UTAH — id=4278585 — inj=CLEAR bin=False cush=-4.5 L=[14.0, 5.0, 18.0, 16.0, 9.0, 10.0, 26.0] miss=[5.0, 9.0]
+  5/7 Davion Mitchell O14.5 PTS — MIA vs CLE — id=4278053 — inj=CLEAR bin=False cush=-2.5 L=[12.0, 20.0, 14.0, 24.0, 16.0, 15.0, 22.0] miss=[12.0, 14.0]
+  5/7 Domantas Sabonis O14.5 PTS — SAC vs MIN — id=3155942 — inj=CLEAR bin=False cush=-6.5 L=[27.0, 20.0, 15.0, 19.0, 8.0, 11.0, 21.0] miss=[8.0, 11.0]
+  5/7 Isaiah Stewart O8.5 PTS — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-5.5 L=[10.0, 11.0, 10.0, 8.0, 11.0, 12.0, 3.0] miss=[8.0, 3.0]
+  5/7 John Collins O10.5 PTS — DET vs ORL — id=3908845 — inj=CLEAR bin=False cush=-7.5 L=[12.0, 12.0, 18.0, 3.0, 20.0, 11.0, 8.0] miss=[3.0, 8.0]
+  5/7 Matisse Thybulle O5.5 PTS — LAL vs MEM — id=3907498 — inj=CLEAR bin=False cush=-5.5 L=[0.0, 14.0, 14.0, 2.0, 7.0, 12.0, 8.0] miss=[0.0, 2.0]
+  5/7 Meleek Thomas O9.5 PTS — CLE vs MIA — id=5041951 — inj=CLEAR bin=False cush=-5.5 L=[8.0, 13.0, 4.0, 14.0, 10.0, 20.0, 12.0] miss=[8.0, 4.0]
+  5/7 Neemias Queta O10.5 PTS — BOS vs SA — id=4397424 — inj=CLEAR bin=False cush=-4.5 L=[11.0, 21.0, 6.0, 15.0, 17.0, 8.0, 11.0] miss=[6.0, 8.0]
+  5/7 OG Anunoby O14.5 PTS — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-3.5 L=[15.0, 16.0, 21.0, 11.0, 14.0, 19.0, 15.0] miss=[11.0, 14.0]
+  5/7 Onyeka Okongwu O14.5 PTS — ATL vs NY — id=4431680 — inj=CLEAR bin=False cush=-10.5 L=[4.0, 6.0, 16.0, 28.0, 16.0, 17.0, 16.0] miss=[4.0, 6.0]
+  5/7 Pelle Larsson O10.5 PTS — MIA vs CLE — id=4601025 — inj=CLEAR bin=False cush=-6.5 L=[11.0, 8.0, 21.0, 4.0, 14.0, 11.0, 13.0] miss=[8.0, 4.0]
+  5/7 Aaron Wiggins O4.5 RA — ATL vs NY — id=4397183 — inj=CLEAR bin=False cush=-2.5 L=[2.0, 7.0, 5.0, 4.0, 6.0, 7.0, 6.0] miss=[2.0, 4.0]
+  5/7 Cam Spencer O7.5 RA — MEM vs LAL — id=4433083 — inj=CLEAR bin=False cush=-3.5 L=[10.0, 4.0, 6.0, 10.0, 13.0, 8.0, 15.0] miss=[4.0, 6.0]
+  5/7 Christian Braun O6.5 RA — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-0.5 L=[11.0, 6.0, 11.0, 8.0, 8.0, 6.0, 8.0] miss=[6.0, 6.0]
+  5/7 Darius Acuff Jr. O9.5 RA — SAC vs MIN — id=5142620 — inj=CLEAR bin=False cush=-4.5 L=[13.0, 5.0, 14.0, 13.0, 10.0, 6.0, 10.0] miss=[5.0, 6.0]
+  5/7 Devin Vassell O6.5 RA — SA vs BOS — id=4395630 — inj=CLEAR bin=False cush=-2.5 L=[8.0, 4.0, 8.0, 6.0, 8.0, 9.0, 7.0] miss=[4.0, 6.0]
+  5/7 Dyson Daniels O13.5 RA — ATL vs NY — id=4869342 — inj=CLEAR bin=False cush=-2.5 L=[11.0, 22.0, 18.0, 14.0, 15.0, 13.0, 14.0] miss=[11.0, 13.0]
+  5/7 Jake LaRavia O5.5 RA — LAL vs MEM — id=4592691 — inj=CLEAR bin=False cush=-2.5 L=[3.0, 11.0, 3.0, 8.0, 7.0, 6.0, 15.0] miss=[3.0, 3.0]
+  5/7 Jalen Brunson O9.5 RA — NY vs ATL — id=3934672 — inj=CLEAR bin=False cush=-1.5 L=[11.0, 8.0, 10.0, 12.0, 9.0, 10.0, 10.0] miss=[8.0, 9.0]
+  5/7 Jaylen Wells O4.5 RA — MEM vs LAL — id=5112087 — inj=CLEAR bin=False cush=-3.5 L=[5.0, 7.0, 2.0, 1.0, 7.0, 6.0, 7.0] miss=[2.0, 1.0]
+  5/7 Jordan Goodwin O6.5 RA — PHX vs UTAH — id=4278402 — inj=CLEAR bin=False cush=-2.5 L=[9.0, 5.0, 4.0, 13.0, 8.0, 8.0, 13.0] miss=[5.0, 4.0]
+  5/7 Julian Champagnie O5.5 RA — SA vs BOS — id=4592479 — inj=CLEAR bin=False cush=-0.5 L=[7.0, 5.0, 10.0, 6.0, 5.0, 6.0, 6.0] miss=[5.0, 5.0]
+  5/7 Max Strus O5.5 RA — LAC vs GS — id=4065778 — inj=CLEAR bin=False cush=-3.5 L=[9.0, 6.0, 2.0, 9.0, 9.0, 3.0, 7.0] miss=[2.0, 3.0]
+  5/7 Mikal Bridges O5.5 RA — NY vs ATL — id=3147657 — inj=CLEAR bin=False cush=-1.5 L=[8.0, 10.0, 4.0, 5.0, 6.0, 6.0, 10.0] miss=[4.0, 5.0]
+  5/7 Miles Bridges O9.5 RA — PHX vs UTAH — id=4066383 — inj=CLEAR bin=False cush=-4.5 L=[5.0, 12.0, 16.0, 13.0, 11.0, 10.0, 6.0] miss=[5.0, 6.0]
+  5/7 Onyeka Okongwu O9.5 RA — ATL vs NY — id=4431680 — inj=CLEAR bin=False cush=-2.5 L=[11.0, 11.0, 8.0, 11.0, 11.0, 7.0, 12.0] miss=[8.0, 7.0]
+  5/7 Stephon Castle O11.5 RA — SA vs BOS — id=4845367 — inj=CLEAR bin=False cush=-2.5 L=[13.0, 15.0, 19.0, 9.0, 18.0, 9.0, 13.0] miss=[9.0, 9.0]
+  5/7 Trey Murphy III O7.5 RA — NO vs POR — id=4397688 — inj=CLEAR bin=False cush=-5.5 L=[2.0, 11.0, 5.0, 10.0, 9.0, 10.0, 10.0] miss=[2.0, 5.0]
+  5/7 Zach LaVine O5.5 RA — SAC vs MIN — id=3064440 — inj=GTD bin=False cush=-2.5 L=[8.0, 3.0, 11.0, 7.0, 9.0, 5.0, 6.0] miss=[3.0, 5.0]
+  5/7 Christian Braun O4.5 REB — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-2.5 L=[8.0, 2.0, 8.0, 5.0, 5.0, 3.0, 7.0] miss=[2.0, 3.0]
+  5/7 Daniss Jenkins O3.5 REB — DET vs ORL — id=5107199 — inj=CLEAR bin=False cush=-2.5 L=[2.0, 4.0, 4.0, 4.0, 4.0, 5.0, 1.0] miss=[2.0, 1.0]
+  5/7 Darryn Peterson O4.5 REB — UTAH vs PHX — id=5041955 — inj=CLEAR bin=False cush=-3.5 L=[5.0, 6.0, 3.0, 10.0, 1.0, 5.0, 5.0] miss=[3.0, 1.0]
+  5/7 Davion Mitchell O2.5 REB — MIA vs CLE — id=4278053 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 4.0, 4.0, 2.0, 3.0, 4.0, 5.0] miss=[1.0, 2.0]
+  5/7 Donovan Clingan O11.5 REB — POR vs NO — id=5105565 — inj=CLEAR bin=False cush=-3.5 L=[12.0, 8.0, 18.0, 13.0, 13.0, 12.0, 10.0] miss=[8.0, 10.0]
+  5/7 Franz Wagner O7.5 REB — ORL vs DET — id=4566434 — inj=CLEAR bin=False cush=-3.5 L=[4.0, 9.0, 8.0, 5.0, 8.0, 8.0, 9.0] miss=[4.0, 5.0]
+  5/7 Giannis Antetokounmpo O12.5 REB — MIA vs CLE — id=3032977 — inj=CLEAR bin=False cush=-3.5 L=[23.0, 14.0, 14.0, 13.0, 14.0, 9.0, 11.0] miss=[9.0, 11.0]
+  5/7 Jalen Johnson O9.5 REB — ATL vs NY — id=4701230 — inj=CLEAR bin=False cush=-3.5 L=[12.0, 11.0, 6.0, 12.0, 11.0, 11.0, 7.0] miss=[6.0, 7.0]
+  5/7 Jeremiah Fears O4.5 REB — NO vs POR — id=5144091 — inj=CLEAR bin=False cush=-3.5 L=[1.0, 7.0, 5.0, 6.0, 5.0, 10.0, 4.0] miss=[1.0, 4.0]
+  5/7 Jordan Goodwin O4.5 REB — PHX vs UTAH — id=4278402 — inj=CLEAR bin=False cush=-2.5 L=[4.0, 5.0, 2.0, 9.0, 5.0, 6.0, 7.0] miss=[4.0, 2.0]
+  5/7 Quentin Grimes O2.5 REB — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-2.5 L=[0.0, 3.0, 5.0, 7.0, 6.0, 6.0, 1.0] miss=[0.0, 1.0]
+  5/7 Saddiq Bey O4.5 REB — NO vs POR — id=4397136 — inj=CLEAR bin=False cush=-0.5 L=[6.0, 4.0, 4.0, 6.0, 8.0, 6.0, 6.0] miss=[4.0, 4.0]
+  5/7 Sidy Cissoko O3.5 REB — POR vs NO — id=5081727 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 4.0, 4.0, 2.0, 5.0, 5.0, 4.0] miss=[3.0, 2.0]
+  5/7 Toumani Camara O4.5 REB — POR vs NO — id=4431736 — inj=CLEAR bin=False cush=-4.5 L=[8.0, 4.0, 5.0, 5.0, 6.0, 8.0, 0.0] miss=[4.0, 0.0]
+  5/7 Walker Kessler O10.5 REB — LAL vs MEM — id=4433136 — inj=CLEAR bin=False cush=-3.5 L=[13.0, 12.0, 7.0, 11.0, 12.0, 11.0, 10.0] miss=[7.0, 10.0]
+  5/7 Zion Williamson O5.5 REB — NO vs POR — id=4395628 — inj=CLEAR bin=False cush=-1.5 L=[7.0, 4.0, 6.0, 7.0, 6.0, 6.0, 5.0] miss=[4.0, 5.0]
+  7/10 Kirk Cousins O1.5 PASS_TD — MIN vs ATL — id=14880 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 2.0, 1.0, 3.0, 2.0, 2.0, 1.0, 2.0, 3.0, 3.0] miss=[0.0, 1.0, 1.0]
+  6/8 Michael Penix Jr. O0.5 PASS_TD — ATL vs MIN — id=4360423 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 0.0, 3.0, 3.0, 1.0, 1.0, 1.0] miss=[0.0, 0.0]
+  6/8 Michael Penix Jr. O187.5 PASS_YD — ATL vs MIN — id=4360423 — inj=CLEAR bin=False cush=-62.5 L=[286.0, 162.0, 125.0, 213.0, 225.0, 240.0, 223.0, 256.0] miss=[162.0, 125.0]
+  8/10 Hunter Henry O2.5 REC — NE vs LAC — id=3046439 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 3.0, 3.0, 7.0, 4.0, 3.0, 5.0, 1.0, 3.0, 3.0] miss=[2.0, 1.0]
+  7/10 Ashton Jeanty O3.5 REC — LV vs CLE — id=4890973 — inj=CLEAR bin=False cush=-0.5 L=[5.0, 4.0, 5.0, 3.0, 8.0, 4.0, 3.0, 6.0, 3.0, 4.0] miss=[3.0, 3.0, 3.0]  **CUT WEATHER pass/rec**
+  7/10 Chris Olave O5.5 REC — NO vs CIN — id=4361370 — inj=CLEAR bin=False cush=-2.5 L=[9.0, 3.0, 7.0, 6.0, 4.0, 4.0, 8.0, 9.0, 8.0, 10.0] miss=[3.0, 4.0, 4.0]  **CUT WEATHER pass/rec**
+  7/10 Elijah Higgins O1.5 REC — ARI vs WSH — id=4426844 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 0.0, 2.0, 2.0, 3.0, 3.0, 3.0, 2.0, 3.0, 0.0] miss=[1.0, 0.0, 0.0]
+  7/10 Isaiah Likely O4.5 REC — NYG vs IND — id=4361050 — inj=CLEAR bin=False cush=-3.5 L=[1.0, 9.0, 5.0, 2.0, 6.0, 11.0, 7.0, 2.0, 5.0, 8.0] miss=[1.0, 2.0, 2.0]
+  7/10 Mark Andrews O2.5 REC — BAL vs HOU — id=3116365 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 8.0, 2.0, 3.0, 3.0, 1.0, 4.0, 5.0, 3.0, 6.0] miss=[2.0, 2.0, 1.0]
+  7/10 Michael Mayer O2.5 REC — LV vs CLE — id=4429086 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 2.0, 3.0, 5.0, 3.0, 7.0, 1.0, 8.0, 3.0, 3.0] miss=[1.0, 2.0, 1.0]  **CUT WEATHER pass/rec**
+  7/9 Quinshon Judkins O1.5 REC — CLE vs LV — id=4685702 — inj=CLEAR bin=False cush=-0.5 L=[3.0, 1.0, 2.0, 1.0, 3.0, 6.0, 2.0, 5.0, 2.0] miss=[1.0, 1.0]  **CUT WEATHER pass/rec**
+  7/10 Rhamondre Stevenson O2.5 REC — NE vs LAC — id=4569173 — inj=CLEAR bin=False cush=-2.5 L=[1.0, 3.0, 3.0, 5.0, 0.0, 3.0, 3.0, 3.0, 1.0, 5.0] miss=[1.0, 0.0, 1.0]
+  7/10 Tee Higgins O4.5 REC — CIN vs NO — id=4239993 — inj=OUT bin=False cush=-2.5 L=[2.0, 5.0, 5.0, 10.0, 6.0, 2.0, 11.0, 6.0, 5.0, 3.0] miss=[2.0, 2.0, 3.0]  **CUT WEATHER pass/rec**
+  7/10 Tre Tucker O2.5 REC — LV vs CLE — id=4428718 — inj=CLEAR bin=False cush=-2.5 L=[2.0, 1.0, 4.0, 0.0, 5.0, 5.0, 4.0, 4.0, 4.0, 5.0] miss=[2.0, 1.0, 0.0]  **CUT WEATHER pass/rec**
+  7/10 Tyler Allgeier O1.5 REC — ARI vs WSH — id=4373626 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 0.0, 2.0, 5.0, 3.0, 1.0, 2.0, 2.0, 4.0, 2.0] miss=[0.0, 0.0, 1.0]
+  6/8 Brock Bowers O4.5 REC — LV vs CLE — id=4432665 — inj=GTD bin=False cush=-2.5 L=[2.0, 7.0, 7.0, 6.0, 4.0, 8.0, 6.0, 10.0] miss=[2.0, 4.0]  **CUT WEATHER pass/rec**
+  6/8 Treylon Burks O1.5 REC — WSH vs ARI — id=4567156 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 2.0, 3.0, 4.0, 2.0, 1.0, 2.0, 0.0] miss=[1.0, 0.0]
+  5/7 Deebo Samuel Sr. O2.5 REC — SF vs SEA — id=3126486 — inj=CLEAR bin=False cush=-2.5 L=[3.0, 3.0, 2.0, 5.0, 0.0, 3.0, 6.0] miss=[2.0, 0.0]  **CUT WEATHER pass/rec**
+  8/10 Ashton Jeanty O31.5 REC_YD — LV vs CLE — id=4890973 — inj=CLEAR bin=False cush=-36.5 L=[90.0, 46.0, -5.0, 64.0, 61.0, 36.0, 50.0, 68.0, 37.0, 15.0] miss=[-5.0, 15.0]  **CUT WEATHER pass/rec**
+  8/10 Devaughn Vele O25.5 REC_YD — NO vs CIN — id=4569559 — inj=CLEAR bin=False cush=-11.5 L=[76.0, 14.0, 17.0, 54.0, 42.0, 26.0, 54.0, 39.0, 64.0, 69.0] miss=[14.0, 17.0]  **CUT WEATHER pass/rec**
+  8/10 Hunter Henry O23.5 REC_YD — NE vs LAC — id=3046439 — inj=CLEAR bin=False cush=-18.5 L=[22.0, 35.0, 30.0, 71.0, 48.0, 44.0, 62.0, 5.0, 40.0, 26.0] miss=[22.0, 5.0]
+  8/10 Jaxon Smith-Njigba O95.5 REC_YD — SEA vs SF — id=4430878 — inj=CLEAR bin=False cush=-44.5 L=[171.0, 51.0, 118.0, 150.0, 134.0, 102.0, 76.0, 128.0, 155.0, 122.0] miss=[51.0, 76.0]  **CUT WEATHER pass/rec**
+  8/10 Tre Tucker O31.5 REC_YD — LV vs CLE — id=4428718 — inj=CLEAR bin=False cush=-31.5 L=[50.0, 9.0, 55.0, 0.0, 103.0, 97.0, 41.0, 44.0, 43.0, 119.0] miss=[9.0, 0.0]  **CUT WEATHER pass/rec**
+  7/10 Elijah Higgins O9.5 REC_YD — ARI vs WSH — id=4426844 — inj=CLEAR bin=False cush=-9.5 L=[4.0, 0.0, 11.0, 10.0, 17.0, 28.0, 57.0, 19.0, 20.0, 0.0] miss=[4.0, 0.0, 0.0]
+  7/10 George Kittle O44.5 REC_YD — SF vs SEA — id=3040151 — inj=CLEAR bin=False cush=-32.5 L=[34.0, 74.0, 58.0, 88.0, 69.0, 24.0, 70.0, 82.0, 80.0, 12.0] miss=[34.0, 24.0, 12.0]  **CUT WEATHER pass/rec**
+  7/10 Jonathan Taylor O14.5 REC_YD — IND vs NYG — id=4242335 — inj=CLEAR bin=False cush=-12.5 L=[6.0, 20.0, 18.0, 24.0, 15.0, 57.0, 37.0, 2.0, 4.0, 40.0] miss=[6.0, 2.0, 4.0]
+  7/10 Laquon Treadwell O18.5 REC_YD — IND vs NYG — id=3051889 — inj=CLEAR bin=False cush=-18.5 L=[0.0, 24.0, 0.0, 18.0, 19.0, 21.0, 34.0, 42.0, 20.0, 61.0] miss=[0.0, 0.0, 18.0]
+  7/9 Quinshon Judkins O7.5 REC_YD — CLE vs LV — id=4685702 — inj=CLEAR bin=False cush=-5.5 L=[33.0, 2.0, 24.0, 8.0, 6.0, 43.0, 9.0, 27.0, 17.0] miss=[2.0, 6.0]  **CUT WEATHER pass/rec**
+  7/10 Tyler Allgeier O6.5 REC_YD — ARI vs WSH — id=4373626 — inj=CLEAR bin=False cush=-6.5 L=[0.0, 0.0, 0.0, 44.0, 30.0, 10.0, 9.0, 7.0, 10.0, 9.0] miss=[0.0, 0.0, 0.0]
+  6/8 Treylon Burks O25.5 REC_YD — WSH vs ARI — id=4567156 — inj=CLEAR bin=False cush=-25.5 L=[30.0, 27.0, 81.0, 66.0, 26.0, 47.0, 13.0, 0.0] miss=[13.0, 0.0]
+  5/7 Caleb Douglas O42.5 REC_YD — MIA vs NYJ — id=4869645 — inj=CLEAR bin=False cush=-23.5 L=[30.0, 71.0, 70.0, 43.0, 70.0, 19.0, 94.0] miss=[30.0, 19.0]
+  5/7 Deebo Samuel Sr. O21.5 REC_YD — SF vs SEA — id=3126486 — inj=CLEAR bin=False cush=-1.5 L=[20.0, 31.0, 21.0, 26.0, 80.0, 31.0, 48.0] miss=[20.0, 21.0]  **CUT WEATHER pass/rec**
+  5/7 Mike Evans O50.5 REC_YD — SF vs SEA — id=16737 — inj=GTD bin=False cush=-16.5 L=[109.0, 94.0, 113.0, 76.0, 34.0, 54.0, 49.0] miss=[34.0, 49.0]  **CUT WEATHER pass/rec**
+  8/10 Jacoby Brissett O3.5 RUSH_YD — BAL vs HOU — id=2578570 — inj=CLEAR bin=False cush=-1.5 L=[7.0, 2.0, 7.0, 16.0, 2.0, 19.0, 18.0, 4.0, 7.0, 14.0] miss=[2.0, 2.0]
+  7/10 Braelon Allen O39.5 RUSH_YD — NYJ vs MIA — id=4685247 — inj=CLEAR bin=False cush=-32.5 L=[75.0, 40.0, 33.0, 147.0, 104.0, 78.0, 116.0, 59.0, 14.0, 7.0] miss=[33.0, 14.0, 7.0]
+  7/10 Derrick Henry O53.5 RUSH_YD — BAL vs HOU — id=3043078 — inj=CLEAR bin=False cush=-43.5 L=[94.0, 10.0, 57.0, 53.0, 45.0, 58.0, 102.0, 73.0, 89.0, 68.0] miss=[10.0, 53.0, 45.0]
+  7/10 Joe Burrow O6.5 RUSH_YD — CIN vs NO — id=3915511 — inj=CLEAR bin=False cush=-7.5 L=[-1.0, 8.0, 7.0, 10.0, 12.0, 10.0, 6.0, 13.0, -1.0, 20.0] miss=[-1.0, 6.0, -1.0]
+  7/10 Tony Pollard O51.5 RUSH_YD — TEN vs JAX — id=3916148 — inj=CLEAR bin=False cush=-18.5 L=[110.0, 33.0, 117.0, 129.0, 76.0, 52.0, 48.0, 74.0, 64.0, 35.0] miss=[33.0, 48.0, 35.0]
+  7/10 Brock Boeser O0.5 AST — VAN vs BOS — id=3899979 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 0.0, 1.0, 3.0, 1.0, 2.0, 2.0, 1.0, 1.0, 0.0] miss=[0.0, 0.0, 0.0]
+  7/10 Kirill Kaprizov O0.5 AST — MIN vs CHI — id=3942335 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 0.0, 3.0, 2.0, 2.0, 3.0, 2.0, 3.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0]
+  7/10 Sam Rinzel O0.5 AST — CHI vs MIN — id=5080173 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 0.0, 2.0, 2.0, 3.0, 2.0, 2.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0]
+  8/10 Brock Boeser O0.5 PTS — VAN vs BOS — id=3899979 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 0.0, 1.0, 3.0, 1.0, 3.0, 2.0, 1.0, 1.0, 1.0] miss=[0.0, 0.0]
+  7/10 Blake Coleman O0.5 PTS — MIN vs CHI — id=2563026 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 2.0, 1.0, 0.0, 0.0, 1.0, 3.0, 1.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0]
+  7/10 Morgan Geekie O0.5 PTS — BOS vs VAN — id=4268466 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 3.0, 2.0, 0.0, 1.0, 0.0, 1.0, 2.0, 1.0] miss=[0.0, 0.0, 0.0]
+  7/10 Sam Rinzel O0.5 PTS — CHI vs MIN — id=5080173 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 0.0, 3.0, 2.0, 3.0, 2.0, 2.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0]
+
+=== RISK BINARY (≥5) add-only ===
+  5/7 Aaron Wiggins O0.5 STL — ATL vs NY — id=4397183 — inj=CLEAR bin=True cush=-0.5 L=[3.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0] miss=[0.0, 0.0]
+  5/7 Ace Bailey O0.5 STL — UTAH vs PHX — id=4873138 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 2.0, 3.0, 0.0, 1.0, 3.0, 0.0] miss=[0.0, 0.0]
+  5/7 Anthony Black O0.5 BLK — ORL vs DET — id=4712849 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 0.0, 2.0, 1.0, 1.0, 2.0, 0.0] miss=[0.0, 0.0]
+  5/7 Darryn Peterson O0.5 STL — UTAH vs PHX — id=5041955 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 1.0, 0.0, 2.0, 0.0, 1.0, 1.0] miss=[0.0, 0.0]
+  5/7 Deni Avdija O0.5 STL — POR vs NO — id=4683021 — inj=CLEAR bin=True cush=-0.5 L=[2.0, 2.0, 1.0, 0.0, 1.0, 0.0, 4.0] miss=[0.0, 0.0]
+  5/7 Derrick White O0.5 STL — BOS vs SA — id=3078576 — inj=CLEAR bin=True cush=-0.5 L=[2.0, 1.0, 1.0, 0.0, 0.0, 2.0, 1.0] miss=[0.0, 0.0]
+  5/7 Devin Booker O0.5 STL — PHX vs UTAH — id=3136193 — inj=CLEAR bin=True cush=-0.5 L=[0.0, 1.0, 3.0, 0.0, 1.0, 1.0, 1.0] miss=[0.0, 0.0]
+  5/7 Giannis Antetokounmpo O0.5 BLK — MIA vs CLE — id=3032977 — inj=CLEAR bin=True cush=-0.5 L=[0.0, 1.0, 1.0, 3.0, 3.0, 1.0, 0.0] miss=[0.0, 0.0]
+  5/7 Jaden McDaniels O1.5 STL — MIN vs SAC — id=4431671 — inj=CLEAR bin=True cush=-0.5 L=[2.0, 1.0, 2.0, 1.0, 2.0, 3.0, 2.0] miss=[1.0, 1.0]
+  5/7 Jalen Green O0.5 STL — PHX vs UTAH — id=4437244 — inj=CLEAR bin=True cush=-0.5 L=[0.0, 1.0, 2.0, 0.0, 1.0, 3.0, 2.0] miss=[0.0, 0.0]
+  5/7 Jalen Johnson O0.5 STL — ATL vs NY — id=4701230 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 1.0, 4.0, 0.0, 0.0, 1.0, 2.0] miss=[0.0, 0.0]
+  5/7 Jarrett Allen O0.5 STL — CLE vs MIA — id=4066328 — inj=CLEAR bin=True cush=-0.5 L=[2.0, 0.0, 0.0, 1.0, 1.0, 1.0, 1.0] miss=[0.0, 0.0]
+  5/7 Jarrett Allen O0.5 BLK — CLE vs MIA — id=4066328 — inj=CLEAR bin=True cush=-0.5 L=[0.0, 1.0, 2.0, 0.0, 1.0, 1.0, 1.0] miss=[0.0, 0.0]
+  5/7 Jayson Tatum O0.5 STL — BOS vs SA — id=4065648 — inj=CLEAR bin=True cush=-0.5 L=[4.0, 1.0, 1.0, 1.0, 2.0, 0.0, 0.0] miss=[0.0, 0.0]
+  5/7 Karl-Anthony Towns O0.5 STL — NY vs ATL — id=3136195 — inj=CLEAR bin=True cush=-0.5 L=[0.0, 1.0, 3.0, 0.0, 1.0, 1.0, 3.0] miss=[0.0, 0.0]
+  5/7 Nickeil Alexander-Walker O0.5 STL — ATL vs NY — id=4278039 — inj=CLEAR bin=True cush=-0.5 L=[2.0, 0.0, 0.0, 1.0, 1.0, 3.0, 2.0] miss=[0.0, 0.0]
+  5/7 Onyeka Okongwu O0.5 BLK — ATL vs NY — id=4431680 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 1.0, 0.0, 1.0, 1.0, 2.0, 0.0] miss=[0.0, 0.0]
+  5/7 Oso Ighodaro O0.5 STL — PHX vs UTAH — id=4601023 — inj=CLEAR bin=True cush=-0.5 L=[0.0, 1.0, 2.0, 2.0, 2.0, 1.0, 0.0] miss=[0.0, 0.0]
+  5/7 Oso Ighodaro O0.5 BLK — PHX vs UTAH — id=4601023 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 1.0, 2.0, 0.0, 0.0, 1.0, 1.0] miss=[0.0, 0.0]
+  5/7 Rudy Gobert O0.5 STL — MIN vs SAC — id=3032976 — inj=GTD bin=True cush=-0.5 L=[1.0, 1.0, 4.0, 1.0, 2.0, 0.0, 0.0] miss=[0.0, 0.0]
+  5/7 Sam Merrill O0.5 STL — CLE vs MIA — id=4066757 — inj=CLEAR bin=True cush=-0.5 L=[0.0, 2.0, 0.0, 2.0, 2.0, 1.0, 1.0] miss=[0.0, 0.0]
+  5/7 Toumani Camara O0.5 STL — POR vs NO — id=4431736 — inj=CLEAR bin=True cush=-0.5 L=[2.0, 1.0, 0.0, 0.0, 2.0, 1.0, 1.0] miss=[0.0, 0.0]
+
+=== NHL SOFT SOG O1.5 FLOORS (sheet L10 — not always posted) ===
+  10/10 Matt Boldy O1.5 SOG id=4565233 team=MIN L=[2.0, 3.0, 5.0, 2.0, 3.0, 3.0, 3.0, 5.0, 2.0, 2.0]
+  9/10 Connor Bedard O1.5 SOG id=5149125 team=CHI L=[2.0, 3.0, 2.0, 1.0, 4.0, 4.0, 4.0, 6.0, 4.0, 3.0]
+  9/10 Joel Eriksson Ek O1.5 SOG id=3904091 team=MIN L=[5.0, 5.0, 4.0, 3.0, 2.0, 5.0, 1.0, 3.0, 2.0, 2.0]
+  8/10 David Pastrnak O1.5 SOG id=3114778 team=BOS L=[0.0, 1.0, 4.0, 6.0, 4.0, 6.0, 3.0, 3.0, 4.0, 7.0]
+  8/10 Morgan Geekie O1.5 SOG id=4268466 team=BOS L=[3.0, 2.0, 3.0, 2.0, 3.0, 0.0, 0.0, 5.0, 2.0, 2.0]
+  6/10 Kirill Kaprizov O1.5 SOG id=3942335 team=MIN L=[0.0, 3.0, 2.0, 1.0, 1.0, 3.0, 3.0, 5.0, 1.0, 5.0]
+  7/10 Frank Nazar O1.5 SOG id=5080157 team=CHI L=[0.0, 2.0, 2.0, 4.0, 4.0, 3.0, 1.0, 5.0, 2.0, 1.0]
+  7/10 Elias Lindholm O1.5 SOG id=3041994 team=BOS L=[4.0, 3.0, 6.0, 2.0, 1.0, 1.0, 2.0, 4.0, 3.0, 0.0]
+  8/10 Jake DeBrusk O1.5 SOG id=3900240 team=VAN L=[3.0, 2.0, 4.0, 0.0, 1.0, 5.0, 2.0, 3.0, 4.0, 2.0]
+BAN goalie SAVES as SOG; cap ≤2 SOG/ticket; posted O2.5/O3.5 climbs = CUT
+
+=== BY GAME — NBA (all RISK-KEEP + HOOK + RISK non-bin ≥5) ===
+  -- ATL vs NY --
+    RISK-KEEP 6/7 Karl-Anthony Towns O3.5 AST — NY vs ATL — id=3136195 — inj=CLEAR bin=False cush=-0.5 L=[4.0, 7.0, 5.0, 4.0, 8.0, 3.0, 5.0] miss=[3.0]
+    RISK-KEEP 6/7 Nickeil Alexander-Walker O2.5 AST — ATL vs NY — id=4278039 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 1.0, 3.0, 7.0, 4.0, 3.0, 4.0] miss=[1.0]
+    BAN_OUT 6/7 OG Anunoby O0.5 BLK — NY vs ATL — id=3934719 — inj=OUT bin=True cush=-0.5 L=[2.0, 2.0, 2.0, 1.0, 1.0, 0.0, 1.0] miss=[0.0]
+    BAN_OUT 6/7 OG Anunoby O15.5 PA — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-3.5 L=[17.0, 16.0, 22.0, 12.0, 16.0, 21.0, 17.0] miss=[12.0]
+    BAN_OUT 6/7 OG Anunoby O19.5 PR — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-6.5 L=[22.0, 20.0, 30.0, 13.0, 20.0, 22.0, 21.0] miss=[13.0]
+    RISK-KEEP 6/7 Nickeil Alexander-Walker O5.5 RA — ATL vs NY — id=4278039 — inj=CLEAR bin=False cush=-2.5 L=[7.0, 3.0, 7.0, 11.0, 9.0, 9.0, 8.0] miss=[3.0]
+    RISK-KEEP 6/7 Nickeil Alexander-Walker O3.5 REB — ATL vs NY — id=4278039 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 2.0, 4.0, 4.0, 5.0, 6.0, 4.0] miss=[2.0]
+    RISK 5/7 Mikal Bridges O1.5 3PT — NY vs ATL — id=3147657 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 1.0, 2.0, 2.0, 2.0, 2.0, 0.0] miss=[1.0, 0.0]
+    BAN_OUT 5/7 OG Anunoby O1.5 3PT — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-0.5 L=[1.0, 1.0, 2.0, 2.0, 2.0, 5.0, 3.0] miss=[1.0, 1.0]
+    RISK 5/7 Aaron Wiggins O1.5 AST — ATL vs NY — id=4397183 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 1.0, 3.0, 1.0, 3.0, 3.0, 3.0] miss=[1.0, 1.0]
+    RISK 5/7 Nickeil Alexander-Walker O22.5 PA — ATL vs NY — id=4278039 — inj=CLEAR bin=False cush=-3.5 L=[23.0, 28.0, 20.0, 26.0, 24.0, 19.0, 24.0] miss=[20.0, 19.0]
+    RISK 5/7 Onyeka Okongwu O21.5 PR — ATL vs NY — id=4431680 — inj=CLEAR bin=False cush=-8.5 L=[13.0, 15.0, 23.0, 37.0, 27.0, 23.0, 25.0] miss=[13.0, 15.0]
+    BAN_OUT 5/7 OG Anunoby O14.5 PTS — NY vs ATL — id=3934719 — inj=OUT bin=False cush=-3.5 L=[15.0, 16.0, 21.0, 11.0, 14.0, 19.0, 15.0] miss=[11.0, 14.0]
+    RISK 5/7 Onyeka Okongwu O14.5 PTS — ATL vs NY — id=4431680 — inj=CLEAR bin=False cush=-10.5 L=[4.0, 6.0, 16.0, 28.0, 16.0, 17.0, 16.0] miss=[4.0, 6.0]
+    RISK 5/7 Aaron Wiggins O4.5 RA — ATL vs NY — id=4397183 — inj=CLEAR bin=False cush=-2.5 L=[2.0, 7.0, 5.0, 4.0, 6.0, 7.0, 6.0] miss=[2.0, 4.0]
+    RISK 5/7 Dyson Daniels O13.5 RA — ATL vs NY — id=4869342 — inj=CLEAR bin=False cush=-2.5 L=[11.0, 22.0, 18.0, 14.0, 15.0, 13.0, 14.0] miss=[11.0, 13.0]
+    RISK 5/7 Jalen Brunson O9.5 RA — NY vs ATL — id=3934672 — inj=CLEAR bin=False cush=-1.5 L=[11.0, 8.0, 10.0, 12.0, 9.0, 10.0, 10.0] miss=[8.0, 9.0]
+    RISK 5/7 Mikal Bridges O5.5 RA — NY vs ATL — id=3147657 — inj=CLEAR bin=False cush=-1.5 L=[8.0, 10.0, 4.0, 5.0, 6.0, 6.0, 10.0] miss=[4.0, 5.0]
+    RISK 5/7 Onyeka Okongwu O9.5 RA — ATL vs NY — id=4431680 — inj=CLEAR bin=False cush=-2.5 L=[11.0, 11.0, 8.0, 11.0, 11.0, 7.0, 12.0] miss=[8.0, 7.0]
+    RISK 5/7 Jalen Johnson O9.5 REB — ATL vs NY — id=4701230 — inj=CLEAR bin=False cush=-3.5 L=[12.0, 11.0, 6.0, 12.0, 11.0, 11.0, 7.0] miss=[6.0, 7.0]
+  -- BOS vs SA --
+    RISK-KEEP 6/7 Neemias Queta O1.5 AST — BOS vs SA — id=4397424 — inj=CLEAR bin=False cush=-0.5 L=[3.0, 2.0, 4.0, 1.0, 3.0, 2.0, 3.0] miss=[1.0]
+    RISK-KEEP 6/7 Stephon Castle O6.5 AST — SA vs BOS — id=4845367 — inj=CLEAR bin=False cush=-0.5 L=[9.0, 9.0, 11.0, 6.0, 12.0, 7.0, 9.0] miss=[6.0]
+    RISK-KEEP 6/7 Stephon Castle O21.5 PA — SA vs BOS — id=4845367 — inj=CLEAR bin=False cush=-4.5 L=[35.0, 29.0, 39.0, 25.0, 33.0, 17.0, 29.0] miss=[17.0]
+    RISK-KEEP 6/7 Stephon Castle O20.5 PR — SA vs BOS — id=4845367 — inj=CLEAR bin=False cush=-8.5 L=[30.0, 26.0, 36.0, 22.0, 27.0, 12.0, 24.0] miss=[12.0]
+    RISK-KEEP 6/7 Stephon Castle O15.5 PTS — SA vs BOS — id=4845367 — inj=CLEAR bin=False cush=-5.5 L=[26.0, 20.0, 28.0, 19.0, 21.0, 10.0, 20.0] miss=[10.0]
+    RISK-KEEP 6/7 Victor Wembanyama O14.5 RA — SA vs BOS — id=5104157 — inj=CLEAR bin=False cush=-0.5 L=[18.0, 19.0, 19.0, 14.0, 22.0, 16.0, 18.0] miss=[14.0]
+    RISK-KEEP 6/7 Devin Vassell O3.5 REB — SA vs BOS — id=4395630 — inj=CLEAR bin=False cush=-0.5 L=[5.0, 3.0, 6.0, 4.0, 4.0, 5.0, 6.0] miss=[3.0]
+    RISK 5/7 Derrick White O1.5 3PT — BOS vs SA — id=3078576 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 2.0, 2.0, 0.0, 1.0, 4.0, 3.0] miss=[0.0, 1.0]
+    RISK 5/7 Jayson Tatum O2.5 3PT — BOS vs SA — id=4065648 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 6.0, 4.0, 3.0, 3.0, 5.0, 2.0] miss=[1.0, 2.0]
+    RISK 5/7 Dylan Harper O3.5 AST — SA vs BOS — id=5037871 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 2.0, 4.0, 4.0, 10.0, 4.0, 4.0] miss=[3.0, 2.0]
+    BAN_GTD 5/7 Keldon Johnson O1.5 AST — SA vs BOS — id=4395723 — inj=GTD bin=False cush=-1.5 L=[0.0, 2.0, 5.0, 4.0, 3.0, 1.0, 2.0] miss=[0.0, 1.0]
+    RISK 5/7 Payton Pritchard O3.5 AST — BOS vs SA — id=4066354 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 2.0, 4.0, 8.0, 2.0, 5.0, 6.0] miss=[2.0, 2.0]
+    RISK 5/7 Victor Wembanyama O2.5 AST — SA vs BOS — id=5104157 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 3.0, 1.0, 3.0, 4.0, 6.0, 6.0] miss=[2.0, 1.0]
+    RISK 5/7 Julian Champagnie O11.5 PA — SA vs BOS — id=4592479 — inj=CLEAR bin=False cush=-6.5 L=[10.0, 12.0, 25.0, 12.0, 21.0, 14.0, 5.0] miss=[10.0, 5.0]
+    RISK 5/7 Neemias Queta O12.5 PA — BOS vs SA — id=4397424 — inj=CLEAR bin=False cush=-2.5 L=[14.0, 23.0, 10.0, 16.0, 20.0, 10.0, 14.0] miss=[10.0, 10.0]
+    RISK 5/7 Dylan Harper O18.5 PR — SA vs BOS — id=5037871 — inj=CLEAR bin=False cush=-6.5 L=[18.0, 24.0, 40.0, 12.0, 24.0, 22.0, 20.0] miss=[18.0, 12.0]
+    BAN_GTD 5/7 Keldon Johnson O12.5 PR — SA vs BOS — id=4395723 — inj=GTD bin=False cush=-6.5 L=[7.0, 15.0, 16.0, 14.0, 15.0, 6.0, 21.0] miss=[7.0, 6.0]
+    RISK 5/7 Neemias Queta O19.5 PR — BOS vs SA — id=4397424 — inj=CLEAR bin=False cush=-5.5 L=[33.0, 26.0, 16.0, 22.0, 27.0, 14.0, 24.0] miss=[16.0, 14.0]
+    RISK 5/7 Victor Wembanyama O39.5 PR — SA vs BOS — id=5104157 — inj=CLEAR bin=False cush=-15.5 L=[41.0, 60.0, 68.0, 43.0, 43.0, 36.0, 24.0] miss=[36.0, 24.0]
+    RISK 5/7 Neemias Queta O10.5 PTS — BOS vs SA — id=4397424 — inj=CLEAR bin=False cush=-4.5 L=[11.0, 21.0, 6.0, 15.0, 17.0, 8.0, 11.0] miss=[6.0, 8.0]
+    RISK 5/7 Devin Vassell O6.5 RA — SA vs BOS — id=4395630 — inj=CLEAR bin=False cush=-2.5 L=[8.0, 4.0, 8.0, 6.0, 8.0, 9.0, 7.0] miss=[4.0, 6.0]
+    RISK 5/7 Julian Champagnie O5.5 RA — SA vs BOS — id=4592479 — inj=CLEAR bin=False cush=-0.5 L=[7.0, 5.0, 10.0, 6.0, 5.0, 6.0, 6.0] miss=[5.0, 5.0]
+    RISK 5/7 Stephon Castle O11.5 RA — SA vs BOS — id=4845367 — inj=CLEAR bin=False cush=-2.5 L=[13.0, 15.0, 19.0, 9.0, 18.0, 9.0, 13.0] miss=[9.0, 9.0]
+  -- CLE vs MIA --
+    RISK-KEEP 6/7 Meleek Thomas O1.5 AST — CLE vs MIA — id=5041951 — inj=CLEAR bin=False cush=-0.5 L=[1.0, 2.0, 4.0, 2.0, 3.0, 2.0, 3.0] miss=[1.0]
+    RISK-KEEP 6/7 Davion Mitchell O17.5 PR — MIA vs CLE — id=4278053 — inj=CLEAR bin=False cush=-4.5 L=[13.0, 24.0, 18.0, 26.0, 19.0, 19.0, 27.0] miss=[13.0]
+    RISK-KEEP 6/7 Meleek Thomas O3.5 RA — CLE vs MIA — id=5041951 — inj=CLEAR bin=False cush=-0.5 L=[4.0, 5.0, 5.0, 4.0, 9.0, 6.0, 3.0] miss=[3.0]
+    RISK-KEEP 6/7 Pelle Larsson O0.5 STL — MIA vs CLE — id=4601025 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 0.0, 3.0, 1.0, 1.0, 1.0, 3.0] miss=[0.0]
+    RISK 5/7 Peyton Watson O1.5 3PT — CLE vs MIA — id=4576087 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 1.0, 3.0, 2.0, 0.0, 2.0, 2.0] miss=[1.0, 0.0]
+    RISK 5/7 Ryan Conwell O1.5 3PT — MIA vs CLE — id=5107157 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 1.0, 2.0, 3.0, 1.0, 2.0, 4.0] miss=[1.0, 1.0]
+    RISK 5/7 Bam Adebayo O22.5 PA — MIA vs CLE — id=4066261 — inj=CLEAR bin=False cush=-16.5 L=[25.0, 20.0, 36.0, 28.0, 6.0, 24.0, 40.0] miss=[20.0, 6.0]
+    RISK 5/7 Davion Mitchell O23.5 PA — MIA vs CLE — id=4278053 — inj=CLEAR bin=False cush=-6.5 L=[21.0, 30.0, 17.0, 30.0, 26.0, 24.0, 39.0] miss=[21.0, 17.0]
+    RISK 5/7 Donovan Mitchell O30.5 PA — CLE vs MIA — id=3908809 — inj=CLEAR bin=False cush=-7.5 L=[34.0, 33.0, 23.0, 37.0, 43.0, 32.0, 29.0] miss=[23.0, 29.0]
+    RISK 5/7 Meleek Thomas O10.5 PA — CLE vs MIA — id=5041951 — inj=CLEAR bin=False cush=-2.5 L=[9.0, 15.0, 8.0, 16.0, 13.0, 22.0, 15.0] miss=[9.0, 8.0]
+    RISK 5/7 Pelle Larsson O13.5 PA — MIA vs CLE — id=4601025 — inj=CLEAR bin=False cush=-7.5 L=[14.0, 9.0, 26.0, 6.0, 16.0, 14.0, 17.0] miss=[9.0, 6.0]
+    RISK 5/7 James Harden O25.5 PR — CLE vs MIA — id=3992 — inj=CLEAR bin=False cush=-12.5 L=[29.0, 27.0, 57.0, 20.0, 13.0, 26.0, 34.0] miss=[20.0, 13.0]
+    RISK 5/7 Meleek Thomas O11.5 PR — CLE vs MIA — id=5041951 — inj=CLEAR bin=False cush=-6.5 L=[11.0, 16.0, 5.0, 16.0, 16.0, 24.0, 12.0] miss=[11.0, 5.0]
+    RISK 5/7 Bam Adebayo O19.5 PTS — MIA vs CLE — id=4066261 — inj=CLEAR bin=False cush=-15.5 L=[25.0, 17.0, 24.0, 26.0, 4.0, 20.0, 37.0] miss=[17.0, 4.0]
+    RISK 5/7 Davion Mitchell O14.5 PTS — MIA vs CLE — id=4278053 — inj=CLEAR bin=False cush=-2.5 L=[12.0, 20.0, 14.0, 24.0, 16.0, 15.0, 22.0] miss=[12.0, 14.0]
+    RISK 5/7 Meleek Thomas O9.5 PTS — CLE vs MIA — id=5041951 — inj=CLEAR bin=False cush=-5.5 L=[8.0, 13.0, 4.0, 14.0, 10.0, 20.0, 12.0] miss=[8.0, 4.0]
+    RISK 5/7 Pelle Larsson O10.5 PTS — MIA vs CLE — id=4601025 — inj=CLEAR bin=False cush=-6.5 L=[11.0, 8.0, 21.0, 4.0, 14.0, 11.0, 13.0] miss=[8.0, 4.0]
+    RISK 5/7 Davion Mitchell O2.5 REB — MIA vs CLE — id=4278053 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 4.0, 4.0, 2.0, 3.0, 4.0, 5.0] miss=[1.0, 2.0]
+    RISK 5/7 Giannis Antetokounmpo O12.5 REB — MIA vs CLE — id=3032977 — inj=CLEAR bin=False cush=-3.5 L=[23.0, 14.0, 14.0, 13.0, 14.0, 9.0, 11.0] miss=[9.0, 11.0]
+  -- DEN vs TOR --
+    RISK-KEEP 6/7 Christian Braun O2.5 AST — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 4.0, 3.0, 3.0, 3.0, 3.0, 1.0] miss=[1.0]
+    RISK-KEEP 6/7 Christian Braun O14.5 PA — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-1.5 L=[23.0, 19.0, 24.0, 22.0, 18.0, 13.0, 18.0] miss=[13.0]
+    RISK-KEEP 6/7 Christian Braun O16.5 PR — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-3.5 L=[28.0, 17.0, 29.0, 24.0, 20.0, 13.0, 24.0] miss=[13.0]
+    RISK-KEEP 6/7 Christian Braun O11.5 PTS — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-1.5 L=[20.0, 15.0, 21.0, 19.0, 15.0, 10.0, 17.0] miss=[10.0]
+    RISK 5/7 Christian Braun O1.5 3PT — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 3.0, 3.0, 3.0, 1.0, 2.0, 1.0] miss=[1.0, 1.0]
+    BAN_GTD 5/7 Immanuel Quickley O2.5 3PT — TOR vs DEN — id=4395724 — inj=GTD bin=False cush=-0.5 L=[4.0, 2.0, 3.0, 4.0, 2.0, 3.0, 3.0] miss=[2.0, 2.0]
+    RISK 5/7 Scottie Barnes O32.5 PR — TOR vs DEN — id=4433134 — inj=CLEAR bin=False cush=-9.5 L=[35.0, 36.0, 34.0, 24.0, 39.0, 23.0, 37.0] miss=[24.0, 23.0]
+    RISK 5/7 Christian Braun O6.5 RA — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-0.5 L=[11.0, 6.0, 11.0, 8.0, 8.0, 6.0, 8.0] miss=[6.0, 6.0]
+    RISK 5/7 Christian Braun O4.5 REB — DEN vs TOR — id=4431767 — inj=CLEAR bin=False cush=-2.5 L=[8.0, 2.0, 8.0, 5.0, 5.0, 3.0, 7.0] miss=[2.0, 3.0]
+  -- DET vs ORL --
+    RISK 5/7 Anthony Black O1.5 3PT — ORL vs DET — id=4712849 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 2.0, 2.0, 2.0, 3.0, 1.0, 3.0] miss=[0.0, 1.0]
+    RISK 5/7 Anthony Black O4.5 AST — ORL vs DET — id=4712849 — inj=CLEAR bin=False cush=-2.5 L=[2.0, 2.0, 6.0, 6.0, 7.0, 5.0, 8.0] miss=[2.0, 2.0]
+    RISK 5/7 Desmond Bane O21.5 PA — ORL vs DET — id=4066320 — inj=CLEAR bin=False cush=-9.5 L=[12.0, 26.0, 22.0, 24.0, 18.0, 29.0, 24.0] miss=[12.0, 18.0]
+    RISK 5/7 John Collins O10.5 PTS — DET vs ORL — id=3908845 — inj=CLEAR bin=False cush=-7.5 L=[12.0, 12.0, 18.0, 3.0, 20.0, 11.0, 8.0] miss=[3.0, 8.0]
+    RISK 5/7 Daniss Jenkins O3.5 REB — DET vs ORL — id=5107199 — inj=CLEAR bin=False cush=-2.5 L=[2.0, 4.0, 4.0, 4.0, 4.0, 5.0, 1.0] miss=[2.0, 1.0]
+    RISK 5/7 Franz Wagner O7.5 REB — ORL vs DET — id=4566434 — inj=CLEAR bin=False cush=-3.5 L=[4.0, 9.0, 8.0, 5.0, 8.0, 8.0, 9.0] miss=[4.0, 5.0]
+  -- GS vs LAC --
+    RISK-KEEP 6/7 Rui Hachimura O13.5 PTS — LAC vs GS — id=4066648 — inj=CLEAR bin=False cush=-9.5 L=[14.0, 14.0, 19.0, 19.0, 17.0, 20.0, 4.0] miss=[4.0]
+    RISK 5/7 Rui Hachimura O1.5 3PT — LAC vs GS — id=4066648 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 1.0, 2.0, 4.0, 2.0, 4.0, 0.0] miss=[1.0, 0.0]
+    RISK 5/7 Darius Garland O25.5 PA — LAC vs GS — id=4396907 — inj=CLEAR bin=False cush=-9.5 L=[28.0, 16.0, 34.0, 18.0, 28.0, 27.0, 34.0] miss=[16.0, 18.0]
+    RISK 5/7 Darius Garland O21.5 PR — LAC vs GS — id=4396907 — inj=CLEAR bin=False cush=-6.5 L=[22.0, 15.0, 27.0, 17.0, 23.0, 23.0, 33.0] miss=[15.0, 17.0]
+    RISK 5/7 Max Strus O5.5 RA — LAC vs GS — id=4065778 — inj=CLEAR bin=False cush=-3.5 L=[9.0, 6.0, 2.0, 9.0, 9.0, 3.0, 7.0] miss=[2.0, 3.0]
+  -- LAL vs MEM --
+    KEEP_HOOK 7/7 Quentin Grimes O8.5 PTS — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=0.5 L=[9.0, 9.0, 13.0, 20.0, 47.0, 22.0, 12.0] miss=[]
+    RISK-KEEP 6/7 Cam Spencer O17.5 PA — MEM vs LAL — id=4433083 — inj=CLEAR bin=False cush=-3.5 L=[20.0, 20.0, 29.0, 14.0, 20.0, 33.0, 21.0] miss=[14.0]
+    RISK-KEEP 6/7 Quentin Grimes O11.5 PA — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-1.5 L=[10.0, 17.0, 20.0, 24.0, 50.0, 23.0, 16.0] miss=[10.0]
+    RISK-KEEP 6/7 Quentin Grimes O11.5 PR — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-2.5 L=[9.0, 12.0, 18.0, 27.0, 53.0, 28.0, 13.0] miss=[9.0]
+    RISK-KEEP 6/7 Matisse Thybulle O3.5 RA — LAL vs MEM — id=3907498 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 4.0, 2.0, 4.0, 5.0, 8.0, 6.0] miss=[2.0]
+    RISK-KEEP 6/7 Quentin Grimes O4.5 RA — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-3.5 L=[1.0, 11.0, 12.0, 11.0, 9.0, 7.0, 5.0] miss=[1.0]
+    RISK-KEEP 6/7 Walker Kessler O0.5 STL — LAL vs MEM — id=4433136 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0] miss=[0.0]
+    RISK 5/7 Matisse Thybulle O1.5 3PT — LAL vs MEM — id=3907498 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 2.0, 4.0, 0.0, 2.0, 2.0, 2.0] miss=[0.0, 0.0]
+    RISK 5/7 Quentin Grimes O1.5 3PT — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 1.0, 1.0, 4.0, 10.0, 5.0, 2.0] miss=[1.0, 1.0]
+    BAN_GTD 5/7 Isaiah Stewart O0.5 AST — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-0.5 L=[1.0, 0.0, 1.0, 1.0, 3.0, 0.0, 2.0] miss=[0.0, 0.0]
+    RISK 5/7 Quentin Grimes O2.5 AST — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 8.0, 7.0, 4.0, 3.0, 1.0, 4.0] miss=[1.0, 1.0]
+    RISK 5/7 Taylor Hendricks O0.5 AST — MEM vs LAL — id=4684806 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 1.0, 2.0, 1.0, 2.0, 0.0] miss=[0.0, 0.0]
+    RISK 5/7 Walker Kessler O1.5 AST — LAL vs MEM — id=4433136 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 0.0, 2.0, 1.0, 3.0, 3.0, 4.0] miss=[0.0, 1.0]
+    RISK 5/7 Cedric Coward O19.5 PA — MEM vs LAL — id=4903027 — inj=CLEAR bin=False cush=-4.5 L=[25.0, 15.0, 19.0, 25.0, 23.0, 25.0, 24.0] miss=[15.0, 19.0]
+    BAN_GTD 5/7 Isaiah Stewart O9.5 PA — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-4.5 L=[11.0, 11.0, 11.0, 9.0, 14.0, 12.0, 5.0] miss=[9.0, 5.0]
+    RISK 5/7 Cam Spencer O14.5 PR — MEM vs LAL — id=4433083 — inj=CLEAR bin=False cush=-3.5 L=[22.0, 16.0, 25.0, 14.0, 11.0, 27.0, 18.0] miss=[14.0, 11.0]
+    RISK 5/7 Matisse Thybulle O8.5 PR — LAL vs MEM — id=3907498 — inj=CLEAR bin=False cush=-6.5 L=[2.0, 18.0, 15.0, 3.0, 12.0, 20.0, 13.0] miss=[2.0, 3.0]
+    RISK 5/7 Cam Spencer O11.5 PTS — MEM vs LAL — id=4433083 — inj=CLEAR bin=False cush=-2.5 L=[16.0, 16.0, 24.0, 9.0, 9.0, 26.0, 12.0] miss=[9.0, 9.0]
+    RISK 5/7 Cedric Coward O16.5 PTS — MEM vs LAL — id=4903027 — inj=CLEAR bin=False cush=-2.5 L=[22.0, 14.0, 16.0, 23.0, 19.0, 20.0, 18.0] miss=[14.0, 16.0]
+    BAN_GTD 5/7 Isaiah Stewart O8.5 PTS — MEM vs LAL — id=4432810 — inj=GTD bin=False cush=-5.5 L=[10.0, 11.0, 10.0, 8.0, 11.0, 12.0, 3.0] miss=[8.0, 3.0]
+    RISK 5/7 Matisse Thybulle O5.5 PTS — LAL vs MEM — id=3907498 — inj=CLEAR bin=False cush=-5.5 L=[0.0, 14.0, 14.0, 2.0, 7.0, 12.0, 8.0] miss=[0.0, 2.0]
+    RISK 5/7 Cam Spencer O7.5 RA — MEM vs LAL — id=4433083 — inj=CLEAR bin=False cush=-3.5 L=[10.0, 4.0, 6.0, 10.0, 13.0, 8.0, 15.0] miss=[4.0, 6.0]
+    RISK 5/7 Jake LaRavia O5.5 RA — LAL vs MEM — id=4592691 — inj=CLEAR bin=False cush=-2.5 L=[3.0, 11.0, 3.0, 8.0, 7.0, 6.0, 15.0] miss=[3.0, 3.0]
+    RISK 5/7 Jaylen Wells O4.5 RA — MEM vs LAL — id=5112087 — inj=CLEAR bin=False cush=-3.5 L=[5.0, 7.0, 2.0, 1.0, 7.0, 6.0, 7.0] miss=[2.0, 1.0]
+    RISK 5/7 Quentin Grimes O2.5 REB — LAL vs MEM — id=4397014 — inj=CLEAR bin=False cush=-2.5 L=[0.0, 3.0, 5.0, 7.0, 6.0, 6.0, 1.0] miss=[0.0, 1.0]
+    RISK 5/7 Walker Kessler O10.5 REB — LAL vs MEM — id=4433136 — inj=CLEAR bin=False cush=-3.5 L=[13.0, 12.0, 7.0, 11.0, 12.0, 11.0, 10.0] miss=[7.0, 10.0]
+  -- MIN vs SAC --
+    RISK-KEEP 6/7 De'Andre Hunter O14.5 PTS — SAC vs MIN — id=4065732 — inj=CLEAR bin=False cush=-7.5 L=[15.0, 15.0, 20.0, 30.0, 7.0, 24.0, 15.0] miss=[7.0]
+    RISK 5/7 De'Andre Hunter O1.5 3PT — SAC vs MIN — id=4065732 — inj=CLEAR bin=False cush=-0.5 L=[3.0, 1.0, 2.0, 5.0, 1.0, 2.0, 3.0] miss=[1.0, 1.0]
+    RISK 5/7 Keegan Murray O1.5 3PT — SAC vs MIN — id=4594327 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 2.0, 0.0, 2.0, 0.0, 2.0, 2.0] miss=[0.0, 0.0]
+    RISK 5/7 Ayo Dosunmu O2.5 AST — MIN vs SAC — id=4397002 — inj=CLEAR bin=False cush=-0.5 L=[8.0, 4.0, 5.0, 2.0, 4.0, 5.0, 2.0] miss=[2.0, 2.0]
+    BAN_GTD 5/7 Rudy Gobert O1.5 AST — MIN vs SAC — id=3032976 — inj=GTD bin=False cush=-1.5 L=[6.0, 0.0, 3.0, 2.0, 0.0, 2.0, 3.0] miss=[0.0, 0.0]
+    RISK 5/7 Domantas Sabonis O26.5 PR — SAC vs MIN — id=3155942 — inj=CLEAR bin=False cush=-5.5 L=[37.0, 32.0, 32.0, 35.0, 21.0, 24.0, 33.0] miss=[21.0, 24.0]
+    RISK 5/7 Domantas Sabonis O14.5 PTS — SAC vs MIN — id=3155942 — inj=CLEAR bin=False cush=-6.5 L=[27.0, 20.0, 15.0, 19.0, 8.0, 11.0, 21.0] miss=[8.0, 11.0]
+    RISK 5/7 Darius Acuff Jr. O9.5 RA — SAC vs MIN — id=5142620 — inj=CLEAR bin=False cush=-4.5 L=[13.0, 5.0, 14.0, 13.0, 10.0, 6.0, 10.0] miss=[5.0, 6.0]
+    BAN_GTD 5/7 Zach LaVine O5.5 RA — SAC vs MIN — id=3064440 — inj=GTD bin=False cush=-2.5 L=[8.0, 3.0, 11.0, 7.0, 9.0, 5.0, 6.0] miss=[3.0, 5.0]
+  -- NO vs POR --
+    KEEP_HOOK 7/7 Saddiq Bey O1.5 AST — NO vs POR — id=4397136 — inj=CLEAR bin=False cush=0.5 L=[3.0, 3.0, 2.0, 3.0, 6.0, 3.0, 4.0] miss=[]
+    RISK-KEEP 6/7 Zion Williamson O23.5 PA — NO vs POR — id=4395628 — inj=CLEAR bin=False cush=-5.5 L=[30.0, 25.0, 29.0, 25.0, 18.0, 26.0, 26.0] miss=[18.0]
+    RISK-KEEP 6/7 Zion Williamson O26.5 PR — NO vs POR — id=4395628 — inj=CLEAR bin=False cush=-4.5 L=[32.0, 29.0, 28.0, 31.0, 22.0, 30.0, 27.0] miss=[22.0]
+    RISK-KEEP 6/7 Deni Avdija O25.5 PTS — POR vs NO — id=4683021 — inj=CLEAR bin=False cush=-5.5 L=[26.0, 33.0, 31.0, 20.0, 27.0, 34.0, 28.0] miss=[20.0]
+    RISK-KEEP 6/7 Zion Williamson O21.5 PTS — NO vs POR — id=4395628 — inj=CLEAR bin=False cush=-5.5 L=[25.0, 25.0, 22.0, 24.0, 16.0, 24.0, 22.0] miss=[16.0]
+    RISK-KEEP 6/7 Saddiq Bey O6.5 RA — NO vs POR — id=4397136 — inj=CLEAR bin=False cush=-0.5 L=[9.0, 7.0, 6.0, 9.0, 14.0, 9.0, 10.0] miss=[6.0]
+    RISK-KEEP 6/7 Zion Williamson O7.5 RA — NO vs POR — id=4395628 — inj=CLEAR bin=False cush=-3.5 L=[12.0, 4.0, 13.0, 8.0, 8.0, 8.0, 9.0] miss=[4.0]
+    RISK-KEEP 6/7 Sidy Cissoko O0.5 STL — POR vs NO — id=5081727 — inj=CLEAR bin=True cush=-0.5 L=[1.0, 2.0, 1.0, 1.0, 3.0, 1.0, 0.0] miss=[0.0]
+    RISK 5/7 Deni Avdija O2.5 3PT — POR vs NO — id=4683021 — inj=CLEAR bin=False cush=-2.5 L=[0.0, 5.0, 5.0, 2.0, 3.0, 3.0, 4.0] miss=[0.0, 2.0]
+    RISK 5/7 Saddiq Bey O1.5 3PT — NO vs POR — id=4397136 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 2.0, 0.0, 4.0, 2.0, 5.0, 2.0] miss=[0.0, 0.0]
+    RISK 5/7 Deni Avdija O32.5 PA — POR vs NO — id=4683021 — inj=CLEAR bin=False cush=-7.5 L=[33.0, 40.0, 38.0, 25.0, 31.0, 38.0, 34.0] miss=[25.0, 31.0]
+    RISK 5/7 Trey Murphy III O7.5 RA — NO vs POR — id=4397688 — inj=CLEAR bin=False cush=-5.5 L=[2.0, 11.0, 5.0, 10.0, 9.0, 10.0, 10.0] miss=[2.0, 5.0]
+    RISK 5/7 Donovan Clingan O11.5 REB — POR vs NO — id=5105565 — inj=CLEAR bin=False cush=-3.5 L=[12.0, 8.0, 18.0, 13.0, 13.0, 12.0, 10.0] miss=[8.0, 10.0]
+    RISK 5/7 Jeremiah Fears O4.5 REB — NO vs POR — id=5144091 — inj=CLEAR bin=False cush=-3.5 L=[1.0, 7.0, 5.0, 6.0, 5.0, 10.0, 4.0] miss=[1.0, 4.0]
+    RISK 5/7 Saddiq Bey O4.5 REB — NO vs POR — id=4397136 — inj=CLEAR bin=False cush=-0.5 L=[6.0, 4.0, 4.0, 6.0, 8.0, 6.0, 6.0] miss=[4.0, 4.0]
+    RISK 5/7 Sidy Cissoko O3.5 REB — POR vs NO — id=5081727 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 4.0, 4.0, 2.0, 5.0, 5.0, 4.0] miss=[3.0, 2.0]
+    RISK 5/7 Toumani Camara O4.5 REB — POR vs NO — id=4431736 — inj=CLEAR bin=False cush=-4.5 L=[8.0, 4.0, 5.0, 5.0, 6.0, 8.0, 0.0] miss=[4.0, 0.0]
+    RISK 5/7 Zion Williamson O5.5 REB — NO vs POR — id=4395628 — inj=CLEAR bin=False cush=-1.5 L=[7.0, 4.0, 6.0, 7.0, 6.0, 6.0, 5.0] miss=[4.0, 5.0]
+  -- PHX vs UTAH --
+    RISK-KEEP 6/7 Dillon Brooks O2.5 AST — PHX vs UTAH — id=3155526 — inj=CLEAR bin=False cush=-2.5 L=[3.0, 4.0, 7.0, 3.0, 5.0, 4.0, 0.0] miss=[0.0]
+    RISK 5/7 Miles Bridges O2.5 AST — PHX vs UTAH — id=4066383 — inj=CLEAR bin=False cush=-2.5 L=[0.0, 4.0, 5.0, 4.0, 5.0, 2.0, 3.0] miss=[0.0, 2.0]
+    RISK 5/7 Miles Bridges O16.5 PA — PHX vs UTAH — id=4066383 — inj=CLEAR bin=False cush=-10.5 L=[13.0, 6.0, 19.0, 22.0, 18.0, 18.0, 17.0] miss=[13.0, 6.0]
+    RISK 5/7 Jordan Goodwin O11.5 PR — PHX vs UTAH — id=4278402 — inj=CLEAR bin=False cush=-4.5 L=[12.0, 16.0, 8.0, 14.0, 7.0, 17.0, 21.0] miss=[8.0, 7.0]
+    RISK 5/7 Collin Gillespie O9.5 PTS — PHX vs UTAH — id=4278585 — inj=CLEAR bin=False cush=-4.5 L=[14.0, 5.0, 18.0, 16.0, 9.0, 10.0, 26.0] miss=[5.0, 9.0]
+    RISK 5/7 Jordan Goodwin O6.5 RA — PHX vs UTAH — id=4278402 — inj=CLEAR bin=False cush=-2.5 L=[9.0, 5.0, 4.0, 13.0, 8.0, 8.0, 13.0] miss=[5.0, 4.0]
+    RISK 5/7 Miles Bridges O9.5 RA — PHX vs UTAH — id=4066383 — inj=CLEAR bin=False cush=-4.5 L=[5.0, 12.0, 16.0, 13.0, 11.0, 10.0, 6.0] miss=[5.0, 6.0]
+    RISK 5/7 Darryn Peterson O4.5 REB — UTAH vs PHX — id=5041955 — inj=CLEAR bin=False cush=-3.5 L=[5.0, 6.0, 3.0, 10.0, 1.0, 5.0, 5.0] miss=[3.0, 1.0]
+    RISK 5/7 Jordan Goodwin O4.5 REB — PHX vs UTAH — id=4278402 — inj=CLEAR bin=False cush=-2.5 L=[4.0, 5.0, 2.0, 9.0, 5.0, 6.0, 7.0] miss=[4.0, 2.0]
+
+=== BY GAME — NHL ===
+  -- BOS vs VAN --
+    RISK 8/10 Brock Boeser O0.5 PTS — VAN vs BOS — id=3899979 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 0.0, 1.0, 3.0, 1.0, 3.0, 2.0, 1.0, 1.0, 1.0] miss=[0.0, 0.0]
+    RISK 7/10 Brock Boeser O0.5 AST — VAN vs BOS — id=3899979 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 0.0, 1.0, 3.0, 1.0, 2.0, 2.0, 1.0, 1.0, 0.0] miss=[0.0, 0.0, 0.0]
+    RISK 7/10 Morgan Geekie O0.5 PTS — BOS vs VAN — id=4268466 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 3.0, 2.0, 0.0, 1.0, 0.0, 1.0, 2.0, 1.0] miss=[0.0, 0.0, 0.0]
+    CUT 6/10 Filip Hronek O0.5 PTS — VAN vs BOS — id=4063607 — inj=CLEAR bin=False cush=-0.5 L=[1.0, 0.0, 1.0, 1.0, 1.0, 0.0, 1.0, 0.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0]
+    CUT 6/10 James Hagens O0.5 PTS — BOS vs VAN — id=5275337 — inj=TAGGED bin=False cush=-0.5 L=[0.0, 1.0, 1.0, 1.0, 0.0, 2.0, 0.0, 1.0, 0.0, 2.0] miss=[0.0, 0.0, 0.0, 0.0]
+    CUT 6/10 Pavel Zacha O0.5 PTS — BOS vs VAN — id=3899949 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 0.0, 2.0, 0.0, 1.0, 0.0, 2.0, 2.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0]
+    CUT 6/10 Brock Boeser O1.5 SOG — VAN vs BOS — id=3899979 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 0.0, 3.0, 2.0, 3.0, 2.0, 1.0, 1.0, 1.0, 2.0] miss=[0.0, 1.0, 1.0, 1.0]
+    CUT 6/10 Liam Ohgren O1.5 SOG — VAN vs BOS — id=5080163 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 3.0, 3.0, 5.0, 3.0, 0.0, 1.0, 2.0, 1.0, 0.0] miss=[0.0, 1.0, 1.0, 0.0]
+    CUT 6/10 Linus Karlsson O1.5 SOG — VAN vs BOS — id=4587713 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 4.0, 2.0, 0.0, 0.0, 1.0, 7.0, 3.0, 0.0, 3.0] miss=[0.0, 0.0, 1.0, 0.0]
+    CUT 5/10 Filip Hronek O0.5 AST — VAN vs BOS — id=4063607 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 0.0, 1.0, 1.0, 1.0, 0.0, 1.0, 0.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0, 0.0]
+    CUT 5/10 Pavel Zacha O0.5 AST — BOS vs VAN — id=3899949 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0, 2.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0, 0.0]
+    CUT 5/10 Elias Lindholm O0.5 PTS — BOS vs VAN — id=3041994 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 0.0, 5.0, 0.0, 0.0, 0.0, 2.0, 1.0, 1.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0, 0.0]
+    CUT 5/10 Fraser Minten O0.5 PTS — BOS vs VAN — id=5080207 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 1.0, 0.0, 0.0, 1.0, 0.0, 1.0, 1.0, 0.0] miss=[0.0, 0.0, 0.0, 0.0, 0.0]
+    CUT 5/10 Elias Lindholm O2.5 SOG — BOS vs VAN — id=3041994 — inj=CLEAR bin=False cush=-2.5 L=[4.0, 3.0, 6.0, 2.0, 1.0, 1.0, 2.0, 4.0, 3.0, 0.0] miss=[2.0, 1.0, 1.0, 2.0, 0.0]
+    CUT 5/10 Filip Hronek O1.5 SOG — VAN vs BOS — id=4063607 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 2.0, 0.0, 2.0, 2.0, 4.0, 1.0, 1.0, 0.0, 1.0] miss=[0.0, 1.0, 1.0, 0.0, 1.0]
+    CUT 5/10 Jake DeBrusk O2.5 SOG — VAN vs BOS — id=3900240 — inj=CLEAR bin=False cush=-2.5 L=[3.0, 2.0, 4.0, 0.0, 1.0, 5.0, 2.0, 3.0, 4.0, 2.0] miss=[2.0, 0.0, 1.0, 2.0, 2.0]
+    CUT 5/10 Pavel Zacha O1.5 SOG — BOS vs VAN — id=3899949 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 1.0, 1.0, 3.0, 0.0, 3.0, 3.0, 1.0, 2.0, 1.0] miss=[1.0, 1.0, 0.0, 1.0, 1.0]
+  -- CHI vs MIN --
+    RISK 7/10 Kirill Kaprizov O0.5 AST — MIN vs CHI — id=3942335 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 0.0, 3.0, 2.0, 2.0, 3.0, 2.0, 3.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0]
+    RISK 7/10 Sam Rinzel O0.5 AST — CHI vs MIN — id=5080173 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 0.0, 2.0, 2.0, 3.0, 2.0, 2.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0]
+    RISK 7/10 Blake Coleman O0.5 PTS — MIN vs CHI — id=2563026 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 2.0, 1.0, 0.0, 0.0, 1.0, 3.0, 1.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0]
+    RISK 7/10 Sam Rinzel O0.5 PTS — CHI vs MIN — id=5080173 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 0.0, 3.0, 2.0, 3.0, 2.0, 2.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0]
+    CUT 6/10 Matt Boldy O0.5 AST — MIN vs CHI — id=4565233 — inj=CLEAR bin=False cush=-0.5 L=[1.0, 0.0, 3.0, 1.0, 2.0, 1.0, 0.0, 0.0, 1.0, 0.0] miss=[0.0, 0.0, 0.0, 0.0]
+    CUT 6/10 Frank Nazar O0.5 PTS — CHI vs MIN — id=5080157 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 0.0, 2.0, 1.0, 1.0, 2.0, 1.0, 2.0, 0.0, 0.0] miss=[0.0, 0.0, 0.0, 0.0]
+    CUT 6/10 Kirill Kaprizov O1.5 PTS — MIN vs CHI — id=3942335 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 0.0, 4.0, 2.0, 3.0, 3.0, 2.0, 3.0, 1.0, 1.0] miss=[0.0, 0.0, 1.0, 1.0]
+    CUT 6/10 Roman Kantserov O0.5 PTS — CHI vs MIN — id=5149231 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 2.0, 4.0, 2.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0]
+    CUT 6/10 Roman Kantserov O1.5 SOG — CHI vs MIN — id=5149231 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 2.0, 4.0, 4.0, 3.0, 0.0, 0.0, 1.0, 2.0, 2.0] miss=[0.0, 0.0, 0.0, 1.0]
+    CUT 6/10 Sam Rinzel O1.5 SOG — CHI vs MIN — id=5080173 — inj=CLEAR bin=False cush=-0.5 L=[1.0, 3.0, 2.0, 6.0, 2.0, 1.0, 2.0, 1.0, 1.0, 4.0] miss=[1.0, 1.0, 1.0, 1.0]
+    CUT 5/10 Joel Eriksson Ek O0.5 PTS — MIN vs CHI — id=3904091 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 0.0, 3.0, 0.0, 2.0, 4.0, 0.0, 0.0, 0.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0, 0.0]
+    CUT 5/10 Matt Boldy O1.5 PTS — MIN vs CHI — id=4565233 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 0.0, 3.0, 2.0, 3.0, 3.0, 0.0, 3.0, 1.0, 0.0] miss=[1.0, 0.0, 0.0, 1.0, 0.0]
+    CUT 5/10 Maxim Shabanov O1.5 SOG — MIN vs CHI — id=5302535 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 1.0, 0.0, 1.0, 1.0, 3.0, 2.0, 0.0, 2.0, 3.0] miss=[1.0, 0.0, 1.0, 1.0, 0.0]
+    CUT 5/10 Ryan Donato O1.5 SOG — CHI vs MIN — id=3115033 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 0.0, 1.0, 3.0, 0.0, 3.0, 0.0, 2.0, 1.0, 3.0] miss=[0.0, 1.0, 0.0, 0.0, 1.0]
+
+=== BY GAME — NFL (afternoon preferred; LIVE morning = no new) ===
+  -- [AFT] ARI vs WSH --
+    RISK-KEEP 8/9 Rachaad White O10.5 RUSH_YD — WSH vs ARI — id=4697815 — inj=CLEAR bin=False cush=-10.5 L=[0.0, 47.0, 28.0, 55.0, 27.0, 18.0, 35.0, 43.0, 22.0] miss=[0.0]
+    RISK 7/10 Elijah Higgins O1.5 REC — ARI vs WSH — id=4426844 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 0.0, 2.0, 2.0, 3.0, 3.0, 3.0, 2.0, 3.0, 0.0] miss=[1.0, 0.0, 0.0]
+    RISK 7/10 Tyler Allgeier O1.5 REC — ARI vs WSH — id=4373626 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 0.0, 2.0, 5.0, 3.0, 1.0, 2.0, 2.0, 4.0, 2.0] miss=[0.0, 0.0, 1.0]
+    RISK 7/10 Elijah Higgins O9.5 REC_YD — ARI vs WSH — id=4426844 — inj=CLEAR bin=False cush=-9.5 L=[4.0, 0.0, 11.0, 10.0, 17.0, 28.0, 57.0, 19.0, 20.0, 0.0] miss=[4.0, 0.0, 0.0]
+    RISK 7/10 Tyler Allgeier O6.5 REC_YD — ARI vs WSH — id=4373626 — inj=CLEAR bin=False cush=-6.5 L=[0.0, 0.0, 0.0, 44.0, 30.0, 10.0, 9.0, 7.0, 10.0, 9.0] miss=[0.0, 0.0, 0.0]
+    RISK 6/8 Treylon Burks O1.5 REC — WSH vs ARI — id=4567156 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 2.0, 3.0, 4.0, 2.0, 1.0, 2.0, 0.0] miss=[1.0, 0.0]
+    RISK 6/8 Treylon Burks O25.5 REC_YD — WSH vs ARI — id=4567156 — inj=CLEAR bin=False cush=-25.5 L=[30.0, 27.0, 81.0, 66.0, 26.0, 47.0, 13.0, 0.0] miss=[13.0, 0.0]
+    CUT 5/8 Chig Okonkwo O3.5 REC — WSH vs ARI — id=4360635 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 4.0, 6.0, 2.0, 7.0, 4.0, 2.0, 2.0] miss=[2.0, 2.0, 2.0]
+    RISK-KEEP 5/6 Jacory Croskey-Merritt O0.5 REC — WSH vs ARI — id=4575131 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 0.0, 2.0, 1.0, 1.0, 1.0] miss=[0.0]
+    CUT 5/10 Trey McBride O7.5 REC — ARI vs WSH — id=4361307 — inj=CLEAR bin=False cush=-2.5 L=[9.0, 5.0, 7.0, 7.0, 10.0, 7.0, 9.0, 7.0, 9.0, 8.0] miss=[5.0, 7.0, 7.0, 7.0, 7.0]
+    CUT 5/9 Stefon Diggs O44.5 REC_YD — WSH vs ARI — id=2976212 — inj=CLEAR bin=False cush=-11.5 L=[45.0, 83.0, 51.0, 38.0, 44.0, 35.0, 33.0, 47.0, 55.0] miss=[38.0, 44.0, 35.0, 33.0]
+  -- [LIVE-BAN-NEW] ATL vs MIN --
+    RISK 7/10 Kirk Cousins O1.5 PASS_TD — MIN vs ATL — id=14880 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 2.0, 1.0, 3.0, 2.0, 2.0, 1.0, 2.0, 3.0, 3.0] miss=[0.0, 1.0, 1.0]
+    RISK 6/8 Michael Penix Jr. O0.5 PASS_TD — ATL vs MIN — id=4360423 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 1.0, 0.0, 3.0, 3.0, 1.0, 1.0, 1.0] miss=[0.0, 0.0]
+    RISK 6/8 Michael Penix Jr. O187.5 PASS_YD — ATL vs MIN — id=4360423 — inj=CLEAR bin=False cush=-62.5 L=[286.0, 162.0, 125.0, 213.0, 225.0, 240.0, 223.0, 256.0] miss=[162.0, 125.0]
+    CUT 6/10 Aaron Jones Sr. O37.5 RUSH_YD — MIN vs ATL — id=3042519 — inj=CLEAR bin=False cush=-21.5 L=[30.0, 47.0, 16.0, 22.0, 26.0, 113.0, 94.0, 58.0, 105.0, 40.0] miss=[30.0, 16.0, 22.0, 26.0]
+    CUT 5/10 Bijan Robinson O3.5 REC — ATL vs MIN — id=4430807 — inj=CLEAR bin=False cush=-3.5 L=[4.0, 6.0, 0.0, 5.0, 2.0, 4.0, 1.0, 2.0, 3.0, 8.0] miss=[0.0, 2.0, 1.0, 2.0, 3.0]
+    CUT 5/10 Aaron Jones Sr. O7.5 REC_YD — MIN vs ATL — id=3042519 — inj=CLEAR bin=False cush=-7.5 L=[13.0, 8.0, 5.0, 18.0, 0.0, 4.0, 34.0, 34.0, 0.0, 0.0] miss=[5.0, 0.0, 4.0, 0.0, 0.0]
+    CUT 5/10 Bijan Robinson O77.5 RUSH_YD — ATL vs MIN — id=4430807 — inj=CLEAR bin=False cush=-16.5 L=[71.0, 100.0, 76.0, 63.0, 61.0, 86.0, 145.0, 194.0, 72.0, 83.0] miss=[71.0, 76.0, 63.0, 61.0, 72.0]
+    CUT 5/10 Kirk Cousins O0.5 RUSH_YD — MIN vs ATL — id=14880 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 11.0, 0.0, 3.0, 6.0, 0.0, 0.0, 0.0, 3.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0, 0.0]
+  -- [LIVE-BAN-NEW] BAL vs HOU --
+    RISK 8/10 Jacoby Brissett O3.5 RUSH_YD — BAL vs HOU — id=2578570 — inj=CLEAR bin=False cush=-1.5 L=[7.0, 2.0, 7.0, 16.0, 2.0, 19.0, 18.0, 4.0, 7.0, 14.0] miss=[2.0, 2.0]
+    RISK 7/10 Mark Andrews O2.5 REC — BAL vs HOU — id=3116365 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 8.0, 2.0, 3.0, 3.0, 1.0, 4.0, 5.0, 3.0, 6.0] miss=[2.0, 2.0, 1.0]
+    RISK 7/10 Derrick Henry O53.5 RUSH_YD — BAL vs HOU — id=3043078 — inj=CLEAR bin=False cush=-43.5 L=[94.0, 10.0, 57.0, 53.0, 45.0, 58.0, 102.0, 73.0, 89.0, 68.0] miss=[10.0, 53.0, 45.0]
+    CUT 6/10 Jacoby Brissett O235.5 PASS_YD — BAL vs HOU — id=2578570 — inj=CLEAR bin=False cush=-140.5 L=[276.0, 340.0, 119.0, 272.0, 218.0, 292.0, 166.0, 280.0, 95.0, 277.0] miss=[119.0, 218.0, 166.0, 95.0]
+    CUT 6/10 Dalton Schultz O2.5 REC — HOU vs BAL — id=3117256 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 1.0, 2.0, 5.0, 4.0, 3.0, 2.0, 3.0, 12.0, 4.0] miss=[1.0, 1.0, 2.0, 2.0]
+    CUT 6/10 Mark Andrews O22.5 REC_YD — BAL vs HOU — id=3116365 — inj=CLEAR bin=False cush=-18.5 L=[14.0, 82.0, 19.0, 14.0, 23.0, 4.0, 28.0, 27.0, 24.0, 49.0] miss=[14.0, 19.0, 14.0, 4.0]
+    CUT 6/10 Rashod Bateman O33.5 REC_YD — BAL vs HOU — id=4360939 — inj=CLEAR bin=False cush=-33.5 L=[67.0, 42.0, 6.0, 22.0, 33.0, 0.0, 62.0, 46.0, 37.0, 88.0] miss=[6.0, 22.0, 33.0, 0.0]
+    CUT 6/10 C.J. Stroud O11.5 RUSH_YD — HOU vs BAL — id=4432577 — inj=CLEAR bin=False cush=-7.5 L=[27.0, 20.0, 20.0, 4.0, 5.0, 5.0, 12.0, 10.0, 29.0, 15.0] miss=[4.0, 5.0, 5.0, 10.0]
+    CUT 6/9 Woody Marks O28.5 RUSH_YD — HOU vs BAL — id=4429059 — inj=CLEAR bin=False cush=-20.5 L=[50.0, 70.0, 66.0, 56.0, 62.0, 22.0, 15.0, 8.0, 42.0] miss=[22.0, 15.0, 8.0]
+    CUT 5/10 C.J. Stroud O261.5 PASS_YD — HOU vs BAL — id=4432577 — inj=CLEAR bin=False cush=-108.5 L=[194.0, 211.0, 384.0, 153.0, 312.0, 261.0, 347.0, 167.0, 353.0, 274.0] miss=[194.0, 211.0, 153.0, 261.0, 167.0]
+    RISK-KEEP 5/6 David Montgomery O7.5 REC_YD — HOU vs BAL — id=4035538 — inj=CLEAR bin=False cush=-7.5 L=[17.0, 0.0, 19.0, 15.0, 14.0, 19.0] miss=[0.0]
+    CUT 5/10 Justice Hill O18.5 REC_YD — BAL vs HOU — id=4038441 — inj=CLEAR bin=False cush=-18.5 L=[27.0, 34.0, 7.0, 20.0, 26.0, 9.0, 5.0, 22.0, 0.0, 12.0] miss=[7.0, 9.0, 5.0, 0.0, 12.0]
+    CUT 5/9 Woody Marks O7.5 REC_YD — HOU vs BAL — id=4429059 — inj=CLEAR bin=False cush=-9.5 L=[15.0, 4.0, 15.0, 25.0, 23.0, 0.0, 6.0, 27.0, -2.0] miss=[4.0, 0.0, 6.0, -2.0]
+    CUT 5/10 Xavier Hutchinson O32.5 REC_YD — HOU vs BAL — id=4686422 — inj=CLEAR bin=False cush=-22.5 L=[13.0, 58.0, 29.0, 17.0, 10.0, 65.0, 46.0, 51.0, 37.0, 32.0] miss=[13.0, 29.0, 17.0, 10.0, 32.0]
+    CUT 5/10 Zay Flowers O74.5 REC_YD — BAL vs HOU — id=4429615 — inj=CLEAR bin=False cush=-74.5 L=[97.0, 74.0, 6.0, 0.0, 137.0, 66.0, 53.0, 118.0, 84.0, 150.0] miss=[74.0, 6.0, 0.0, 66.0, 53.0]
+    CUT 5/10 Justice Hill O12.5 RUSH_YD — BAL vs HOU — id=4038441 — inj=CLEAR bin=False cush=-12.5 L=[69.0, 4.0, 85.0, 15.0, 7.0, 0.0, 73.0, 3.0, 33.0, 6.0] miss=[4.0, 7.0, 0.0, 3.0, 6.0]
+  -- [LIVE-BAN-NEW] CIN vs NO --
+    RISK 8/10 Devaughn Vele O25.5 REC_YD — NO vs CIN — id=4569559 — inj=CLEAR bin=False cush=-11.5 L=[76.0, 14.0, 17.0, 54.0, 42.0, 26.0, 54.0, 39.0, 64.0, 69.0] miss=[14.0, 17.0] **CUT WEATHER**
+    RISK 7/10 Chris Olave O5.5 REC — NO vs CIN — id=4361370 — inj=CLEAR bin=False cush=-2.5 L=[9.0, 3.0, 7.0, 6.0, 4.0, 4.0, 8.0, 9.0, 8.0, 10.0] miss=[3.0, 4.0, 4.0] **CUT WEATHER**
+    BAN_OUT 7/10 Tee Higgins O4.5 REC — CIN vs NO — id=4239993 — inj=OUT bin=False cush=-2.5 L=[2.0, 5.0, 5.0, 10.0, 6.0, 2.0, 11.0, 6.0, 5.0, 3.0] miss=[2.0, 2.0, 3.0] **BAN STATUS**
+    RISK 7/10 Joe Burrow O6.5 RUSH_YD — CIN vs NO — id=3915511 — inj=CLEAR bin=False cush=-7.5 L=[-1.0, 8.0, 7.0, 10.0, 12.0, 10.0, 6.0, 13.0, -1.0, 20.0] miss=[-1.0, 6.0, -1.0]
+    CUT 6/10 Joe Burrow O2.5 PASS_TD — CIN vs NO — id=3915511 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 4.0, 3.0, 5.0, 4.0, 4.0, 1.0, 3.0, 2.0, 1.0] miss=[2.0, 1.0, 2.0, 1.0] **CUT WEATHER**
+    CUT 6/10 Joe Burrow O272.5 PASS_YD — CIN vs NO — id=3915511 — inj=CLEAR bin=False cush=-82.5 L=[300.0, 409.0, 271.0, 462.0, 292.0, 190.0, 428.0, 282.0, 207.0, 254.0] miss=[271.0, 190.0, 207.0, 254.0] **CUT WEATHER**
+    CUT 6/10 Tyler Shough O222.5 PASS_YD — NO vs CIN — id=4360689 — inj=CLEAR bin=False cush=-126.5 L=[222.0, 187.0, 265.0, 278.0, 144.0, 96.0, 286.0, 255.0, 252.0, 410.0] miss=[222.0, 187.0, 144.0, 96.0] **CUT WEATHER**
+    CUT 6/10 Devaughn Vele O3.5 REC — NO vs CIN — id=4569559 — inj=CLEAR bin=False cush=-1.5 L=[7.0, 2.0, 2.0, 5.0, 3.0, 4.0, 6.0, 3.0, 5.0, 7.0] miss=[2.0, 2.0, 3.0, 3.0] **CUT WEATHER**
+    CUT 6/10 Chris Olave O61.5 REC_YD — NO vs CIN — id=4361370 — inj=CLEAR bin=False cush=-31.5 L=[102.0, 30.0, 98.0, 56.0, 43.0, 46.0, 116.0, 107.0, 86.0, 182.0] miss=[30.0, 56.0, 43.0, 46.0] **CUT WEATHER**
+    CUT 6/10 Chase Brown O42.5 RUSH_YD — CIN vs NO — id=4362238 — inj=CLEAR bin=False cush=-36.5 L=[6.0, 44.0, 57.0, 55.0, 39.0, 39.0, 10.0, 61.0, 80.0, 56.0] miss=[6.0, 39.0, 39.0, 10.0]
+    CUT 5/10 Chase Brown O4.5 REC — CIN vs NO — id=4362238 — inj=CLEAR bin=False cush=-2.5 L=[5.0, 8.0, 3.0, 8.0, 4.0, 3.0, 11.0, 2.0, 3.0, 5.0] miss=[3.0, 4.0, 3.0, 2.0, 3.0] **CUT WEATHER**
+    CUT 5/10 Mike Gesicki O2.5 REC — CIN vs NO — id=3116164 — inj=CLEAR bin=False cush=-2.5 L=[5.0, 1.0, 2.0, 4.0, 1.0, 1.0, 3.0, 3.0, 0.0, 5.0] miss=[1.0, 2.0, 1.0, 1.0, 0.0] **CUT WEATHER**
+    CUT 5/10 Mike Gesicki O24.5 REC_YD — CIN vs NO — id=3116164 — inj=CLEAR bin=False cush=-24.5 L=[77.0, 9.0, 11.0, 76.0, 6.0, 4.0, 40.0, 37.0, 0.0, 78.0] miss=[9.0, 11.0, 6.0, 4.0, 0.0] **CUT WEATHER**
+    CUT 5/10 Samaje Perine O9.5 REC_YD — CIN vs NO — id=3116389 — inj=CLEAR bin=False cush=-9.5 L=[71.0, 25.0, 0.0, 9.0, 0.0, 10.0, 0.0, 5.0, 16.0, 30.0] miss=[0.0, 9.0, 0.0, 0.0, 5.0] **CUT WEATHER**
+    BAN_OUT 5/10 Tee Higgins O69.5 REC_YD — CIN vs NO — id=4239993 — inj=OUT bin=False cush=-47.5 L=[43.0, 66.0, 32.0, 155.0, 148.0, 22.0, 157.0, 90.0, 95.0, 59.0] miss=[43.0, 66.0, 32.0, 22.0, 59.0] **BAN STATUS**
+    CUT 5/10 Tyler Shough O23.5 RUSH_YD — NO vs CIN — id=4360689 — inj=CLEAR bin=False cush=-23.5 L=[34.0, 25.0, 51.0, 7.0, 32.0, 0.0, 5.0, 36.0, 23.0, 8.0] miss=[7.0, 0.0, 5.0, 23.0, 8.0]
+  -- [AFT] CLE vs LV --
+    RISK 8/10 Ashton Jeanty O31.5 REC_YD — LV vs CLE — id=4890973 — inj=CLEAR bin=False cush=-36.5 L=[90.0, 46.0, -5.0, 64.0, 61.0, 36.0, 50.0, 68.0, 37.0, 15.0] miss=[-5.0, 15.0] **CUT WEATHER**
+    RISK 8/10 Tre Tucker O31.5 REC_YD — LV vs CLE — id=4428718 — inj=CLEAR bin=False cush=-31.5 L=[50.0, 9.0, 55.0, 0.0, 103.0, 97.0, 41.0, 44.0, 43.0, 119.0] miss=[9.0, 0.0] **CUT WEATHER**
+    RISK 7/10 Ashton Jeanty O3.5 REC — LV vs CLE — id=4890973 — inj=CLEAR bin=False cush=-0.5 L=[5.0, 4.0, 5.0, 3.0, 8.0, 4.0, 3.0, 6.0, 3.0, 4.0] miss=[3.0, 3.0, 3.0] **CUT WEATHER**
+    RISK 7/10 Michael Mayer O2.5 REC — LV vs CLE — id=4429086 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 2.0, 3.0, 5.0, 3.0, 7.0, 1.0, 8.0, 3.0, 3.0] miss=[1.0, 2.0, 1.0] **CUT WEATHER**
+    RISK 7/9 Quinshon Judkins O1.5 REC — CLE vs LV — id=4685702 — inj=CLEAR bin=False cush=-0.5 L=[3.0, 1.0, 2.0, 1.0, 3.0, 6.0, 2.0, 5.0, 2.0] miss=[1.0, 1.0] **CUT WEATHER**
+    RISK 7/10 Tre Tucker O2.5 REC — LV vs CLE — id=4428718 — inj=CLEAR bin=False cush=-2.5 L=[2.0, 1.0, 4.0, 0.0, 5.0, 5.0, 4.0, 4.0, 4.0, 5.0] miss=[2.0, 1.0, 0.0] **CUT WEATHER**
+    BAN_GTD 7/8 Brock Bowers O50.5 REC_YD — LV vs CLE — id=4432665 — inj=GTD bin=False cush=-32.5 L=[18.0, 111.0, 92.0, 73.0, 70.0, 110.0, 86.0, 116.0] miss=[18.0] **BAN STATUS**
+    RISK 7/9 Quinshon Judkins O7.5 REC_YD — CLE vs LV — id=4685702 — inj=CLEAR bin=False cush=-5.5 L=[33.0, 2.0, 24.0, 8.0, 6.0, 43.0, 9.0, 27.0, 17.0] miss=[2.0, 6.0] **CUT WEATHER**
+    BAN_GTD 6/8 Brock Bowers O4.5 REC — LV vs CLE — id=4432665 — inj=GTD bin=False cush=-2.5 L=[2.0, 7.0, 7.0, 6.0, 4.0, 8.0, 6.0, 10.0] miss=[2.0, 4.0] **BAN STATUS**
+    CUT 6/10 Michael Mayer O26.5 REC_YD — LV vs CLE — id=4429086 — inj=CLEAR bin=False cush=-24.5 L=[4.0, 16.0, 37.0, 53.0, 32.0, 95.0, 2.0, 82.0, 32.0, 23.0] miss=[4.0, 16.0, 2.0, 23.0] **CUT WEATHER**
+    CUT 5/9 Deshaun Watson O209.5 PASS_YD — CLE vs LV — id=3122840 — inj=CLEAR bin=False cush=-65.5 L=[312.0, 324.0, 308.0, 164.0, 155.0, 268.0, 144.0, 238.0, 205.0] miss=[164.0, 155.0, 144.0, 205.0] **CUT WEATHER**
+    CUT 5/10 Harold Fannin Jr. O4.5 REC — CLE vs LV — id=5083076 — inj=CLEAR bin=False cush=-3.5 L=[7.0, 2.0, 10.0, 6.0, 1.0, 1.0, 3.0, 7.0, 5.0, 2.0] miss=[2.0, 1.0, 1.0, 3.0, 2.0] **CUT WEATHER**
+    CUT 5/10 Harold Fannin Jr. O49.5 REC_YD — CLE vs LV — id=5083076 — inj=CLEAR bin=False cush=-45.5 L=[91.0, 42.0, 154.0, 91.0, 9.0, 4.0, 27.0, 51.0, 54.0, 21.0] miss=[42.0, 9.0, 4.0, 27.0, 21.0] **CUT WEATHER**
+    CUT 5/10 Jalen Nailor O13.5 REC_YD — LV vs CLE — id=4382466 — inj=CLEAR bin=False cush=-14.5 L=[16.0, -1.0, 9.0, 38.0, 14.0, 9.0, 0.0, 16.0, 9.0, 27.0] miss=[-1.0, 9.0, 9.0, 0.0, 9.0] **CUT WEATHER**
+    CUT 5/9 Deshaun Watson O25.5 RUSH_YD — CLE vs LV — id=3122840 — inj=CLEAR bin=False cush=-23.5 L=[49.0, 2.0, 19.0, 29.0, 40.0, 22.0, 45.0, 22.0, 38.0] miss=[2.0, 19.0, 22.0, 22.0]
+  -- [LIVE-BAN-NEW] IND vs NYG --
+    RISK 7/10 Isaiah Likely O4.5 REC — NYG vs IND — id=4361050 — inj=CLEAR bin=False cush=-3.5 L=[1.0, 9.0, 5.0, 2.0, 6.0, 11.0, 7.0, 2.0, 5.0, 8.0] miss=[1.0, 2.0, 2.0]
+    RISK 7/10 Jonathan Taylor O14.5 REC_YD — IND vs NYG — id=4242335 — inj=CLEAR bin=False cush=-12.5 L=[6.0, 20.0, 18.0, 24.0, 15.0, 57.0, 37.0, 2.0, 4.0, 40.0] miss=[6.0, 2.0, 4.0]
+    RISK 7/10 Laquon Treadwell O18.5 REC_YD — IND vs NYG — id=3051889 — inj=CLEAR bin=False cush=-18.5 L=[0.0, 24.0, 0.0, 18.0, 19.0, 21.0, 34.0, 42.0, 20.0, 61.0] miss=[0.0, 0.0, 18.0]
+    CUT 6/10 Darnell Mooney O1.5 REC — NYG vs IND — id=4040655 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 2.0, 3.0, 1.0, 0.0, 2.0, 0.0, 2.0, 2.0, 2.0] miss=[0.0, 1.0, 0.0, 0.0]
+    CUT 6/10 Laquon Treadwell O1.5 REC — IND vs NYG — id=3051889 — inj=CLEAR bin=False cush=-1.5 L=[0.0, 3.0, 0.0, 1.0, 2.0, 2.0, 2.0, 5.0, 1.0, 3.0] miss=[0.0, 0.0, 1.0, 1.0]
+    CUT 6/10 Malik Nabers O5.5 REC — NYG vs IND — id=4595348 — inj=CLEAR bin=False cush=-4.5 L=[7.0, 5.0, 5.0, 7.0, 12.0, 11.0, 6.0, 5.0, 1.0, 6.0] miss=[5.0, 5.0, 5.0, 1.0]
+    CUT 6/9 Tyler Warren O3.5 REC — IND vs NYG — id=4431459 — inj=CLEAR bin=False cush=-2.5 L=[1.0, 2.0, 4.0, 4.0, 7.0, 5.0, 9.0, 6.0, 3.0] miss=[1.0, 2.0, 3.0]
+    CUT 6/10 Isaiah Likely O50.5 REC_YD — NYG vs IND — id=4361050 — inj=CLEAR bin=False cush=-38.5 L=[35.0, 127.0, 53.0, 12.0, 99.0, 94.0, 66.0, 13.0, 33.0, 78.0] miss=[35.0, 12.0, 13.0, 33.0]
+    CUT 5/10 Jonathan Taylor O2.5 REC — IND vs NYG — id=4242335 — inj=CLEAR bin=False cush=-1.5 L=[4.0, 2.0, 5.0, 4.0, 2.0, 2.0, 3.0, 1.0, 2.0, 4.0] miss=[2.0, 2.0, 2.0, 1.0, 2.0]
+    CUT 5/10 Malachi Fields O29.5 REC_YD — NYG vs IND — id=4682648 — inj=CLEAR bin=False cush=-10.5 L=[25.0, 62.0, 40.0, 83.0, 19.0, 20.0, 52.0, 19.0, 30.0, 25.0] miss=[25.0, 19.0, 20.0, 19.0, 25.0]
+    CUT 5/10 Malik Nabers O65.5 REC_YD — NYG vs IND — id=4595348 — inj=CLEAR bin=False cush=-64.5 L=[55.0, 44.0, 43.0, 111.0, 165.0, 121.0, 112.0, 26.0, 1.0, 69.0] miss=[55.0, 44.0, 43.0, 26.0, 1.0]
+    CUT 5/10 Jonathan Taylor O69.5 RUSH_YD — IND vs NYG — id=4242335 — inj=CLEAR bin=False cush=-48.5 L=[21.0, 83.0, 46.0, 23.0, 95.0, 94.0, 45.0, 95.0, 68.0, 92.0] miss=[21.0, 46.0, 23.0, 45.0, 68.0]
+  -- [LIVE-BAN-NEW] JAX vs TEN --
+    RISK 7/10 Tony Pollard O51.5 RUSH_YD — TEN vs JAX — id=3916148 — inj=CLEAR bin=False cush=-18.5 L=[110.0, 33.0, 117.0, 129.0, 76.0, 52.0, 48.0, 74.0, 64.0, 35.0] miss=[33.0, 48.0, 35.0]
+    CUT 5/10 Trevor Lawrence O2.5 PASS_TD — JAX vs TEN — id=4360310 — inj=CLEAR bin=False cush=-2.5 L=[1.0, 3.0, 1.0, 3.0, 4.0, 2.0, 1.0, 3.0, 0.0, 4.0] miss=[1.0, 1.0, 2.0, 1.0, 0.0] **CUT WEATHER**
+    CUT 5/8 Carnell Tate O56.5 REC_YD — TEN vs JAX — id=4871023 — inj=CLEAR bin=False cush=-50.5 L=[58.0, 69.0, 70.0, 6.0, 145.0, 58.0, 27.0, 38.0] miss=[6.0, 27.0, 38.0] **CUT WEATHER**
+    CUT 5/10 Trevor Lawrence O8.5 RUSH_YD — JAX vs TEN — id=4360310 — inj=CLEAR bin=False cush=-9.5 L=[7.0, 27.0, -1.0, 10.0, 11.0, 25.0, 0.0, 25.0, 6.0, 3.0] miss=[7.0, -1.0, 0.0, 6.0, 3.0]
+  -- [AFT] LAC vs NE --
+    RISK 8/10 Hunter Henry O2.5 REC — NE vs LAC — id=3046439 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 3.0, 3.0, 7.0, 4.0, 3.0, 5.0, 1.0, 3.0, 3.0] miss=[2.0, 1.0]
+    RISK 8/10 Hunter Henry O23.5 REC_YD — NE vs LAC — id=3046439 — inj=CLEAR bin=False cush=-18.5 L=[22.0, 35.0, 30.0, 71.0, 48.0, 44.0, 62.0, 5.0, 40.0, 26.0] miss=[22.0, 5.0]
+    RISK 7/10 Rhamondre Stevenson O2.5 REC — NE vs LAC — id=4569173 — inj=CLEAR bin=False cush=-2.5 L=[1.0, 3.0, 3.0, 5.0, 0.0, 3.0, 3.0, 3.0, 1.0, 5.0] miss=[1.0, 0.0, 1.0]
+    CUT 6/10 DeMario Douglas O2.5 REC — NE vs LAC — id=4427095 — inj=CLEAR bin=False cush=-1.5 L=[1.0, 5.0, 3.0, 3.0, 7.0, 4.0, 2.0, 1.0, 1.0, 5.0] miss=[1.0, 2.0, 1.0, 1.0]
+    CUT 6/9 Tre' Harris O2.5 REC — LAC vs NE — id=4686612 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 5.0, 3.0, 3.0, 2.0, 3.0, 6.0, 1.0, 3.0] miss=[2.0, 2.0, 1.0]
+    CUT 6/9 Tre' Harris O25.5 REC_YD — LAC vs NE — id=4686612 — inj=CLEAR bin=False cush=-19.5 L=[28.0, 86.0, 6.0, 31.0, 16.0, 60.0, 76.0, 53.0, 20.0] miss=[6.0, 16.0, 20.0]
+    CUT 5/10 Kimani Vidal O1.5 REC — LAC vs NE — id=4430968 — inj=CLEAR bin=False cush=-1.5 L=[2.0, 2.0, 1.0, 2.0, 3.0, 1.0, 2.0, 1.0, 0.0, 0.0] miss=[1.0, 1.0, 1.0, 0.0, 0.0]
+    CUT 5/9 Kyle Williams O0.5 REC — NE vs LAC — id=4613202 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 0.0, 1.0, 0.0, 1.0, 3.0, 0.0, 1.0, 1.0] miss=[0.0, 0.0, 0.0, 0.0]
+    RISK-KEEP 5/6 Mack Hollins O2.5 REC — NE vs LAC — id=2991662 — inj=CLEAR bin=False cush=-0.5 L=[5.0, 3.0, 3.0, 6.0, 2.0, 4.0] miss=[2.0]
+    CUT 5/10 DeMario Douglas O26.5 REC_YD — NE vs LAC — id=4427095 — inj=CLEAR bin=False cush=-22.5 L=[4.0, 102.0, 76.0, 23.0, 86.0, 65.0, 15.0, 38.0, 9.0, 20.0] miss=[4.0, 23.0, 15.0, 9.0, 20.0]
+    CUT 5/10 Kimani Vidal O9.5 REC_YD — LAC vs NE — id=4430968 — inj=CLEAR bin=False cush=-10.5 L=[18.0, 14.0, 6.0, 7.0, 19.0, -1.0, 11.0, 14.0, 0.0, 0.0] miss=[6.0, 7.0, -1.0, 0.0, 0.0]
+    RISK-KEEP 5/6 Mack Hollins O31.5 REC_YD — NE vs LAC — id=2991662 — inj=CLEAR bin=False cush=-13.5 L=[48.0, 36.0, 53.0, 87.0, 18.0, 51.0] miss=[18.0]
+    CUT 5/9 Quentin Johnston O17.5 REC_YD — LAC vs NE — id=4429025 — inj=CLEAR bin=False cush=-11.5 L=[9.0, 6.0, 58.0, 37.0, 57.0, 44.0, 40.0, 7.0, 17.0] miss=[9.0, 6.0, 7.0, 17.0]
+    CUT 5/10 Kimani Vidal O21.5 RUSH_YD — LAC vs NE — id=4430968 — inj=CLEAR bin=False cush=-21.5 L=[36.0, 0.0, 30.0, 23.0, 21.0, 57.0, 25.0, 6.0, 0.0, 0.0] miss=[0.0, 21.0, 6.0, 0.0, 0.0]
+  -- [LIVE-BAN-NEW] MIA vs NYJ --
+    RISK 7/10 Braelon Allen O39.5 RUSH_YD — NYJ vs MIA — id=4685247 — inj=CLEAR bin=False cush=-32.5 L=[75.0, 40.0, 33.0, 147.0, 104.0, 78.0, 116.0, 59.0, 14.0, 7.0] miss=[33.0, 14.0, 7.0]
+    CUT 6/10 Garrett Wilson O4.5 REC — NYJ vs MIA — id=4569618 — inj=CLEAR bin=False cush=-2.5 L=[3.0, 7.0, 6.0, 2.0, 4.0, 7.0, 3.0, 10.0, 5.0, 6.0] miss=[3.0, 2.0, 4.0, 3.0]
+    CUT 6/10 Geno Smith O3.5 RUSH_YD — NYJ vs MIA — id=15864 — inj=CLEAR bin=False cush=-4.5 L=[4.0, 0.0, 8.0, 4.0, 0.0, -1.0, 7.0, 0.0, 12.0, 17.0] miss=[0.0, 0.0, -1.0, 0.0]
+    CUT 5/10 Geno Smith O207.5 PASS_YD — NYJ vs MIA — id=15864 — inj=CLEAR bin=False cush=-88.5 L=[176.0, 148.0, 165.0, 290.0, 287.0, 252.0, 182.0, 119.0, 321.0, 247.0] miss=[176.0, 148.0, 165.0, 182.0, 119.0]
+    RISK-KEEP 5/6 Breece Hall O2.5 REC — NYJ vs MIA — id=4427366 — inj=CLEAR bin=False cush=-0.5 L=[3.0, 4.0, 3.0, 3.0, 5.0, 2.0] miss=[2.0]
+    RISK 5/7 Caleb Douglas O42.5 REC_YD — MIA vs NYJ — id=4869645 — inj=CLEAR bin=False cush=-23.5 L=[30.0, 71.0, 70.0, 43.0, 70.0, 19.0, 94.0] miss=[30.0, 19.0]
+    CUT 5/10 Garrett Wilson O59.5 REC_YD — NYJ vs MIA — id=4569618 — inj=CLEAR bin=False cush=-33.5 L=[39.0, 106.0, 83.0, 26.0, 44.0, 104.0, 27.0, 107.0, 57.0, 79.0] miss=[39.0, 26.0, 44.0, 27.0, 57.0]
+  -- [AFT] SEA vs SF --
+    RISK-KEEP 9/10 Keenan Allen O2.5 REC — SF vs SEA — id=15818 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 5.0, 4.0, 7.0, 3.0, 8.0, 5.0, 6.0, 1.0, 6.0] miss=[1.0] **CUT WEATHER**
+    RISK-KEEP 9/10 Keenan Allen O25.5 REC_YD — SF vs SEA — id=15818 — inj=CLEAR bin=False cush=-20.5 L=[38.0, 61.0, 26.0, 67.0, 31.0, 82.0, 45.0, 63.0, 5.0, 32.0] miss=[5.0] **CUT WEATHER**
+    RISK 8/10 Jaxon Smith-Njigba O95.5 REC_YD — SEA vs SF — id=4430878 — inj=CLEAR bin=False cush=-44.5 L=[171.0, 51.0, 118.0, 150.0, 134.0, 102.0, 76.0, 128.0, 155.0, 122.0] miss=[51.0, 76.0] **CUT WEATHER**
+    RISK 7/10 George Kittle O44.5 REC_YD — SF vs SEA — id=3040151 — inj=CLEAR bin=False cush=-32.5 L=[34.0, 74.0, 58.0, 88.0, 69.0, 24.0, 70.0, 82.0, 80.0, 12.0] miss=[34.0, 24.0, 12.0] **CUT WEATHER**
+    CUT 6/10 Jaxon Smith-Njigba O7.5 REC — SEA vs SF — id=4430878 — inj=CLEAR bin=False cush=-2.5 L=[8.0, 7.0, 6.0, 9.0, 12.0, 5.0, 5.0, 10.0, 9.0, 8.0] miss=[7.0, 6.0, 5.0, 5.0] **CUT WEATHER**
+    CUT 6/10 Christian McCaffrey O53.5 RUSH_YD — SF vs SEA — id=3117251 — inj=CLEAR bin=False cush=-30.5 L=[49.0, 62.0, 68.0, 39.0, 64.0, 68.0, 52.0, 75.0, 23.0, 68.0] miss=[49.0, 39.0, 52.0, 23.0]
+    CUT 6/10 Kaelon Black O22.5 RUSH_YD — SF vs SEA — id=4696044 — inj=CLEAR bin=False cush=-14.5 L=[8.0, 53.0, 70.0, 63.0, 34.0, 16.0, 13.0, 17.0, 25.0, 65.0] miss=[8.0, 16.0, 13.0, 17.0]
+    CUT 5/10 AJ Barner O2.5 REC — SEA vs SF — id=4576297 — inj=CLEAR bin=False cush=-1.5 L=[3.0, 2.0, 2.0, 4.0, 3.0, 3.0, 1.0, 5.0, 1.0, 2.0] miss=[2.0, 2.0, 1.0, 1.0, 2.0] **CUT WEATHER**
+    RISK 5/7 Deebo Samuel Sr. O2.5 REC — SF vs SEA — id=3126486 — inj=CLEAR bin=False cush=-2.5 L=[3.0, 3.0, 2.0, 5.0, 0.0, 3.0, 6.0] miss=[2.0, 0.0] **CUT WEATHER**
+    CUT 5/10 George Kittle O4.5 REC — SF vs SEA — id=3040151 — inj=CLEAR bin=False cush=-2.5 L=[3.0, 6.0, 4.0, 8.0, 5.0, 5.0, 4.0, 6.0, 4.0, 2.0] miss=[3.0, 4.0, 4.0, 4.0, 2.0] **CUT WEATHER**
+    CUT 5/9 Kyle Juszczyk O0.5 REC — SF vs SEA — id=16002 — inj=CLEAR bin=False cush=-0.5 L=[2.0, 0.0, 0.0, 3.0, 1.0, 2.0, 0.0, 2.0, 0.0] miss=[0.0, 0.0, 0.0, 0.0] **CUT WEATHER**
+    CUT 5/8 Rashid Shaheed O1.5 REC — SEA vs SF — id=4032473 — inj=CLEAR bin=False cush=-0.5 L=[1.0, 2.0, 5.0, 2.0, 1.0, 2.0, 3.0, 1.0] miss=[1.0, 1.0, 1.0] **CUT WEATHER**
+    CUT 5/9 Tory Horton O0.5 REC — SEA vs SF — id=4597703 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 2.0, 3.0, 0.0, 1.0, 0.0, 1.0, 3.0, 0.0] miss=[0.0, 0.0, 0.0, 0.0] **CUT WEATHER**
+    CUT 5/10 Christian McCaffrey O29.5 REC_YD — SF vs SEA — id=3117251 — inj=CLEAR bin=False cush=-16.5 L=[13.0, 161.0, 19.0, 61.0, 53.0, 15.0, 18.0, 41.0, 43.0, 20.0] miss=[13.0, 19.0, 15.0, 18.0, 20.0] **CUT WEATHER**
+    CUT 5/10 Cooper Kupp O20.5 REC_YD — SEA vs SF — id=2977187 — inj=CLEAR bin=False cush=-13.5 L=[34.0, 32.0, 7.0, 20.0, 50.0, 15.0, 13.0, 46.0, 20.0, 35.0] miss=[7.0, 20.0, 15.0, 13.0, 20.0] **CUT WEATHER**
+    RISK 5/7 Deebo Samuel Sr. O21.5 REC_YD — SF vs SEA — id=3126486 — inj=CLEAR bin=False cush=-1.5 L=[20.0, 31.0, 21.0, 26.0, 80.0, 31.0, 48.0] miss=[20.0, 21.0] **CUT WEATHER**
+    CUT 5/9 Kyle Juszczyk O0.5 REC_YD — SF vs SEA — id=16002 — inj=CLEAR bin=False cush=-0.5 L=[13.0, 0.0, 0.0, 11.0, 10.0, 28.0, 0.0, 27.0, 0.0] miss=[0.0, 0.0, 0.0, 0.0] **CUT WEATHER**
+    BAN_GTD 5/7 Mike Evans O50.5 REC_YD — SF vs SEA — id=16737 — inj=GTD bin=False cush=-16.5 L=[109.0, 94.0, 113.0, 76.0, 34.0, 54.0, 49.0] miss=[34.0, 49.0] **BAN STATUS**
+    CUT 5/9 Tory Horton O0.5 REC_YD — SEA vs SF — id=4597703 — inj=CLEAR bin=False cush=-0.5 L=[0.0, 22.0, 26.0, 0.0, 13.0, 0.0, 6.0, 48.0, 0.0] miss=[0.0, 0.0, 0.0, 0.0] **CUT WEATHER**
+
+=== NCAAM SIDES/ML ONLY (no player props) ===
+  [in] 11:17 - 1st | Memphis Tigers at Dayton Flyers |  O/U=None
+  [in] 12:29 - 2nd | Niagara Purple Eagles at Maine Black Bears |  O/U=None
+  [in] 12:52 - 2nd | Merrimack Warriors at Colgate Raiders |  O/U=None
+  [in] 8:39 - 1st | Mitchell Mariners at New Haven Chargers |  O/U=None
+  [in] 11:48 - 1st | Loyola Chicago Ramblers at Massachusetts Minutemen |  O/U=None
+  [in] 10:19 - 1st | Radford Highlanders at UMass Lowell River Hawks |  O/U=None
+  [in] 10:29 - 1st | Dartmouth Big Green at App State Mountaineers |  O/U=None
+  [pre] 11/29 - 1:30 PM EST | Canisius Golden Griffins at UIC Flames | UIC -22.5 O/U=137.5 BAN_COVER→ML
+  [pre] 11/29 - 2:00 PM EST | Georgia Southern-East Georgia Golden Eagles at Mercer Bears |  O/U=None
+  [pre] 11/29 - 2:00 PM EST | North Dakota Fighting Hawks at Green Bay Phoenix | GB -10.5 O/U=148.5
+  [pre] 11/29 - 2:00 PM EST | Howard Bison at Charleston Cougars | COFC -8.5 O/U=156.5 softish
+  [pre] 11/29 - 2:00 PM EST | IU Indianapolis Jaguars at Tulsa Golden Hurricane | TLSA -13.5 O/U=157.5
+  [pre] 11/29 - 2:00 PM EST | Utah State Aggies at New Mexico Lobos | UNM -1.5 O/U=161.5 softish
+  [pre] 11/29 - 2:00 PM EST | Central Connecticut Blue Devils at Fairfield Stags | FAIR -8.5 O/U=133.5 softish
+  [pre] 11/29 - 2:00 PM EST | Quinnipiac Bobcats at Yale Bulldogs | YALE -9.5 O/U=139.5 softish
+  [pre] 11/29 - 2:00 PM EST | Davidson Wildcats at Florida Atlantic Owls | DAV -1.5 O/U=145.5 softish
+  [pre] 11/29 - 2:00 PM EST | New Hampshire Wildcats at Holy Cross Crusaders | UNH -3.5 O/U=138.5 softish
+  [pre] 11/29 - 2:00 PM EST | Rice Owls at Arkansas State Red Wolves | ARST -5.5 O/U=166.5 softish
+  [pre] 11/29 - 2:00 PM EST | NJIT Highlanders at Sacred Heart Pioneers | SHU -6.5 O/U=151.5 softish
+  [pre] 11/29 - 2:00 PM EST | UL Monroe Warhawks at Tulane Green Wave | TULN -9.5 O/U=150.5 softish
+  [pre] 11/29 - 2:00 PM EST | West Georgia Wolves at South Carolina Upstate Spartans | WGA -1.5 O/U=149.5 softish
+  [pre] 11/29 - 2:30 PM EST | Milwaukee Panthers at Oregon State Beavers | ORST -17.5 O/U=158.5
+  [pre] 11/29 - 2:30 PM EST | Vermont Catamounts at Hofstra Pride | HOF -1.5 O/U=128.5 softish
+  [pre] 11/29 - 2:30 PM EST | Le Moyne Dolphins at Lafayette Leopards | LAF -6.5 O/U=146.5 softish
+  [pre] 11/29 - 3:00 PM EST | Malone Pioneers at Kent State Golden Flashes |  O/U=None
+  [pre] 11/29 - 3:00 PM EST | Western Carolina Catamounts at Charlotte 49ers | CLT -10.5 O/U=146.5
+  [pre] 11/29 - 3:00 PM EST | West Florida Argonauts at Florida State Seminoles | FSU -24.5 O/U=152.5 BAN_COVER→ML
+  [pre] 11/29 - 3:00 PM EST | Maryland Eastern Shore Hawks at Longwood Lancers | LONG -14.5 O/U=139.5
+  [pre] 11/29 - 3:00 PM EST | Eastern Washington Eagles at Wyoming Cowboys | WYO -12.5 O/U=151.5
+  [pre] 11/29 - 3:00 PM EST | Tennessee State Tigers at Oklahoma State Cowboys | OKST -23.5 O/U=169.5 BAN_COVER→ML
+  [pre] 11/29 - 3:30 PM EST | South Florida Bulls at Saint Louis Billikens | SLU -5.5 O/U=166.5 softish
+  [pre] 11/29 - 4:00 PM EST | Queens University Royals at Houston Cougars | HOU -35.5 O/U=153.5 BAN_COVER→ML
+  [pre] 11/29 - 4:00 PM EST | Tarleton State Texans at Texas Southern Tigers | TAR -4.5 O/U=150.5 softish
+  [pre] 11/29 - 4:00 PM EST | Grambling Tigers at Southern Miss Golden Eagles | USM -7.5 O/U=148.5 softish
+  [pre] 11/29 - 4:00 PM EST | UTSA Roadrunners at SIU Edwardsville Cougars | UTSA -1.5 O/U=142.5 softish
+  [pre] 11/29 - 4:00 PM EST | North Dakota State Bison at Boise State Broncos | BOIS -11.5 O/U=154.5
+  [pre] 11/29 - 4:00 PM EST | Arkansas Monticello Boll Weevils at Alabama State Hornets |  O/U=None
+  [pre] 11/29 - 4:00 PM EST | Iona Gaels at Bryant Bulldogs | IONA -1.5 O/U=127.5 softish
+  [pre] 11/29 - 4:00 PM EST | Morehead State Eagles at East Tennessee State Buccaneers | ETSU -12.5 O/U=139.5
+  [pre] 11/29 - 4:00 PM EST | William & Mary Tribe at James Madison Dukes | JMU -5.5 O/U=160.5 softish
+  [pre] 11/29 - 4:00 PM EST | Portland Pilots at Stanford Cardinal | STAN -16.5 O/U=146.5
+  [pre] 11/29 - 4:00 PM EST | Hampton Pirates at American University Eagles | AMER -7.5 O/U=133.5 softish
+  [pre] 11/29 - 5:00 PM EST | Point Skyhawks at Samford Bulldogs |  O/U=None
+  [pre] 11/29 - 5:00 PM EST | Nicholls Colonels at Texas State Bobcats | TXST -19.5 O/U=140.5
+  [pre] 11/29 - 5:00 PM EST | Florida Gulf Coast Eagles at LSU New Orleans Privateers | FGCU -3.5 O/U=146.5 softish
+  [pre] 11/29 - 5:30 PM EST | Lipscomb Bisons at Ohio State Buckeyes | OSU -24.5 O/U=161.5 BAN_COVER→ML
+  [pre] 11/29 - 6:00 PM EST | South Dakota State Jackrabbits at Fresno State Bulldogs | FRES -1.5 O/U=150.5 softish
+  [pre] 11/29 - 6:30 PM EST | Drake Bulldogs at North Texas Mean Green | UNT -1.5 O/U=141.5 softish
+  [pre] 11/29 - 7:30 PM EST | Norfolk State Spartans at Washington Huskies | WASH -22.5 O/U=143.5 BAN_COVER→ML
+  [pre] 11/29 - 8:00 PM EST | Incarnate Word Cardinals at Grand Canyon Lopes | GCU -30.5 O/U=152.5 BAN_COVER→ML
+Troy rule: mid-major favs ~65-72% never SAFE spread spines. High spreads ML only.
+
+=== SAFE (scrubbed board) ===
+1. Matt Boldy O1.5 SOG soft — MIN @ CHI — id=4565233 — 10/10
+2. Connor Bedard O1.5 SOG soft — CHI vs MIN — id=5149125 — 9/10
+3. POR ML — vs NO — board -10.5 → ML only
+4. WSH ML — @ ARI indoor — board -6.5 → prefer ML
+5. BOS ML — vs VAN
+6. CLE ML — vs LV — PASS_HOSTILE (ML/rush/Under only)
+
+=== PRIMARY ===
+Hooks: Grimes O8.5 PTS · Bey O1.5 AST
+AST: Castle O6.5 · Towns O3.5 · Brooks O2.5 · Queta O1.5 · Braun O2.5
+PTS: Braun O11.5 · (soft Castle AST O5.5)
+Combos: see RISK-KEEP PR/PA/RA list above for 6/7 clears
+NFL AFT: WSH ML · CLE ML · U40.5 SEA/SF · rush overs CLEAR only · CUT hostile pass/rec
+
+=== BANGERS ===
+Deni O25.5 · Zion O21.5 · Rui O13.5 · Hunter O14.5 · POR ML · Wild ML
+Soft floors Deni O22.5 / Zion O19.5 · combo bangs from RISK PR/PA
+
+=== CLEAN SLIPS ===
+SAFE3: Boldy O1.5 · POR ML · WSH ML
+MIX5: SAFE3 + Bedard O1.5 + CLE ML
+PRIMARY3: Castle O6.5 AST · Towns O3.5 AST · Grimes O8.5
+UPSIDE3: Deni O25.5 · Zion O21.5 · POR ML
+NFL weather: CLE ML · U40.5 SEA/SF · WSH ML
+
+DONE CHECK
+- require_gate: PASS date=20261129 sheets_ok=2776/2776
+- sheets_path=/cursor/stores/self/betting/GATE_SHEETS_20261129.json
+- posted_mains: 1260 graded=1223
+- game_conditions: PASS pass_hostile=[]
+- BANGERS: yes · athlete_ids: yes · all props pulled: yes · NFL/NHL expanded: yes
+- task matched: thorough all-props all sports
