@@ -54,7 +54,13 @@ NBA_CATS = [
 ]
 NHL_CATS = ["shots"]
 # NFL: any of these present counts; position-specific empties are soft-OK
-NFL_CATS = ["passingYards", "rushingYards", "receivingYards", "receptions"]
+NFL_CATS = [
+    "passingYards",
+    "rushingYards",
+    "receivingYards",
+    "receptions",
+    "passingTouchdowns",
+]
 
 
 def get(url: str, timeout: int = 25):
@@ -110,16 +116,29 @@ def nba_gamelog(aid: str) -> dict:
 
 def nhl_gamelog(aid: str) -> dict:
     d = get(f"https://site.web.api.espn.com/apis/common/v3/sports/hockey/nhl/athletes/{aid}/gamelog")
-    names = [n.lower() for n in (d.get("names") or [])]
+    raw_names = d.get("names") or []
+    names = [n.lower() for n in raw_names]
     labels = [(n or "").lower() for n in (d.get("displayNames") or [])]
-    idx = None
-    if "shots" in names:
-        idx = names.index("shots")
-    else:
-        for i, lab in enumerate(labels):
-            if "shot" in lab:
-                idx = i
+    # skater + goalie fields we grade
+    want = {
+        "shots": ("shots", "shotstotal", "shotsTotal"),
+        "goals": ("goals",),
+        "assists": ("assists",),
+        "points": ("points",),
+        "saves": ("saves",),
+    }
+    idx: dict[str, int] = {}
+    for out_key, aliases in want.items():
+        for a in aliases:
+            al = a.lower()
+            if al in names:
+                idx[out_key] = names.index(al)
                 break
+        if out_key not in idx and out_key == "shots":
+            for i, lab in enumerate(labels):
+                if "shot" in lab and "against" not in lab:
+                    idx[out_key] = i
+                    break
     rows = []
     for st in d.get("seasonTypes", []):
         if "pre" in (st.get("displayName") or "").lower():
@@ -127,14 +146,19 @@ def nhl_gamelog(aid: str) -> dict:
         for cat in st.get("categories", []):
             for ev in cat.get("events", []):
                 vals = ev.get("stats") or []
-                if idx is not None and idx < len(vals):
+                row = {"eventId": str(ev.get("eventId"))}
+                for k, i in idx.items():
                     try:
-                        rows.append({"eventId": str(ev.get("eventId")), "shots": float(vals[idx])})
+                        row[k] = float(vals[i]) if i < len(vals) else "NOT_FETCHED"
                     except Exception:
-                        rows.append({"eventId": str(ev.get("eventId")), "shots": "NOT_FETCHED"})
+                        row[k] = "NOT_FETCHED"
+                if row.keys() - {"eventId"}:
+                    rows.append(row)
+    # Soft-OK if any useful cat present (goalies may only have saves)
+    missing = [] if idx else ["shots"]
     return {
         "names": names,
-        "missing_cats": [] if idx is not None else ["shots"],
+        "missing_cats": missing,
         "rows": rows[:15],
         "n": len(rows),
     }

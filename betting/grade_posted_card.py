@@ -28,11 +28,22 @@ STAT_FIELD = {
     "STL": "steals",
     "BLK": "blocks",
     "3PT": "threes",
+    "TO": "turnovers",
     "SOG": "shots",
+    "GOAL": "goals",
+    "SAVES": "saves",
+    # NHL PTS/AST reuse keys when sport=nhl (points/assists on sheet)
     "PASS_YD": "passingYards",
     "RUSH_YD": "rushingYards",
     "REC_YD": "receivingYards",
     "REC": "receptions",
+    "PASS_TD": "passingTouchdowns",
+}
+# Combo props: sum of sheet fields
+STAT_COMBO = {
+    "PR": ("points", "totalRebounds"),
+    "PA": ("points", "assists"),
+    "RA": ("totalRebounds", "assists"),
 }
 BINARY_STATS = {"STL", "BLK"}
 
@@ -155,6 +166,17 @@ def _threes(row: dict) -> float:
 def _val(row: dict, stat: str) -> float | None:
     if stat == "3PT":
         return _threes(row)
+    if stat in STAT_COMBO:
+        total = 0.0
+        for key in STAT_COMBO[stat]:
+            v = row.get(key)
+            if v is None or v == "" or v == "NOT_FETCHED":
+                return None
+            try:
+                total += float(v)
+            except Exception:
+                return None
+        return total
     key = STAT_FIELD.get(stat)
     if not key:
         return None
@@ -259,8 +281,23 @@ def main() -> int:
                 unmatched.append(m)
                 continue
         name, rec = hit
-        # NHL SOG / NFL yards: L10; NBA counting: L7
-        n = 10 if m["stat"] in ("SOG", "PASS_YD", "RUSH_YD", "REC_YD", "REC") else 7
+        # NHL / NFL: L10; NBA counting: L7
+        n = (
+            10
+            if m["stat"]
+            in (
+                "SOG",
+                "GOAL",
+                "SAVES",
+                "PASS_YD",
+                "RUSH_YD",
+                "REC_YD",
+                "REC",
+                "PASS_TD",
+            )
+            or (m.get("sport") == "nhl" and m["stat"] in ("PTS", "AST"))
+            else 7
+        )
         g = grade_one(rec, m["stat"], float(m["line"]), n=n)
         st = status_for(name, inj)
         binary = _is_binary(m["stat"], float(m["line"]))

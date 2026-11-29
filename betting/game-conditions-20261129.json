@@ -1,6 +1,6 @@
 {
   "date": "20261129",
-  "generated_at": "2026-11-29T13:07:16.873039-05:00",
+  "generated_at": "2026-11-29T13:22:51.935644-05:00",
   "n": 22,
   "pass_hostile_games": [
     "NO @ CIN",
@@ -14,7 +14,7 @@
       "sport": "nfl",
       "event_id": "401873087",
       "name": "NO @ CIN",
-      "status": "13:40 - 1st Quarter",
+      "status": "7:24 - 1st Quarter",
       "venue": "Paycor Stadium",
       "city": "Cincinnati",
       "state": "OH",
@@ -23,10 +23,10 @@
       "odds": null,
       "ou": null,
       "weather": {
-        "temperature": 48,
-        "highTemperature": 48,
-        "lowTemperature": 48,
-        "conditionId": "Rain",
+        "temperature": 45,
+        "highTemperature": 45,
+        "lowTemperature": 45,
+        "conditionId": "Light rain",
         "gust": 20,
         "precipitation": 80,
         "link": {
@@ -41,23 +41,61 @@
           "isPremium": false
         }
       },
-      "temp_f": 48,
+      "temp_f": 45,
       "precip_pct": 80,
       "gust_mph": 20,
-      "condition": "Rain",
+      "condition": "Light rain",
       "pass_hostile": true,
       "notes": [
         "precip\u226540%(80)",
-        "gust\u226520(20)",
-        "cond=Rain"
+        "gust\u226520(20)"
       ],
+      "weather_critical": true
+    },
+    {
+      "sport": "nfl",
+      "event_id": "401873088",
+      "name": "NYG @ IND",
+      "status": "7:31 - 1st Quarter",
+      "venue": "Lucas Oil Stadium",
+      "city": "Indianapolis",
+      "state": "IN",
+      "indoor": true,
+      "outdoor": false,
+      "odds": null,
+      "ou": null,
+      "weather": {
+        "temperature": 47,
+        "highTemperature": 47,
+        "lowTemperature": 47,
+        "conditionId": "Cloudy",
+        "gust": 13,
+        "precipitation": 67,
+        "link": {
+          "language": "en-US",
+          "rel": [
+            "46225"
+          ],
+          "href": "http://www.accuweather.com/en/us/lucas-oil-stadium-in/46204/current-weather/53571_poi?lang=en-us",
+          "text": "Weather",
+          "shortText": "Weather",
+          "isExternal": true,
+          "isPremium": false
+        }
+      },
+      "temp_f": 47,
+      "precip_pct": 67,
+      "gust_mph": 13,
+      "condition": "Cloudy",
+      "pass_hostile": false,
+      "notes": [],
       "weather_critical": true
     },
     {
       "sport": "nfl",
       "event_id": "401873089",
       "name": "NYJ @ MIA",
-      "status": "13:13 - 1st Quarter",
+      "status": "9:33 - 1st Quarter",
       "venue": "Hard Rock Stadium",
       "city": "Miami Gardens",
       "state": "FL",
@@ -70,7 +108,7 @@
         "highTemperature": 79,
         "lowTemperature": 79,
         "conditionId": "Mostly cloudy",
-        "gust": 10,
+        "gust": 17,
         "precipitation": 25,
         "link": {
           "language": "en-US",
@@ -86,7 +124,7 @@
       },
       "temp_f": 79,
       "precip_pct": 25,
-      "gust_mph": 10,
+      "gust_mph": 17,
       "condition": "Mostly cloudy",
       "pass_hostile": false,
       "notes": [],
@@ -96,7 +134,7 @@
       "sport": "nfl",
       "event_id": "401873084",
       "name": "ATL @ MIN",
-      "status": "14:48 - 1st Quarter",
+      "status": "5:17 - 1st Quarter",
       "venue": "U.S. Bank Stadium",
       "city": "Minneapolis",
       "state": "MN",
@@ -135,7 +173,7 @@
       "sport": "nfl",
       "event_id": "401873090",
       "name": "TEN @ JAX",
-      "status": "12:12 - 1st Quarter",
+      "status": "5:50 - 1st Quarter",
       "venue": "EverBank Stadium",
       "city": "Jacksonville",
       "state": "FL",
@@ -144,11 +182,11 @@
       "odds": null,
       "ou": null,
       "weather": {
-        "temperature": 65,
-        "highTemperature": 65,
-        "lowTemperature": 65,
+        "temperature": 66,
+        "highTemperature": 66,
+        "lowTemperature": 66,
         "conditionId": "Cloudy",
-        "gust": 14,
+        "gust": 15,
         "precipitation": 55,
         "link": {
           "language": "en-US",
@@ -162,9 +200,9 @@
           "isPremium": false
         }
       },
-      "temp_f": 65,
+      "temp_f": 66,
       "precip_pct": 55,
-      "gust_mph": 14,
+      "gust_mph": 15,
       "condition": "Cloudy",
       "pass_hostile": true,
       "notes": [
@@ -176,7 +214,7 @@
       "sport": "nfl",
       "event_id": "401873085",
       "name": "BAL @ HOU",
-      "status": "12:55 - 1st Quarter",
+      "status": "8:50 - 1st Quarter",
       "venue": "Reliant Stadium",
       "city": "Houston",
       "state": "TX",
@@ -189,7 +227,7 @@
         "highTemperature": 63,
         "lowTemperature": 63,
         "conditionId": "Sunny",
-        "gust": 32,
+        "gust": 29,
         "precipitation": 13,
         "link": {
           "language": "en-US",
@@ -205,47 +243,8 @@
       },
       "temp_f": 63,
       "precip_pct": 13,
-      "gust_mph": 32,
+      "gust_mph": 29,
       "condition": "Sunny",
-      "pass_hostile": false,
-      "notes": [],
-      "weather_critical": true
-    },
-    {
-      "sport": "nfl",
-      "event_id": "401873088",
-      "name": "NYG @ IND",
-      "status": "13:31 - 1st Quarter",
-      "venue": "Lucas Oil Stadium",
-      "city": "Indianapolis",
-      "state": "IN",
-      "indoor": true,
-      "outdoor": false,
-      "odds": null,
-      "ou": null,
-      "weather": {
-        "temperature": 47,
-        "highTemperature": 47,
-        "lowTemperature": 47,
-        "conditionId": "A shower",
-        "gust": 15,
-        "precipitation": 67,
-        "link": {
-          "language": "en-US",
-          "rel": [
-            "46225"
-          ],
-          "href": "http://www.accuweather.com/en/us/lucas-oil-stadium-in/46204/current-weather/53571_poi?lang=en-us",
-          "text": "Weather",
-          "shortText": "Weather",
-          "isExternal": true,
-          "isPremium": false
-        }
-      },
-      "temp_f": 47,
-      "precip_pct": 67,
-      "gust_mph": 15,
-      "condition": "A shower",
       "pass_hostile": false,
       "notes": [],
       "weather_critical": true
@@ -590,7 +589,7 @@
       "indoor": true,
       "outdoor": false,
       "odds": "GS -2.5",
-      "ou": 216.5,
+      "ou": 215.5,
       "weather": {},
       "temp_f": null,
       "precip_pct": null,
