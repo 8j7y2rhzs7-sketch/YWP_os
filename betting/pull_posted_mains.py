@@ -27,9 +27,26 @@ from pathlib import Path
 OUT = Path(__file__).resolve().parent
 UA = {"User-Agent": "Mozilla/5.0 (compatible; ywp-posted-mains/1.0)"}
 
-NBA_STATS = ("points", "rebounds", "assists", "threes", "steals", "blocks")
-NHL_STATS = ("shots-on-goal",)
-NFL_STATS = ("passing-yards", "rushing-yards", "receiving-yards", "receptions")
+NBA_STATS = (
+    "points",
+    "rebounds",
+    "assists",
+    "threes",
+    "steals",
+    "blocks",
+    "turnovers",
+    "points-rebounds",
+    "points-assists",
+    "rebounds-assists",
+)
+NHL_STATS = ("shots-on-goal", "points", "assists", "goals", "saves")
+NFL_STATS = (
+    "passing-yards",
+    "rushing-yards",
+    "receiving-yards",
+    "receptions",
+    "passing-touchdowns",
+)
 URLS = {
     "nba": "https://www.betravon.com/nba/player-props/{stat}",
     "nhl": "https://www.betravon.com/nhl/player-props/{stat}",
@@ -42,11 +59,18 @@ STAT_LABEL = {
     "threes": "3PT",
     "steals": "STL",
     "blocks": "BLK",
+    "turnovers": "TO",
+    "points-rebounds": "PR",
+    "points-assists": "PA",
+    "rebounds-assists": "RA",
     "shots-on-goal": "SOG",
+    "goals": "GOAL",
+    "saves": "SAVES",
     "passing-yards": "PASS_YD",
     "rushing-yards": "RUSH_YD",
     "receiving-yards": "REC_YD",
     "receptions": "REC",
+    "passing-touchdowns": "PASS_TD",
 }
 
 

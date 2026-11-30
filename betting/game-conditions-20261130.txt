@@ -1,0 +1,18 @@
+GAME CONDITIONS — 20261130
+pass_hostile: ['CAR @ TB']
+weather_missing_outdoor: none
+
+  [PASS_HOSTILE] nfl CAR @ TB | Raymond James Stadium (Tampa, FL) indoor=False | 7 70F precip=47 gust=7 | TB -3.5 O/U 43.5 | notes=['precip≥40%(47)']
+  [INDOOR/NA] nba WSH @ CHA | Spectrum Center (Charlotte, NC) indoor=True | None NoneF precip=None gust=None | CHA -3.5 O/U 213.5 | notes=[]
+  [INDOOR/NA] nba DEN @ DET | Little Caesars Arena (Detroit, MI) indoor=True | None NoneF precip=None gust=None | DET -2.5 O/U 218.5 | notes=[]
+  [INDOOR/NA] nba OKC @ BKN | Barclays Center (Brooklyn, NY) indoor=True | None NoneF precip=None gust=None | OKC -8.5 O/U 225.5 | notes=[]
+  [INDOOR/NA] nba LAL @ HOU | Toyota Center (Houston) (Houston, TX) indoor=True | None NoneF precip=None gust=None | HOU -7.5 O/U 221.5 | notes=[]
+  [INDOOR/NA] nba BOS @ DAL | American Airlines Center (Dallas, TX) indoor=True | None NoneF precip=None gust=None | BOS -2.5 O/U 217.5 | notes=[]
+  [INDOOR/NA] nba SA @ MIL | Fiserv Forum (Milwaukee, WI) indoor=True | None NoneF precip=None gust=None | SA -13.5 O/U 226.5 | notes=[]
+  [INDOOR/NA] nba NO @ SAC | Golden 1 Center (Sacramento, CA) indoor=True | None NoneF precip=None gust=None | NO -2.5 O/U 227.5 | notes=[]
+  [INDOOR/NA] nhl OTT @ NSH | Bridgestone Arena (Nashville, TN) indoor=True | None NoneF precip=None gust=None | OTT -142 O/U 5.5 | notes=[]
+  [INDOOR/NA] nhl CAR @ NYR | Madison Square Garden (New York, NY) indoor=True | None NoneF precip=None gust=None | CAR -205 O/U 6.5 | notes=[]
+  [INDOOR/NA] nhl CBJ @ PIT | PPG Paints Arena (Pittsburgh, PA) indoor=True | None NoneF precip=None gust=None | PIT -118 O/U 6.5 | notes=[]
+  [INDOOR/NA] nhl PHI @ TOR | Scotiabank Arena (Toronto, ON) indoor=True | None NoneF precip=None gust=None | TOR -135 O/U 6.5 | notes=[]
+  [INDOOR/NA] nhl CHI @ WPG | Canada Life Centre (Winnipeg, MB) indoor=True | None NoneF precip=None gust=None | WPG -285 O/U 6.5 | notes=[]
+  [INDOOR/NA] nhl MTL @ UTA | Delta Center (Salt Lake City, UT) indoor=True | None NoneF precip=None gust=None | UTAH -110 O/U 6.5 | notes=[]

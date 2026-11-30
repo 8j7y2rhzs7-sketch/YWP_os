@@ -1,0 +1,25 @@
+{
+  "date": "20261130",
+  "gate": "PASS",
+  "sheets": "1185/1185",
+  "pass_hostile": [
+    "CAR @ TB"
+  ],
+  "hooks": [
+    "Castle O1.5 3PT",
+    "Braun O2.5 AST",
+    "Diabate O1.5 AST"
+  ],
+  "safe_sog": [
+    "Zach Werenski O1.5",
+    "Rickard Rakell O1.5",
+    "Kyle Connor O1.5",
+    "Dylan Cozens O1.5"
+  ],
+  "ban_gtd": [
+    "Zion",
+    "LaVine",
+    "Gafford",
+    "Tez Johnson"
+  ]
+}
