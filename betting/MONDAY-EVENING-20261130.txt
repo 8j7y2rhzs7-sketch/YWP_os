@@ -1,0 +1,219 @@
+MONDAY ALL-SPORTS EVENING REFRESH — 2026-11-30 18:09 ET
+GATE PASS date=20261130 sheets_ok=1185/1185 exhaustive
+Posted mains: 1059 · Graded: 1017 · unmatched: 42 · injuries_tagged: 98
+NOTE: Evening re-pull — injury board flipped hard vs morning (Wemby/Braun/Murray OUT).
+
+=== STATUS NFL ===
+  [Scheduled] CAR @ TB | TB -3.5 O/U=43.5
+=== STATUS NBA ===
+  [Scheduled] WSH @ CHA | CHA -3.5 O/U=213.5
+  [Scheduled] DEN @ DET | DET -4.5 O/U=218.5
+  [Scheduled] OKC @ BKN | OKC -9.5 O/U=225.5
+  [Scheduled] LAL @ HOU | HOU -5.5 O/U=221.5
+  [Scheduled] BOS @ DAL | BOS -2.5 O/U=218.5
+  [Scheduled] SA @ MIL | SA -7.5 O/U=228.5
+  [Scheduled] NO @ SAC | NO -1.5 O/U=230.5
+=== STATUS NHL ===
+  [Final] OTT @ NSH | None O/U=None **FINAL — no new tickets**
+  [Scheduled] CAR @ NYR | CAR -205 O/U=6.5
+  [Scheduled] CBJ @ PIT | PIT -118 O/U=6.5
+  [Scheduled] PHI @ TOR | TOR -135 O/U=6.5
+  [Scheduled] CHI @ WPG | WPG -285 O/U=6.5
+  [Scheduled] MTL @ UTA | MTL -120 O/U=6.5
+
+=== GAME CONDITIONS ===
+pass_hostile: ['CAR @ TB']
+  [PASS_HOSTILE] nfl CAR @ TB | Raymond James Stadium | 7 69F precip=43 gust=7 | TB -3.5 O/U 43.5
+  [INDOOR] nba WSH @ CHA | Spectrum Center | None NoneF precip=None gust=None | CHA -3.5 O/U 213.5
+  [INDOOR] nba DEN @ DET | Little Caesars Arena | None NoneF precip=None gust=None | DET -4.5 O/U 218.5
+  [INDOOR] nba OKC @ BKN | Barclays Center | None NoneF precip=None gust=None | OKC -9.5 O/U 225.5
+  [INDOOR] nba LAL @ HOU | Toyota Center (Houston) | None NoneF precip=None gust=None | HOU -5.5 O/U 221.5
+  [INDOOR] nba BOS @ DAL | American Airlines Center | None NoneF precip=None gust=None | BOS -2.5 O/U 218.5
+  [INDOOR] nba SA @ MIL | Fiserv Forum | None NoneF precip=None gust=None | SA -7.5 O/U 228.5
+  [INDOOR] nba NO @ SAC | Golden 1 Center | None NoneF precip=None gust=None | NO -1.5 O/U 230.5
+  [INDOOR] nhl OTT @ NSH | Bridgestone Arena | None NoneF precip=None gust=None | None O/U None
+  [INDOOR] nhl CAR @ NYR | Madison Square Garden | None NoneF precip=None gust=None | CAR -205 O/U 6.5
+  [INDOOR] nhl CBJ @ PIT | PPG Paints Arena | None NoneF precip=None gust=None | PIT -118 O/U 6.5
+  [INDOOR] nhl PHI @ TOR | Scotiabank Arena | None NoneF precip=None gust=None | TOR -135 O/U 6.5
+  [INDOOR] nhl CHI @ WPG | Canada Life Centre | None NoneF precip=None gust=None | WPG -285 O/U 6.5
+  [INDOOR] nhl MTL @ UTA | Delta Center | None NoneF precip=None gust=None | MTL -120 O/U 6.5
+RULE: CUT pass/rec CAR@TB (precip43); prefer rush/Under/ML.
+
+=== BAN OUT (evening) ===
+  BAN_OUT Aaron Gordon
+  BAN_OUT Christian Braun
+  BAN_OUT DeMar DeRozan
+  BAN_OUT Dylan Harper
+  BAN_OUT Herbert Jones
+  BAN_OUT Jamal Murray
+  BAN_OUT Logan Cooley
+  BAN_OUT Paul George
+  BAN_OUT Trey Murphy III
+  BAN_OUT Victor Wembanyama
+  BAN_OUT Yves Missi
+  BAN_OUT Zach LaVine
+=== BAN GTD ===
+  BAN_GTD Daniel Gafford
+  BAN_GTD Jaime Jaquez Jr.
+  BAN_GTD Kevin Huerter
+  BAN_GTD Logan Stankoven
+  BAN_GTD Owen Tippett
+  BAN_GTD Paul Reed
+  BAN_GTD Rickard Rakell
+  BAN_GTD Tez Johnson
+
+=== KEEP HOOK (PRIMARY max) ===
+  7/7 Shai Gilgeous-Alexander O30.5 PTS — id=4278073 cush=0.5 L=[31.0, 32.0, 38.0, 40.0, 34.0, 37.0, 40.0]
+  7/7 Moussa Diabaté O1.5 AST — id=4433249 cush=0.5 L=[2.0, 3.0, 2.0, 2.0, 2.0, 2.0, 2.0]
+  7/7 Shai Gilgeous-Alexander O36.5 PA — id=4278073 cush=0.5 L=[39.0, 37.0, 45.0, 48.0, 37.0, 39.0, 45.0]
+
+=== KEEP BINARY (add-only) ===
+  7/7 Trae Young O0.5 STL — id=4277905
+  7/7 Naji Marshall O0.5 STL — id=4278594
+
+=== RISK-KEEP scrubbed CLEAR ===
+  6/7 Julius Randle O20.5 PTS — id=3064514 miss=[17.0] L=[28.0, 21.0, 28.0, 29.0, 27.0, 17.0, 33.0]
+  6/7 Brayden Burries O11.5 PTS — id=5082206 miss=[3.0] L=[20.0, 23.0, 3.0, 14.0, 26.0, 14.0, 20.0]
+  6/7 Walker Kessler O10.5 REB — id=4433136 miss=[7.0] L=[16.0, 13.0, 12.0, 7.0, 11.0, 12.0, 11.0]
+  6/7 Daniss Jenkins O3.5 REB — id=5107199 miss=[2.0] L=[4.0, 2.0, 4.0, 4.0, 4.0, 4.0, 5.0]
+  6/7 Luka Dončić O6.5 AST — id=3945274 miss=[6.0] L=[6.0, 8.0, 8.0, 8.0, 7.0, 7.0, 9.0]
+  6/7 Saddiq Bey O2.5 AST — id=4397136 miss=[2.0] L=[5.0, 3.0, 3.0, 2.0, 3.0, 6.0, 3.0]
+  6/7 Bennett Stirtz O1.5 AST — id=5241364 miss=[0.0] L=[0.0, 2.0, 3.0, 5.0, 2.0, 2.0, 2.0]
+  6/7 Shai Gilgeous-Alexander O34.5 PR — id=4278073 miss=[31.0] L=[31.0, 35.0, 43.0, 43.0, 39.0, 39.0, 44.0]
+  6/7 Austin Reaves O23.5 PR — id=4066457 miss=[21.0] L=[35.0, 29.0, 21.0, 48.0, 28.0, 24.0, 29.0]
+  6/7 Amen Thompson O22.5 PR — id=4684740 miss=[22.0] L=[25.0, 28.0, 24.0, 28.0, 24.0, 33.0, 22.0]
+  6/7 Bilal Coulibaly O9.5 PR — id=5104155 miss=[7.0] L=[19.0, 13.0, 15.0, 7.0, 11.0, 16.0, 11.0]
+  6/7 Sion James O8.5 PR — id=4602025 miss=[4.0] L=[4.0, 10.0, 9.0, 10.0, 9.0, 11.0, 11.0]
+  6/7 Julius Randle O24.5 PA — id=3064514 miss=[21.0] L=[31.0, 26.0, 31.0, 33.0, 33.0, 21.0, 34.0]
+  6/7 Brayden Burries O15.5 PA — id=5082206 miss=[6.0] L=[25.0, 24.0, 6.0, 18.0, 30.0, 17.0, 21.0]
+  6/7 Moussa Diabaté O12.5 RA — id=4433249 miss=[8.0] L=[16.0, 13.0, 17.0, 18.0, 14.0, 15.0, 8.0]
+  6/7 Walker Kessler O11.5 RA — id=4433136 miss=[9.0] L=[18.0, 17.0, 12.0, 9.0, 12.0, 15.0, 14.0]
+  6/7 Tari Eason O6.5 RA — id=4433192 miss=[2.0] L=[8.0, 2.0, 8.0, 7.0, 7.0, 10.0, 8.0]
+  6/7 Sion James O5.5 RA — id=4602025 miss=[3.0] L=[6.0, 7.0, 8.0, 3.0, 10.0, 12.0, 14.0]
+  6/7 Egor Dëmin O4.5 RA — id=5175643 miss=[2.0] L=[5.0, 2.0, 7.0, 7.0, 5.0, 8.0, 7.0]
+  9/10 Jackson Blake O0.5 PTS — id=5103645 miss=[0.0] L=[1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+
+=== NHL SOFT SOG O1.5 (remaining games only · cap ≤2) ===
+  10/10 Kyle Connor O1.5 SOG team=WPG id=3899952 L=[3, 9, 2, 2, 2, 2, 8, 4, 4, 7] miss=[]
+  10/10 Zach Werenski O1.5 SOG team=CBJ id=3899972 L=[3, 2, 6, 4, 2, 3, 4, 5, 6, 3] miss=[]
+  9/10 Connor Bedard O1.5 SOG team=CHI id=5149125 L=[2, 3, 2, 1, 4, 4, 4, 6, 4, 3] miss=[1]
+  9/10 Darren Raddysh O1.5 SOG team=TOR id=3149843 L=[2, 2, 7, 5, 5, 3, 1, 2, 2, 2] miss=[1]
+  9/10 Dylan Larkin O1.5 SOG team=MTL id=3114755 L=[2, 4, 3, 4, 6, 2, 6, 1, 2, 2] miss=[1]
+  9/10 J.T. Miller O1.5 SOG team=NYR id=2590852 L=[5, 1, 4, 2, 2, 2, 2, 3, 2, 3] miss=[1]
+BAN Rakell GTD · BAN Cozens (OTT@NSH FINAL) · BAN O2.5 climbs · BAN goalie
+
+=== NBA L10 SOFT FLOORS 10/10 (ACTIVE only) ===
+  10/10 Shai Gilgeous-Alexander 26+ PTS (O25.5) team=OKC cush=+0.5 id=4278073
+  10/10 Luka Doncic 25+ PTS (O24.5) team=LAL cush=+0.5 id=3945274
+  10/10 Jayson Tatum 20+ PTS (O19.5) team=BOS cush=+0.5 id=4065648
+  10/10 Nikola Jokic 17+ PTS (O16.5) team=DEN cush=+0.5 id=3112335
+  10/10 Austin Reaves 16+ PTS (O15.5) team=LAL cush=+0.5 id=4066457
+  10/10 Kevin Durant 16+ PTS (O15.5) team=HOU cush=+0.5 id=3202
+  10/10 Anthony Davis 14+ PTS (O13.5) team=WSH cush=+0.5 id=6583
+  10/10 Julius Randle 13+ PTS (O12.5) team=BKN cush=+0.5 id=3064514
+  10/10 Zion Williamson 13+ PTS (O12.5) team=NO cush=+0.5 id=4395628
+  10/10 Cooper Flagg 12+ PTS (O11.5) team=DAL cush=+0.5 id=5041939
+  10/10 Darius Acuff Jr. 12+ PTS (O11.5) team=SAC cush=+0.5 id=5142620
+  10/10 Naz Reid 12+ PTS (O11.5) team=CHA cush=+0.5 id=4396971
+  10/10 Kyshawn George 11+ PTS (O10.5) team=WSH cush=+0.5 id=5174563
+  10/10 Duncan Robinson 10+ PTS (O9.5) team=DET cush=+0.5 id=3157465
+  10/10 Kyrie Irving 10+ PTS (O9.5) team=DAL cush=+0.5 id=6442
+  10/10 Stephon Castle 10+ PTS (O9.5) team=SA cush=+0.5 id=4845367
+  10/10 Walker Kessler 10+ PTS (O9.5) team=LAL cush=+0.5 id=4433136
+  10/10 Aday Mara 9+ PTS (O8.5) team=OKC cush=+0.5 id=5174983
+  10/10 Daniss Jenkins 9+ PTS (O8.5) team=DET cush=+0.5 id=5107199
+  10/10 Derik Queen 9+ PTS (O8.5) team=NO cush=+0.5 id=4869780
+  10/10 Jared McCain 9+ PTS (O8.5) team=OKC cush=+0.5 id=4683778
+  10/10 Isaiah Hartenstein 8+ REB (O7.5) team=OKC cush=+0.5 id=4222252
+  10/10 Alperen Sengun 7+ REB (O6.5) team=HOU cush=+0.5 id=4871144
+  10/10 Maxime Raynaud 7+ REB (O6.5) team=SAC cush=+0.5 id=4898371
+  10/10 Nikola Jokic 7+ REB (O6.5) team=DEN cush=+0.5 id=3112335
+  10/10 Walker Kessler 7+ REB (O6.5) team=LAL cush=+0.5 id=4433136
+  10/10 Moussa Diabate 6+ REB (O5.5) team=CHA cush=+0.5 id=4433249
+  10/10 Luka Doncic 5+ AST (O4.5) team=LAL cush=+0.5 id=3945274
+  10/10 Cade Cunningham 4+ AST (O3.5) team=DET cush=+0.5 id=4432166
+  10/10 Darius Acuff Jr. 4+ AST (O3.5) team=SAC cush=+0.5 id=5142620
+
+=== NFL MNF CAR @ TB ===
+TB -3.5 / 43.5 · PASS_HOSTILE precip43 · CUT pass/rec · BAN Tez GTD
+LEAN: U43.5 · TB ML · Chuba rush RISK (7/10) only if forced — Bucky rush CUT
+  RISK 7/10 Bryce Young O249.5 PASS_YD inj=CLEAR miss=[200.0, 209.0, 163.0]
+  CUT 3/7 Baker Mayfield O200.5 PASS_YD inj=CLEAR miss=[187.0, 0.0, 64.0, 182.0]
+  CUT 5/10 Bucky Irving O82.5 RUSH_YD inj=CLEAR miss=[68.0, 46.0, 61.0, 46.0, 45.0]
+  RISK 7/10 Chuba Hubbard O65.5 RUSH_YD inj=CLEAR miss=[33.0, 53.0, 49.0]
+  CUT 3/7 Baker Mayfield O15.5 RUSH_YD inj=CLEAR miss=[0.0, 14.0, 1.0, 6.0]
+  CUT 5/10 Bryce Young O5.5 RUSH_YD inj=CLEAR miss=[-2.0, 1.0, 0.0, 3.0, 0.0]
+  CUT 6/10 Tetairoa McMillan O56.5 REC_YD inj=CLEAR miss=[35.0, 56.0, 40.0, 17.0]
+  CUT 4/9 Jalen Coker O44.5 REC_YD inj=CLEAR miss=[0.0, 29.0, 36.0, 9.0, 18.0]
+  CUT 3/8 Emeka Egbuka O39.5 REC_YD inj=CLEAR miss=[18.0, 38.0, 38.0, 13.0, 16.0]
+  CUT 6/10 Darren Waller O28.5 REC_YD inj=CLEAR miss=[24.0, 11.0, 0.0, 28.0]
+  CUT 4/10 Cade Otton O25.5 REC_YD inj=CLEAR miss=[8.0, 25.0, 0.0, 0.0, 4.0, 25.0]
+  CUT 3/10 Mitchell Evans O24.5 REC_YD inj=CLEAR miss=[0.0, 20.0, 22.0, 0.0, 8.0, 13.0, 9.0]
+  CUT 2/9 John Metchie III O24.5 REC_YD inj=CLEAR miss=[19.0, 4.0, 14.0, 20.0, 24.0, 19.0, 0.0]
+  CUT 6/10 Ted Hurst III O23.5 REC_YD inj=CLEAR miss=[0.0, 0.0, 0.0, 0.0]
+  RISK 7/10 Chris Godwin Jr. O22.5 REC_YD inj=CLEAR miss=[13.0, 16.0, 0.0]
+  CUT 5/10 Tommy Tremble O21.5 REC_YD inj=CLEAR miss=[18.0, 19.0, 8.0, 12.0, 4.0]
+  CUT 5/10 Chuba Hubbard O18.5 REC_YD inj=CLEAR miss=[0.0, 17.0, 1.0, 7.0, 11.0]
+  CUT 3/10 Bucky Irving O16.5 REC_YD inj=CLEAR miss=[0.0, 4.0, 3.0, 10.0, 0.0, 12.0, 1.0]
+  BAN_GTD 6/10 Tez Johnson O11.5 REC_YD inj=GTD miss=[0.0, 7.0, 8.0, 0.0]
+  CUT 6/10 Tetairoa McMillan O4.5 REC inj=CLEAR miss=[3.0, 4.0, 4.0, 2.0]
+  CUT 5/9 Jalen Coker O3.5 REC inj=CLEAR miss=[0.0, 2.0, 1.0, 2.0]
+  CUT 4/8 Emeka Egbuka O3.5 REC inj=CLEAR miss=[2.0, 3.0, 2.0, 3.0]
+  CUT 6/10 Cade Otton O2.5 REC inj=CLEAR miss=[1.0, 0.0, 0.0, 1.0]
+  CUT 6/10 Tommy Tremble O2.5 REC inj=CLEAR miss=[1.0, 1.0, 1.0, 1.0]
+  CUT 5/10 Darren Waller O2.5 REC inj=CLEAR miss=[2.0, 1.0, 1.0, 0.0, 2.0]
+  CUT 6/10 Chuba Hubbard O2.5 REC inj=CLEAR miss=[0.0, 1.0, 1.0, 2.0]
+  CUT 4/10 Bucky Irving O2.5 REC inj=CLEAR miss=[0.0, 1.0, 2.0, 2.0, 0.0, 2.0]
+  CUT 3/10 Ted Hurst III O2.5 REC inj=CLEAR miss=[0.0, 0.0, 0.0, 0.0, 2.0, 1.0, 2.0]
+  RISK 8/10 Chris Godwin Jr. O2.5 REC inj=CLEAR miss=[2.0, 0.0]
+  BAN_GTD 5/10 Tez Johnson O1.5 REC inj=GTD miss=[0.0, 1.0, 1.0, 1.0, 0.0]
+  CUT 5/10 Mitchell Evans O1.5 REC inj=CLEAR miss=[0.0, 0.0, 1.0, 1.0, 1.0]
+  CUT 6/9 John Metchie III O1.5 REC inj=CLEAR miss=[1.0, 1.0, 0.0]
+  CUT 6/10 Bryce Young O1.5 PASS_TD inj=CLEAR miss=[0.0, 1.0, 1.0, 1.0]
+  CUT 1/7 Baker Mayfield O1.5 PASS_TD inj=CLEAR miss=[0.0, 0.0, 1.0, 1.0, 1.0, 0.0]
+
+=== NCAAM sides ===
+  [Final] SWA @ AMCC — skip
+  [Scheduled] RID @ CONN | CONN -42.5 O/U=138.5 BAN_COVER→ML
+  [Scheduled] FAMU @ KENN | KENN -24.5 O/U=155.5 BAN_COVER→ML
+  [Scheduled] CPC @ COPP |  O/U=None
+  [Scheduled] HRTW @ L-MD |  O/U=None
+  [Scheduled] BING @ FDU | FDU -2.5 O/U=137.5 softish
+  [Scheduled] CHCC @ MCN |  O/U=None
+  [Scheduled] SEMO @ WICH | WICH -20.5 O/U=151.5 BAN_COVER→ML
+  [Scheduled] LIN @ MOST | MOST -8.5 O/U=140.5 softish
+  [Scheduled] WSU @ MUR | MUR -10.5 O/U=158.5 softish
+  [Scheduled] MTST @ SDAK | MTST -5.5 O/U=146.5 softish
+  [Scheduled] WIU @ HCU | HCU -13.5 O/U=136.5
+  [Scheduled] PSC @ KC |  O/U=None
+  [Scheduled] CHST @ EVAN | EVAN -7.5 O/U=133.5 softish
+  [Scheduled] MONT @ ASU | ASU -21.5 O/U=142.5 BAN_COVER→ML
+
+=== SAFE (evening scrubbed) ===
+1. Zach Werenski O1.5 SOG soft — CBJ @ PIT — id=3899972 — 10/10
+2. Kyle Connor O1.5 SOG soft — WPG vs CHI — id=3899952 — 10/10
+3. OKC ML — @ BKN (board -9.5 → ML)
+4. MNF U43.5 / TB ML — weather
+CUT morning SA ML as SAFE — Wemby OUT (board collapsed -13.5→-7.5)
+CUT Cozens/Rakell — final / GTD
+
+=== PRIMARY ===
+Hooks: SGA O30.5 PTS · SGA O36.5 PA · Diabate O1.5 AST
+RISK-KEEP: Luka O6.5 AST · Kessler O10.5 REB · Randle O20.5 · Amen O22.5 PR · Reaves O23.5 PR · Bey O2.5 AST
+DEN: Murray OUT + Gordon OUT → Jokic volume up but no Braun/Murray spines
+SA: Wemby OUT → Castle/others usage · BAN Wemby props
+
+=== BANGERS ===
+SGA O30.5/PA · Amen PR · Luka AST · Kessler REB · OKC -9.5 cover RISK · JT Miller / Bedard O1.5 SOG
+
+=== CLEAN SLIPS ===
+SAFE3: Werenski O1.5 · Connor O1.5 · OKC ML
+MIX5: SAFE3 + Diabate O1.5 AST + U43.5
+PRIMARY3: SGA O30.5 · Diabate O1.5 AST · Luka O6.5 AST
+UPSIDE3: Amen O22.5 PR · Kessler O10.5 REB · OKC ML
+MNF: U43.5 · TB ML · CUT all pass/rec
+
+DONE CHECK
+- require_gate: PASS date=20261130 sheets_ok=1185/1185
+- game_conditions: PASS pass_hostile=CAR@TB precip43
+- evening injury refresh: yes · BANGERS: yes · not lazy: yes

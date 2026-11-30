@@ -1,0 +1,47 @@
+{
+  "date": "20261130",
+  "when": "evening",
+  "gate": "PASS",
+  "sheets": "1185/1185",
+  "pass_hostile": [
+    "CAR @ TB"
+  ],
+  "ban_out": [
+    "Aaron Gordon",
+    "Christian Braun",
+    "DeMar DeRozan",
+    "Dylan Harper",
+    "Herbert Jones",
+    "Jamal Murray",
+    "Logan Cooley",
+    "Paul George",
+    "Trey Murphy III",
+    "Victor Wembanyama",
+    "Yves Missi",
+    "Zach LaVine"
+  ],
+  "ban_gtd": [
+    "Daniel Gafford",
+    "Jaime Jaquez Jr.",
+    "Kevin Huerter",
+    "Logan Stankoven",
+    "Owen Tippett",
+    "Paul Reed",
+    "Rickard Rakell",
+    "Tez Johnson"
+  ],
+  "hooks": [
+    "SGA O30.5 PTS",
+    "SGA O36.5 PA",
+    "Diabate O1.5 AST"
+  ],
+  "safe": [
+    "Werenski O1.5 SOG",
+    "Connor O1.5 SOG",
+    "OKC ML",
+    "MNF Under/TB ML"
+  ],
+  "final_skip": [
+    "OTT @ NSH"
+  ]
+}
