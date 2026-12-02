@@ -1,0 +1,6001 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T23:20:15.795057+00:00",
+  "method": "from-scratch NCAAM edges: predictor vs market + L10 cover/totals + props",
+  "n_open_pre": 66,
+  "n_with_odds": 60,
+  "board": [
+    {
+      "id": "401921877",
+      "game": "MINN @ MSU",
+      "names": "Minnesota Golden Gophers @ Michigan State Spartans",
+      "start": "2026-12-02T23:30Z",
+      "details": "MSU -8.5",
+      "ou": 137.5,
+      "ml": {
+        "away": "+300",
+        "home": "-380"
+      },
+      "records": {
+        "away": "7-1",
+        "home": "6-1"
+      },
+      "model": {
+        "home": 83.5,
+        "away": 16.5,
+        "fav": "MSU",
+        "fav_pct": 83.5
+      },
+      "market": {
+        "fav": "MSU",
+        "dog": "MINN",
+        "line": -8.5,
+        "abs": 8.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 7,
+        "fav_n": 7,
+        "dog_n": 8,
+        "fav_cover": "4/7",
+        "dog_cover": "7/8",
+        "away_l5_m": [
+          30,
+          36,
+          15,
+          15,
+          -12
+        ],
+        "home_l5_m": [
+          6,
+          34,
+          -15,
+          21,
+          3
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 2,
+        "n": 7,
+        "pace": 161.46428571428572,
+        "combos": [
+          172.0,
+          154.0,
+          170.0,
+          205.0,
+          131.0,
+          168.0,
+          124.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "MSU ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 84% \u00b7 win then cover"
+        }
+      ]
+    },
+    {
+      "id": "401925842",
+      "game": "UMES @ STBK",
+      "names": "Maryland Eastern Shore Hawks @ Stony Brook Seawolves",
+      "start": "2026-12-02T23:30Z",
+      "details": "STBK -17.5",
+      "ou": 131.5,
+      "ml": {
+        "away": "+1100",
+        "home": "-2100"
+      },
+      "records": {
+        "away": "2-8",
+        "home": "5-2"
+      },
+      "model": {
+        "home": 93.5,
+        "away": 6.5,
+        "fav": "STBK",
+        "fav_pct": 93.5
+      },
+      "market": {
+        "fav": "STBK",
+        "dog": "UMES",
+        "line": -17.5,
+        "abs": 17.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 2,
+        "fav_n": 7,
+        "dog_n": 10,
+        "fav_cover": "2/7",
+        "dog_cover": "4/10",
+        "away_l5_m": [
+          -44,
+          10,
+          -20,
+          -4,
+          -18
+        ],
+        "home_l5_m": [
+          -10,
+          57,
+          15,
+          6,
+          5
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 3,
+        "n": 7,
+        "pace": 137.72857142857143,
+        "combos": [
+          151.0,
+          112.0,
+          98.0,
+          191.0,
+          128.0,
+          134.0,
+          142.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "STBK ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 94% \u00b7 prefer ML over -17.5"
+        }
+      ]
+    },
+    {
+      "id": "401919205",
+      "game": "RMU @ IUIN",
+      "names": "Robert Morris Colonials @ IU Indianapolis Jaguars",
+      "start": "2026-12-02T23:30Z",
+      "details": "IUIN -2.5",
+      "ou": 150.5,
+      "ml": {
+        "away": "+114",
+        "home": "-135"
+      },
+      "records": {
+        "away": "2-6",
+        "home": "4-4"
+      },
+      "model": {
+        "home": 46.2,
+        "away": 53.8,
+        "fav": "RMU",
+        "fav_pct": 53.8
+      },
+      "market": {
+        "fav": "IUIN",
+        "dog": "RMU",
+        "line": -2.5,
+        "abs": 2.5,
+        "agree": false
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 2,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "3/8",
+        "dog_cover": "2/8",
+        "away_l5_m": [
+          49,
+          -7,
+          5,
+          -25,
+          -11
+        ],
+        "home_l5_m": [
+          -4,
+          -7,
+          20,
+          -5,
+          -31
+        ]
+      },
+      "total_stats": {
+        "O": 3,
+        "U": 5,
+        "n": 8,
+        "pace": 146.25,
+        "combos": [
+          162.0,
+          131.0,
+          127.0,
+          169.0,
+          150.0,
+          165.0,
+          144.0,
+          122.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401911037",
+      "game": "MASS @ EMU",
+      "names": "Massachusetts Minutemen @ Eastern Michigan Eagles",
+      "start": "2026-12-02T23:30Z",
+      "details": "EMU -1.5",
+      "ou": 134.5,
+      "ml": {
+        "away": "+110",
+        "home": "-130"
+      },
+      "records": {
+        "away": "4-2",
+        "home": "5-2"
+      },
+      "model": {
+        "home": 58.4,
+        "away": 41.6,
+        "fav": "EMU",
+        "fav_pct": 58.4
+      },
+      "market": {
+        "fav": "EMU",
+        "dog": "MASS",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 4,
+        "fav_n": 7,
+        "dog_n": 6,
+        "fav_cover": "4/7",
+        "dog_cover": "4/6",
+        "away_l5_m": [
+          -16,
+          10,
+          -4,
+          32,
+          4
+        ],
+        "home_l5_m": [
+          64,
+          37,
+          2,
+          4,
+          -18
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 2,
+        "n": 6,
+        "pace": 143.4047619047619,
+        "combos": [
+          124.0,
+          163.0,
+          171.0,
+          149.0,
+          136.0,
+          120.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401909518",
+      "game": "UML @ GTWN",
+      "names": "UMass Lowell River Hawks @ Georgetown Hoyas",
+      "start": "2026-12-02T23:30Z",
+      "details": "GTWN -18.5",
+      "ou": 148.5,
+      "ml": {
+        "away": "+1300",
+        "home": "-2800"
+      },
+      "records": {
+        "away": "6-3",
+        "home": "6-2"
+      },
+      "model": {
+        "home": 87.4,
+        "away": 12.6,
+        "fav": "GTWN",
+        "fav_pct": 87.4
+      },
+      "market": {
+        "fav": "GTWN",
+        "dog": "UML",
+        "line": -18.5,
+        "abs": 18.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 6,
+        "fav_n": 8,
+        "dog_n": 9,
+        "fav_cover": "3/8",
+        "dog_cover": "9/9",
+        "away_l5_m": [
+          15,
+          -10,
+          17,
+          3,
+          -7
+        ],
+        "home_l5_m": [
+          7,
+          31,
+          24,
+          -9,
+          -12
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 3,
+        "n": 8,
+        "pace": 153.77777777777777,
+        "combos": [
+          151.0,
+          149.0,
+          145.0,
+          151.0,
+          152.0,
+          156.0,
+          146.0,
+          132.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "GTWN ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 87% \u00b7 prefer ML over -18.5"
+        },
+        {
+          "pick": "UML +18.5",
+          "tag": "LEAN",
+          "kind": "soft_teen",
+          "why": "fav cover only 3/8"
+        }
+      ]
+    },
+    {
+      "id": "401926735",
+      "game": "UTM @ EKU",
+      "names": "UT Martin Skyhawks @ Eastern Kentucky Colonels",
+      "start": "2026-12-03T00:00Z",
+      "details": "UTM -3.5",
+      "ou": 147.5,
+      "ml": {
+        "away": "-180",
+        "home": "+150"
+      },
+      "records": {
+        "away": "6-3",
+        "home": "5-4"
+      },
+      "model": {
+        "home": 43.2,
+        "away": 56.8,
+        "fav": "UTM",
+        "fav_pct": 56.8
+      },
+      "market": {
+        "fav": "UTM",
+        "dog": "EKU",
+        "line": -3.5,
+        "abs": 3.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 5,
+        "fav_n": 9,
+        "dog_n": 9,
+        "fav_cover": "5/9",
+        "dog_cover": "6/9",
+        "away_l5_m": [
+          84,
+          3,
+          -2,
+          9,
+          43
+        ],
+        "home_l5_m": [
+          16,
+          -3,
+          29,
+          -13,
+          -25
+        ]
+      },
+      "total_stats": {
+        "O": 9,
+        "U": 0,
+        "n": 9,
+        "pace": 178.11111111111111,
+        "combos": [
+          203.0,
+          180.0,
+          153.0,
+          192.0,
+          193.0,
+          152.0,
+          190.0,
+          162.0,
+          178.0
+        ]
+      },
+      "edges": [
+        "OVER"
+      ],
+      "plays": [
+        {
+          "pick": "OVER 147.5",
+          "tag": "RISK-KEEP",
+          "kind": "total",
+          "why": "O 9/9 pacePF\u2248178.1"
+        }
+      ]
+    },
+    {
+      "id": "401926146",
+      "game": "SIUE @ INST",
+      "names": "SIU Edwardsville Cougars @ Indiana State Sycamores",
+      "start": "2026-12-03T00:00Z",
+      "details": "INST -4.5",
+      "ou": 137.5,
+      "ml": {
+        "away": "+170",
+        "home": "-205"
+      },
+      "records": {
+        "away": "4-5",
+        "home": "4-4"
+      },
+      "model": {
+        "home": 80.2,
+        "away": 19.8,
+        "fav": "INST",
+        "fav_pct": 80.2
+      },
+      "market": {
+        "fav": "INST",
+        "dog": "SIUE",
+        "line": -4.5,
+        "abs": 4.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 4,
+        "fav_n": 8,
+        "dog_n": 9,
+        "fav_cover": "2/8",
+        "dog_cover": "6/9",
+        "away_l5_m": [
+          -43,
+          -5,
+          19,
+          -3,
+          16
+        ],
+        "home_l5_m": [
+          72,
+          -10,
+          -10,
+          1,
+          50
+        ]
+      },
+      "total_stats": {
+        "O": 6,
+        "U": 2,
+        "n": 8,
+        "pace": 149.77777777777777,
+        "combos": [
+          155.0,
+          146.0,
+          131.0,
+          156.0,
+          154.0,
+          123.0,
+          142.0,
+          172.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "INST ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 80% \u00b7 win then cover"
+        }
+      ]
+    },
+    {
+      "id": "401925711",
+      "game": "WIN @ SCST",
+      "names": "Winthrop Eagles @ South Carolina State Bulldogs",
+      "start": "2026-12-03T00:00Z",
+      "details": "WIN -1.5",
+      "ou": 157.5,
+      "ml": {
+        "away": "-122",
+        "home": "+102"
+      },
+      "records": {
+        "away": "1-7",
+        "home": "3-5"
+      },
+      "model": {
+        "home": 45.4,
+        "away": 54.6,
+        "fav": "WIN",
+        "fav_pct": 54.6
+      },
+      "market": {
+        "fav": "WIN",
+        "dog": "SCST",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 1,
+        "dog_w": 3,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "1/8",
+        "dog_cover": "3/8",
+        "away_l5_m": [
+          -4,
+          -11,
+          -5,
+          -50,
+          39
+        ],
+        "home_l5_m": [
+          -40,
+          -24,
+          -16,
+          -2,
+          -26
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 4,
+        "n": 8,
+        "pace": 156.125,
+        "combos": [
+          192.0,
+          168.0,
+          161.0,
+          131.0,
+          145.0,
+          149.0,
+          143.0,
+          160.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401924780",
+      "game": "SPU @ MAN",
+      "names": "Saint Peter's Peacocks @ Manhattan Jaspers",
+      "start": "2026-12-03T00:00Z",
+      "details": "MAN -3.5",
+      "ou": 129.5,
+      "ml": {
+        "away": "+145",
+        "home": "-175"
+      },
+      "records": {
+        "away": "0-7",
+        "home": "3-5"
+      },
+      "model": {
+        "home": 68.5,
+        "away": 31.5,
+        "fav": "MAN",
+        "fav_pct": 68.5
+      },
+      "market": {
+        "fav": "MAN",
+        "dog": "SPU",
+        "line": -3.5,
+        "abs": 3.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 3,
+        "dog_w": 0,
+        "fav_n": 8,
+        "dog_n": 7,
+        "fav_cover": "3/8",
+        "dog_cover": "2/7",
+        "away_l5_m": [
+          -2,
+          -36,
+          -15,
+          -15,
+          -21
+        ],
+        "home_l5_m": [
+          -14,
+          -19,
+          -52,
+          11,
+          26
+        ]
+      },
+      "total_stats": {
+        "O": 2,
+        "U": 5,
+        "n": 7,
+        "pace": 115.26785714285714,
+        "combos": [
+          110.0,
+          123.0,
+          114.0,
+          102.0,
+          105.0,
+          133.0,
+          130.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401923264",
+      "game": "FAU @ FIU",
+      "names": "Florida Atlantic Owls @ Florida International Panthers",
+      "start": "2026-12-03T00:00Z",
+      "details": "FIU -1.5",
+      "ou": 164.5,
+      "ml": {
+        "away": "+105",
+        "home": "-125"
+      },
+      "records": {
+        "away": "5-2",
+        "home": "5-2"
+      },
+      "model": {
+        "home": 58.3,
+        "away": 41.7,
+        "fav": "FIU",
+        "fav_pct": 58.3
+      },
+      "market": {
+        "fav": "FIU",
+        "dog": "FAU",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 5,
+        "fav_n": 7,
+        "dog_n": 7,
+        "fav_cover": "5/7",
+        "dog_cover": "5/7",
+        "away_l5_m": [
+          5,
+          15,
+          10,
+          11,
+          -6
+        ],
+        "home_l5_m": [
+          9,
+          -12,
+          4,
+          15,
+          -4
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 3,
+        "n": 7,
+        "pace": 168.0,
+        "combos": [
+          175.0,
+          156.0,
+          184.0,
+          160.0,
+          165.0,
+          176.0,
+          160.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401922510",
+      "game": "VAL @ UIC",
+      "names": "Valparaiso Beacons @ UIC Flames",
+      "start": "2026-12-03T00:00Z",
+      "details": "UIC -3.5",
+      "ou": 140.5,
+      "ml": {
+        "away": "+160",
+        "home": "-192"
+      },
+      "records": {
+        "away": "5-2",
+        "home": "5-3"
+      },
+      "model": {
+        "home": 68.0,
+        "away": 32.0,
+        "fav": "UIC",
+        "fav_pct": 68.0
+      },
+      "market": {
+        "fav": "UIC",
+        "dog": "VAL",
+        "line": -3.5,
+        "abs": 3.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 5,
+        "fav_n": 8,
+        "dog_n": 7,
+        "fav_cover": "5/8",
+        "dog_cover": "5/7",
+        "away_l5_m": [
+          -12,
+          71,
+          5,
+          -10,
+          10
+        ],
+        "home_l5_m": [
+          -23,
+          8,
+          -11,
+          -1,
+          17
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 2,
+        "n": 7,
+        "pace": 156.07142857142856,
+        "combos": [
+          159.0,
+          165.0,
+          130.0,
+          166.0,
+          137.0,
+          156.0,
+          157.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401922233",
+      "game": "CCU @ QUC",
+      "names": "Coastal Carolina Chanticleers @ Queens University Royals",
+      "start": "2026-12-03T00:00Z",
+      "details": "QUC -4.5",
+      "ou": 158.5,
+      "ml": {
+        "away": "+180",
+        "home": "-218"
+      },
+      "records": {
+        "away": "3-5",
+        "home": "3-5"
+      },
+      "model": {
+        "home": 70.8,
+        "away": 29.2,
+        "fav": "QUC",
+        "fav_pct": 70.8
+      },
+      "market": {
+        "fav": "QUC",
+        "dog": "CCU",
+        "line": -4.5,
+        "abs": 4.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 3,
+        "dog_w": 3,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "2/8",
+        "dog_cover": "5/8",
+        "away_l5_m": [
+          49,
+          -8,
+          -27,
+          -4,
+          3
+        ],
+        "home_l5_m": [
+          -16,
+          5,
+          -31,
+          -9,
+          -35
+        ]
+      },
+      "total_stats": {
+        "O": 3,
+        "U": 5,
+        "n": 8,
+        "pace": 150.75,
+        "combos": [
+          173.0,
+          148.0,
+          133.0,
+          185.0,
+          178.0,
+          126.0,
+          143.0,
+          120.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401921749",
+      "game": "MONM @ CIN",
+      "names": "Monmouth Hawks @ Cincinnati Bearcats",
+      "start": "2026-12-03T00:00Z",
+      "details": "CIN -25.5",
+      "ou": 147.5,
+      "ml": {
+        "away": "+2000",
+        "home": "-6500"
+      },
+      "records": {
+        "away": "1-6",
+        "home": "7-1"
+      },
+      "model": {
+        "home": 97.5,
+        "away": 2.5,
+        "fav": "CIN",
+        "fav_pct": 97.5
+      },
+      "market": {
+        "fav": "CIN",
+        "dog": "MONM",
+        "line": -25.5,
+        "abs": 25.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 7,
+        "dog_w": 1,
+        "fav_n": 8,
+        "dog_n": 7,
+        "fav_cover": "2/8",
+        "dog_cover": "6/7",
+        "away_l5_m": [
+          4,
+          -5,
+          -11,
+          -40,
+          -11
+        ],
+        "home_l5_m": [
+          23,
+          37,
+          10,
+          2,
+          11
+        ]
+      },
+      "total_stats": {
+        "O": 2,
+        "U": 5,
+        "n": 7,
+        "pace": 144.89285714285714,
+        "combos": [
+          144.0,
+          127.0,
+          169.0,
+          167.0,
+          142.0,
+          128.0,
+          138.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "CIN ML",
+          "tag": "RISK-KEEP",
+          "kind": "monster_ml",
+          "why": "model 98% \u00b7 no \u226520.5 spine"
+        }
+      ]
+    },
+    {
+      "id": "401921268",
+      "game": "L-MD @ DAY",
+      "names": "Loyola Maryland Greyhounds @ Dayton Flyers",
+      "start": "2026-12-03T00:00Z",
+      "details": "DAY -22.5",
+      "ou": 139.5,
+      "ml": {
+        "away": "+2500",
+        "home": "-9000"
+      },
+      "records": {
+        "away": "3-5",
+        "home": "4-4"
+      },
+      "model": {
+        "home": 96.2,
+        "away": 3.8,
+        "fav": "DAY",
+        "fav_pct": 96.2
+      },
+      "market": {
+        "fav": "DAY",
+        "dog": "L-MD",
+        "line": -22.5,
+        "abs": 22.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 3,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "2/8",
+        "dog_cover": "6/8",
+        "away_l5_m": [
+          -30,
+          -2,
+          -42,
+          17,
+          8
+        ],
+        "home_l5_m": [
+          -23,
+          25,
+          17,
+          -24,
+          8
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 4,
+        "n": 8,
+        "pace": 143.25,
+        "combos": [
+          147.0,
+          133.0,
+          195.0,
+          132.0,
+          149.0,
+          124.0,
+          126.0,
+          140.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "DAY ML",
+          "tag": "RISK-KEEP",
+          "kind": "monster_ml",
+          "why": "model 96% \u00b7 no \u226520.5 spine"
+        }
+      ]
+    },
+    {
+      "id": "401921032",
+      "game": "GASO @ UPST",
+      "names": "Georgia Southern Eagles @ South Carolina Upstate Spartans",
+      "start": "2026-12-03T00:00Z",
+      "details": "GASO -3.5",
+      "ou": 155.5,
+      "ml": {
+        "away": "-175",
+        "home": "+145"
+      },
+      "records": {
+        "away": "3-6",
+        "home": "3-7"
+      },
+      "model": {
+        "home": 40.7,
+        "away": 59.3,
+        "fav": "GASO",
+        "fav_pct": 59.3
+      },
+      "market": {
+        "fav": "GASO",
+        "dog": "UPST",
+        "line": -3.5,
+        "abs": 3.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 3,
+        "dog_w": 3,
+        "fav_n": 9,
+        "dog_n": 10,
+        "fav_cover": "3/9",
+        "dog_cover": "3/10",
+        "away_l5_m": [
+          -7,
+          7,
+          5,
+          -15,
+          -7
+        ],
+        "home_l5_m": [
+          -10,
+          -19,
+          -18,
+          9,
+          10
+        ]
+      },
+      "total_stats": {
+        "O": 2,
+        "U": 7,
+        "n": 9,
+        "pace": 151.88888888888889,
+        "combos": [
+          137.0,
+          139.0,
+          195.0,
+          147.0,
+          142.0,
+          152.0,
+          138.0,
+          154.0,
+          166.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401920907",
+      "game": "BUCK @ DEL",
+      "names": "Bucknell Bison @ Delaware Blue Hens",
+      "start": "2026-12-03T00:00Z",
+      "details": "DEL -6.5",
+      "ou": 138.5,
+      "ml": {
+        "away": "+210",
+        "home": "-258"
+      },
+      "records": {
+        "away": "1-8",
+        "home": "4-4"
+      },
+      "model": {
+        "home": 87.7,
+        "away": 12.3,
+        "fav": "DEL",
+        "fav_pct": 87.7
+      },
+      "market": {
+        "fav": "DEL",
+        "dog": "BUCK",
+        "line": -6.5,
+        "abs": 6.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 1,
+        "fav_n": 8,
+        "dog_n": 9,
+        "fav_cover": "2/8",
+        "dog_cover": "3/9",
+        "away_l5_m": [
+          4,
+          -6,
+          -21,
+          -3,
+          -15
+        ],
+        "home_l5_m": [
+          6,
+          46,
+          5,
+          -37,
+          -5
+        ]
+      },
+      "total_stats": {
+        "O": 3,
+        "U": 5,
+        "n": 8,
+        "pace": 143.34722222222223,
+        "combos": [
+          167.0,
+          125.0,
+          120.0,
+          117.0,
+          180.0,
+          168.0,
+          134.0,
+          137.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "DEL ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 88% \u00b7 win then cover"
+        }
+      ]
+    },
+    {
+      "id": "401920870",
+      "game": "NAVY @ NJIT",
+      "names": "Navy Midshipmen @ NJIT Highlanders",
+      "start": "2026-12-03T00:00Z",
+      "details": "NJIT -1.5",
+      "ou": 132.5,
+      "ml": {
+        "away": "+100",
+        "home": "-120"
+      },
+      "records": {
+        "away": "6-4",
+        "home": "1-9"
+      },
+      "model": {
+        "home": 40.3,
+        "away": 59.7,
+        "fav": "NAVY",
+        "fav_pct": 59.7
+      },
+      "market": {
+        "fav": "NJIT",
+        "dog": "NAVY",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": false
+      },
+      "form": {
+        "fav_w": 1,
+        "dog_w": 6,
+        "fav_n": 10,
+        "dog_n": 10,
+        "fav_cover": "1/10",
+        "dog_cover": "6/10",
+        "away_l5_m": [
+          -31,
+          -3,
+          51,
+          -16,
+          1
+        ],
+        "home_l5_m": [
+          -3,
+          -12,
+          -20,
+          -11,
+          -5
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 6,
+        "n": 10,
+        "pace": 130.3,
+        "combos": [
+          97.0,
+          115.0,
+          156.0,
+          145.0,
+          107.0,
+          113.0,
+          132.0,
+          156.0,
+          129.0,
+          153.0
+        ]
+      },
+      "edges": [
+        "MODEL\u2260MARKET"
+      ],
+      "plays": [
+        {
+          "pick": "NAVY +1.5",
+          "tag": "EDGE",
+          "kind": "model_dog_gets_pts",
+          "why": "model 60% on NAVY but market favors NJIT -1.5"
+        }
+      ]
+    },
+    {
+      "id": "401920860",
+      "game": "UNCW @ MRSH",
+      "names": "UNC Wilmington Seahawks @ Marshall Thundering Herd",
+      "start": "2026-12-03T00:00Z",
+      "details": "UNCW -2.5",
+      "ou": 156.5,
+      "ml": {
+        "away": "-148",
+        "home": "+124"
+      },
+      "records": {
+        "away": "8-1",
+        "home": "4-4"
+      },
+      "model": {
+        "home": 57.1,
+        "away": 42.9,
+        "fav": "MRSH",
+        "fav_pct": 57.1
+      },
+      "market": {
+        "fav": "UNCW",
+        "dog": "MRSH",
+        "line": -2.5,
+        "abs": 2.5,
+        "agree": false
+      },
+      "form": {
+        "fav_w": 8,
+        "dog_w": 4,
+        "fav_n": 9,
+        "dog_n": 8,
+        "fav_cover": "7/9",
+        "dog_cover": "4/8",
+        "away_l5_m": [
+          -1,
+          9,
+          9,
+          2,
+          3
+        ],
+        "home_l5_m": [
+          -3,
+          12,
+          -16,
+          6,
+          29
+        ]
+      },
+      "total_stats": {
+        "O": 6,
+        "U": 2,
+        "n": 8,
+        "pace": 165.5,
+        "combos": [
+          170.0,
+          167.0,
+          174.0,
+          185.0,
+          156.0,
+          158.0,
+          132.0,
+          171.0
+        ]
+      },
+      "edges": [
+        "MODEL\u2260MARKET"
+      ],
+      "plays": [
+        {
+          "pick": "MRSH +2.5",
+          "tag": "EDGE",
+          "kind": "model_dog_gets_pts",
+          "why": "model 57% on MRSH but market favors UNCW -2.5"
+        }
+      ]
+    },
+    {
+      "id": "401920748",
+      "game": "HC @ NE",
+      "names": "Holy Cross Crusaders @ Northeastern Huskies",
+      "start": "2026-12-03T00:00Z",
+      "details": "NE -14.5",
+      "ou": 154.5,
+      "ml": {
+        "away": "+800",
+        "home": "-1350"
+      },
+      "records": {
+        "away": "1-7",
+        "home": "2-6"
+      },
+      "model": {
+        "home": 87.6,
+        "away": 12.4,
+        "fav": "NE",
+        "fav_pct": 87.6
+      },
+      "market": {
+        "fav": "NE",
+        "dog": "HC",
+        "line": -14.5,
+        "abs": 14.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 2,
+        "dog_w": 1,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "0/8",
+        "dog_cover": "6/8",
+        "away_l5_m": [
+          -2,
+          -11,
+          -12,
+          2,
+          -6
+        ],
+        "home_l5_m": [
+          11,
+          -7,
+          -13,
+          -37,
+          -4
+        ]
+      },
+      "total_stats": {
+        "O": 0,
+        "U": 8,
+        "n": 8,
+        "pace": 137.5,
+        "combos": [
+          144.0,
+          138.0,
+          141.0,
+          144.0,
+          140.0,
+          147.0,
+          121.0,
+          125.0
+        ]
+      },
+      "edges": [
+        "UNDER"
+      ],
+      "plays": [
+        {
+          "pick": "NE ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 88% \u00b7 prefer ML over -14.5"
+        },
+        {
+          "pick": "HC +14.5",
+          "tag": "LEAN",
+          "kind": "soft_teen",
+          "why": "fav cover only 0/8"
+        },
+        {
+          "pick": "UNDER 154.5",
+          "tag": "LEAN",
+          "kind": "total",
+          "why": "U 8/8 pacePF\u2248137.5"
+        }
+      ]
+    },
+    {
+      "id": "401920743",
+      "game": "CAM @ LONG",
+      "names": "Campbell Fighting Camels @ Longwood Lancers",
+      "start": "2026-12-03T00:00Z",
+      "details": "LONG -1.5",
+      "ou": 154.5,
+      "ml": {
+        "away": "-102",
+        "home": "-118"
+      },
+      "records": {
+        "away": "3-4",
+        "home": "5-4"
+      },
+      "model": {
+        "home": 61.6,
+        "away": 38.5,
+        "fav": "LONG",
+        "fav_pct": 61.6
+      },
+      "market": {
+        "fav": "LONG",
+        "dog": "CAM",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 3,
+        "fav_n": 9,
+        "dog_n": 7,
+        "fav_cover": "5/9",
+        "dog_cover": "3/7",
+        "away_l5_m": [
+          -15,
+          16,
+          -9,
+          10,
+          4
+        ],
+        "home_l5_m": [
+          -6,
+          6,
+          -6,
+          -35,
+          18
+        ]
+      },
+      "total_stats": {
+        "O": 3,
+        "U": 4,
+        "n": 7,
+        "pace": 155.4920634920635,
+        "combos": [
+          144.0,
+          172.0,
+          127.0,
+          175.0,
+          146.0,
+          138.0,
+          156.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401920239",
+      "game": "DART @ DAV",
+      "names": "Dartmouth Big Green @ Davidson Wildcats",
+      "start": "2026-12-03T00:00Z",
+      "details": "DAV -14.5",
+      "ou": 139.5,
+      "ml": {
+        "away": "+850",
+        "home": "-1450"
+      },
+      "records": {
+        "away": "4-4",
+        "home": "6-2"
+      },
+      "model": {
+        "home": 92.2,
+        "away": 7.8,
+        "fav": "DAV",
+        "fav_pct": 92.2
+      },
+      "market": {
+        "fav": "DAV",
+        "dog": "DART",
+        "line": -14.5,
+        "abs": 14.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 4,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "4/8",
+        "dog_cover": "7/8",
+        "away_l5_m": [
+          9,
+          -15,
+          50,
+          -2,
+          -1
+        ],
+        "home_l5_m": [
+          -6,
+          -7,
+          31,
+          27,
+          6
+        ]
+      },
+      "total_stats": {
+        "O": 6,
+        "U": 2,
+        "n": 8,
+        "pace": 156.75,
+        "combos": [
+          145.0,
+          195.0,
+          133.0,
+          143.0,
+          141.0,
+          196.0,
+          139.0,
+          162.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "DAV ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 92% \u00b7 prefer ML over -14.5"
+        }
+      ]
+    },
+    {
+      "id": "401920078",
+      "game": "GMU @ HPU",
+      "names": "George Mason Patriots @ High Point Panthers",
+      "start": "2026-12-03T00:00Z",
+      "details": "HPU -3.5",
+      "ou": 144.5,
+      "ml": {
+        "away": "+154",
+        "home": "-185"
+      },
+      "records": {
+        "away": "7-1",
+        "home": "8-0"
+      },
+      "model": {
+        "home": 71.1,
+        "away": 28.9,
+        "fav": "HPU",
+        "fav_pct": 71.1
+      },
+      "market": {
+        "fav": "HPU",
+        "dog": "GMU",
+        "line": -3.5,
+        "abs": 3.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 8,
+        "dog_w": 7,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "8/8",
+        "dog_cover": "8/8",
+        "away_l5_m": [
+          -1,
+          23,
+          11,
+          35,
+          33
+        ],
+        "home_l5_m": [
+          29,
+          10,
+          11,
+          5,
+          6
+        ]
+      },
+      "total_stats": {
+        "O": 7,
+        "U": 1,
+        "n": 8,
+        "pace": 155.0,
+        "combos": [
+          154.0,
+          131.0,
+          159.0,
+          149.0,
+          151.0,
+          158.0,
+          168.0,
+          170.0
+        ]
+      },
+      "edges": [
+        "HOT_FAV"
+      ],
+      "plays": [
+        {
+          "pick": "HPU -3.5",
+          "tag": "RISK-KEEP",
+          "kind": "form_spread",
+          "why": "hot fav W8/8 cover 8/8 model 71%"
+        }
+      ]
+    },
+    {
+      "id": "401919810",
+      "game": "COR @ LIU",
+      "names": "Cornell Big Red @ Long Island University Sharks",
+      "start": "2026-12-03T00:00Z",
+      "details": "LIU -1.5",
+      "ou": 159.5,
+      "ml": {
+        "away": "+102",
+        "home": "-122"
+      },
+      "records": {
+        "away": "5-3",
+        "home": "1-7"
+      },
+      "model": {
+        "home": 34.6,
+        "away": 65.4,
+        "fav": "COR",
+        "fav_pct": 65.4
+      },
+      "market": {
+        "fav": "LIU",
+        "dog": "COR",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": false
+      },
+      "form": {
+        "fav_w": 1,
+        "dog_w": 5,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "0/8",
+        "dog_cover": "5/8",
+        "away_l5_m": [
+          -24,
+          -9,
+          21,
+          21,
+          33
+        ],
+        "home_l5_m": [
+          -20,
+          -22,
+          -9,
+          1,
+          -3
+        ]
+      },
+      "total_stats": {
+        "O": 2,
+        "U": 6,
+        "n": 8,
+        "pace": 151.625,
+        "combos": [
+          146.0,
+          124.0,
+          179.0,
+          110.0,
+          140.0,
+          154.0,
+          207.0,
+          153.0
+        ]
+      },
+      "edges": [
+        "MODEL\u2260MARKET"
+      ],
+      "plays": [
+        {
+          "pick": "COR +1.5",
+          "tag": "EDGE",
+          "kind": "model_dog_gets_pts",
+          "why": "model 65% on COR but market favors LIU -1.5"
+        }
+      ]
+    },
+    {
+      "id": "401919204",
+      "game": "YSU @ CLE",
+      "names": "Youngstown State Penguins @ Cleveland State Vikings",
+      "start": "2026-12-03T00:00Z",
+      "details": "CLE -1.5",
+      "ou": 145.5,
+      "ml": {
+        "away": "+105",
+        "home": "-125"
+      },
+      "records": {
+        "away": "4-4",
+        "home": "4-4"
+      },
+      "model": {
+        "home": 50.4,
+        "away": 49.6,
+        "fav": "CLE",
+        "fav_pct": 50.4
+      },
+      "market": {
+        "fav": "CLE",
+        "dog": "YSU",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 4,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "3/8",
+        "dog_cover": "4/8",
+        "away_l5_m": [
+          3,
+          -37,
+          -12,
+          4,
+          30
+        ],
+        "home_l5_m": [
+          2,
+          1,
+          -8,
+          -7,
+          30
+        ]
+      },
+      "total_stats": {
+        "O": 3,
+        "U": 5,
+        "n": 8,
+        "pace": 144.75,
+        "combos": [
+          129.0,
+          168.0,
+          157.0,
+          143.0,
+          128.0,
+          130.0,
+          131.0,
+          172.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401919203",
+      "game": "DETM @ PFW",
+      "names": "Detroit Mercy Titans @ Purdue Fort Wayne Mastodons",
+      "start": "2026-12-03T00:00Z",
+      "details": "PFW -11.5",
+      "ou": 155.5,
+      "ml": {
+        "away": "+550",
+        "home": "-800"
+      },
+      "records": {
+        "away": "0-7",
+        "home": "6-2"
+      },
+      "model": {
+        "home": 88.7,
+        "away": 11.3,
+        "fav": "PFW",
+        "fav_pct": 88.7
+      },
+      "market": {
+        "fav": "PFW",
+        "dog": "DETM",
+        "line": -11.5,
+        "abs": 11.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 0,
+        "fav_n": 8,
+        "dog_n": 7,
+        "fav_cover": "3/8",
+        "dog_cover": "2/7",
+        "away_l5_m": [
+          -13,
+          -37,
+          -21,
+          -10,
+          -10
+        ],
+        "home_l5_m": [
+          12,
+          5,
+          46,
+          5,
+          5
+        ]
+      },
+      "total_stats": {
+        "O": 3,
+        "U": 4,
+        "n": 7,
+        "pace": 146.5,
+        "combos": [
+          135.0,
+          114.0,
+          158.0,
+          140.0,
+          169.0,
+          147.0,
+          175.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "PFW ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 89% \u00b7 prefer ML over -11.5"
+        }
+      ]
+    },
+    {
+      "id": "401919202",
+      "game": "NKU @ OAK",
+      "names": "Northern Kentucky Norse @ Oakland Golden Grizzlies",
+      "start": "2026-12-03T00:00Z",
+      "details": "OAK -6.5",
+      "ou": 149.5,
+      "ml": {
+        "away": "+220",
+        "home": "-270"
+      },
+      "records": {
+        "away": "3-5",
+        "home": "1-8"
+      },
+      "model": {
+        "home": 66.6,
+        "away": 33.4,
+        "fav": "OAK",
+        "fav_pct": 66.6
+      },
+      "market": {
+        "fav": "OAK",
+        "dog": "NKU",
+        "line": -6.5,
+        "abs": 6.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 1,
+        "dog_w": 3,
+        "fav_n": 9,
+        "dog_n": 8,
+        "fav_cover": "0/9",
+        "dog_cover": "4/8",
+        "away_l5_m": [
+          -62,
+          -11,
+          52,
+          -5,
+          -14
+        ],
+        "home_l5_m": [
+          -32,
+          4,
+          -3,
+          -46,
+          -31
+        ]
+      },
+      "total_stats": {
+        "O": 2,
+        "U": 6,
+        "n": 8,
+        "pace": 139.625,
+        "combos": [
+          147.0,
+          169.0,
+          135.0,
+          142.0,
+          137.0,
+          158.0,
+          128.0,
+          98.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401918997",
+      "game": "UWF @ USF",
+      "names": "West Florida Argonauts @ South Florida Bulls",
+      "start": "2026-12-03T00:00Z",
+      "details": "USF -17.5",
+      "ou": 155.5,
+      "ml": {
+        "away": "+1100",
+        "home": "-2100"
+      },
+      "records": {
+        "away": "3-6",
+        "home": "5-3"
+      },
+      "model": {
+        "home": 95.5,
+        "away": 4.5,
+        "fav": "USF",
+        "fav_pct": 95.5
+      },
+      "market": {
+        "fav": "USF",
+        "dog": "UWF",
+        "line": -17.5,
+        "abs": 17.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 3,
+        "fav_n": 8,
+        "dog_n": 9,
+        "fav_cover": "3/8",
+        "dog_cover": "8/9",
+        "away_l5_m": [
+          -2,
+          18,
+          -13,
+          -14,
+          -21
+        ],
+        "home_l5_m": [
+          10,
+          27,
+          -11,
+          33,
+          3
+        ]
+      },
+      "total_stats": {
+        "O": 6,
+        "U": 2,
+        "n": 8,
+        "pace": 167.41666666666669,
+        "combos": [
+          173.0,
+          190.0,
+          163.0,
+          140.0,
+          185.0,
+          128.0,
+          157.0,
+          159.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "USF ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 96% \u00b7 prefer ML over -17.5"
+        }
+      ]
+    },
+    {
+      "id": "401917985",
+      "game": "ULM @ LAM",
+      "names": "UL Monroe Warhawks @ Lamar Cardinals",
+      "start": "2026-12-03T00:00Z",
+      "details": "LAM -16.5",
+      "ou": 164.5,
+      "ml": {
+        "away": "+1100",
+        "home": "-2100"
+      },
+      "records": {
+        "away": "2-8",
+        "home": "4-2"
+      },
+      "model": {
+        "home": 92.0,
+        "away": 8.0,
+        "fav": "LAM",
+        "fav_pct": 92.0
+      },
+      "market": {
+        "fav": "LAM",
+        "dog": "ULM",
+        "line": -16.5,
+        "abs": 16.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 2,
+        "fav_n": 6,
+        "dog_n": 10,
+        "fav_cover": "4/6",
+        "dog_cover": "5/10",
+        "away_l5_m": [
+          -36,
+          37,
+          -12,
+          -26,
+          -20
+        ],
+        "home_l5_m": [
+          -2,
+          65,
+          30,
+          -4,
+          25
+        ]
+      },
+      "total_stats": {
+        "O": 3,
+        "U": 3,
+        "n": 6,
+        "pace": 175.93333333333334,
+        "combos": [
+          186.0,
+          133.0,
+          240.0,
+          171.0,
+          139.0,
+          155.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "LAM ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 92% \u00b7 prefer ML over -16.5"
+        }
+      ]
+    },
+    {
+      "id": "401912216",
+      "game": "AMER @ MD",
+      "names": "American University Eagles @ Maryland Terrapins",
+      "start": "2026-12-03T00:00Z",
+      "details": "MD -18.5",
+      "ou": 144.5,
+      "ml": {
+        "away": "+1200",
+        "home": "-2400"
+      },
+      "records": {
+        "away": "6-3",
+        "home": "3-5"
+      },
+      "model": {
+        "home": 91.9,
+        "away": 8.1,
+        "fav": "MD",
+        "fav_pct": 91.9
+      },
+      "market": {
+        "fav": "MD",
+        "dog": "AMER",
+        "line": -18.5,
+        "abs": 18.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 3,
+        "dog_w": 6,
+        "fav_n": 8,
+        "dog_n": 9,
+        "fav_cover": "2/8",
+        "dog_cover": "8/9",
+        "away_l5_m": [
+          31,
+          11,
+          2,
+          -3,
+          17
+        ],
+        "home_l5_m": [
+          60,
+          17,
+          -8,
+          -4,
+          -15
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 3,
+        "n": 8,
+        "pace": 150.22222222222223,
+        "combos": [
+          169.0,
+          140.0,
+          153.0,
+          199.0,
+          148.0,
+          128.0,
+          131.0,
+          151.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "MD ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 92% \u00b7 prefer ML over -18.5"
+        }
+      ]
+    },
+    {
+      "id": "401911038",
+      "game": "TOL @ OHIO",
+      "names": "Toledo Rockets @ Ohio Bobcats",
+      "start": "2026-12-03T00:00Z",
+      "details": "OHIO -2.5",
+      "ou": 159.5,
+      "ml": {
+        "away": "+120",
+        "home": "-142"
+      },
+      "records": {
+        "away": "3-4",
+        "home": "4-2"
+      },
+      "model": {
+        "home": 59.5,
+        "away": 40.5,
+        "fav": "OHIO",
+        "fav_pct": 59.5
+      },
+      "market": {
+        "fav": "OHIO",
+        "dog": "TOL",
+        "line": -2.5,
+        "abs": 2.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 3,
+        "fav_n": 6,
+        "dog_n": 7,
+        "fav_cover": "3/6",
+        "dog_cover": "4/7",
+        "away_l5_m": [
+          5,
+          -8,
+          13,
+          7,
+          -10
+        ],
+        "home_l5_m": [
+          10,
+          -18,
+          14,
+          1,
+          -8
+        ]
+      },
+      "total_stats": {
+        "O": 2,
+        "U": 4,
+        "n": 6,
+        "pace": 150.14285714285714,
+        "combos": [
+          147.0,
+          161.0,
+          130.0,
+          176.0,
+          152.0,
+          138.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401911036",
+      "game": "BUF @ WMU",
+      "names": "Buffalo Bulls @ Western Michigan Broncos",
+      "start": "2026-12-03T00:00Z",
+      "details": "WMU -6.5",
+      "ou": 145.5,
+      "ml": {
+        "away": "+240",
+        "home": "-298"
+      },
+      "records": {
+        "away": "3-4",
+        "home": "6-1"
+      },
+      "model": {
+        "home": 81.8,
+        "away": 18.2,
+        "fav": "WMU",
+        "fav_pct": 81.8
+      },
+      "market": {
+        "fav": "WMU",
+        "dog": "BUF",
+        "line": -6.5,
+        "abs": 6.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 3,
+        "fav_n": 7,
+        "dog_n": 7,
+        "fav_cover": "5/7",
+        "dog_cover": "4/7",
+        "away_l5_m": [
+          42,
+          24,
+          -9,
+          46,
+          -4
+        ],
+        "home_l5_m": [
+          16,
+          22,
+          21,
+          6,
+          52
+        ]
+      },
+      "total_stats": {
+        "O": 6,
+        "U": 1,
+        "n": 7,
+        "pace": 159.42857142857144,
+        "combos": [
+          114.0,
+          160.0,
+          194.0,
+          160.0,
+          149.0,
+          166.0,
+          173.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "WMU ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 82% \u00b7 win then cover"
+        }
+      ]
+    },
+    {
+      "id": "401911035",
+      "game": "BGSU @ KENT",
+      "names": "Bowling Green Falcons @ Kent State Golden Flashes",
+      "start": "2026-12-03T00:00Z",
+      "details": "KENT -4.5",
+      "ou": 144.5,
+      "ml": {
+        "away": "+150",
+        "home": "-180"
+      },
+      "records": {
+        "away": "4-3",
+        "home": "4-3"
+      },
+      "model": {
+        "home": 73.6,
+        "away": 26.4,
+        "fav": "KENT",
+        "fav_pct": 73.6
+      },
+      "market": {
+        "fav": "KENT",
+        "dog": "BGSU",
+        "line": -4.5,
+        "abs": 4.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 4,
+        "fav_n": 7,
+        "dog_n": 7,
+        "fav_cover": "3/7",
+        "dog_cover": "5/7",
+        "away_l5_m": [
+          12,
+          -4,
+          -18,
+          26,
+          -36
+        ],
+        "home_l5_m": [
+          -18,
+          -16,
+          7,
+          3,
+          42
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 2,
+        "n": 7,
+        "pace": 155.28571428571428,
+        "combos": [
+          151.0,
+          197.0,
+          161.0,
+          122.0,
+          137.0,
+          169.0,
+          150.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401911034",
+      "game": "CMU @ M-OH",
+      "names": "Central Michigan Chippewas @ Miami (OH) RedHawks",
+      "start": "2026-12-03T00:00Z",
+      "details": "M-OH -13.5",
+      "ou": 156.5,
+      "ml": {
+        "away": "+650",
+        "home": "-1000"
+      },
+      "records": {
+        "away": "4-3",
+        "home": "6-0"
+      },
+      "model": {
+        "home": 86.0,
+        "away": 14.0,
+        "fav": "M-OH",
+        "fav_pct": 86.0
+      },
+      "market": {
+        "fav": "M-OH",
+        "dog": "CMU",
+        "line": -13.5,
+        "abs": 13.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 4,
+        "fav_n": 6,
+        "dog_n": 7,
+        "fav_cover": "1/6",
+        "dog_cover": "4/7",
+        "away_l5_m": [
+          13,
+          11,
+          -25,
+          -22,
+          -18
+        ],
+        "home_l5_m": [
+          7,
+          8,
+          22,
+          11,
+          13
+        ]
+      },
+      "total_stats": {
+        "O": 2,
+        "U": 4,
+        "n": 6,
+        "pace": 161.73809523809524,
+        "combos": [
+          179.0,
+          171.0,
+          154.0,
+          154.0,
+          153.0,
+          155.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "M-OH ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 86% \u00b7 prefer ML over -13.5"
+        },
+        {
+          "pick": "CMU +13.5",
+          "tag": "LEAN",
+          "kind": "soft_teen",
+          "why": "fav cover only 1/6"
+        }
+      ]
+    },
+    {
+      "id": "401911033",
+      "game": "BALL @ AKR",
+      "names": "Ball State Cardinals @ Akron Zips",
+      "start": "2026-12-03T00:00Z",
+      "details": "AKR -12.5",
+      "ou": 138.5,
+      "ml": {
+        "away": "+575",
+        "home": "-850"
+      },
+      "records": {
+        "away": "3-4",
+        "home": "5-3"
+      },
+      "model": {
+        "home": 83.5,
+        "away": 16.5,
+        "fav": "AKR",
+        "fav_pct": 83.5
+      },
+      "market": {
+        "fav": "AKR",
+        "dog": "BALL",
+        "line": -12.5,
+        "abs": 12.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 3,
+        "fav_n": 8,
+        "dog_n": 7,
+        "fav_cover": "4/8",
+        "dog_cover": "5/7",
+        "away_l5_m": [
+          25,
+          -25,
+          -14,
+          58,
+          2
+        ],
+        "home_l5_m": [
+          -4,
+          45,
+          -2,
+          23,
+          -10
+        ]
+      },
+      "total_stats": {
+        "O": 3,
+        "U": 4,
+        "n": 7,
+        "pace": 150.96428571428572,
+        "combos": [
+          167.0,
+          131.0,
+          138.0,
+          181.0,
+          135.0,
+          181.0,
+          128.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "AKR ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 84% \u00b7 prefer ML over -12.5"
+        }
+      ]
+    },
+    {
+      "id": "401909546",
+      "game": "TXSO @ XAV",
+      "names": "Texas Southern Tigers @ Xavier Musketeers",
+      "start": "2026-12-03T00:00Z",
+      "details": "XAV -36.5",
+      "ou": 156.5,
+      "ml": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "records": {
+        "away": "1-7",
+        "home": "6-2"
+      },
+      "model": {
+        "home": 99.0,
+        "away": 1.0,
+        "fav": "XAV",
+        "fav_pct": 99.0
+      },
+      "market": {
+        "fav": "XAV",
+        "dog": "TXSO",
+        "line": -36.5,
+        "abs": 36.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 1,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "2/8",
+        "dog_cover": "6/8",
+        "away_l5_m": [
+          -21,
+          -5,
+          -46,
+          -5,
+          -21
+        ],
+        "home_l5_m": [
+          18,
+          8,
+          -18,
+          5,
+          -12
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 3,
+        "n": 8,
+        "pace": 153.375,
+        "combos": [
+          176.0,
+          127.0,
+          198.0,
+          159.0,
+          167.0,
+          116.0,
+          158.0,
+          126.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "XAV ML",
+          "tag": "RISK-KEEP",
+          "kind": "monster_ml",
+          "why": "model 99% \u00b7 no \u226520.5 spine"
+        }
+      ]
+    },
+    {
+      "id": "401902283",
+      "game": "PRES @ BTLR",
+      "names": "Presbyterian Blue Hose @ Butler Bulldogs",
+      "start": "2026-12-03T00:00Z",
+      "details": "BTLR -18.5",
+      "ou": 152.5,
+      "ml": {
+        "away": "+1300",
+        "home": "-2800"
+      },
+      "records": {
+        "away": "3-4",
+        "home": "5-3"
+      },
+      "model": {
+        "home": 93.3,
+        "away": 6.7,
+        "fav": "BTLR",
+        "fav_pct": 93.3
+      },
+      "market": {
+        "fav": "BTLR",
+        "dog": "PRES",
+        "line": -18.5,
+        "abs": 18.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 3,
+        "fav_n": 8,
+        "dog_n": 7,
+        "fav_cover": "4/8",
+        "dog_cover": "5/7",
+        "away_l5_m": [
+          -34,
+          4,
+          -28,
+          77,
+          2
+        ],
+        "home_l5_m": [
+          -12,
+          25,
+          7,
+          -2,
+          36
+        ]
+      },
+      "total_stats": {
+        "O": 6,
+        "U": 1,
+        "n": 7,
+        "pace": 166.16071428571428,
+        "combos": [
+          177.0,
+          158.0,
+          124.0,
+          177.0,
+          153.0,
+          197.0,
+          166.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "BTLR ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 93% \u00b7 prefer ML over -18.5"
+        }
+      ]
+    },
+    {
+      "id": "401920430",
+      "game": "UK @ UVA",
+      "names": "Kentucky Wildcats @ Virginia Cavaliers",
+      "start": "2026-12-03T00:15Z",
+      "details": "UVA -13.5",
+      "ou": 155.5,
+      "ml": {
+        "away": "+650",
+        "home": "-1000"
+      },
+      "records": {
+        "away": "4-3",
+        "home": "9-0"
+      },
+      "model": {
+        "home": 82.9,
+        "away": 17.1,
+        "fav": "UVA",
+        "fav_pct": 82.9
+      },
+      "market": {
+        "fav": "UVA",
+        "dog": "UK",
+        "line": -13.5,
+        "abs": 13.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 9,
+        "dog_w": 4,
+        "fav_n": 9,
+        "dog_n": 7,
+        "fav_cover": "6/9",
+        "dog_cover": "5/7",
+        "away_l5_m": [
+          -20,
+          1,
+          29,
+          -14,
+          -2
+        ],
+        "home_l5_m": [
+          4,
+          20,
+          42,
+          6,
+          12
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 2,
+        "n": 7,
+        "pace": 167.20634920634922,
+        "combos": [
+          176.0,
+          184.0,
+          156.0,
+          163.0,
+          191.0,
+          136.0,
+          154.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "UVA ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 83% \u00b7 prefer ML over -13.5"
+        }
+      ]
+    },
+    {
+      "id": "401921647",
+      "game": "VAN @ ND",
+      "names": "Vanderbilt Commodores @ Notre Dame Fighting Irish",
+      "start": "2026-12-03T00:15Z",
+      "details": "VAN -5.5",
+      "ou": 152.5,
+      "ml": {
+        "away": "-230",
+        "home": "+190"
+      },
+      "records": {
+        "away": "8-0",
+        "home": "8-1"
+      },
+      "model": {
+        "home": 26.0,
+        "away": 74.0,
+        "fav": "VAN",
+        "fav_pct": 74.0
+      },
+      "market": {
+        "fav": "VAN",
+        "dog": "ND",
+        "line": -5.5,
+        "abs": 5.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 8,
+        "dog_w": 8,
+        "fav_n": 8,
+        "dog_n": 9,
+        "fav_cover": "8/8",
+        "dog_cover": "8/9",
+        "away_l5_m": [
+          27,
+          46,
+          8,
+          6,
+          55
+        ],
+        "home_l5_m": [
+          -8,
+          10,
+          5,
+          18,
+          19
+        ]
+      },
+      "total_stats": {
+        "O": 8,
+        "U": 0,
+        "n": 8,
+        "pace": 176.25,
+        "combos": [
+          176.0,
+          168.0,
+          204.0,
+          167.0,
+          206.0,
+          160.0,
+          160.0,
+          181.0
+        ]
+      },
+      "edges": [
+        "HOT_FAV",
+        "OVER"
+      ],
+      "plays": [
+        {
+          "pick": "VAN -5.5",
+          "tag": "RISK-KEEP",
+          "kind": "form_spread",
+          "why": "hot fav W8/8 cover 8/8 model 74%"
+        },
+        {
+          "pick": "OVER 152.5",
+          "tag": "LEAN",
+          "kind": "total",
+          "why": "O 8/8 pacePF\u2248176.2"
+        }
+      ]
+    },
+    {
+      "id": "401919022",
+      "game": "SAM @ UAB",
+      "names": "Samford Bulldogs @ UAB Blazers",
+      "start": "2026-12-03T00:30Z",
+      "details": "UAB -5.5",
+      "ou": 159.5,
+      "ml": {
+        "away": "+200",
+        "home": "-245"
+      },
+      "records": {
+        "away": "5-2",
+        "home": "5-3"
+      },
+      "model": {
+        "home": 68.5,
+        "away": 31.5,
+        "fav": "UAB",
+        "fav_pct": 68.5
+      },
+      "market": {
+        "fav": "UAB",
+        "dog": "SAM",
+        "line": -5.5,
+        "abs": 5.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 5,
+        "fav_n": 8,
+        "dog_n": 7,
+        "fav_cover": "4/8",
+        "dog_cover": "5/7",
+        "away_l5_m": [
+          -24,
+          10,
+          3,
+          11,
+          45
+        ],
+        "home_l5_m": [
+          -3,
+          12,
+          5,
+          -15,
+          40
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 3,
+        "n": 7,
+        "pace": 164.83928571428572,
+        "combos": [
+          157.0,
+          171.0,
+          134.0,
+          168.0,
+          161.0,
+          156.0,
+          210.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401920966",
+      "game": "BELL @ MORE",
+      "names": "Bellarmine Knights @ Morehead State Eagles",
+      "start": "2026-12-03T00:45Z",
+      "details": "BELL -1.5",
+      "ou": 142.5,
+      "ml": {
+        "away": "-125",
+        "home": "+105"
+      },
+      "records": {
+        "away": "4-6",
+        "home": "3-6"
+      },
+      "model": {
+        "home": 55.1,
+        "away": 44.9,
+        "fav": "MORE",
+        "fav_pct": 55.1
+      },
+      "market": {
+        "fav": "BELL",
+        "dog": "MORE",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": false
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 3,
+        "fav_n": 10,
+        "dog_n": 9,
+        "fav_cover": "4/10",
+        "dog_cover": "3/9",
+        "away_l5_m": [
+          -17,
+          3,
+          15,
+          14,
+          -36
+        ],
+        "home_l5_m": [
+          35,
+          -14,
+          -23,
+          -2,
+          -4
+        ]
+      },
+      "total_stats": {
+        "O": 7,
+        "U": 2,
+        "n": 9,
+        "pace": 148.62222222222223,
+        "combos": [
+          127.0,
+          187.0,
+          156.0,
+          143.0,
+          163.0,
+          156.0,
+          143.0,
+          152.0,
+          133.0
+        ]
+      },
+      "edges": [
+        "MODEL\u2260MARKET"
+      ],
+      "plays": [
+        {
+          "pick": "MORE +1.5",
+          "tag": "EDGE",
+          "kind": "model_dog_gets_pts",
+          "why": "model 55% on MORE but market favors BELL -1.5"
+        }
+      ]
+    },
+    {
+      "id": "401917921",
+      "game": "CARK @ HOU",
+      "names": "Central Arkansas Bears @ Houston Cougars",
+      "start": "2026-12-03T01:00Z",
+      "details": "HOU -31.5",
+      "ou": 142.5,
+      "ml": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "records": {
+        "away": "5-3",
+        "home": "8-0"
+      },
+      "model": {
+        "home": 98.5,
+        "away": 1.6,
+        "fav": "HOU",
+        "fav_pct": 98.5
+      },
+      "market": {
+        "fav": "HOU",
+        "dog": "CARK",
+        "line": -31.5,
+        "abs": 31.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 8,
+        "dog_w": 5,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "3/8",
+        "dog_cover": "6/8",
+        "away_l5_m": [
+          -13,
+          -33,
+          15,
+          14,
+          52
+        ],
+        "home_l5_m": [
+          12,
+          10,
+          9,
+          31,
+          35
+        ]
+      },
+      "total_stats": {
+        "O": 8,
+        "U": 0,
+        "n": 8,
+        "pace": 174.125,
+        "combos": [
+          179.0,
+          146.0,
+          219.0,
+          151.0,
+          152.0,
+          174.0,
+          157.0,
+          215.0
+        ]
+      },
+      "edges": [
+        "OVER"
+      ],
+      "plays": [
+        {
+          "pick": "HOU ML",
+          "tag": "RISK-KEEP",
+          "kind": "monster_ml",
+          "why": "model 98% \u00b7 no \u226520.5 spine"
+        },
+        {
+          "pick": "OVER 142.5",
+          "tag": "LEAN",
+          "kind": "total",
+          "why": "O 8/8 pacePF\u2248174.1"
+        }
+      ]
+    },
+    {
+      "id": "401928469",
+      "game": "LT @ TXST",
+      "names": "Louisiana Tech Bulldogs @ Texas State Bobcats",
+      "start": "2026-12-03T01:00Z",
+      "details": "TXST -9.5",
+      "ou": 139.5,
+      "ml": {
+        "away": "+425",
+        "home": "-575"
+      },
+      "records": {
+        "away": "5-3",
+        "home": "10-0"
+      },
+      "model": {
+        "home": 88.0,
+        "away": 12.0,
+        "fav": "TXST",
+        "fav_pct": 88.0
+      },
+      "market": {
+        "fav": "TXST",
+        "dog": "LT",
+        "line": -9.5,
+        "abs": 9.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 10,
+        "dog_w": 5,
+        "fav_n": 10,
+        "dog_n": 8,
+        "fav_cover": "8/10",
+        "dog_cover": "7/8",
+        "away_l5_m": [
+          -3,
+          5,
+          7,
+          42,
+          -8
+        ],
+        "home_l5_m": [
+          33,
+          26,
+          27,
+          8,
+          21
+        ]
+      },
+      "total_stats": {
+        "O": 7,
+        "U": 1,
+        "n": 8,
+        "pace": 159.95,
+        "combos": [
+          157.0,
+          161.0,
+          137.0,
+          152.0,
+          163.0,
+          171.0,
+          161.0,
+          152.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "TXST ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 88% \u00b7 win then cover"
+        }
+      ]
+    },
+    {
+      "id": "401926070",
+      "game": "ILST @ EIU",
+      "names": "Illinois State Redbirds @ Eastern Illinois Panthers",
+      "start": "2026-12-03T01:00Z",
+      "details": "ILST -18.5",
+      "ou": 140.5,
+      "ml": {
+        "away": "-2400",
+        "home": "+1200"
+      },
+      "records": {
+        "away": "4-4",
+        "home": "2-7"
+      },
+      "model": {
+        "home": 6.4,
+        "away": 93.6,
+        "fav": "ILST",
+        "fav_pct": 93.6
+      },
+      "market": {
+        "fav": "ILST",
+        "dog": "EIU",
+        "line": -18.5,
+        "abs": 18.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 2,
+        "fav_n": 8,
+        "dog_n": 9,
+        "fav_cover": "2/8",
+        "dog_cover": "4/9",
+        "away_l5_m": [
+          -1,
+          17,
+          75,
+          -3,
+          12
+        ],
+        "home_l5_m": [
+          -12,
+          -46,
+          -62,
+          17,
+          -4
+        ]
+      },
+      "total_stats": {
+        "O": 6,
+        "U": 2,
+        "n": 8,
+        "pace": 154.75,
+        "combos": [
+          132.0,
+          170.0,
+          161.0,
+          155.0,
+          126.0,
+          175.0,
+          182.0,
+          147.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "ILST ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 94% \u00b7 prefer ML over -18.5"
+        }
+      ]
+    },
+    {
+      "id": "401925822",
+      "game": "COFC @ CLT",
+      "names": "Charleston Cougars @ Charlotte 49ers",
+      "start": "2026-12-03T01:00Z",
+      "details": "CLT -4.5",
+      "ou": 155.5,
+      "ml": {
+        "away": "+180",
+        "home": "-218"
+      },
+      "records": {
+        "away": "6-2",
+        "home": "6-2"
+      },
+      "model": {
+        "home": 63.1,
+        "away": 36.9,
+        "fav": "CLT",
+        "fav_pct": 63.1
+      },
+      "market": {
+        "fav": "CLT",
+        "dog": "COFC",
+        "line": -4.5,
+        "abs": 4.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 6,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "6/8",
+        "dog_cover": "6/8",
+        "away_l5_m": [
+          24,
+          -16,
+          -11,
+          14,
+          8
+        ],
+        "home_l5_m": [
+          -6,
+          7,
+          13,
+          13,
+          7
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 4,
+        "n": 8,
+        "pace": 163.75,
+        "combos": [
+          189.0,
+          189.0,
+          153.0,
+          150.0,
+          143.0,
+          140.0,
+          176.0,
+          170.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401924955",
+      "game": "HCU @ UL",
+      "names": "Houston Christian Huskies @ Louisiana Ragin' Cajuns",
+      "start": "2026-12-03T01:00Z",
+      "details": "UL -2.5",
+      "ou": 128.5,
+      "ml": {
+        "away": "+110",
+        "home": "-130"
+      },
+      "records": {
+        "away": "6-1",
+        "home": "2-5"
+      },
+      "model": {
+        "home": 59.3,
+        "away": 40.7,
+        "fav": "UL",
+        "fav_pct": 59.3
+      },
+      "market": {
+        "fav": "UL",
+        "dog": "HCU",
+        "line": -2.5,
+        "abs": 2.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 2,
+        "dog_w": 6,
+        "fav_n": 7,
+        "dog_n": 7,
+        "fav_cover": "2/7",
+        "dog_cover": "6/7",
+        "away_l5_m": [
+          11,
+          35,
+          -7,
+          26,
+          15
+        ],
+        "home_l5_m": [
+          17,
+          -21,
+          -26,
+          67,
+          -5
+        ]
+      },
+      "total_stats": {
+        "O": 7,
+        "U": 0,
+        "n": 7,
+        "pace": 149.85714285714286,
+        "combos": [
+          169.0,
+          134.0,
+          143.0,
+          164.0,
+          135.0,
+          175.0,
+          129.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401920710",
+      "game": "UNCA @ LIP",
+      "names": "UNC Asheville Bulldogs @ Lipscomb Bisons",
+      "start": "2026-12-03T01:00Z",
+      "details": "LIP -9.5",
+      "ou": 159.5,
+      "ml": {
+        "away": "+300",
+        "home": "-380"
+      },
+      "records": {
+        "away": "3-6",
+        "home": "4-6"
+      },
+      "model": {
+        "home": 78.8,
+        "away": 21.2,
+        "fav": "LIP",
+        "fav_pct": 78.8
+      },
+      "market": {
+        "fav": "LIP",
+        "dog": "UNCA",
+        "line": -9.5,
+        "abs": 9.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 3,
+        "fav_n": 10,
+        "dog_n": 9,
+        "fav_cover": "2/10",
+        "dog_cover": "6/9",
+        "away_l5_m": [
+          -1,
+          -21,
+          -3,
+          -36,
+          7
+        ],
+        "home_l5_m": [
+          -17,
+          -16,
+          25,
+          -35,
+          -22
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 5,
+        "n": 9,
+        "pace": 153.44444444444446,
+        "combos": [
+          131.0,
+          179.0,
+          163.0,
+          148.0,
+          152.0,
+          146.0,
+          169.0,
+          127.0,
+          162.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "LIP ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 79% \u00b7 win then cover"
+        }
+      ]
+    },
+    {
+      "id": "401919738",
+      "game": "CHST @ MUR",
+      "names": "Chicago State Cougars @ Murray State Racers",
+      "start": "2026-12-03T01:00Z",
+      "details": "MUR -26.5",
+      "ou": 149.5,
+      "ml": {
+        "away": "+3500",
+        "home": "-20000"
+      },
+      "records": {
+        "away": "3-7",
+        "home": "7-1"
+      },
+      "model": {
+        "home": 96.7,
+        "away": 3.3,
+        "fav": "MUR",
+        "fav_pct": 96.7
+      },
+      "market": {
+        "fav": "MUR",
+        "dog": "CHST",
+        "line": -26.5,
+        "abs": 26.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 7,
+        "dog_w": 3,
+        "fav_n": 8,
+        "dog_n": 10,
+        "fav_cover": "2/8",
+        "dog_cover": "7/10",
+        "away_l5_m": [
+          -37,
+          -8,
+          -44,
+          8,
+          -4
+        ],
+        "home_l5_m": [
+          21,
+          16,
+          -10,
+          17,
+          4
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 4,
+        "n": 8,
+        "pace": 150.475,
+        "combos": [
+          161.0,
+          174.0,
+          161.0,
+          148.0,
+          134.0,
+          145.0,
+          127.0,
+          157.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "MUR ML",
+          "tag": "RISK-KEEP",
+          "kind": "monster_ml",
+          "why": "model 97% \u00b7 no \u226520.5 spine"
+        }
+      ]
+    },
+    {
+      "id": "401911401",
+      "game": "GCU @ OKST",
+      "names": "Grand Canyon Lopes @ Oklahoma State Cowboys",
+      "start": "2026-12-03T01:00Z",
+      "details": "OKST -5.5",
+      "ou": 163.5,
+      "ml": {
+        "away": "+190",
+        "home": "-230"
+      },
+      "records": {
+        "away": "7-0",
+        "home": "6-2"
+      },
+      "model": {
+        "home": 70.8,
+        "away": 29.2,
+        "fav": "OKST",
+        "fav_pct": 70.8
+      },
+      "market": {
+        "fav": "OKST",
+        "dog": "GCU",
+        "line": -5.5,
+        "abs": 5.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 7,
+        "fav_n": 8,
+        "dog_n": 7,
+        "fav_cover": "6/8",
+        "dog_cover": "7/7",
+        "away_l5_m": [
+          28,
+          36,
+          3,
+          6,
+          20
+        ],
+        "home_l5_m": [
+          33,
+          -15,
+          26,
+          35,
+          14
+        ]
+      },
+      "total_stats": {
+        "O": 6,
+        "U": 1,
+        "n": 7,
+        "pace": 184.23214285714286,
+        "combos": [
+          221.0,
+          168.0,
+          198.0,
+          158.0,
+          197.0,
+          172.0,
+          176.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401911256",
+      "game": "UAPB @ SLU",
+      "names": "Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens",
+      "start": "2026-12-03T01:00Z",
+      "details": "SLU -43.5",
+      "ou": 161.5,
+      "ml": {
+        "away": "OFF",
+        "home": "OFF"
+      },
+      "records": {
+        "away": "0-8",
+        "home": "4-4"
+      },
+      "model": {
+        "home": 99.7,
+        "away": 0.3,
+        "fav": "SLU",
+        "fav_pct": 99.7
+      },
+      "market": {
+        "fav": "SLU",
+        "dog": "UAPB",
+        "line": -43.5,
+        "abs": 43.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 0,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "1/8",
+        "dog_cover": "4/8",
+        "away_l5_m": [
+          -14,
+          -76,
+          -31,
+          -36,
+          -36
+        ],
+        "home_l5_m": [
+          -10,
+          -17,
+          -3,
+          2,
+          -3
+        ]
+      },
+      "total_stats": {
+        "O": 1,
+        "U": 7,
+        "n": 8,
+        "pace": 139.75,
+        "combos": [
+          153.0,
+          143.0,
+          162.0,
+          118.0,
+          124.0,
+          157.0,
+          116.0,
+          145.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "SLU ML",
+          "tag": "RISK-KEEP",
+          "kind": "monster_ml",
+          "why": "model 100% \u00b7 no \u226520.5 spine"
+        }
+      ]
+    },
+    {
+      "id": "401921878",
+      "game": "OSU @ NEB",
+      "names": "Ohio State Buckeyes @ Nebraska Cornhuskers",
+      "start": "2026-12-03T01:30Z",
+      "details": "NEB -7.5",
+      "ou": 151.5,
+      "ml": {
+        "away": "+275",
+        "home": "-345"
+      },
+      "records": {
+        "away": "5-3",
+        "home": "7-0"
+      },
+      "model": {
+        "home": 79.4,
+        "away": 20.6,
+        "fav": "NEB",
+        "fav_pct": 79.4
+      },
+      "market": {
+        "fav": "NEB",
+        "dog": "OSU",
+        "line": -7.5,
+        "abs": 7.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 7,
+        "dog_w": 5,
+        "fav_n": 7,
+        "dog_n": 8,
+        "fav_cover": "6/7",
+        "dog_cover": "6/8",
+        "away_l5_m": [
+          -16,
+          27,
+          39,
+          -6,
+          22
+        ],
+        "home_l5_m": [
+          34,
+          27,
+          26,
+          2,
+          29
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 2,
+        "n": 7,
+        "pace": 172.17857142857144,
+        "combos": [
+          195.0,
+          151.0,
+          162.0,
+          188.0,
+          174.0,
+          142.0,
+          194.0
+        ]
+      },
+      "edges": [
+        "COVER+MODEL",
+        "HOT_FAV"
+      ],
+      "plays": [
+        {
+          "pick": "NEB -7.5",
+          "tag": "RISK-KEEP",
+          "kind": "cover_ok",
+          "why": "model 79% \u00b7 cover 6/7 \u00b7 W 7/7"
+        }
+      ]
+    },
+    {
+      "id": "401919008",
+      "game": "TULN @ USM",
+      "names": "Tulane Green Wave @ Southern Miss Golden Eagles",
+      "start": "2026-12-03T01:30Z",
+      "details": "USM -2.5",
+      "ou": 148.5,
+      "ml": {
+        "away": "+110",
+        "home": "-130"
+      },
+      "records": {
+        "away": "3-5",
+        "home": "5-4"
+      },
+      "model": {
+        "home": 59.6,
+        "away": 40.4,
+        "fav": "USM",
+        "fav_pct": 59.6
+      },
+      "market": {
+        "fav": "USM",
+        "dog": "TULN",
+        "line": -2.5,
+        "abs": 2.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 3,
+        "fav_n": 9,
+        "dog_n": 8,
+        "fav_cover": "5/9",
+        "dog_cover": "5/8",
+        "away_l5_m": [
+          -2,
+          -7,
+          -10,
+          -27,
+          20
+        ],
+        "home_l5_m": [
+          -11,
+          3,
+          11,
+          10,
+          -11
+        ]
+      },
+      "total_stats": {
+        "O": 3,
+        "U": 5,
+        "n": 8,
+        "pace": 151.63888888888889,
+        "combos": [
+          157.0,
+          169.0,
+          142.0,
+          135.0,
+          170.0,
+          143.0,
+          146.0,
+          147.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401918058",
+      "game": "CAL @ UTAH",
+      "names": "California Golden Bears @ Utah Utes",
+      "start": "2026-12-03T02:00Z",
+      "details": "UTAH -1.5",
+      "ou": 141.5,
+      "ml": {
+        "away": "-105",
+        "home": "-115"
+      },
+      "records": {
+        "away": "6-2",
+        "home": "3-3"
+      },
+      "model": {
+        "home": 48.8,
+        "away": 51.2,
+        "fav": "CAL",
+        "fav_pct": 51.2
+      },
+      "market": {
+        "fav": "UTAH",
+        "dog": "CAL",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": false
+      },
+      "form": {
+        "fav_w": 3,
+        "dog_w": 6,
+        "fav_n": 6,
+        "dog_n": 8,
+        "fav_cover": "3/6",
+        "dog_cover": "6/8",
+        "away_l5_m": [
+          -12,
+          6,
+          32,
+          42,
+          12
+        ],
+        "home_l5_m": [
+          10,
+          21,
+          -4,
+          -17,
+          -15
+        ]
+      },
+      "total_stats": {
+        "O": 3,
+        "U": 3,
+        "n": 6,
+        "pace": 147.875,
+        "combos": [
+          134.0,
+          132.0,
+          164.0,
+          153.0,
+          142.0,
+          128.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401917955",
+      "game": "APSU @ WYO",
+      "names": "Austin Peay Governors @ Wyoming Cowboys",
+      "start": "2026-12-03T02:00Z",
+      "details": "WYO -13.5",
+      "ou": 148.5,
+      "ml": {
+        "away": "+700",
+        "home": "-1100"
+      },
+      "records": {
+        "away": "3-4",
+        "home": "6-2"
+      },
+      "model": {
+        "home": 92.2,
+        "away": 7.8,
+        "fav": "WYO",
+        "fav_pct": 92.2
+      },
+      "market": {
+        "fav": "WYO",
+        "dog": "APSU",
+        "line": -13.5,
+        "abs": 13.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 3,
+        "fav_n": 8,
+        "dog_n": 7,
+        "fav_cover": "5/8",
+        "dog_cover": "6/7",
+        "away_l5_m": [
+          21,
+          -16,
+          13,
+          -6,
+          -4
+        ],
+        "home_l5_m": [
+          23,
+          2,
+          18,
+          -3,
+          43
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 3,
+        "n": 7,
+        "pace": 159.67857142857144,
+        "combos": [
+          202.0,
+          132.0,
+          158.0,
+          141.0,
+          149.0,
+          148.0,
+          174.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "WYO ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 92% \u00b7 prefer ML over -13.5"
+        }
+      ]
+    },
+    {
+      "id": "401906763",
+      "game": "ALA @ MIA",
+      "names": "Alabama Crimson Tide @ Miami Hurricanes",
+      "start": "2026-12-03T02:15Z",
+      "details": "MIA -5.5",
+      "ou": 168.5,
+      "ml": {
+        "away": "+205",
+        "home": "-250"
+      },
+      "records": {
+        "away": "6-2",
+        "home": "7-2"
+      },
+      "model": {
+        "home": 77.3,
+        "away": 22.7,
+        "fav": "MIA",
+        "fav_pct": 77.3
+      },
+      "market": {
+        "fav": "MIA",
+        "dog": "ALA",
+        "line": -5.5,
+        "abs": 5.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 7,
+        "dog_w": 6,
+        "fav_n": 9,
+        "dog_n": 8,
+        "fav_cover": "7/9",
+        "dog_cover": "7/8",
+        "away_l5_m": [
+          6,
+          18,
+          -5,
+          13,
+          -6
+        ],
+        "home_l5_m": [
+          47,
+          52,
+          -13,
+          27,
+          6
+        ]
+      },
+      "total_stats": {
+        "O": 6,
+        "U": 2,
+        "n": 8,
+        "pace": 180.79166666666669,
+        "combos": [
+          179.0,
+          190.0,
+          203.0,
+          177.0,
+          215.0,
+          134.0,
+          201.0,
+          168.0
+        ]
+      },
+      "edges": [
+        "HOT_FAV"
+      ],
+      "plays": [
+        {
+          "pick": "MIA -5.5",
+          "tag": "RISK-KEEP",
+          "kind": "form_spread",
+          "why": "hot fav W7/9 cover 7/9 model 77%"
+        }
+      ]
+    },
+    {
+      "id": "401920811",
+      "game": "STAN @ TA&M",
+      "names": "Stanford Cardinal @ Texas A&M Aggies",
+      "start": "2026-12-03T02:15Z",
+      "details": "TA&M -11.5",
+      "ou": 155.5,
+      "ml": {
+        "away": "+490",
+        "home": "-675"
+      },
+      "records": {
+        "away": "6-3",
+        "home": "7-1"
+      },
+      "model": {
+        "home": 86.9,
+        "away": 13.1,
+        "fav": "TA&M",
+        "fav_pct": 86.9
+      },
+      "market": {
+        "fav": "TA&M",
+        "dog": "STAN",
+        "line": -11.5,
+        "abs": 11.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 7,
+        "dog_w": 6,
+        "fav_n": 8,
+        "dog_n": 9,
+        "fav_cover": "5/8",
+        "dog_cover": "9/9",
+        "away_l5_m": [
+          4,
+          13,
+          -5,
+          -2,
+          21
+        ],
+        "home_l5_m": [
+          19,
+          32,
+          5,
+          -5,
+          2
+        ]
+      },
+      "total_stats": {
+        "O": 6,
+        "U": 2,
+        "n": 8,
+        "pace": 168.61111111111111,
+        "combos": [
+          178.0,
+          195.0,
+          176.0,
+          153.0,
+          179.0,
+          162.0,
+          147.0,
+          159.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "TA&M ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 87% \u00b7 prefer ML over -11.5"
+        }
+      ]
+    },
+    {
+      "id": "401906795",
+      "game": "GT @ MSST",
+      "names": "Georgia Tech Yellow Jackets @ Mississippi State Bulldogs",
+      "start": "2026-12-03T02:15Z",
+      "details": "MSST -13.5",
+      "ou": 160.5,
+      "ml": {
+        "away": "+675",
+        "home": "-1050"
+      },
+      "records": {
+        "away": "6-2",
+        "home": "5-3"
+      },
+      "model": {
+        "home": 91.7,
+        "away": 8.3,
+        "fav": "MSST",
+        "fav_pct": 91.7
+      },
+      "market": {
+        "fav": "MSST",
+        "dog": "GT",
+        "line": -13.5,
+        "abs": 13.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 6,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "3/8",
+        "dog_cover": "8/8",
+        "away_l5_m": [
+          1,
+          14,
+          -6,
+          -11,
+          20
+        ],
+        "home_l5_m": [
+          -18,
+          3,
+          11,
+          -7,
+          -5
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 4,
+        "n": 8,
+        "pace": 165.5,
+        "combos": [
+          181.0,
+          177.0,
+          183.0,
+          138.0,
+          179.0,
+          154.0,
+          152.0,
+          160.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "MSST ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 92% \u00b7 prefer ML over -13.5"
+        }
+      ]
+    },
+    {
+      "id": "401921066",
+      "game": "UNLV @ SF",
+      "names": "UNLV Rebels @ San Francisco Dons",
+      "start": "2026-12-03T03:00Z",
+      "details": "UNLV -1.5",
+      "ou": 152.5,
+      "ml": {
+        "away": "-110",
+        "home": "-110"
+      },
+      "records": {
+        "away": "5-3",
+        "home": "5-3"
+      },
+      "model": {
+        "home": 39.8,
+        "away": 60.2,
+        "fav": "UNLV",
+        "fav_pct": 60.2
+      },
+      "market": {
+        "fav": "UNLV",
+        "dog": "SF",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "dog_w": 5,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "5/8",
+        "dog_cover": "5/8",
+        "away_l5_m": [
+          -25,
+          -15,
+          -19,
+          21,
+          23
+        ],
+        "home_l5_m": [
+          -16,
+          21,
+          -9,
+          -14,
+          1
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 4,
+        "n": 8,
+        "pace": 153.125,
+        "combos": [
+          165.0,
+          167.0,
+          139.0,
+          145.0,
+          148.0,
+          132.0,
+          155.0,
+          174.0
+        ]
+      },
+      "edges": [],
+      "plays": []
+    },
+    {
+      "id": "401917556",
+      "game": "FRES @ SCU",
+      "names": "Fresno State Bulldogs @ Santa Clara Broncos",
+      "start": "2026-12-03T03:00Z",
+      "details": "SCU -13.5",
+      "ou": 161.5,
+      "ml": {
+        "away": "+575",
+        "home": "-850"
+      },
+      "records": {
+        "away": "6-2",
+        "home": "7-2"
+      },
+      "model": {
+        "home": 90.8,
+        "away": 9.2,
+        "fav": "SCU",
+        "fav_pct": 90.8
+      },
+      "market": {
+        "fav": "SCU",
+        "dog": "FRES",
+        "line": -13.5,
+        "abs": 13.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 7,
+        "dog_w": 6,
+        "fav_n": 9,
+        "dog_n": 8,
+        "fav_cover": "3/9",
+        "dog_cover": "7/8",
+        "away_l5_m": [
+          9,
+          -6,
+          12,
+          20,
+          2
+        ],
+        "home_l5_m": [
+          5,
+          -6,
+          3,
+          -19,
+          27
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 3,
+        "n": 8,
+        "pace": 167.23611111111111,
+        "combos": [
+          183.0,
+          148.0,
+          171.0,
+          179.0,
+          163.0,
+          182.0,
+          147.0,
+          160.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "SCU ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 91% \u00b7 prefer ML over -13.5"
+        }
+      ]
+    },
+    {
+      "id": "401911460",
+      "game": "PAC @ NEV",
+      "names": "Pacific Tigers @ Nevada Wolf Pack",
+      "start": "2026-12-03T03:00Z",
+      "details": "NEV -11.5",
+      "ou": 140.5,
+      "ml": {
+        "away": "+490",
+        "home": "-675"
+      },
+      "records": {
+        "away": "7-2",
+        "home": "6-2"
+      },
+      "model": {
+        "home": 87.4,
+        "away": 12.6,
+        "fav": "NEV",
+        "fav_pct": 87.4
+      },
+      "market": {
+        "fav": "NEV",
+        "dog": "PAC",
+        "line": -11.5,
+        "abs": 11.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 7,
+        "fav_n": 8,
+        "dog_n": 9,
+        "fav_cover": "4/8",
+        "dog_cover": "9/9",
+        "away_l5_m": [
+          55,
+          1,
+          -7,
+          9,
+          17
+        ],
+        "home_l5_m": [
+          -2,
+          17,
+          9,
+          19,
+          36
+        ]
+      },
+      "total_stats": {
+        "O": 8,
+        "U": 0,
+        "n": 8,
+        "pace": 159.13888888888889,
+        "combos": [
+          149.0,
+          155.0,
+          156.0,
+          167.0,
+          154.0,
+          147.0,
+          156.0,
+          165.0
+        ]
+      },
+      "edges": [
+        "OVER"
+      ],
+      "plays": [
+        {
+          "pick": "NEV ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 87% \u00b7 prefer ML over -11.5"
+        },
+        {
+          "pick": "OVER 140.5",
+          "tag": "LEAN",
+          "kind": "total",
+          "why": "O 8/8 pacePF\u2248159.1"
+        }
+      ]
+    },
+    {
+      "id": "401921879",
+      "game": "WASH @ USC",
+      "names": "Washington Huskies @ USC Trojans",
+      "start": "2026-12-03T03:30Z",
+      "details": "USC -13.5",
+      "ou": 149.5,
+      "ml": {
+        "away": "+750",
+        "home": "-1200"
+      },
+      "records": {
+        "away": "6-2",
+        "home": "7-1"
+      },
+      "model": {
+        "home": 89.7,
+        "away": 10.3,
+        "fav": "USC",
+        "fav_pct": 89.7
+      },
+      "market": {
+        "fav": "USC",
+        "dog": "WASH",
+        "line": -13.5,
+        "abs": 13.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 7,
+        "dog_w": 6,
+        "fav_n": 8,
+        "dog_n": 8,
+        "fav_cover": "4/8",
+        "dog_cover": "8/8",
+        "away_l5_m": [
+          13,
+          -6,
+          1,
+          -2,
+          9
+        ],
+        "home_l5_m": [
+          76,
+          45,
+          26,
+          2,
+          -4
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 3,
+        "n": 8,
+        "pace": 167.75,
+        "combos": [
+          185.0,
+          170.0,
+          173.0,
+          204.0,
+          173.0,
+          146.0,
+          149.0,
+          142.0
+        ]
+      },
+      "edges": [],
+      "plays": [
+        {
+          "pick": "USC ML",
+          "tag": "RISK-KEEP",
+          "kind": "teen_ml",
+          "why": "model 90% \u00b7 prefer ML over -13.5"
+        }
+      ]
+    }
+  ],
+  "props": [
+    {
+      "player": "Zyree Collins",
+      "team": "APSU",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        33.0,
+        26.0,
+        22.0,
+        24.0,
+        14.0,
+        23.0,
+        18.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Roger Fabrega Urpina",
+      "team": "FRES",
+      "stat": "AST",
+      "line": 3.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        10.0,
+        10.0,
+        5.0,
+        12.0,
+        8.0,
+        12.0,
+        7.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Ross Candelino",
+      "team": "FRES",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        16.0,
+        30.0,
+        20.0,
+        21.0,
+        19.0,
+        18.0,
+        14.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Tylis Jordan",
+      "team": "GT",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        16.0,
+        14.0,
+        19.0,
+        21.0,
+        17.0,
+        27.0,
+        11.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Jaland Lowe",
+      "team": "GTWN",
+      "stat": "AST",
+      "line": 3.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        5.0,
+        10.0,
+        5.0,
+        8.0,
+        6.0,
+        15.0,
+        8.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "CJ Brown",
+      "team": "HPU",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        26.0,
+        13.0,
+        12.0,
+        16.0,
+        15.0,
+        17.0,
+        13.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Shelton Henderson",
+      "team": "MIA",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        13.0,
+        25.0,
+        13.0,
+        21.0,
+        12.0,
+        14.0,
+        14.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Josh Hubbard",
+      "team": "MSST",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        12.0,
+        24.0,
+        19.0,
+        13.0,
+        12.0,
+        14.0,
+        15.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Roman Domon",
+      "team": "MUR",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        17.0,
+        26.0,
+        23.0,
+        30.0,
+        14.0,
+        29.0,
+        17.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Rashad King",
+      "team": "NE",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        23.0,
+        23.0,
+        21.0,
+        38.0,
+        25.0,
+        13.0,
+        26.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Pryce Sandfort",
+      "team": "NEB",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        20.0,
+        14.0,
+        22.0,
+        17.0,
+        22.0,
+        25.0,
+        20.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Victor Vanderstraeten",
+      "team": "NJIT",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        12.0,
+        15.0,
+        7.0,
+        6.0,
+        12.0,
+        8.0,
+        10.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Patrick Wessler",
+      "team": "UNCW",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        20.0,
+        16.0,
+        15.0,
+        20.0,
+        24.0,
+        29.0,
+        24.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Patrick Wessler",
+      "team": "UNCW",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        10.0,
+        15.0,
+        13.0,
+        10.0,
+        15.0,
+        7.0,
+        18.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Alijah Arenas",
+      "team": "USC",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        33.0,
+        25.0,
+        18.0,
+        19.0,
+        21.0,
+        19.0,
+        30.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Rodney Rice",
+      "team": "USC",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        13.0,
+        13.0,
+        18.0,
+        24.0,
+        18.0,
+        18.0,
+        32.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Tyler Tanner",
+      "team": "VAN",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        14.0,
+        20.0,
+        23.0,
+        21.0,
+        14.0,
+        17.0,
+        17.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Nasir Meyer",
+      "team": "WYO",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "7/7",
+      "miss": [],
+      "l7": [
+        17.0,
+        14.0,
+        20.0,
+        22.0,
+        13.0,
+        17.0,
+        18.0
+      ],
+      "tag": "KEEP"
+    },
+    {
+      "player": "Tahj Staveskie",
+      "team": "AKR",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        10.0
+      ],
+      "l7": [
+        15.0,
+        14.0,
+        15.0,
+        25.0,
+        10.0,
+        11.0,
+        22.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Amari Allen",
+      "team": "ALA",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        6.0
+      ],
+      "l7": [
+        6.0,
+        12.0,
+        18.0,
+        15.0,
+        24.0,
+        14.0,
+        16.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Amari Allen",
+      "team": "ALA",
+      "stat": "AST",
+      "line": 3.5,
+      "hits": "6/7",
+      "miss": [
+        3.0
+      ],
+      "l7": [
+        5.0,
+        7.0,
+        4.0,
+        3.0,
+        5.0,
+        6.0,
+        12.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Madden Collins",
+      "team": "AMER",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        7.0
+      ],
+      "l7": [
+        21.0,
+        20.0,
+        16.0,
+        21.0,
+        7.0,
+        25.0,
+        23.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Felipe Minzer",
+      "team": "APSU",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        3.0
+      ],
+      "l7": [
+        6.0,
+        7.0,
+        6.0,
+        8.0,
+        6.0,
+        6.0,
+        3.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Tyler Doyle",
+      "team": "BELL",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        2.0
+      ],
+      "l7": [
+        2.0,
+        18.0,
+        18.0,
+        16.0,
+        16.0,
+        14.0,
+        11.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Asim Djulovic",
+      "team": "BTLR",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        8.0
+      ],
+      "l7": [
+        20.0,
+        28.0,
+        28.0,
+        17.0,
+        11.0,
+        8.0,
+        25.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Eduardo Klafke",
+      "team": "BTLR",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        1.0
+      ],
+      "l7": [
+        16.0,
+        15.0,
+        1.0,
+        11.0,
+        16.0,
+        19.0,
+        16.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Jalen Jackson",
+      "team": "BTLR",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        8.0
+      ],
+      "l7": [
+        13.0,
+        21.0,
+        15.0,
+        17.0,
+        8.0,
+        19.0,
+        16.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Conrad Luczynski",
+      "team": "CMU",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        5.0
+      ],
+      "l7": [
+        11.0,
+        14.0,
+        12.0,
+        15.0,
+        11.0,
+        5.0,
+        14.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Keenan Garner",
+      "team": "CMU",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        4.0
+      ],
+      "l7": [
+        7.0,
+        9.0,
+        7.0,
+        6.0,
+        6.0,
+        4.0,
+        10.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Phat Phat Brooks",
+      "team": "CMU",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        6.0
+      ],
+      "l7": [
+        20.0,
+        19.0,
+        6.0,
+        27.0,
+        22.0,
+        21.0,
+        14.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Josh Scovens",
+      "team": "DAV",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        8.0
+      ],
+      "l7": [
+        11.0,
+        18.0,
+        28.0,
+        17.0,
+        8.0,
+        12.0,
+        16.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Nick Janowski",
+      "team": "DAV",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        7.0
+      ],
+      "l7": [
+        18.0,
+        24.0,
+        11.0,
+        7.0,
+        15.0,
+        12.0,
+        25.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Shadrak Lasu",
+      "team": "EKU",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        4.0
+      ],
+      "l7": [
+        6.0,
+        10.0,
+        16.0,
+        6.0,
+        4.0,
+        15.0,
+        10.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Brian Amuneke",
+      "team": "FRES",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        10.0
+      ],
+      "l7": [
+        17.0,
+        15.0,
+        15.0,
+        18.0,
+        10.0,
+        27.0,
+        12.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Baraka Okojie",
+      "team": "GMU",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        7.0
+      ],
+      "l7": [
+        15.0,
+        14.0,
+        18.0,
+        11.0,
+        7.0,
+        13.0,
+        14.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Elmarko Jackson",
+      "team": "GTWN",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        5.0
+      ],
+      "l7": [
+        13.0,
+        17.0,
+        19.0,
+        14.0,
+        17.0,
+        5.0,
+        17.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Vince Iwuchukwu",
+      "team": "GTWN",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        6.0
+      ],
+      "l7": [
+        6.0,
+        17.0,
+        29.0,
+        15.0,
+        20.0,
+        28.0,
+        12.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Dedan Thomas Jr.",
+      "team": "HOU",
+      "stat": "AST",
+      "line": 3.5,
+      "hits": "6/7",
+      "miss": [
+        2.0
+      ],
+      "l7": [
+        6.0,
+        6.0,
+        8.0,
+        2.0,
+        4.0,
+        7.0,
+        8.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Joseph Tugler",
+      "team": "HOU",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        3.0
+      ],
+      "l7": [
+        7.0,
+        8.0,
+        8.0,
+        10.0,
+        7.0,
+        8.0,
+        3.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Mercy Miller",
+      "team": "HOU",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        8.0
+      ],
+      "l7": [
+        21.0,
+        23.0,
+        21.0,
+        13.0,
+        15.0,
+        15.0,
+        8.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Cam'Ron Fletcher",
+      "team": "HPU",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        2.0
+      ],
+      "l7": [
+        7.0,
+        6.0,
+        2.0,
+        8.0,
+        7.0,
+        10.0,
+        7.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Chase Walker",
+      "team": "ILST",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        2.0
+      ],
+      "l7": [
+        11.0,
+        11.0,
+        14.0,
+        17.0,
+        12.0,
+        2.0,
+        11.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Malik Messina-Moore",
+      "team": "ILST",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        2.0
+      ],
+      "l7": [
+        19.0,
+        25.0,
+        2.0,
+        20.0,
+        26.0,
+        11.0,
+        18.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Leo Ricketts",
+      "team": "L-MD",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        9.0
+      ],
+      "l7": [
+        9.0,
+        12.0,
+        13.0,
+        14.0,
+        20.0,
+        28.0,
+        15.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Shelton Henderson",
+      "team": "MIA",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        1.0
+      ],
+      "l7": [
+        7.0,
+        10.0,
+        1.0,
+        8.0,
+        10.0,
+        12.0,
+        7.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Clayton Parker",
+      "team": "MORE",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        9.0
+      ],
+      "l7": [
+        16.0,
+        42.0,
+        24.0,
+        21.0,
+        11.0,
+        9.0,
+        19.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Noah Otshudi",
+      "team": "MRSH",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        10.0
+      ],
+      "l7": [
+        14.0,
+        11.0,
+        18.0,
+        10.0,
+        28.0,
+        27.0,
+        22.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Tristan Reed",
+      "team": "MSST",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        2.0
+      ],
+      "l7": [
+        9.0,
+        6.0,
+        2.0,
+        11.0,
+        7.0,
+        8.0,
+        7.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Brady Koehler",
+      "team": "ND",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        10.0
+      ],
+      "l7": [
+        10.0,
+        18.0,
+        15.0,
+        27.0,
+        17.0,
+        16.0,
+        14.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Brady Koehler",
+      "team": "ND",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        5.0
+      ],
+      "l7": [
+        8.0,
+        9.0,
+        8.0,
+        8.0,
+        5.0,
+        7.0,
+        6.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Braeden Shrewsberry",
+      "team": "ND",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        7.0
+      ],
+      "l7": [
+        29.0,
+        18.0,
+        13.0,
+        20.0,
+        7.0,
+        12.0,
+        17.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Braeden Smith",
+      "team": "ND",
+      "stat": "AST",
+      "line": 3.5,
+      "hits": "6/7",
+      "miss": [
+        0.0
+      ],
+      "l7": [
+        4.0,
+        0.0,
+        4.0,
+        6.0,
+        5.0,
+        8.0,
+        8.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Louis Bond",
+      "team": "NE",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        8.0
+      ],
+      "l7": [
+        15.0,
+        8.0,
+        20.0,
+        13.0,
+        29.0,
+        22.0,
+        23.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Braden Frager",
+      "team": "NEB",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        7.0
+      ],
+      "l7": [
+        20.0,
+        17.0,
+        15.0,
+        26.0,
+        14.0,
+        12.0,
+        7.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Styles Phipps",
+      "team": "NEV",
+      "stat": "AST",
+      "line": 3.5,
+      "hits": "6/7",
+      "miss": [
+        3.0
+      ],
+      "l7": [
+        9.0,
+        10.0,
+        8.0,
+        5.0,
+        6.0,
+        3.0,
+        5.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "John Mobley Jr.",
+      "team": "OSU",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        10.0
+      ],
+      "l7": [
+        20.0,
+        21.0,
+        15.0,
+        10.0,
+        16.0,
+        19.0,
+        25.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Gavin Ripp",
+      "team": "PAC",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        4.0
+      ],
+      "l7": [
+        6.0,
+        10.0,
+        4.0,
+        10.0,
+        7.0,
+        7.0,
+        12.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Jaion Pitt",
+      "team": "PAC",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        7.0
+      ],
+      "l7": [
+        20.0,
+        26.0,
+        17.0,
+        7.0,
+        12.0,
+        11.0,
+        20.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Julius Price",
+      "team": "STAN",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        10.0
+      ],
+      "l7": [
+        22.0,
+        31.0,
+        18.0,
+        22.0,
+        12.0,
+        16.0,
+        10.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Nick Townsend",
+      "team": "STAN",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        4.0
+      ],
+      "l7": [
+        7.0,
+        7.0,
+        4.0,
+        7.0,
+        10.0,
+        6.0,
+        8.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Bryan Ndjonga",
+      "team": "STBK",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        7.0
+      ],
+      "l7": [
+        15.0,
+        22.0,
+        12.0,
+        14.0,
+        7.0,
+        19.0,
+        18.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "PJ Haggerty",
+      "team": "TA&M",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        10.0
+      ],
+      "l7": [
+        21.0,
+        18.0,
+        29.0,
+        19.0,
+        22.0,
+        22.0,
+        10.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Ben Vungo",
+      "team": "TXSO",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        5.0
+      ],
+      "l7": [
+        9.0,
+        8.0,
+        11.0,
+        5.0,
+        8.0,
+        8.0,
+        9.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Karris Bilal",
+      "team": "TXSO",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        9.0
+      ],
+      "l7": [
+        15.0,
+        20.0,
+        22.0,
+        36.0,
+        30.0,
+        13.0,
+        9.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Dayjaun Anderson",
+      "team": "ULM",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        9.0
+      ],
+      "l7": [
+        16.0,
+        27.0,
+        9.0,
+        24.0,
+        18.0,
+        17.0,
+        20.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Bobby Gardner",
+      "team": "UMES",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        10.0
+      ],
+      "l7": [
+        12.0,
+        23.0,
+        16.0,
+        10.0,
+        13.0,
+        12.0,
+        12.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Victor Okojie",
+      "team": "UML",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        3.0
+      ],
+      "l7": [
+        6.0,
+        12.0,
+        9.0,
+        9.0,
+        11.0,
+        3.0,
+        8.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Chris Davis Jr.",
+      "team": "USF",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        9.0
+      ],
+      "l7": [
+        18.0,
+        15.0,
+        17.0,
+        16.0,
+        9.0,
+        16.0,
+        17.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Sonny Wilson",
+      "team": "USF",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        7.0
+      ],
+      "l7": [
+        23.0,
+        22.0,
+        7.0,
+        22.0,
+        12.0,
+        13.0,
+        16.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Sonny Wilson",
+      "team": "USF",
+      "stat": "AST",
+      "line": 3.5,
+      "hits": "6/7",
+      "miss": [
+        3.0
+      ],
+      "l7": [
+        8.0,
+        8.0,
+        6.0,
+        6.0,
+        3.0,
+        6.0,
+        10.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Zayden High",
+      "team": "USF",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        5.0
+      ],
+      "l7": [
+        17.0,
+        18.0,
+        5.0,
+        14.0,
+        18.0,
+        13.0,
+        11.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Sasha Savkov",
+      "team": "UTM",
+      "stat": "REB",
+      "line": 5.5,
+      "hits": "6/7",
+      "miss": [
+        3.0
+      ],
+      "l7": [
+        8.0,
+        7.0,
+        9.0,
+        9.0,
+        3.0,
+        8.0,
+        9.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Chance Mallory",
+      "team": "UVA",
+      "stat": "AST",
+      "line": 3.5,
+      "hits": "6/7",
+      "miss": [
+        3.0
+      ],
+      "l7": [
+        9.0,
+        3.0,
+        6.0,
+        6.0,
+        4.0,
+        6.0,
+        6.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Thijs De Ridder",
+      "team": "UVA",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        10.0
+      ],
+      "l7": [
+        14.0,
+        10.0,
+        18.0,
+        20.0,
+        20.0,
+        15.0,
+        16.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Ace Glass",
+      "team": "VAN",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        10.0
+      ],
+      "l7": [
+        18.0,
+        11.0,
+        10.0,
+        16.0,
+        19.0,
+        23.0,
+        16.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "LeJuan Watts",
+      "team": "WASH",
+      "stat": "PTS",
+      "line": 10.5,
+      "hits": "6/7",
+      "miss": [
+        7.0
+      ],
+      "l7": [
+        18.0,
+        17.0,
+        12.0,
+        21.0,
+        11.0,
+        17.0,
+        7.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Ryan Beasley",
+      "team": "WASH",
+      "stat": "AST",
+      "line": 3.5,
+      "hits": "6/7",
+      "miss": [
+        3.0
+      ],
+      "l7": [
+        6.0,
+        4.0,
+        6.0,
+        5.0,
+        3.0,
+        6.0,
+        4.0
+      ],
+      "tag": "RISK-KEEP"
+    },
+    {
+      "player": "Nasir Meyer",
+      "team": "WYO",
+      "stat": "AST",
+      "line": 3.5,
+      "hits": "6/7",
+      "miss": [
+        2.0
+      ],
+      "l7": [
+        5.0,
+        5.0,
+        6.0,
+        5.0,
+        4.0,
+        4.0,
+        2.0
+      ],
+      "tag": "RISK-KEEP"
+    }
+  ]
+}
