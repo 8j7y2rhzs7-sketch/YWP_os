@@ -1,0 +1,257 @@
+POSTED-MAIN CARD — 2026-12-01
+Source: Betravon consensus mains + GATE RS sheets. Soft floors NOT listed.
+Scrub: OUT/GTD demoted · binary (STL/BLK/O0.5 3PT) not CLEAN spine · hook cush<1 flagged.
+Graded 1280 / unmatched 5 / injuries_tagged=109
+
+=== BAN (OUT / GTD — form KEEP means nothing) ===
+  BAN_GTD  2/7  Brandin Podziemski O17.5 PTS  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  2/7  Brandin Podziemski O4.5 REB  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  3/7  Brandin Podziemski O3.5 AST  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  5/7  Brandin Podziemski O2.5 3PT  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  4/7  Brandin Podziemski O0.5 STL  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  2/7  Brandin Podziemski O22.5 PR  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  1/7  Brandin Podziemski O20.5 PA  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  2/7  Brandin Podziemski O8.5 RA  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  2/7  De'Anthony Melton O11.5 PTS  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  3/7  De'Anthony Melton O3.5 REB  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  4/7  De'Anthony Melton O4.5 AST  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  2/7  De'Anthony Melton O2.5 3PT  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  5/7  De'Anthony Melton O1.5 STL  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  2/7  De'Anthony Melton O15.5 PR  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  2/7  De'Anthony Melton O16.5 PA  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  4/7  De'Anthony Melton O8.5 RA  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  5/7  Deni Avdija O22.5 PTS  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  5/7  Deni Avdija O6.5 REB  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  3/7  Deni Avdija O5.5 AST  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  5/7  Deni Avdija O1.5 3PT  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  4/7  Deni Avdija O0.5 STL  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  5/7  Deni Avdija O29.5 PR  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  5/7  Deni Avdija O28.5 PA  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  4/7  Deni Avdija O11.5 RA  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  3/7  Gui Santos O9.5 PTS  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  3/7  Gui Santos O3.5 REB  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  4/7  Gui Santos O1.5 AST  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  3/7  Gui Santos O12.5 PR  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  4/7  Gui Santos O10.5 PA  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_GTD  3/7  Gui Santos O5.5 RA  inj=GTD  — GTD/Q — HOLD until ACTIVE confirm
+  BAN_OUT  5/7  James Harden O19.5 PTS  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  4/7  James Harden O4.5 REB  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  4/7  James Harden O6.5 AST  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  3/7  James Harden O2.5 3PT  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  3/7  James Harden O0.5 STL  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  4/7  James Harden O24.5 PR  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  4/7  James Harden O26.5 PA  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  5/7  James Harden O11.5 RA  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  3/7  Josh Hart O9.5 PTS  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  4/7  Josh Hart O6.5 REB  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  4/7  Josh Hart O4.5 AST  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  1/7  Josh Hart O1.5 3PT  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  3/7  Josh Hart O1.5 STL  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  3/7  Josh Hart O16.5 PR  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  2/7  Josh Hart O14.5 PA  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+  BAN_OUT  4/7  Josh Hart O11.5 RA  inj=OUT  — OUT/inactive — never SAFE/PRIMARY/CLEAN
+
+=== KEEP PLAYABLE (ACTIVE · non-binary · cush≥1) ===
+  7/7  Rui Hachimura O15.5 PA  LAC vs PHX  id=4066648  cush_min=2.5  L=[21.0, 18.0, 19.0, 22.0, 20.0, 19.0, 21.0]
+  7/7  Rui Hachimura O19.5 PR  LAC vs PHX  id=4066648  cush_min=1.5  L=[26.0, 21.0, 26.0, 22.0, 27.0, 24.0, 25.0]
+
+=== KEEP HOOK (ACTIVE · clear · cush<1 — PRIMARY max, not SAFE spine) ===
+  7/7  Amen Thompson O23.5 PR  cush_min=0.5  L=[28.0, 25.0, 28.0, 24.0, 28.0, 24.0, 33.0]  id=4684740
+  7/7  Rui Hachimura O13.5 PTS  cush_min=0.5  L=[19.0, 14.0, 14.0, 19.0, 19.0, 17.0, 20.0]  id=4066648
+  5/5  Brad Marchand O1.5 SOG  cush_min=0.5  L=[2.0, 2.0, 6.0, 2.0, 3.0]  id=3852
+
+=== KEEP BINARY (add only — never CLEAN/SAFE identity) ===
+  7/7  Sidy Cissoko O0.5 STL  L=[1.0, 1.0, 2.0, 1.0, 1.0, 3.0, 1.0]  id=5081727
+
+=== FORM KEEP RAW (pre-scrub audit) ===
+  7/7  Rui Hachimura O15.5 PA  playable=KEEP inj=CLEAR binary=False cush=2.5
+  7/7  Rui Hachimura O19.5 PR  playable=KEEP inj=CLEAR binary=False cush=1.5
+  7/7  Amen Thompson O23.5 PR  playable=KEEP_HOOK inj=CLEAR binary=False cush=0.5
+  7/7  Rui Hachimura O13.5 PTS  playable=KEEP_HOOK inj=CLEAR binary=False cush=0.5
+  5/5  Brad Marchand O1.5 SOG  playable=KEEP_HOOK inj=CLEAR binary=False cush=0.5
+  7/7  Sidy Cissoko O0.5 STL  playable=KEEP_BINARY inj=CLEAR binary=True cush=0.5
+
+=== RISK-KEEP (one miss at POSTED main) ===
+  9/10  Ryan Leonard O0.5 PTS  miss=[0.0]  id=5149172
+  6/7  Alperen Sengun O0.5 3PT  miss=[0.0]  id=4871144
+  6/7  Buddy Hield O2.5 3PT  miss=[2.0]  id=2990984
+  6/7  Ja'Kobe Walter O1.5 AST  miss=[1.0]  id=4684272
+  6/7  Jalen Smith O1.5 AST  miss=[1.0]  id=4397189
+  6/7  Tre Jones O4.5 AST  miss=[4.0]  id=4395626
+  6/7  VJ Edgecombe O4.5 AST  miss=[4.0]  id=5124612
+  6/7  OG Anunoby O0.5 BLK  miss=[0.0]  id=3934719
+  6/7  Tre Jones O6.5 RA  miss=[6.0]  id=4395626
+  6/7  VJ Edgecombe O9.5 RA  miss=[9.0]  id=5124612
+  6/7  Kelly Oubre Jr. O3.5 REB  miss=[3.0]  id=3133603
+  6/7  Toumani Camara O4.5 REB  miss=[4.0]  id=4431736
+  6/7  Cedric Coward O0.5 STL  miss=[0.0]  id=4903027
+  6/7  Jakob Poeltl O0.5 STL  miss=[0.0]  id=3134908
+  9/10  Mikael Backlund O1.5 SOG  miss=[0.0]  id=3797
+  6/7  Dillon Brooks O2.5 AST  miss=[1.0]  id=3155526
+  6/7  VJ Edgecombe O17.5 PA  miss=[16.0]  id=5124612
+  6/7  Davion Mitchell O13.5 PTS  miss=[12.0]  id=4278053
+  6/7  Dyson Daniels O7.5 REB  miss=[6.0]  id=4869342
+  6/7  Jaxson Hayes O4.5 REB  miss=[3.0]  id=4397077
+  6/7  Amen Thompson O20.5 PA  miss=[18.0]  id=4684740
+  6/7  Jalen Smith O14.5 PA  miss=[12.0]  id=4397189
+  6/7  Tre Jones O15.5 PA  miss=[13.0]  id=4395626
+  6/7  Dillon Brooks O5.5 RA  miss=[3.0]  id=3155526
+  6/7  Buddy Hield O3.5 REB  miss=[1.0]  id=2990984
+  6/7  Kelly Oubre Jr. O14.5 PR  miss=[11.0]  id=3133603
+  6/7  Kelly Oubre Jr. O11.5 PTS  miss=[8.0]  id=3133603
+  6/7  Jalen Johnson O9.5 REB  miss=[6.0]  id=4701230
+  6/7  Jrue Holiday O4.5 AST  miss=[0.0]  id=3995
+  6/7  Isaac Okoro O11.5 PR  miss=[6.0]  id=4432822
+  6/7  LeBron James O24.5 PA  miss=[16.0]  id=1966
+  6/7  Alperen Sengun O19.5 PTS  miss=[7.0]  id=4871144
+
+=== RISK (≈70%+ at POSTED main) ===
+  8/10  Brock Boeser O0.5 AST  miss=[0.0, 0.0]
+  8/10  Evan Bouchard O0.5 AST  miss=[0.0, 0.0]
+  8/10  T.J. Hughes O0.5 AST  miss=[0.0, 0.0]
+  8/10  Beckett Sennecke O0.5 PTS  miss=[0.0, 0.0]
+  8/10  Brock Boeser O0.5 PTS  miss=[0.0, 0.0]
+  8/10  Brock Nelson O0.5 PTS  miss=[0.0, 0.0]
+  8/10  Matthew Tkachuk O0.5 PTS  miss=[0.0, 0.0]
+  8/10  T.J. Hughes O0.5 PTS  miss=[0.0, 0.0]
+  8/10  Tage Thompson O0.5 PTS  miss=[0.0, 0.0]
+  8/10  Tomas Hertl O0.5 PTS  miss=[0.0, 0.0]
+  8/10  Cole Hutson O2.5 SOG  miss=[2.0, 2.0]
+  6/8  Brock Faber O1.5 SOG  miss=[1.0, 1.0]
+  5/7  Devin Booker O1.5 3PT  miss=[1.0, 1.0]
+  5/7  Immanuel Quickley O2.5 3PT  miss=[2.0, 2.0]
+  5/7  Jabari Smith Jr. O1.5 3PT  miss=[1.0, 1.0]
+  5/7  Jalen Smith O1.5 3PT  miss=[1.0, 1.0]
+  5/7  Brice Sensabaugh O1.5 AST  miss=[1.0, 1.0]
+  5/7  Cam Spencer O4.5 AST  miss=[4.0, 4.0]
+  5/7  Jakob Poeltl O1.5 AST  miss=[1.0, 1.0]
+  5/7  Rui Hachimura O1.5 AST  miss=[1.0, 1.0]
+  5/7  Brook Lopez O0.5 BLK  miss=[0.0, 0.0]
+  5/7  Charles Bassey O0.5 BLK  miss=[0.0, 0.0]
+  5/7  Jaden McDaniels O0.5 BLK  miss=[0.0, 0.0]
+  5/7  Karl-Anthony Towns O0.5 BLK  miss=[0.0, 0.0]
+  5/7  Onyeka Okongwu O0.5 BLK  miss=[0.0, 0.0]
+  5/7  Kris Dunn O7.5 PR  miss=[7.0, 7.0]
+  5/7  Kris Dunn O2.5 REB  miss=[2.0, 2.0]
+  5/7  Aaron Wiggins O0.5 STL  miss=[0.0, 0.0]
+  5/7  Ace Bailey O0.5 STL  miss=[0.0, 0.0]
+  5/7  Allen Graves O0.5 STL  miss=[0.0, 0.0]
+  5/7  Bam Adebayo O1.5 STL  miss=[1.0, 1.0]
+  5/7  Buddy Hield O0.5 STL  miss=[0.0, 0.0]
+  5/7  Collin Gillespie O0.5 STL  miss=[0.0, 0.0]
+  5/7  Darryn Peterson O0.5 STL  miss=[0.0, 0.0]
+  5/7  Devin Booker O0.5 STL  miss=[0.0, 0.0]
+  5/7  Giannis Antetokounmpo O0.5 STL  miss=[0.0, 0.0]
+  5/7  Isaac Okoro O0.5 STL  miss=[0.0, 0.0]
+  5/7  Jaden McDaniels O1.5 STL  miss=[1.0, 1.0]
+  5/7  Jalen Green O0.5 STL  miss=[0.0, 0.0]
+  5/7  Jarrett Allen O0.5 STL  miss=[0.0, 0.0]
+
+=== CUT at POSTED main (do not bet) ===
+  1067 props fail at book main — including soft-floor favorites.
+  6/10  Brock Nelson O1.5 SOG  miss=[1.0, 1.0, 1.0, 1.0]
+  6/10  Ivar Stenberg O1.5 SOG  miss=[1.0, 1.0, 1.0, 1.0]
+  4/7  Nickeil Alexander-Walker O0.5 STL  miss=[0.0, 0.0, 0.0]
+  4/10  Fraser Minten O1.5 SOG  miss=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+  3/10  Jonathan Lekkerimaki O1.5 SOG  miss=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+  3/10  Josh Doan O1.5 SOG  miss=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+  6/10  Devon Toews O1.5 SOG  miss=[1.0, 1.0, 0.0, 1.0]
+  6/10  Filip Hronek O1.5 SOG  miss=[0.0, 1.0, 1.0, 0.0]
+  6/10  Jordan Eberle O1.5 SOG  miss=[1.0, 1.0, 0.0, 1.0]
+  6/10  Justin Faulk O1.5 SOG  miss=[0.0, 1.0, 1.0, 0.0]
+  6/10  Mats Zuccarello O1.5 SOG  miss=[0.0, 1.0, 1.0, 0.0]
+  6/10  Pavel Zacha O1.5 SOG  miss=[1.0, 1.0, 0.0, 1.0]
+  6/10  Tomas Hertl O2.5 SOG  miss=[2.0, 1.0, 2.0, 1.0]
+  6/10  Troy Terry O1.5 SOG  miss=[1.0, 1.0, 1.0, 0.0]
+  6/10  Wyatt Johnston O2.5 SOG  miss=[2.0, 2.0, 2.0, 1.0]
+  5/10  Brandt Clarke O1.5 SOG  miss=[0.0, 1.0, 0.0, 1.0, 1.0]
+  5/10  Brock Boeser O1.5 SOG  miss=[1.0, 0.0, 1.0, 1.0, 1.0]
+  5/10  Dougie Hamilton O2.5 SOG  miss=[2.0, 2.0, 1.0, 1.0, 1.0]
+  5/10  Gabriel Landeskog O1.5 SOG  miss=[1.0, 0.0, 1.0, 0.0, 1.0]
+  5/10  Jaden Schwartz O1.5 SOG  miss=[1.0, 1.0, 0.0, 0.0, 1.0]
+  5/10  Jiri Kulich O1.5 SOG  miss=[0.0, 1.0, 1.0, 1.0, 1.0]
+  5/10  Joel Farabee O2.5 SOG  miss=[1.0, 1.0, 1.0, 2.0, 2.0]
+  5/10  Marco Rossi O1.5 SOG  miss=[1.0, 1.0, 1.0, 0.0, 1.0]
+  4/8  Mathew Barzal O2.5 SOG  miss=[2.0, 2.0, 1.0, 2.0]
+  5/10  Matias Maccelli O1.5 SOG  miss=[1.0, 0.0, 1.0, 1.0, 0.0]
+  5/10  Miro Heiskanen O1.5 SOG  miss=[1.0, 1.0, 0.0, 1.0, 0.0]
+  5/10  Nicolas Roy O1.5 SOG  miss=[1.0, 1.0, 1.0, 0.0, 1.0]
+  5/10  Sam Bennett O1.5 SOG  miss=[1.0, 1.0, 0.0, 0.0, 1.0]
+  5/10  Seth Jones O1.5 SOG  miss=[1.0, 1.0, 0.0, 1.0, 0.0]
+  5/10  Simon Holmstrom O1.5 SOG  miss=[1.0, 0.0, 1.0, 1.0, 0.0]
+  5/10  Thomas Harley O1.5 SOG  miss=[1.0, 1.0, 1.0, 0.0, 1.0]
+  5/10  Viktor Arvidsson O2.5 SOG  miss=[1.0, 2.0, 2.0, 1.0, 1.0]
+  5/10  Will Smith O1.5 SOG  miss=[1.0, 0.0, 1.0, 1.0, 0.0]
+  5/10  Yegor Sharangovich O1.5 SOG  miss=[1.0, 1.0, 1.0, 1.0, 0.0]
+  3/7  Nickeil Alexander-Walker O2.5 3PT  miss=[2.0, 2.0, 2.0, 1.0]
+  2/5  Aleksander Barkov O1.5 SOG  miss=[0.0, 1.0, 1.0]
+  4/10  Alex Killorn O1.5 SOG  miss=[0.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+  4/10  Alex Ovechkin O1.5 SOG  miss=[0.0, 0.0, 1.0, 1.0, 1.0, 0.0]
+  4/10  Artturi Lehkonen O2.5 SOG  miss=[2.0, 2.0, 2.0, 1.0, 2.0, 2.0]
+  4/10  Blake Coleman O2.5 SOG  miss=[2.0, 2.0, 2.0, 2.0, 1.0, 1.0]
+  4/10  Carter Verhaeghe O2.5 SOG  miss=[1.0, 1.0, 2.0, 1.0, 2.0, 2.0]
+  4/10  Dylan Strome O1.5 SOG  miss=[1.0, 1.0, 1.0, 1.0, 1.0, 0.0]
+  4/10  Evan Bouchard O2.5 SOG  miss=[2.0, 1.0, 1.0, 1.0, 2.0, 2.0]
+  4/10  Ivan Barbashev O1.5 SOG  miss=[0.0, 1.0, 1.0, 0.0, 0.0, 0.0]
+  4/10  Jackson LaCombe O1.5 SOG  miss=[0.0, 1.0, 1.0, 1.0, 0.0, 0.0]
+  4/10  Mattias Ekholm O1.5 SOG  miss=[1.0, 1.0, 1.0, 1.0, 0.0, 0.0]
+  4/10  Matvei Gridin O1.5 SOG  miss=[1.0, 0.0, 1.0, 1.0, 1.0, 0.0]
+  4/10  Michael Brandsegg-Nygard O1.5 SOG  miss=[1.0, 0.0, 0.0, 1.0, 1.0, 0.0]
+  4/10  Moritz Seider O1.5 SOG  miss=[1.0, 1.0, 1.0, 0.0, 0.0, 0.0]
+  4/10  Quinton Byfield O2.5 SOG  miss=[2.0, 1.0, 2.0, 1.0, 2.0, 1.0]
+  4/10  Timo Meier O3.5 SOG  miss=[3.0, 2.0, 3.0, 3.0, 3.0, 3.0]
+  4/10  Tom Wilson O1.5 SOG  miss=[1.0, 1.0, 1.0, 0.0, 0.0, 0.0]
+  4/10  Victor Eklund O1.5 SOG  miss=[0.0, 0.0, 0.0, 1.0, 1.0, 1.0]
+  3/8  Kevin Fiala O1.5 SOG  miss=[0.0, 1.0, 1.0, 1.0, 0.0]
+  3/10  Andrew Copp O1.5 SOG  miss=[1.0, 1.0, 1.0, 0.0, 0.0, 1.0, 1.0]
+  3/10  Brayden Schenn O1.5 SOG  miss=[0.0, 1.0, 0.0, 0.0, 1.0, 0.0, 1.0]
+  3/10  Casey Mittelstadt O1.5 SOG  miss=[1.0, 0.0, 1.0, 0.0, 1.0, 1.0, 0.0]
+  3/10  Charlie McAvoy O1.5 SOG  miss=[1.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+  3/10  Rasmus Dahlin O2.5 SOG  miss=[1.0, 2.0, 2.0, 2.0, 2.0, 1.0, 2.0]
+  2/10  Kasperi Kapanen O1.5 SOG  miss=[0.0, 0.0, 1.0, 0.0, 1.0, 0.0, 0.0, 1.0]
+  2/10  Shea Theodore O1.5 SOG  miss=[0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0]
+  1/10  Ryan Nugent-Hopkins O1.5 SOG  miss=[1.0, 1.0, 1.0, 1.0, 1.0, 0.0, 1.0, 1.0, 0.0]
+  6/10  Adrian Kempe O2.5 SOG  miss=[0.0, 2.0, 0.0, 2.0]
+  6/10  Brady Tkachuk O2.5 SOG  miss=[2.0, 0.0, 1.0, 2.0]
+  6/10  Cutter Gauthier O3.5 SOG  miss=[2.0, 1.0, 3.0, 3.0]
+  6/10  Macklin Celebrini O3.5 SOG  miss=[2.0, 1.0, 3.0, 2.0]
+  6/10  Matt Coronato O2.5 SOG  miss=[2.0, 0.0, 2.0, 2.0]
+  6/10  Matthew Tkachuk O2.5 SOG  miss=[0.0, 2.0, 0.0, 0.0]
+  6/10  Nazem Kadri O2.5 SOG  miss=[1.0, 0.0, 1.0, 2.0]
+  5/10  Bo Horvat O2.5 SOG  miss=[2.0, 2.0, 2.0, 0.0, 2.0]
+  5/10  Boone Jenner O2.5 SOG  miss=[2.0, 2.0, 0.0, 2.0, 1.0]
+  5/10  Cale Makar O2.5 SOG  miss=[2.0, 1.0, 2.0, 0.0, 2.0]
+  5/10  Jake DeBrusk O2.5 SOG  miss=[1.0, 2.0, 0.0, 1.0, 2.0]
+  5/10  James Hagens O2.5 SOG  miss=[0.0, 2.0, 1.0, 2.0, 2.0]
+  5/10  Leon Draisaitl O3.5 SOG  miss=[2.0, 1.0, 2.0, 2.0, 3.0]
+  5/10  Matthew Schaefer O2.5 SOG  miss=[2.0, 1.0, 1.0, 2.0, 0.0]
+  5/10  Mikko Rantanen O2.5 SOG  miss=[2.0, 1.0, 0.0, 1.0, 0.0]
+  5/10  Morgan Geekie O2.5 SOG  miss=[2.0, 2.0, 0.0, 0.0, 2.0]
+  5/10  Sam Reinhart O2.5 SOG  miss=[1.0, 0.0, 1.0, 2.0, 2.0]
+  5/10  T.J. Hughes O2.5 SOG  miss=[1.0, 2.0, 1.0, 0.0, 0.0]
+  4/10  Alex Tuch O2.5 SOG  miss=[1.0, 2.0, 2.0, 2.0, 0.0, 0.0]
+  4/10  Beckett Sennecke O2.5 SOG  miss=[1.0, 0.0, 2.0, 2.0, 2.0, 2.0]
+  4/10  Jason Robertson O3.5 SOG  miss=[1.0, 1.0, 3.0, 3.0, 2.0, 3.0]
+  4/10  Kirill Kaprizov O2.5 SOG  miss=[1.0, 0.0, 2.0, 1.0, 1.0, 1.0]
+  4/10  Lucas Raymond O2.5 SOG  miss=[0.0, 0.0, 1.0, 2.0, 2.0, 2.0]
+  4/10  Luke Evangelista O2.5 SOG  miss=[1.0, 1.0, 2.0, 1.0, 2.0, 0.0]
+  4/10  Mackie Samoskevich O2.5 SOG  miss=[1.0, 1.0, 2.0, 1.0, 0.0, 0.0]
+  4/10  Tage Thompson O3.5 SOG  miss=[1.0, 2.0, 1.0, 2.0, 3.0, 2.0]
+  3/10  Alex DeBrincat O3.5 SOG  miss=[2.0, 2.0, 2.0, 3.0, 2.0, 1.0, 2.0]
+  3/10  Connor McDavid O2.5 SOG  miss=[2.0, 2.0, 2.0, 0.0, 2.0, 2.0, 2.0]
+  3/10  Luke Hughes O2.5 SOG  miss=[1.0, 2.0, 1.0, 1.0, 1.0, 2.0, 0.0]
+  3/10  Victor Olofsson O2.5 SOG  miss=[1.0, 1.0, 1.0, 2.0, 0.0, 1.0, 2.0]
+  2/10  Jesper Bratt O2.5 SOG  miss=[1.0, 2.0, 1.0, 0.0, 2.0, 1.0, 2.0, 2.0]
+  2/10  Matt Boldy O3.5 SOG  miss=[1.0, 2.0, 3.0, 2.0, 3.0, 3.0, 3.0, 2.0]
+  2/10  Nico Hischier O2.5 SOG  miss=[2.0, 2.0, 2.0, 1.0, 1.0, 0.0, 1.0, 1.0]
+  3/10  Jack Hughes O3.5 SOG  miss=[3.0, 0.0, 2.0, 2.0, 3.0, 3.0, 3.0]
+  2/7  Nickeil Alexander-Walker O24.5 PR  miss=[21.0, 24.0, 21.0, 23.0, 22.0]
+  3/7  Nickeil Alexander-Walker O23.5 PA  miss=[21.0, 23.0, 20.0, 19.0]
+  1/7  Nickeil Alexander-Walker O20.5 PTS  miss=[19.0, 20.0, 17.0, 19.0, 20.0, 16.0]
+
+=== CLEAN SLIP (scrubbed — no OUT/GTD/binary spines) ===
+  1. Rui Hachimura O15.5 PA  (7/7)  cush=2.5  LAC vs PHX
+  2. Amen Thompson O23.5 PR  (7/7)  cush=0.5  HOU vs TOR  [KEEP_HOOK]
+  3. Brad Marchand O1.5 SOG  (5/5)  cush=0.5  FLA vs NYI  [KEEP_HOOK]
+
+DONE: No soft floors. OUT/GTD never on CLEAN. Binary ≠ SAFE spine. Hook clears = PRIMARY max. If a KEEP number is missing on HR, skip — do not invent a lower alt.

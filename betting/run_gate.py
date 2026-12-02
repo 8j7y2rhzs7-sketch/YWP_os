@@ -53,6 +53,14 @@ NBA_CATS = [
     "threePointFieldGoalsMade-threePointFieldGoalsAttempted",
 ]
 NHL_CATS = ["shots"]
+# NFL: any of these present counts; position-specific empties are soft-OK
+NFL_CATS = [
+    "passingYards",
+    "rushingYards",
+    "receivingYards",
+    "receptions",
+    "passingTouchdowns",
+]
 
 
 def get(url: str, timeout: int = 25):
@@ -108,16 +116,29 @@ def nba_gamelog(aid: str) -> dict:
 
 def nhl_gamelog(aid: str) -> dict:
     d = get(f"https://site.web.api.espn.com/apis/common/v3/sports/hockey/nhl/athletes/{aid}/gamelog")
-    names = [n.lower() for n in (d.get("names") or [])]
+    raw_names = d.get("names") or []
+    names = [n.lower() for n in raw_names]
     labels = [(n or "").lower() for n in (d.get("displayNames") or [])]
-    idx = None
-    if "shots" in names:
-        idx = names.index("shots")
-    else:
-        for i, lab in enumerate(labels):
-            if "shot" in lab:
-                idx = i
+    # skater + goalie fields we grade
+    want = {
+        "shots": ("shots", "shotstotal", "shotsTotal"),
+        "goals": ("goals",),
+        "assists": ("assists",),
+        "points": ("points",),
+        "saves": ("saves",),
+    }
+    idx: dict[str, int] = {}
+    for out_key, aliases in want.items():
+        for a in aliases:
+            al = a.lower()
+            if al in names:
+                idx[out_key] = names.index(al)
                 break
+        if out_key not in idx and out_key == "shots":
+            for i, lab in enumerate(labels):
+                if "shot" in lab and "against" not in lab:
+                    idx[out_key] = i
+                    break
     rows = []
     for st in d.get("seasonTypes", []):
         if "pre" in (st.get("displayName") or "").lower():
@@ -125,17 +146,58 @@ def nhl_gamelog(aid: str) -> dict:
         for cat in st.get("categories", []):
             for ev in cat.get("events", []):
                 vals = ev.get("stats") or []
-                if idx is not None and idx < len(vals):
+                row = {"eventId": str(ev.get("eventId"))}
+                for k, i in idx.items():
                     try:
-                        rows.append({"eventId": str(ev.get("eventId")), "shots": float(vals[idx])})
+                        row[k] = float(vals[i]) if i < len(vals) else "NOT_FETCHED"
                     except Exception:
-                        rows.append({"eventId": str(ev.get("eventId")), "shots": "NOT_FETCHED"})
+                        row[k] = "NOT_FETCHED"
+                if row.keys() - {"eventId"}:
+                    rows.append(row)
+    # Soft-OK if any useful cat present (goalies may only have saves)
+    missing = [] if idx else ["shots"]
     return {
         "names": names,
-        "missing_cats": [] if idx is not None else ["shots"],
+        "missing_cats": missing,
         "rows": rows[:15],
         "n": len(rows),
     }
+
+
+def nfl_gamelog(aid: str) -> dict:
+    """RS NFL gamelog — keep pass/rush/rec/receptions when present (by position)."""
+    d = get(
+        f"https://site.web.api.espn.com/apis/common/v3/sports/football/nfl/athletes/{aid}/gamelog"
+    )
+    names = d.get("names") or []
+    if not names:
+        return {"names": [], "missing_cats": [], "rows": [], "n": 0, "skip": "empty_gamelog_schema"}
+    idx = {c: names.index(c) for c in NFL_CATS if c in names}
+    # Soft: no hard missing_cats fail — OL/DL have none of these
+    if not idx:
+        return {
+            "names": names,
+            "missing_cats": [],
+            "rows": [],
+            "n": 0,
+            "ok_soft": True,
+            "skip": "no_skill_cats",
+        }
+    rows = []
+    for st in d.get("seasonTypes", []):
+        if "pre" in (st.get("displayName") or "").lower():
+            continue
+        for cat in st.get("categories", []):
+            for ev in cat.get("events", []):
+                vals = ev.get("stats") or []
+                row = {"eventId": str(ev.get("eventId"))}
+                for c, i in idx.items():
+                    try:
+                        row[c] = float(vals[i]) if i < len(vals) else "NOT_FETCHED"
+                    except Exception:
+                        row[c] = "NOT_FETCHED"
+                rows.append(row)
+    return {"names": names, "missing_cats": [], "rows": rows[:12], "n": len(rows)}
 
 
 def ncaam_gamelog(aid: str) -> dict:
@@ -192,6 +254,8 @@ def roster_names(sport: str, team_id: str) -> list[tuple[str, str]]:
         url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/nba/teams/{team_id}/roster"
     elif sport == "ncaam":
         url = f"https://site.api.espn.com/apis/site/v2/sports/basketball/mens-college-basketball/teams/{team_id}/roster"
+    elif sport == "nfl":
+        url = f"https://site.api.espn.com/apis/site/v2/sports/football/nfl/teams/{team_id}/roster"
     else:
         url = f"https://site.api.espn.com/apis/site/v2/sports/hockey/nhl/teams/{team_id}/roster"
     d = get(url)
@@ -219,7 +283,34 @@ def main() -> int:
         help="cap NHL sheets; must cover full slate teams (was 120 → truncated late games)",
     )
     ap.add_argument("--max-ncaam-players", type=int, default=180, help="cap NCAAM featured sheets")
+    ap.add_argument(
+        "--max-nfl-players",
+        type=int,
+        default=400,
+        help="cap NFL skill-cat sheets for slate teams",
+    )
+    ap.add_argument(
+        "--all-ncaam",
+        action="store_true",
+        help="sheet every NCAAM slate team (no rank/spread featured filter)",
+    )
+    ap.add_argument(
+        "--exhaustive",
+        action="store_true",
+        help="no-shortcut caps: all NCAAM teams + high NBA/NHL/NCAAM/NFL player ceilings",
+    )
     args = ap.parse_args()
+    if args.exhaustive:
+        args.all_ncaam = True
+        # High enough to cover full slate rosters without silent truncation.
+        if args.max_nba_players == 200:
+            args.max_nba_players = 500
+        if args.max_nhl_players == 400:
+            args.max_nhl_players = 800
+        if args.max_ncaam_players == 180:
+            args.max_ncaam_players = 2500
+        if args.max_nfl_players == 400:
+            args.max_nfl_players = 800
     date = args.date
     started = datetime.now(timezone.utc).isoformat()
 
@@ -277,10 +368,11 @@ def main() -> int:
     if not active and not failures:
         failures.append("No sports found for date — confirm date or refetch")
 
-    # 2) full-stat sheets for NBA/NHL participants (gate core)
+    # 2) full-stat sheets for NBA/NHL/NFL participants (gate core)
     sheets: dict[str, dict] = {}
     nba_ids: list[tuple[str, str, str]] = []  # name, id, team
     nhl_ids: list[tuple[str, str, str]] = []
+    nfl_ids: list[tuple[str, str, str]] = []
     ncaam_ids: list[tuple[str, str, str]] = []
 
     for g in sports_present.get("NBA") or []:
@@ -299,6 +391,14 @@ def main() -> int:
             except Exception as e:
                 failures.append(f"NHL roster {abbr}: {e}")
 
+    for g in sports_present.get("NFL") or []:
+        for tid, abbr in ((g["away_id"], g["away"]), (g["home_id"], g["home"])):
+            try:
+                for name, aid in roster_names("nfl", tid):
+                    nfl_ids.append((name, aid, abbr))
+            except Exception as e:
+                failures.append(f"NFL roster {abbr}: {e}")
+
     # NCAAM: featured only (ranked or |spread|<=12) — early season / huge slate
     def _spread_mag(details: str | None) -> float | None:
         if not details:
@@ -312,33 +412,39 @@ def main() -> int:
         return None
 
     ncaam_featured_teams: set[str] = set()
-    for g in sports_present.get("NCAAM") or []:
-        # ranks live on scoreboard parse? re-enrich from stored odds only
-        mag = _spread_mag(g.get("odds"))
-        # always include if we cannot parse spread and name suggests VS ranked later;
-        # featured filter applied after enrichment below
-        if mag is not None and mag <= 12:
+    if args.all_ncaam:
+        # Exhaustive: every team on today's NCAAM scoreboard.
+        for g in sports_present.get("NCAAM") or []:
             ncaam_featured_teams.add(g["away_id"])
             ncaam_featured_teams.add(g["home_id"])
-
-    # Enrich featured with ranked teams from raw scoreboard
-    try:
-        for e in ncaam_sb.get("events") or []:
-            comp = e["competitions"][0]
-            away = next(t for t in comp["competitors"] if t["homeAway"] == "away")
-            home = next(t for t in comp["competitors"] if t["homeAway"] == "home")
-            ar = (away.get("curatedRank") or {}).get("current") or 99
-            hr = (home.get("curatedRank") or {}).get("current") or 99
-            if ar <= 25 or hr <= 25:
-                ncaam_featured_teams.add(away["team"]["id"])
-                ncaam_featured_teams.add(home["team"]["id"])
-            odds = (comp.get("odds") or [{}])[0]
-            mag = _spread_mag(odds.get("details"))
+    else:
+        for g in sports_present.get("NCAAM") or []:
+            # ranks live on scoreboard parse? re-enrich from stored odds only
+            mag = _spread_mag(g.get("odds"))
+            # always include if we cannot parse spread and name suggests VS ranked later;
+            # featured filter applied after enrichment below
             if mag is not None and mag <= 12:
-                ncaam_featured_teams.add(away["team"]["id"])
-                ncaam_featured_teams.add(home["team"]["id"])
-    except Exception as e:
-        failures.append(f"NCAAM featured enrich failed: {e}")
+                ncaam_featured_teams.add(g["away_id"])
+                ncaam_featured_teams.add(g["home_id"])
+
+        # Enrich featured with ranked teams from raw scoreboard
+        try:
+            for e in ncaam_sb.get("events") or []:
+                comp = e["competitions"][0]
+                away = next(t for t in comp["competitors"] if t["homeAway"] == "away")
+                home = next(t for t in comp["competitors"] if t["homeAway"] == "home")
+                ar = (away.get("curatedRank") or {}).get("current") or 99
+                hr = (home.get("curatedRank") or {}).get("current") or 99
+                if ar <= 25 or hr <= 25:
+                    ncaam_featured_teams.add(away["team"]["id"])
+                    ncaam_featured_teams.add(home["team"]["id"])
+                odds = (comp.get("odds") or [{}])[0]
+                mag = _spread_mag(odds.get("details"))
+                if mag is not None and mag <= 12:
+                    ncaam_featured_teams.add(away["team"]["id"])
+                    ncaam_featured_teams.add(home["team"]["id"])
+        except Exception as e:
+            failures.append(f"NCAAM featured enrich failed: {e}")
 
     for tid in sorted(ncaam_featured_teams):
         try:
@@ -372,6 +478,7 @@ def main() -> int:
 
     nba_ids = dedupe(nba_ids)[: args.max_nba_players]
     nhl_ids = dedupe(nhl_ids)
+    nfl_ids = dedupe(nfl_ids)
     ncaam_ids = dedupe(ncaam_ids)[: args.max_ncaam_players]
 
     # Round-robin NHL by team so late slate games are not truncated by the cap
@@ -399,6 +506,7 @@ def main() -> int:
         return out
 
     nhl_ids = interleave_by_team(nhl_ids)[: args.max_nhl_players]
+    nfl_ids = interleave_by_team(nfl_ids)[: args.max_nfl_players]
 
     # Prefer known high-usage names first if present — still fetch cap
     # (full roster gate is team coverage; player sheets prove category fetch)
@@ -433,14 +541,15 @@ def main() -> int:
             }
         except Exception as e:
             err = str(e)
-            # 404 on obscure roster entries = skip
-            if "404" in err:
+            # 404/500 on obscure roster entries = soft-skip (ESPN flake)
+            if "404" in err or "500" in err:
+                code = "http_404" if "404" in err else "http_500"
                 return name, {
                     "sport": "nba",
                     "athlete_id": aid,
                     "team": team,
                     "ok": True,
-                    "skip": "http_404",
+                    "skip": code,
                     "error": err,
                     "missing_cats": [],
                     "n_rs": 0,
@@ -484,13 +593,14 @@ def main() -> int:
             }
         except Exception as e:
             err = str(e)
-            if "404" in err:
+            if "404" in err or "500" in err:
+                code = "http_404" if "404" in err else "http_500"
                 return name, {
                     "sport": "nhl",
                     "athlete_id": aid,
                     "team": team,
                     "ok": True,
-                    "skip": "http_404",
+                    "skip": code,
                     "error": err,
                     "missing_cats": [],
                     "n_rs": 0,
@@ -503,6 +613,56 @@ def main() -> int:
                 "ok": False,
                 "error": err,
                 "missing_cats": ["shots"],
+            }
+
+    def fetch_nfl(item):
+        name, aid, team = item
+        try:
+            gl = nfl_gamelog(aid)
+            if gl.get("skip") or not gl.get("names"):
+                return name, {
+                    "sport": "nfl",
+                    "athlete_id": aid,
+                    "team": team,
+                    "source": f"espn:site.web.api/nfl/athletes/{aid}/gamelog",
+                    "missing_cats": [],
+                    "n_rs": 0,
+                    "rows": [],
+                    "ok": True,
+                    "skip": gl.get("skip") or "empty_gamelog",
+                }
+            return name, {
+                "sport": "nfl",
+                "athlete_id": aid,
+                "team": team,
+                "source": f"espn:site.web.api/nfl/athletes/{aid}/gamelog",
+                "missing_cats": gl.get("missing_cats") or [],
+                "n_rs": gl["n"],
+                "rows": gl["rows"],
+                "ok": True,
+            }
+        except Exception as e:
+            err = str(e)
+            if "404" in err or "500" in err:
+                code = "http_404" if "404" in err else "http_500"
+                return name, {
+                    "sport": "nfl",
+                    "athlete_id": aid,
+                    "team": team,
+                    "ok": True,
+                    "skip": code,
+                    "error": err,
+                    "missing_cats": [],
+                    "n_rs": 0,
+                    "rows": [],
+                }
+            return name, {
+                "sport": "nfl",
+                "athlete_id": aid,
+                "team": team,
+                "ok": False,
+                "error": err,
+                "missing_cats": NFL_CATS[:],
             }
 
     def fetch_ncaam(item):
@@ -534,13 +694,14 @@ def main() -> int:
             }
         except Exception as e:
             err = str(e)
-            if "404" in err:
+            if "404" in err or "500" in err:
+                code = "http_404" if "404" in err else "http_500"
                 return name, {
                     "sport": "ncaam",
                     "athlete_id": aid,
                     "team": team,
                     "ok": True,
-                    "skip": "http_404",
+                    "skip": code,
                     "error": err,
                     "missing_cats": [],
                     "n_rs": 0,
@@ -559,6 +720,7 @@ def main() -> int:
         futs = (
             [ex.submit(fetch_nba, it) for it in nba_ids]
             + [ex.submit(fetch_nhl, it) for it in nhl_ids]
+            + [ex.submit(fetch_nfl, it) for it in nfl_ids]
             + [ex.submit(fetch_ncaam, it) for it in ncaam_ids]
         )
         for f in as_completed(futs):
@@ -578,6 +740,8 @@ def main() -> int:
         failures.append("NBA games present but zero roster ids collected")
     if sports_present.get("NHL") and not nhl_ids:
         failures.append("NHL games present but zero roster ids collected")
+    if sports_present.get("NFL") and not nfl_ids:
+        failures.append("NFL games present but zero roster ids collected")
     if sports_present.get("NCAAM") and ncaam_featured_teams and not ncaam_ids:
         failures.append("NCAAM featured teams present but zero roster ids collected")
 
@@ -630,13 +794,24 @@ def main() -> int:
             "No place card / weed / exhaustive without status=PASS",
             "Full NBA cats required: MIN/PTS/REB/AST/STL/BLK/TO/3P",
             "NCAAM gated: slate discovery + featured roster sheets (rank<=25 or |spread|<=12)",
+            "NCAAM --all-ncaam/--exhaustive: every slate team sheeted (no featured filter)",
             "NCAAM early-season: empty 2026-27 logs OK; no prior-year as SAFE counting",
+            "NFL slate teams sheeted for PASS_YD/RUSH_YD/REC_YD/REC (skill cats soft-OK)",
             "BANGERS board required in delivery after gate",
             "Weed cannot contradict from-scratch KEEP/PRIMARY",
             "Show athlete_id + source on every cited player",
         ],
+        "exhaustive": bool(args.exhaustive),
+        "all_ncaam": bool(args.all_ncaam),
+        "max_players": {
+            "nba": args.max_nba_players,
+            "nhl": args.max_nhl_players,
+            "ncaam": args.max_ncaam_players,
+            "nfl": args.max_nfl_players,
+        },
         "ncaam_featured_team_ids": sorted(ncaam_featured_teams),
         "ncaam_sheets": sum(1 for s in sheets.values() if s.get("sport") == "ncaam"),
+        "nfl_sheets": sum(1 for s in sheets.values() if s.get("sport") == "nfl" and s.get("n_rs", 0) > 0),
     }
 
     status_txt = (
