@@ -1,0 +1,34 @@
+{
+  "date": "20261201",
+  "when": "evening",
+  "gate": "PASS",
+  "sheets": "2800/2800",
+  "pass_hostile": [],
+  "ban_out": [
+    "James Harden",
+    "Josh Hart"
+  ],
+  "ban_gtd": [
+    "Brandin Podziemski",
+    "De'Anthony Melton",
+    "Deni Avdija",
+    "Gui Santos"
+  ],
+  "hooks": [
+    "Rui O13.5 PTS",
+    "Amen O23.5 PR"
+  ],
+  "safe": [
+    "Lehkonen O1.5 SOG",
+    "Laferriere O1.5 SOG",
+    "NY ML",
+    "DAL ML"
+  ],
+  "live_skip": [
+    "IND@CLE",
+    "MEM@PHI",
+    "ATL@MIA",
+    "early NHL",
+    "early NCAAM"
+  ]
+}

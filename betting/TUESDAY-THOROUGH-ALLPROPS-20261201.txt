@@ -1,0 +1,241 @@
+TUESDAY ALL-SPORTS THOROUGH — 2026-12-01 19:56 ET
+GATE PASS date=20261201 sheets_ok=2800/2800 exhaustive
+Posted mains: 1285 · Graded: 1280 · unmatched: 5 · injuries_tagged: 109
+NOTE: Evening ET run — early NBA/NHL/NCAAM already LIVE/FINAL → no new tickets on those.
+
+=== STATUS NBA ===
+  [In Progress] IND @ CLE | None O/U=None **LIVE/DONE — no new tickets**
+  [In Progress] MEM @ PHI | None O/U=None **LIVE/DONE — no new tickets**
+  [In Progress] ATL @ MIA | None O/U=None **LIVE/DONE — no new tickets**
+  [Scheduled] NY @ CHI | NY -8.5 O/U=220.5
+  [Scheduled] TOR @ HOU | HOU -5.5 O/U=215.5
+  [Scheduled] LAC @ PHX | PHX -6.5 O/U=222.5
+  [Scheduled] UTAH @ GS | GS -4.5 O/U=216.5
+  [Scheduled] MIN @ POR | POR -2.5 O/U=217.5
+=== STATUS NHL ===
+  [End of Period] CGY @ DET | None O/U=None **LIVE/DONE — no new tickets**
+  [End of Period] FLA @ NYI | None O/U=None **LIVE/DONE — no new tickets**
+  [End of Period] VAN @ WSH | None O/U=None **LIVE/DONE — no new tickets**
+  [In Progress] SJ @ NJ | None O/U=None **LIVE/DONE — no new tickets**
+  [Scheduled] COL @ BOS | COL -120 O/U=5.5
+  [Scheduled] BUF @ EDM | EDM -135 O/U=6.5
+  [Scheduled] DAL @ SEA | DAL -192 O/U=5.5
+  [Scheduled] MIN @ ANA | MIN -148 O/U=6.5
+  [Scheduled] VGK @ LA | VGK -125 O/U=6.5
+=== STATUS NFL/NCAAF ===
+  none on slate
+
+=== GAME CONDITIONS ===
+pass_hostile: none
+weather_missing_outdoor: none
+All remaining NBA/NHL indoor — weather N/A.
+
+=== BAN OUT ===
+  BAN_OUT James Harden
+  BAN_OUT Josh Hart
+=== BAN GTD ===
+  BAN_GTD Brandin Podziemski
+  BAN_GTD De'Anthony Melton
+  BAN_GTD Deni Avdija
+  BAN_GTD Gui Santos
+
+=== KEEP HOOK (PRIMARY max · remaining only) ===
+  7/7 Rui Hachimura O13.5 PTS — LAC vs PHX — id=4066648 cush=0.5 L=[19.0, 14.0, 14.0, 19.0, 19.0, 17.0, 20.0]
+  7/7 Amen Thompson O23.5 PR — HOU vs TOR — id=4684740 cush=0.5 L=[28.0, 25.0, 28.0, 24.0, 28.0, 24.0, 33.0]
+  SKIP_LIVE 5/5 Brad Marchand O1.5 SOG team=FLA
+
+=== KEEP BINARY (add-only · remaining) ===
+  7/7 Sidy Cissoko O0.5 STL — id=5081727 team=POR
+
+=== RISK-KEEP CLEAR scrubbed (remaining) ===
+  6/7 Alperen Şengün O19.5 PTS — HOU vs TOR — id=4871144 miss=[7.0] L=[27.0, 21.0, 23.0, 20.0, 28.0, 7.0, 23.0]
+  6/7 Toumani Camara O4.5 REB — POR vs MIN — id=4431736 miss=[4.0] L=[5.0, 8.0, 4.0, 5.0, 5.0, 6.0, 8.0]
+  6/7 Jaxson Hayes O4.5 REB — UTAH vs GS — id=4397077 miss=[3.0] L=[6.0, 5.0, 3.0, 14.0, 7.0, 5.0, 8.0]
+  6/7 Buddy Hield O3.5 REB — CHI vs NY — id=2990984 miss=[1.0] L=[6.0, 4.0, 5.0, 7.0, 4.0, 1.0, 4.0]
+  6/7 Tre Jones O4.5 AST — CHI vs NY — id=4395626 miss=[4.0] L=[8.0, 8.0, 9.0, 4.0, 7.0, 6.0, 6.0]
+  6/7 Jrue Holiday O4.5 AST — POR vs MIN — id=3995 miss=[0.0] L=[0.0, 6.0, 7.0, 5.0, 7.0, 7.0, 6.0]
+  6/7 Dillon Brooks O2.5 AST — PHX vs LAC — id=3155526 miss=[1.0] L=[1.0, 3.0, 4.0, 7.0, 3.0, 5.0, 4.0]
+  6/7 Jalen Smith O1.5 AST — CHI vs NY — id=4397189 miss=[1.0] L=[3.0, 4.0, 1.0, 3.0, 3.0, 3.0, 3.0]
+  6/7 Ja'Kobe Walter O1.5 AST — TOR vs HOU — id=4684272 miss=[1.0] L=[2.0, 3.0, 2.0, 3.0, 6.0, 2.0, 1.0]
+  6/7 Buddy Hield O2.5 3PT — CHI vs NY — id=2990984 miss=[2.0] L=[5.0, 3.0, 4.0, 7.0, 4.0, 3.0, 2.0]
+  6/7 Isaac Okoro O11.5 PR — CHI vs NY — id=4432822 miss=[6.0] L=[6.0, 13.0, 16.0, 12.0, 16.0, 15.0, 19.0]
+  6/7 Amen Thompson O20.5 PA — HOU vs TOR — id=4684740 miss=[18.0] L=[24.0, 25.0, 22.0, 25.0, 22.0, 18.0, 33.0]
+  6/7 Tre Jones O15.5 PA — CHI vs NY — id=4395626 miss=[13.0] L=[27.0, 18.0, 25.0, 13.0, 19.0, 16.0, 22.0]
+  6/7 Jalen Smith O14.5 PA — CHI vs NY — id=4397189 miss=[12.0] L=[12.0, 15.0, 27.0, 17.0, 20.0, 18.0, 26.0]
+  6/7 Tre Jones O6.5 RA — CHI vs NY — id=4395626 miss=[6.0] L=[10.0, 12.0, 13.0, 6.0, 8.0, 8.0, 8.0]
+  6/7 Dillon Brooks O5.5 RA — PHX vs LAC — id=3155526 miss=[3.0] L=[3.0, 6.0, 10.0, 12.0, 6.0, 8.0, 8.0]
+
+=== NHL SOFT SOG O1.5 (remaining · cap ≤2 · BAN O2.5 climbs) ===
+  9/10 Alex Laferriere O1.5 SOG — LA vs VGK — id=4697725 miss=[1.0] L=[4, 3, 4, 2, 6, 2, 5, 1, 5, 7]
+  9/10 Artturi Lehkonen O1.5 SOG — COL vs BOS — id=3042050 miss=[1.0] L=[4, 5, 2, 2, 2, 3, 1, 4, 2, 2]
+  9/10 Cutter Gauthier O1.5 SOG — ANA vs MIN — id=5080145 miss=[1.0] L=[4, 5, 2, 4, 1, 3, 8, 5, 3, 7]
+  9/10 Joel Eriksson Ek O1.5 SOG — MIN vs ANA — id=3904091 miss=[1.0] L=[3, 5, 5, 4, 3, 2, 5, 1, 3, 2]
+  9/10 Leon Draisaitl O1.5 SOG — EDM vs BUF — id=3114727 miss=[1.0] L=[2, 4, 1, 2, 4, 5, 2, 3, 4, 4]
+  9/10 Matt Boldy O1.5 SOG — MIN vs ANA — id=4565233 miss=[1.0] L=[1, 2, 3, 5, 2, 3, 3, 3, 5, 2]
+  9/10 Wyatt Johnston O1.5 SOG — DAL vs SEA — id=4874740 miss=[1.0] L=[2, 3, 2, 3, 4, 2, 3, 1, 4, 5]
+  9/10 Connor McDavid O1.5 SOG — EDM vs BUF — id=3895074 miss=[0.0] HAS_ZERO L=[2, 2, 4, 2, 0, 2, 2, 4, 3, 2]
+  9/10 Jack Quinn O1.5 SOG — BUF vs EDM — id=4697389 miss=[0.0] HAS_ZERO L=[4, 4, 3, 2, 3, 5, 4, 0, 6, 2]
+RULE: Prefer no-zero 9/10 · BAN goalie · BAN O2.5
+
+=== NBA L10 SOFT FLOORS 10/10 (remaining ACTIVE) ===
+  10/10 Jalen Brunson 19+ PTS (O18.5) — NY vs CHI — cush=+0.5 id=3934672
+  10/10 Devin Booker 17+ PTS (O16.5) — PHX vs LAC — cush=+0.5 id=3136193
+  10/10 Scottie Barnes 17+ PTS (O16.5) — TOR vs HOU — cush=+0.5 id=4433134
+  10/10 Jimmy Butler III 15+ PTS (O14.5) — GS vs UTAH — cush=+0.5 id=6430
+  10/10 Kevin Durant 15+ PTS (O14.5) — HOU vs TOR — cush=+0.5 id=3202
+  10/10 Keyonte George 13+ PTS (O12.5) — UTAH vs GS — cush=+0.5 id=4433627
+  10/10 Karl-Anthony Towns 12+ PTS (O11.5) — NY vs CHI — cush=+0.5 id=3136195
+  10/10 Norman Powell 12+ PTS (O11.5) — CHI vs NY — cush=+0.5 id=2595516
+  10/10 Immanuel Quickley 11+ PTS (O10.5) — TOR vs HOU — cush=+0.5 id=4395724
+  10/10 Darius Garland 10+ PTS (O9.5) — LAC vs PHX — cush=+0.5 id=4396907
+  10/10 Moses Moody 10+ PTS (O9.5) — GS vs UTAH — cush=+0.5 id=4432171
+  10/10 OG Anunoby 10+ PTS (O9.5) — NY vs CHI — cush=+0.5 id=3934719
+  10/10 Karl-Anthony Towns 10+ REB (O9.5) — NY vs CHI — cush=+0.5 id=3136195
+  10/10 Damian Lillard 9+ PTS (O8.5) — POR vs MIN — cush=+0.5 id=6606
+  10/10 Kristaps Porzingis 9+ PTS (O8.5) — GS vs UTAH — cush=+0.5 id=3102531
+  10/10 Matas Buzelis 9+ PTS (O8.5) — CHI vs NY — cush=+0.5 id=4711294
+  10/10 RJ Barrett 9+ PTS (O8.5) — TOR vs HOU — cush=+0.5 id=4395625
+  10/10 Donovan Clingan 8+ REB (O7.5) — POR vs MIN — cush=+0.5 id=5105565
+  10/10 Josh Giddey 5+ AST (O4.5) — CHI vs NY — cush=+0.5 id=4871145
+  10/10 Immanuel Quickley 4+ AST (O3.5) — TOR vs HOU — cush=+0.5 id=4395724
+  10/10 Jamal Shead 4+ AST (O3.5) — TOR vs HOU — cush=+0.5 id=4432241
+  10/10 Jalen Brunson 3+ AST (O2.5) — NY vs CHI — cush=+0.5 id=3934672
+  10/10 Karl-Anthony Towns 3+ AST (O2.5) — NY vs CHI — cush=+0.5 id=3136195
+  10/10 Tre Jones 3+ AST (O2.5) — CHI vs NY — cush=+0.5 id=4395626
+
+=== NCAAM remaining sides ===
+  [In Progress] FSU @ TENN — skip live/final
+  [In Progress] COLU @ SJU — skip live/final
+  [Halftime] PITT @ MIZ — skip live/final
+  [In Progress] UMA @ ME — skip live/final
+  [In Progress] UNCG @ VMI — skip live/final
+  [In Progress] CU @ APP — skip live/final
+  [In Progress] VILL @ TEM — skip live/final
+  [Halftime] MER @ GAST — skip live/final
+  [Halftime] DREX @ ODU — skip live/final
+  [Halftime] LR @ JXST — skip live/final
+  [Halftime] FUR @ TROY — skip live/final
+  [Halftime] VUL @ ETSU — skip live/final
+  [Halftime] WOF @ LAS — skip live/final
+  [Halftime] MVSU @ MICH — skip live/final
+  [Halftime] IOWA @ PUR — skip live/final
+  [Halftime] KUTZ @ PENN — skip live/final
+  [Halftime] AAMU @ UTC — skip live/final
+  [Halftime] JAX @ UCF — skip live/final
+  [In Progress] MERC @ WVU — skip live/final
+  [Halftime] SC @ NCSU — skip live/final
+  [Halftime] WSSU @ W&M — skip live/final
+  [Halftime] AUB @ CLEM — skip live/final
+  [Halftime] UALB @ PSU — skip live/final
+  [Halftime] CIT @ CHSO — skip live/final
+  [In Progress] BRWN @ URI — skip live/final
+  [Halftime] RICH @ ECU — skip live/final
+  [Halftime] SELA @ GW — skip live/final
+  [Halftime] BU @ FOR — skip live/final
+  [Halftime] STO @ PROV — skip live/final
+  [In Progress] TOCC @ NCCU — skip live/final
+  [In Progress] NHVN @ DSU — skip live/final
+  [In Progress] TNTC @ MTSU — skip live/final
+  [In Progress] ECCL @ NWST — skip live/final
+  [In Progress] BEL @ WKU — skip live/final
+  [In Progress] ARK @ UNC — skip live/final
+  [In Progress] WAG @ MARQ — skip live/final
+  [Final] USI @ WGA — skip live/final
+  [Final] CHCC @ SOU — skip live/final
+  [Final] WAU @ NCAT — skip live/final
+  [Final] BC @ UGA — skip live/final
+  [Final] VC @ BRY — skip live/final
+  [Scheduled] UNI @ KU | KU -28.5 O/U=157.5 BAN_COVER→ML only
+  [Scheduled] RUTG @ IU | IU -11.5 O/U=157.5 softish side
+  [Scheduled] WLDF @ UND |  O/U=None
+  [Scheduled] MMU @ OMA |  O/U=None
+  [Scheduled] LOR @ BRAD |  O/U=None
+  [Scheduled] ALCN @ ISU | ISU -43.5 O/U=152.5 BAN_COVER→ML only
+  [Scheduled] SFA @ SMU | SMU -11.5 O/U=149.5 softish side
+  [Scheduled] PEPP @ ACU | PEPP -4.5 O/U=151.5 softish side
+  [Scheduled] UNA @ DEP | DEP -24.5 O/U=135.5 BAN_COVER→ML only
+  [Scheduled] TEX @ LOU | LOU -5.5 O/U=158.5 softish side
+  [Scheduled] NOLA @ ARIZ | ARIZ -37.5 O/U=159.5 BAN_COVER→ML only
+  [Scheduled] WAKE @ LSU | LSU -10.5 O/U=149.5 softish side
+  [Scheduled] MISS @ VT | VT -1.5 O/U=145.5 softish side
+  [Scheduled] UTA @ CSU | CSU -13.5 O/U=152.5
+  [Scheduled] WIS @ NU | WIS -5.5 O/U=139.5 softish side
+  [Scheduled] PORT @ UCD | UCD -2.5 O/U=145.5 softish side
+  [Scheduled] DEN @ AF | AF -3.5 O/U=160.5 softish side
+  [Scheduled] UTEP @ COLO | COLO -8.5 O/U=141.5 softish side
+  [Scheduled] SYR @ OU | OU -5.5 O/U=145.5 softish side
+  [Scheduled] DUKE @ FLA | FLA -3.5 O/U=151.5 softish side
+  [Scheduled] HAW @ USD | USD -5.5 O/U=140.5 softish side
+  [Scheduled] HOF @ SMC | SMC -22.5 O/U=139.5 BAN_COVER→ML only
+  [Scheduled] ORE @ UCLA | UCLA -11.5 O/U=145.5 softish side
+  [Scheduled] NORF @ SEA | SEA -20.5 O/U=138.5 BAN_COVER→ML only
+  [Canceled] ORU @ CREI — skip live/final
+
+=== LIST 1 DIFFICULT (avoid / thin) ===
+  · McDavid O1.5 SOG — 9/10 but L10 has a 0 — not SAFE spine
+  · Sengun O19.5 PTS — 6/7 with a 7-pt dud — RISK only vs TOR
+  · Jrue Holiday O4.5 AST — 6/7 but miss=0 — role volatility
+  · Buddy Hield O2.5 3PT — binary-ish variance · RISK
+  · NCAAM -20+ spreads as cover — BAN_COVER use ML only (KU/ISU/ARIZ/DEP/SMC/SEA)
+  · Live games (IND/CLE, MEM/PHI, ATL/MIA, early NHL) — no new tickets
+  · James Harden OUT · Josh Hart OUT · Podziemski/Melton/Avdija/Santos GTD — BAN
+
+=== LIST 2 BETTER (board these) ===
+  · Rui Hachimura O13.5 PTS — LAC @ PHX — 7/7 hook cush0.5 id=4066648 — PRIMARY
+  · Amen Thompson O23.5 PR — HOU vs TOR — 7/7 hook cush0.5 id=4684740 — PRIMARY
+  · Artturi Lehkonen O1.5 SOG — COL @ BOS — 9/10 no-zero soft — SAFE-lean
+  · Alex Laferriere O1.5 SOG — LA vs VGK — 9/10 — SAFE-lean
+  · Cutter Gauthier O1.5 SOG — ANA vs MIN — 9/10 — SAFE-lean
+  · Wyatt Johnston O1.5 SOG — DAL @ SEA — 9/10 — SAFE-lean
+  · Jalen Brunson soft 19+ PTS (O18.5) — NY @ CHI — 10/10 — soft floor
+  · Karl-Anthony Towns soft 10+ REB (O9.5) — NY @ CHI — 10/10
+  · Josh Giddey soft 5+ AST (O4.5) — CHI vs NY — 10/10
+  · Devin Booker soft 17+ PTS (O16.5) — PHX vs LAC — 10/10
+  · NY ML — @ CHI board -8.5 → ML chalk
+  · DAL ML — @ SEA board -192 chalk
+  · Tre Jones O4.5 AST — CHI vs NY — 6/7 RISK-KEEP
+  · Amen O20.5 PA — HOU — 6/7 RISK-KEEP (correlated w/ PR hook — pick one)
+
+=== SAFE (remaining scrubbed) ===
+1. Artturi Lehkonen O1.5 SOG soft — COL @ BOS — id=3042050 — 9/10
+2. Alex Laferriere O1.5 SOG soft — LA vs VGK — id=4697725 — 9/10
+3. NY ML — @ CHI (board -8.5)
+4. DAL ML — @ SEA (board -192) · or Wyatt Johnston O1.5 SOG if ML too short
+ALT soft floors (not posted mains): Brunson O18.5 PTS · KAT O9.5 REB · Booker O16.5 PTS
+
+=== PRIMARY ===
+Hooks: Rui O13.5 PTS (LAC @ PHX) · Amen O23.5 PR (HOU vs TOR)
+RISK-KEEP: Tre Jones O4.5 AST · Amen O20.5 PA (not stacked with PR) · Sengun O19.5 RISK · Camara O4.5 REB
+Soft: Giddey 5+ AST · Brunson 19+ · Booker 17+
+
+=== BANGERS ===
+Amen O23.5 PR · Rui O13.5 PTS · McDavid O1.5 SOG RISK (has zero) · Draisaitl O1.5 SOG · NY -8.5 cover RISK · COL ML @ BOS · VGK/LA side lean · DUKE/FLA NCAAM dog/fav softish
+
+=== BY GAME (remaining) ===
+  NBA NY @ CHI | NY -8.5 O/U 220.5
+  NBA TOR @ HOU | HOU -5.5 O/U 215.5
+  NBA LAC @ PHX | PHX -6.5 O/U 222.5
+  NBA UTAH @ GS | GS -4.5 O/U 216.5
+  NBA MIN @ POR | POR -2.5 O/U 217.5
+  NHL COL @ BOS | COL -120 O/U 5.5
+  NHL BUF @ EDM | EDM -135 O/U 6.5
+  NHL DAL @ SEA | DAL -192 O/U 5.5
+  NHL MIN @ ANA | MIN -148 O/U 6.5
+  NHL VGK @ LA | VGK -125 O/U 6.5
+
+=== CLEAN SLIPS ===
+SAFE3: Lehkonen O1.5 SOG · Laferriere O1.5 SOG · NY ML
+MIX5: SAFE3 + Rui O13.5 PTS + Amen O23.5 PR
+PRIMARY3: Rui O13.5 · Amen O23.5 PR · Tre Jones O4.5 AST
+UPSIDE3: Amen PR · Johnston O1.5 SOG · NY -8.5
+NCAAM: KU/ISU/ARIZ ML only (no -20 cover) · IU/SMU/UCLA softish ML RISK
+
+DONE CHECK
+- require_gate: PASS date=20261201 sheets_ok=2800/2800
+- GATE_TODAY.json date=20261201 status=PASS
+- sheets_path=/cursor/stores/self/betting/GATE_SHEETS_20261201.json
+- BANGERS section: yes
+- athlete_ids shown: yes
+- task shape matched user ask: yes · no skips on remaining slate
+- game_conditions: PASS pass_hostile=none
+- live/final scrubbed: yes

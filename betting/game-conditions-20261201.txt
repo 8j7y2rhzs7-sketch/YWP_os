@@ -1,0 +1,21 @@
+GAME CONDITIONS — 20261201
+pass_hostile: none
+weather_missing_outdoor: none
+
+  [INDOOR/NA] nba IND @ CLE | Rocket Arena (Cleveland, OH) indoor=True | None NoneF precip=None gust=None | None O/U None | notes=[]
+  [INDOOR/NA] nba MEM @ PHI | Xfinity Mobile Arena (Philadelphia, PA) indoor=True | None NoneF precip=None gust=None | None O/U None | notes=[]
+  [INDOOR/NA] nba ATL @ MIA | Kaseya Center (Miami, FL) indoor=True | None NoneF precip=None gust=None | None O/U None | notes=[]
+  [INDOOR/NA] nba NY @ CHI | United Center (Chicago, IL) indoor=True | None NoneF precip=None gust=None | NY -8.5 O/U 220.5 | notes=[]
+  [INDOOR/NA] nba TOR @ HOU | Toyota Center (Houston) (Houston, TX) indoor=True | None NoneF precip=None gust=None | HOU -5.5 O/U 215.5 | notes=[]
+  [INDOOR/NA] nba LAC @ PHX | Mortgage Matchup Center (Phoenix, AZ) indoor=True | None NoneF precip=None gust=None | PHX -6.5 O/U 222.5 | notes=[]
+  [INDOOR/NA] nba UTAH @ GS | Chase Center (San Francisco, CA) indoor=True | None NoneF precip=None gust=None | GS -4.5 O/U 216.5 | notes=[]
+  [INDOOR/NA] nba MIN @ POR | Moda Center (Portland, OR) indoor=True | None NoneF precip=None gust=None | POR -2.5 O/U 217.5 | notes=[]
+  [INDOOR/NA] nhl CGY @ DET | Little Caesars Arena (Detroit, MI) indoor=True | None NoneF precip=None gust=None | None O/U None | notes=[]
+  [INDOOR/NA] nhl FLA @ NYI | UBS Arena (Elmont, NY) indoor=True | None NoneF precip=None gust=None | None O/U None | notes=[]
+  [INDOOR/NA] nhl VAN @ WSH | Capital One Arena (Washington, DC) indoor=True | None NoneF precip=None gust=None | None O/U None | notes=[]
+  [INDOOR/NA] nhl SJ @ NJ | Prudential Center (Newark, NJ) indoor=True | None NoneF precip=None gust=None | None O/U None | notes=[]
+  [INDOOR/NA] nhl COL @ BOS | TD Garden (Boston, MA) indoor=True | None NoneF precip=None gust=None | COL -120 O/U 5.5 | notes=[]
+  [INDOOR/NA] nhl BUF @ EDM | Rogers Place (Edmonton, AB) indoor=True | None NoneF precip=None gust=None | EDM -135 O/U 6.5 | notes=[]
+  [INDOOR/NA] nhl DAL @ SEA | Climate Pledge Arena (Seattle, WA) indoor=True | None NoneF precip=None gust=None | DAL -192 O/U 5.5 | notes=[]
+  [INDOOR/NA] nhl MIN @ ANA | Honda Center (Anaheim, CA) indoor=True | None NoneF precip=None gust=None | MIN -148 O/U 6.5 | notes=[]
+  [INDOOR/NA] nhl VGK @ LA | crypto.com Arena (Los Angeles, CA) indoor=True | None NoneF precip=None gust=None | VGK -125 O/U 6.5 | notes=[]
