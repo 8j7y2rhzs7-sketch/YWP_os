@@ -285,7 +285,8 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 3. Split into **LIST 1 DIFFICULT** and **LIST 2 BETTER**.
 4. **Paste FULL detail in chat** — every pick with hit rate, player, Over line, stat, team vs opponent, what that D allows. No summaries that force a follow-up. No GitHub/file links as the answer. No "see the file."
 5. Then standouts / decision tickets (CASH3, BEST, WEST, LATE, +500, NHL SOG) from List 2 + autopsy lessons.
-6. Do **only** what was asked — no bonus essays, no extra products unless requested.
+6. **Soccer daily lock (from 2026-12-02):** if any EPL / La Liga / UCL / top-league slate is up, run the full multi-category soccer board **unprompted** (TT → DC/priced ML → BTTS/O/U adds). Do not wait for the user to ask. Soccer is a core daily product again — size/conviction stays on the board, not an afterthought.
+7. Do **only** what was asked — no bonus essays, no extra products unless requested. (Soccer on a soccer day is asked-by-lock, not bonus.)
 
 ### Mandatory every user parlay / screenshot review (unprompted)
 1. Every leg: L7/L10 vs the posted line (full cats), role/minutes/OUT check.
@@ -350,6 +351,14 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 2. Prefer **TT O1.5 alone** or **ML/DC** — never stack **TT + −1.5** as the "clean" soccer spine.
 3. **ARS/City/Bayern-class −1.5** = RISK/BANG only.
 4. If user doubts −1.5, **CUT it** — do not KEEP-validate the trap.
+
+## Locked 2026-12-02 — soccer daily lock-in (hit confirmation)
+**User:** Soccer hit; “we should have put more money”; “we usually do really good in soccer”; “we are going to start locking back in everyday.”
+### Rules
+1. **Soccer is back on the mandatory daily run** whenever a top-league slate posts (EPL, La Liga, UCL, and other boarded leagues that day).
+2. Ship a **CASH3 / BEST soccer ticket in chat** every soccer day — TT/DC first, then priced ML. No “soccer only if asked.”
+3. Prefer **unit size on soccer floors** (TT O0.5/O1.5, DC vs dead sides) over stretching NBA juice chalk when both are live.
+4. Keep the 2026-11-04 multi-category board (below) — still no mega-fav ML spines.
 
 ## Locked 2026-11-04 — soccer is multi-category (not ML-only)
 **User:** “Remember for soccer there’s other categories you can get picks from.”
