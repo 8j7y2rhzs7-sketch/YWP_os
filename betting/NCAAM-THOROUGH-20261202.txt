@@ -1,0 +1,558 @@
+NCAAM THOROUGH — 2026-12-02
+games: 71
+method: espn L10 PF cover + totals; NCAAM rules (no ≥20.5 spread spine; teen=dog-alt; matchup-first)
+
+=== RULES ===
+  · Start from who wins, then ask cover
+  · Spreads ≥20.5 banned as parlay spines (use ML or skip)
+  · Teen chalk (-10 to -14) = dog alt / RISK — not SAFE cover
+  · Coin spreads ≤3.5 with mid form = PASS
+  · Early/mid-season: no SAFE spreads without strong cover+win sample
+
+=== BOARD ===
+
+PDMT @ WCU | Piedmont Lions @ Western Carolina Catamounts
+  None | O/U None | ML None/None | rec {'away': None, 'home': '3-5'} | start 2026-12-02T23:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins 
+  HOME L5 margins -7 | -25 | -27 | +58 | -7
+
+HARV @ UNH | Harvard Crimson @ New Hampshire Wildcats
+  None | O/U None | ML None/None | rec {'away': '3-6', 'home': '5-4'} | start 2026-12-02T23:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins -6 | -5 | +12 | -9 | -3
+  HOME L5 margins -12 | +20 | -3 | -46 | +6
+
+UMBC @ ARMY | UMBC Retrievers @ Army Black Knights
+  None | O/U None | ML None/None | rec {'away': '5-6', 'home': '4-6'} | start 2026-12-02T16:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins -39 | +34 | -39 | -40 | +14
+  HOME L5 margins -21 | -9 | +18 | +1 | -14
+
+BOBJ @ GWEB | Bob Jones Bruins @ Gardner-Webb Runnin' Bulldogs
+  None | O/U None | ML None/None | rec {'away': None, 'home': '3-6'} | start 2026-12-02T16:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins -69 | -55 | -32
+  HOME L5 margins -6 | -3 | -26 | +13 | +32
+
+JKST @ MEM | Jackson State Tigers @ Memphis Tigers
+  None | O/U None | ML None/None | rec {'away': '2-6', 'home': '7-2'} | start 2026-12-02T17:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins -4 | +4 | -49 | -35 | -26
+  HOME L5 margins +20 | +13 | +3 | -8 | +26
+
+MINN @ MSU | Minnesota Golden Gophers @ Michigan State Spartans
+  MSU -8.5 | O/U 137.5 | ML +300/-380 | rec {'away': '7-1', 'home': '6-1'} | start 2026-12-02T23:30Z
+  SIDE [LEAN] MINN +8.5 :: dog cover 7/8
+  TOTAL [PASS] OVER 137.5 :: combo O 5/7 U 2/7 pacePF≈161.5
+  AWAY L5 margins +30 | +36 | +15 | +15 | -12
+  HOME L5 margins +6 | +34 | -15 | +21 | +3
+
+UMES @ STBK | Maryland Eastern Shore Hawks @ Stony Brook Seawolves
+  STBK -17.5 | O/U 131.5 | ML +1100/-2100 | rec {'away': '2-8', 'home': '5-2'} | start 2026-12-02T23:30Z
+  SIDE [DOG-ALT] UMES +17.5 :: teen chalk; fav cover 2/7 dog cover 4/10
+  TOTAL [PASS] OVER 131.5 :: combo O 4/7 U 3/7 pacePF≈137.7
+  AWAY L5 margins -44 | +10 | -20 | -4 | -18
+  HOME L5 margins -10 | +57 | +15 | +6 | +5
+
+RMU @ IUIN | Robert Morris Colonials @ IU Indianapolis Jaguars
+  IUIN -2.5 | O/U 150.5 | ML +114/-135 | rec {'away': '2-6', 'home': '4-4'} | start 2026-12-02T23:30Z
+  SIDE [PASS] IUIN ML / RMU +2.5 :: fav 4/8 cover 3/8 · dog cover 2/8; coin number
+  TOTAL [PASS] UNDER 150.5 :: combo O 3/8 U 5/8 pacePF≈146.2
+  AWAY L5 margins +49 | -7 | +5 | -25 | -11
+  HOME L5 margins -4 | -7 | +20 | -5 | -31
+
+MASS @ EMU | Massachusetts Minutemen @ Eastern Michigan Eagles
+  EMU -1.5 | O/U 134.5 | ML +110/-130 | rec {'away': '4-2', 'home': '5-2'} | start 2026-12-02T23:30Z
+  SIDE [PASS] EMU ML / MASS +1.5 :: fav 5/7 cover 4/7 · dog cover 4/6; coin number
+  TOTAL [PASS] OVER 134.5 :: combo O 4/6 U 2/6 pacePF≈143.4
+  AWAY L5 margins -16 | +10 | -4 | +32 | +4
+  HOME L5 margins +64 | +37 | +2 | +4 | -18
+
+UML @ GTWN | UMass Lowell River Hawks @ Georgetown Hoyas
+  GTWN -18.5 | O/U 148.5 | ML +1300/-2800 | rec {'away': '6-3', 'home': '6-2'} | start 2026-12-02T23:30Z
+  SIDE [DOG-ALT] UML +18.5 :: teen chalk; fav cover 3/8 dog cover 9/9
+  TOTAL [PASS] OVER 148.5 :: combo O 5/8 U 3/8 pacePF≈153.8
+  AWAY L5 margins +15 | -10 | +17 | +3 | -7
+  HOME L5 margins +7 | +31 | +24 | -9 | -12
+
+PSUY @ TOW | Penn State York Nittany Lions @ Towson Tigers
+  None | O/U None | ML None/None | rec {'away': None, 'home': '5-4'} | start 2026-12-03T00:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins 
+  HOME L5 margins +26 | -18 | -11 | +11 | +4
+
+PSSC @ LEH | Penn State Scranton Nittany Lions @ Lehigh Mountain Hawks
+  None | O/U None | ML None/None | rec {'away': None, 'home': '4-5'} | start 2026-12-03T00:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins 
+  HOME L5 margins +34 | +41 | -7 | -32 | -6
+
+UTM @ EKU | UT Martin Skyhawks @ Eastern Kentucky Colonels
+  UTM -3.5 | O/U 147.5 | ML -180/+150 | rec {'away': '6-3', 'home': '5-4'} | start 2026-12-03T00:00Z
+  SIDE [PASS] UTM ML / EKU +3.5 :: fav 6/9 cover 5/9 · dog cover 6/9; coin number
+  TOTAL [RISK-KEEP] OVER 147.5 :: combo O 9/9 U 0/9 pacePF≈178.1
+  AWAY L5 margins +84 | +3 | -2 | +9 | +43
+  HOME L5 margins +16 | -3 | +29 | -13 | -25
+
+SIUE @ INST | SIU Edwardsville Cougars @ Indiana State Sycamores
+  INST -4.5 | O/U 137.5 | ML +170/-205 | rec {'away': '4-5', 'home': '4-4'} | start 2026-12-03T00:00Z
+  SIDE [PASS] INST ML / SIUE +4.5 :: fav 4/8 cover 2/8 · dog cover 6/9
+  TOTAL [PASS] OVER 137.5 :: combo O 6/8 U 2/8 pacePF≈149.8
+  AWAY L5 margins -43 | -5 | +19 | -3 | +16
+  HOME L5 margins +72 | -10 | -10 | +1 | +50
+
+WIN @ SCST | Winthrop Eagles @ South Carolina State Bulldogs
+  WIN -1.5 | O/U 157.5 | ML -122/+102 | rec {'away': '1-7', 'home': '3-5'} | start 2026-12-03T00:00Z
+  SIDE [PASS] WIN ML / SCST +1.5 :: fav 1/8 cover 1/8 · dog cover 3/8; coin number
+  TOTAL [PASS] OVER 157.5 :: combo O 4/8 U 4/8 pacePF≈156.1
+  AWAY L5 margins -4 | -11 | -5 | -50 | +39
+  HOME L5 margins -40 | -24 | -16 | -2 | -26
+
+SPU @ MAN | Saint Peter's Peacocks @ Manhattan Jaspers
+  MAN -3.5 | O/U 129.5 | ML +145/-175 | rec {'away': '0-7', 'home': '3-5'} | start 2026-12-03T00:00Z
+  SIDE [PASS] MAN ML / SPU +3.5 :: fav 3/8 cover 3/8 · dog cover 2/7; coin number
+  TOTAL [PASS] UNDER 129.5 :: combo O 2/7 U 5/7 pacePF≈115.3
+  AWAY L5 margins -2 | -36 | -15 | -15 | -21
+  HOME L5 margins -14 | -19 | -52 | +11 | +26
+
+FAU @ FIU | Florida Atlantic Owls @ Florida International Panthers
+  FIU -1.5 | O/U 164.5 | ML +105/-125 | rec {'away': '5-2', 'home': '5-2'} | start 2026-12-03T00:00Z
+  SIDE [PASS] FIU ML / FAU +1.5 :: fav 5/7 cover 5/7 · dog cover 5/7; coin number
+  TOTAL [PASS] OVER 164.5 :: combo O 4/7 U 3/7 pacePF≈168.0
+  AWAY L5 margins +5 | +15 | +10 | +11 | -6
+  HOME L5 margins +9 | -12 | +4 | +15 | -4
+
+VAL @ UIC | Valparaiso Beacons @ UIC Flames
+  UIC -3.5 | O/U 140.5 | ML +160/-192 | rec {'away': '5-2', 'home': '5-3'} | start 2026-12-03T00:00Z
+  SIDE [PASS] UIC ML / VAL +3.5 :: fav 5/8 cover 5/8 · dog cover 5/7; coin number
+  TOTAL [PASS] OVER 140.5 :: combo O 5/7 U 2/7 pacePF≈156.1
+  AWAY L5 margins -12 | +71 | +5 | -10 | +10
+  HOME L5 margins -23 | +8 | -11 | -1 | +17
+
+TCJ @ STET | Trinity College of Jacksonville Eagles @ Stetson Hatters
+  None | O/U None | ML None/None | rec {'away': None, 'home': '2-6'} | start 2026-12-03T00:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins -44 | -36
+  HOME L5 margins -13 | +35 | -14 | -33 | +46
+
+CCU @ QUC | Coastal Carolina Chanticleers @ Queens University Royals
+  QUC -4.5 | O/U 158.5 | ML +180/-218 | rec {'away': '3-5', 'home': '3-5'} | start 2026-12-03T00:00Z
+  SIDE [PASS] QUC ML / CCU +4.5 :: fav 3/8 cover 2/8 · dog cover 5/8
+  TOTAL [PASS] UNDER 158.5 :: combo O 3/8 U 5/8 pacePF≈150.8
+  AWAY L5 margins +49 | -8 | -27 | -4 | +3
+  HOME L5 margins -16 | +5 | -31 | -9 | -35
+
+MONM @ CIN | Monmouth Hawks @ Cincinnati Bearcats
+  CIN -25.5 | O/U 147.5 | ML +2000/-6500 | rec {'away': '1-6', 'home': '7-1'} | start 2026-12-03T00:00Z
+  SIDE [RISK-KEEP] CIN ML (-6500) :: spread ≥20.5 ban for parlays; use ML not monster spread
+  TOTAL [PASS] UNDER 147.5 :: combo O 2/7 U 5/7 pacePF≈144.9
+  AWAY L5 margins +4 | -5 | -11 | -40 | -11
+  HOME L5 margins +23 | +37 | +10 | +2 | +11
+
+L-MD @ DAY | Loyola Maryland Greyhounds @ Dayton Flyers
+  DAY -22.5 | O/U 139.5 | ML +2500/-9000 | rec {'away': '3-5', 'home': '4-4'} | start 2026-12-03T00:00Z
+  SIDE [PASS] DAY ML (-9000) :: spread ≥20.5 ban for parlays; use ML not monster spread
+  TOTAL [PASS] OVER 139.5 :: combo O 4/8 U 4/8 pacePF≈143.2
+  AWAY L5 margins -30 | -2 | -42 | +17 | +8
+  HOME L5 margins -23 | +25 | +17 | -24 | +8
+
+GASO @ UPST | Georgia Southern Eagles @ South Carolina Upstate Spartans
+  GASO -3.5 | O/U 155.5 | ML -175/+145 | rec {'away': '3-6', 'home': '3-7'} | start 2026-12-03T00:00Z
+  SIDE [PASS] GASO ML / UPST +3.5 :: fav 3/9 cover 3/9 · dog cover 3/10; coin number
+  TOTAL [LEAN] UNDER 155.5 :: combo O 2/9 U 7/9 pacePF≈151.9
+  AWAY L5 margins -7 | +7 | +5 | -15 | -7
+  HOME L5 margins -10 | -19 | -18 | +9 | +10
+
+BUCK @ DEL | Bucknell Bison @ Delaware Blue Hens
+  DEL -6.5 | O/U 138.5 | ML +210/-258 | rec {'away': '1-8', 'home': '4-4'} | start 2026-12-03T00:00Z
+  SIDE [PASS] DEL ML / BUCK +6.5 :: fav 4/8 cover 2/8 · dog cover 3/9
+  TOTAL [PASS] UNDER 138.5 :: combo O 3/8 U 5/8 pacePF≈143.3
+  AWAY L5 margins +4 | -6 | -21 | -3 | -15
+  HOME L5 margins +6 | +46 | +5 | -37 | -5
+
+NAVY @ NJIT | Navy Midshipmen @ NJIT Highlanders
+  NJIT -1.5 | O/U 132.5 | ML +100/-120 | rec {'away': '6-4', 'home': '1-9'} | start 2026-12-03T00:00Z
+  SIDE [PASS] NJIT ML / NAVY +1.5 :: fav 1/10 cover 1/10 · dog cover 6/10; coin number
+  TOTAL [PASS] UNDER 132.5 :: combo O 4/10 U 6/10 pacePF≈130.3
+  AWAY L5 margins -31 | -3 | +51 | -16 | +1
+  HOME L5 margins -3 | -12 | -20 | -11 | -5
+
+UNCW @ MRSH | UNC Wilmington Seahawks @ Marshall Thundering Herd
+  UNCW -2.5 | O/U 156.5 | ML -148/+124 | rec {'away': '8-1', 'home': '4-4'} | start 2026-12-03T00:00Z
+  SIDE [RISK-KEEP] UNCW -2.5 :: fav L10 8/9 cover 7/9
+  TOTAL [PASS] OVER 156.5 :: combo O 6/8 U 2/8 pacePF≈165.5
+  AWAY L5 margins -1 | +9 | +9 | +2 | +3
+  HOME L5 margins -3 | +12 | -16 | +6 | +29
+
+HC @ NE | Holy Cross Crusaders @ Northeastern Huskies
+  NE -14.5 | O/U 154.5 | ML +800/-1350 | rec {'away': '1-7', 'home': '2-6'} | start 2026-12-03T00:00Z
+  SIDE [DOG-ALT] HC +14.5 :: teen chalk; fav cover 0/8 dog cover 6/8
+  TOTAL [LEAN] UNDER 154.5 :: combo O 0/8 U 8/8 pacePF≈137.5
+  AWAY L5 margins -2 | -11 | -12 | +2 | -6
+  HOME L5 margins +11 | -7 | -13 | -37 | -4
+
+CAM @ LONG | Campbell Fighting Camels @ Longwood Lancers
+  LONG -1.5 | O/U 154.5 | ML -102/-118 | rec {'away': '3-4', 'home': '5-4'} | start 2026-12-03T00:00Z
+  SIDE [PASS] LONG ML / CAM +1.5 :: fav 5/9 cover 5/9 · dog cover 3/7; coin number
+  TOTAL [PASS] UNDER 154.5 :: combo O 3/7 U 4/7 pacePF≈155.5
+  AWAY L5 margins -15 | +16 | -9 | +10 | +4
+  HOME L5 margins -6 | +6 | -6 | -35 | +18
+
+DART @ DAV | Dartmouth Big Green @ Davidson Wildcats
+  DAV -14.5 | O/U 139.5 | ML +850/-1450 | rec {'away': '4-4', 'home': '6-2'} | start 2026-12-03T00:00Z
+  SIDE [DOG-ALT] DART +14.5 :: teen chalk; fav cover 4/8 dog cover 7/8
+  TOTAL [PASS] OVER 139.5 :: combo O 6/8 U 2/8 pacePF≈156.8
+  AWAY L5 margins +9 | -15 | +50 | -2 | -1
+  HOME L5 margins -6 | -7 | +31 | +27 | +6
+
+GMU @ HPU | George Mason Patriots @ High Point Panthers
+  HPU -3.5 | O/U 144.5 | ML +154/-185 | rec {'away': '7-1', 'home': '8-0'} | start 2026-12-03T00:00Z
+  SIDE [RISK-KEEP] HPU -3.5 :: fav L10 8/8 cover 8/8
+  TOTAL [LEAN] OVER 144.5 :: combo O 7/8 U 1/8 pacePF≈155.0
+  AWAY L5 margins -1 | +23 | +11 | +35 | +33
+  HOME L5 margins +29 | +10 | +11 | +5 | +6
+
+COR @ LIU | Cornell Big Red @ Long Island University Sharks
+  LIU -1.5 | O/U 159.5 | ML -102/-118 | rec {'away': '5-3', 'home': '1-7'} | start 2026-12-03T00:00Z
+  SIDE [PASS] LIU ML / COR +1.5 :: fav 1/8 cover 0/8 · dog cover 5/8; coin number
+  TOTAL [PASS] UNDER 159.5 :: combo O 2/8 U 6/8 pacePF≈151.6
+  AWAY L5 margins -24 | -9 | +21 | +21 | +33
+  HOME L5 margins -20 | -22 | -9 | +1 | -3
+
+YSU @ CLE | Youngstown State Penguins @ Cleveland State Vikings
+  CLE -1.5 | O/U 145.5 | ML +105/-125 | rec {'away': '4-4', 'home': '4-4'} | start 2026-12-03T00:00Z
+  SIDE [PASS] CLE ML / YSU +1.5 :: fav 4/8 cover 3/8 · dog cover 4/8; coin number
+  TOTAL [PASS] UNDER 145.5 :: combo O 3/8 U 5/8 pacePF≈144.8
+  AWAY L5 margins +3 | -37 | -12 | +4 | +30
+  HOME L5 margins +2 | +1 | -8 | -7 | +30
+
+DETM @ PFW | Detroit Mercy Titans @ Purdue Fort Wayne Mastodons
+  PFW -11.5 | O/U 155.5 | ML +550/-800 | rec {'away': '0-7', 'home': '6-2'} | start 2026-12-03T00:00Z
+  SIDE [DOG-ALT] DETM +11.5 :: teen chalk; fav cover 3/8 dog cover 2/7
+  TOTAL [PASS] UNDER 155.5 :: combo O 3/7 U 4/7 pacePF≈146.5
+  AWAY L5 margins -13 | -37 | -21 | -10 | -10
+  HOME L5 margins +12 | +5 | +46 | +5 | +5
+
+NKU @ OAK | Northern Kentucky Norse @ Oakland Golden Grizzlies
+  OAK -6.5 | O/U 149.5 | ML +220/-270 | rec {'away': '3-5', 'home': '1-8'} | start 2026-12-03T00:00Z
+  SIDE [PASS] OAK ML / NKU +6.5 :: fav 1/9 cover 0/9 · dog cover 4/8
+  TOTAL [PASS] UNDER 149.5 :: combo O 2/8 U 6/8 pacePF≈139.6
+  AWAY L5 margins -62 | -11 | +52 | -5 | -14
+  HOME L5 margins -32 | +4 | -3 | -46 | -31
+
+UWF @ USF | West Florida Argonauts @ South Florida Bulls
+  USF -17.5 | O/U 155.5 | ML +1100/-2100 | rec {'away': '3-6', 'home': '5-3'} | start 2026-12-03T00:00Z
+  SIDE [DOG-ALT] UWF +17.5 :: teen chalk; fav cover 3/8 dog cover 8/9
+  TOTAL [PASS] OVER 155.5 :: combo O 6/8 U 2/8 pacePF≈167.4
+  AWAY L5 margins -2 | +18 | -13 | -14 | -21
+  HOME L5 margins +10 | +27 | -11 | +33 | +3
+
+ULM @ LAM | UL Monroe Warhawks @ Lamar Cardinals
+  LAM -16.5 | O/U 164.5 | ML +1100/-2100 | rec {'away': '2-8', 'home': '4-2'} | start 2026-12-03T00:00Z
+  SIDE [DOG-ALT] ULM +16.5 :: teen chalk; fav cover 4/6 dog cover 5/10
+  TOTAL [PASS] OVER 164.5 :: combo O 3/6 U 3/6 pacePF≈175.9
+  AWAY L5 margins -36 | +37 | -12 | -26 | -20
+  HOME L5 margins -2 | +65 | +30 | -4 | +25
+
+AMER @ MD | American University Eagles @ Maryland Terrapins
+  MD -18.5 | O/U 144.5 | ML +1200/-2400 | rec {'away': '6-3', 'home': '3-5'} | start 2026-12-03T00:00Z
+  SIDE [DOG-ALT] AMER +18.5 :: teen chalk; fav cover 2/8 dog cover 8/9
+  TOTAL [PASS] OVER 144.5 :: combo O 5/8 U 3/8 pacePF≈150.2
+  AWAY L5 margins +31 | +11 | +2 | -3 | +17
+  HOME L5 margins +60 | +17 | -8 | -4 | -15
+
+TOL @ OHIO | Toledo Rockets @ Ohio Bobcats
+  OHIO -2.5 | O/U 159.5 | ML +120/-142 | rec {'away': '3-4', 'home': '4-2'} | start 2026-12-03T00:00Z
+  SIDE [PASS] OHIO ML / TOL +2.5 :: fav 4/6 cover 3/6 · dog cover 4/7; coin number
+  TOTAL [PASS] UNDER 159.5 :: combo O 2/6 U 4/6 pacePF≈150.1
+  AWAY L5 margins +5 | -8 | +13 | +7 | -10
+  HOME L5 margins +10 | -18 | +14 | +1 | -8
+
+BUF @ WMU | Buffalo Bulls @ Western Michigan Broncos
+  WMU -6.5 | O/U 145.5 | ML +240/-298 | rec {'away': '3-4', 'home': '6-1'} | start 2026-12-03T00:00Z
+  SIDE [PASS] WMU ML / BUF +6.5 :: fav 6/7 cover 5/7 · dog cover 4/7
+  TOTAL [PASS] OVER 145.5 :: combo O 6/7 U 1/7 pacePF≈159.4
+  AWAY L5 margins +42 | +24 | -9 | +46 | -4
+  HOME L5 margins +16 | +22 | +21 | +6 | +52
+
+BGSU @ KENT | Bowling Green Falcons @ Kent State Golden Flashes
+  KENT -4.5 | O/U 144.5 | ML +150/-180 | rec {'away': '4-3', 'home': '4-3'} | start 2026-12-03T00:00Z
+  SIDE [PASS] KENT ML / BGSU +4.5 :: fav 4/7 cover 3/7 · dog cover 5/7
+  TOTAL [PASS] OVER 144.5 :: combo O 5/7 U 2/7 pacePF≈155.3
+  AWAY L5 margins +12 | -4 | -18 | +26 | -36
+  HOME L5 margins -18 | -16 | +7 | +3 | +42
+
+CMU @ M-OH | Central Michigan Chippewas @ Miami (OH) RedHawks
+  M-OH -13.5 | O/U 156.5 | ML +650/-1000 | rec {'away': '4-3', 'home': '6-0'} | start 2026-12-03T00:00Z
+  SIDE [DOG-ALT] CMU +13.5 :: teen chalk; fav cover 1/6 dog cover 4/7
+  TOTAL [PASS] UNDER 156.5 :: combo O 2/6 U 4/6 pacePF≈161.7
+  AWAY L5 margins +13 | +11 | -25 | -22 | -18
+  HOME L5 margins +7 | +8 | +22 | +11 | +13
+
+BALL @ AKR | Ball State Cardinals @ Akron Zips
+  AKR -12.5 | O/U 138.5 | ML +575/-850 | rec {'away': '3-4', 'home': '5-3'} | start 2026-12-03T00:00Z
+  SIDE [DOG-ALT] BALL +12.5 :: teen chalk; fav cover 4/8 dog cover 5/7
+  TOTAL [PASS] UNDER 138.5 :: combo O 3/7 U 4/7 pacePF≈151.0
+  AWAY L5 margins +25 | -25 | -14 | +58 | +2
+  HOME L5 margins -4 | +45 | -2 | +23 | -10
+
+TXSO @ XAV | Texas Southern Tigers @ Xavier Musketeers
+  XAV -36.5 | O/U 156.5 | ML OFF/OFF | rec {'away': '1-7', 'home': '6-2'} | start 2026-12-03T00:00Z
+  SIDE [PASS] XAV ML (OFF) :: spread ≥20.5 ban for parlays; use ML not monster spread
+  TOTAL [PASS] OVER 156.5 :: combo O 5/8 U 3/8 pacePF≈153.4
+  AWAY L5 margins -21 | -5 | -46 | -5 | -21
+  HOME L5 margins +18 | +8 | -18 | +5 | -12
+
+PRES @ BTLR | Presbyterian Blue Hose @ Butler Bulldogs
+  BTLR -18.5 | O/U 152.5 | ML +1300/-2800 | rec {'away': '3-4', 'home': '5-3'} | start 2026-12-03T00:00Z
+  SIDE [DOG-ALT] PRES +18.5 :: teen chalk; fav cover 4/8 dog cover 5/7
+  TOTAL [PASS] OVER 152.5 :: combo O 6/7 U 1/7 pacePF≈166.2
+  AWAY L5 margins -34 | +4 | -28 | +77 | +2
+  HOME L5 margins -12 | +25 | +7 | -2 | +36
+
+UK @ UVA | Kentucky Wildcats @ Virginia Cavaliers
+  UVA -13.5 | O/U 155.5 | ML +650/-1000 | rec {'away': '4-3', 'home': '9-0'} | start 2026-12-03T00:15Z
+  SIDE [DOG-ALT] UK +13.5 :: teen chalk; fav cover 6/9 dog cover 5/7
+  TOTAL [PASS] OVER 155.5 :: combo O 5/7 U 2/7 pacePF≈167.2
+  AWAY L5 margins -20 | +1 | +29 | -14 | -2
+  HOME L5 margins +4 | +20 | +42 | +6 | +12
+
+VAN @ ND | Vanderbilt Commodores @ Notre Dame Fighting Irish
+  VAN -5.5 | O/U 152.5 | ML -230/+190 | rec {'away': '8-0', 'home': '8-1'} | start 2026-12-03T00:15Z
+  SIDE [RISK-KEEP] VAN -5.5 :: fav L10 8/8 cover 8/8
+  TOTAL [LEAN] OVER 152.5 :: combo O 8/8 U 0/8 pacePF≈176.2
+  AWAY L5 margins +27 | +46 | +8 | +6 | +55
+  HOME L5 margins -8 | +10 | +5 | +18 | +19
+
+SAM @ UAB | Samford Bulldogs @ UAB Blazers
+  UAB -5.5 | O/U 159.5 | ML +200/-245 | rec {'away': '5-2', 'home': '5-3'} | start 2026-12-03T00:30Z
+  SIDE [PASS] UAB ML / SAM +5.5 :: fav 5/8 cover 4/8 · dog cover 5/7
+  TOTAL [PASS] OVER 159.5 :: combo O 4/7 U 3/7 pacePF≈164.8
+  AWAY L5 margins -24 | +10 | +3 | +11 | +45
+  HOME L5 margins -3 | +12 | +5 | -15 | +40
+
+BELL @ MORE | Bellarmine Knights @ Morehead State Eagles
+  BELL -1.5 | O/U 142.5 | ML -125/+105 | rec {'away': '4-6', 'home': '3-6'} | start 2026-12-03T00:45Z
+  SIDE [PASS] BELL ML / MORE +1.5 :: fav 4/10 cover 4/10 · dog cover 3/9; coin number
+  TOTAL [LEAN] OVER 142.5 :: combo O 7/9 U 2/9 pacePF≈148.6
+  AWAY L5 margins -17 | +3 | +15 | +14 | -36
+  HOME L5 margins +35 | -14 | -23 | -2 | -4
+
+CARK @ HOU | Central Arkansas Bears @ Houston Cougars
+  HOU -31.5 | O/U 142.5 | ML OFF/OFF | rec {'away': '5-3', 'home': '8-0'} | start 2026-12-03T01:00Z
+  SIDE [RISK-KEEP] HOU ML (OFF) :: spread ≥20.5 ban for parlays; use ML not monster spread
+  TOTAL [LEAN] OVER 142.5 :: combo O 8/8 U 0/8 pacePF≈174.1
+  AWAY L5 margins -13 | -33 | +15 | +14 | +52
+  HOME L5 margins +12 | +10 | +9 | +31 | +35
+
+RDLL @ TAR | Randall Saints @ Tarleton State Texans
+  None | O/U None | ML None/None | rec {'away': None, 'home': '5-3'} | start 2026-12-03T01:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins 
+  HOME L5 margins +4 | +4 | -45 | -2 | +21
+
+LT @ TXST | Louisiana Tech Bulldogs @ Texas State Bobcats
+  TXST -9.5 | O/U 139.5 | ML +425/-575 | rec {'away': '5-3', 'home': '10-0'} | start 2026-12-03T01:00Z
+  SIDE [LEAN] LT +9.5 :: dog cover 7/8
+  TOTAL [LEAN] OVER 139.5 :: combo O 7/8 U 1/8 pacePF≈159.9
+  AWAY L5 margins -3 | +5 | +7 | +42 | -8
+  HOME L5 margins +33 | +26 | +27 | +8 | +21
+
+ILST @ EIU | Illinois State Redbirds @ Eastern Illinois Panthers
+  ILST -17.5 | O/U 140.5 | ML -2400/+1200 | rec {'away': '4-4', 'home': '2-7'} | start 2026-12-03T01:00Z
+  SIDE [DOG-ALT] EIU +17.5 :: teen chalk; fav cover 2/8 dog cover 4/9
+  TOTAL [PASS] OVER 140.5 :: combo O 6/8 U 2/8 pacePF≈154.8
+  AWAY L5 margins -1 | +17 | +75 | -3 | +12
+  HOME L5 margins -12 | -46 | -62 | +17 | -4
+
+HSKL @ TLSA | Haskell Jayhawks @ Tulsa Golden Hurricane
+  None | O/U None | ML None/None | rec {'away': None, 'home': '5-3'} | start 2026-12-03T01:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins 
+  HOME L5 margins +3 | -11 | -3 | -12 | +31
+
+COFC @ CLT | Charleston Cougars @ Charlotte 49ers
+  CLT -4.5 | O/U 155.5 | ML +180/-218 | rec {'away': '6-2', 'home': '6-2'} | start 2026-12-03T01:00Z
+  SIDE [PASS] CLT ML / COFC +4.5 :: fav 6/8 cover 6/8 · dog cover 6/8
+  TOTAL [PASS] OVER 155.5 :: combo O 4/8 U 4/8 pacePF≈163.8
+  AWAY L5 margins +24 | -16 | -11 | +14 | +8
+  HOME L5 margins -6 | +7 | +13 | +13 | +7
+
+HCU @ UL | Houston Christian Huskies @ Louisiana Ragin' Cajuns
+  UL -2.5 | O/U 128.5 | ML +110/-130 | rec {'away': '6-1', 'home': '2-5'} | start 2026-12-03T01:00Z
+  SIDE [PASS] UL ML / HCU +2.5 :: fav 2/7 cover 2/7 · dog cover 6/7; coin number
+  TOTAL [LEAN] OVER 128.5 :: combo O 7/7 U 0/7 pacePF≈149.9
+  AWAY L5 margins +11 | +35 | -7 | +26 | +15
+  HOME L5 margins +17 | -21 | -26 | +67 | -5
+
+UNCA @ LIP | UNC Asheville Bulldogs @ Lipscomb Bisons
+  LIP -9.5 | O/U 159.5 | ML +300/-380 | rec {'away': '3-6', 'home': '4-6'} | start 2026-12-03T01:00Z
+  SIDE [PASS] LIP ML / UNCA +9.5 :: fav 4/10 cover 2/10 · dog cover 6/9
+  TOTAL [PASS] UNDER 159.5 :: combo O 4/9 U 5/9 pacePF≈153.4
+  AWAY L5 margins -1 | -21 | -3 | -36 | +7
+  HOME L5 margins -17 | -16 | +25 | -35 | -22
+
+CHST @ MUR | Chicago State Cougars @ Murray State Racers
+  MUR -26.5 | O/U 149.5 | ML +3500/-20000 | rec {'away': '3-7', 'home': '7-1'} | start 2026-12-03T01:00Z
+  SIDE [RISK-KEEP] MUR ML (-20000) :: spread ≥20.5 ban for parlays; use ML not monster spread
+  TOTAL [PASS] OVER 149.5 :: combo O 4/8 U 4/8 pacePF≈150.5
+  AWAY L5 margins -37 | -8 | -44 | +8 | -4
+  HOME L5 margins +21 | +16 | -10 | +17 | +4
+
+GCU @ OKST | Grand Canyon Lopes @ Oklahoma State Cowboys
+  OKST -5.5 | O/U 163.5 | ML +190/-230 | rec {'away': '7-0', 'home': '6-2'} | start 2026-12-03T01:00Z
+  SIDE [LEAN] GCU +5.5 :: dog cover 7/7
+  TOTAL [PASS] OVER 163.5 :: combo O 6/7 U 1/7 pacePF≈184.2
+  AWAY L5 margins +28 | +36 | +3 | +6 | +20
+  HOME L5 margins +33 | -15 | +26 | +35 | +14
+
+UAPB @ SLU | Arkansas-Pine Bluff Golden Lions @ Saint Louis Billikens
+  SLU -43.5 | O/U 161.5 | ML OFF/OFF | rec {'away': '0-8', 'home': '4-4'} | start 2026-12-03T01:00Z
+  SIDE [PASS] SLU ML (OFF) :: spread ≥20.5 ban for parlays; use ML not monster spread
+  TOTAL [LEAN] UNDER 161.5 :: combo O 1/8 U 7/8 pacePF≈139.8
+  AWAY L5 margins -14 | -76 | -31 | -36 | -36
+  HOME L5 margins -10 | -17 | -3 | +2 | -3
+
+OSU @ NEB | Ohio State Buckeyes @ Nebraska Cornhuskers
+  NEB -7.5 | O/U 151.5 | ML +275/-345 | rec {'away': '5-3', 'home': '7-0'} | start 2026-12-03T01:30Z
+  SIDE [RISK-KEEP] NEB -7.5 :: fav L10 7/7 cover 6/7
+  TOTAL [PASS] OVER 151.5 :: combo O 5/7 U 2/7 pacePF≈172.2
+  AWAY L5 margins -16 | +27 | +39 | -6 | +22
+  HOME L5 margins +34 | +27 | +26 | +2 | +29
+
+TULN @ USM | Tulane Green Wave @ Southern Miss Golden Eagles
+  USM -2.5 | O/U 148.5 | ML +110/-130 | rec {'away': '3-5', 'home': '5-4'} | start 2026-12-03T01:30Z
+  SIDE [PASS] USM ML / TULN +2.5 :: fav 5/9 cover 5/9 · dog cover 5/8; coin number
+  TOTAL [PASS] UNDER 148.5 :: combo O 3/8 U 5/8 pacePF≈151.6
+  AWAY L5 margins -2 | -7 | -10 | -27 | +20
+  HOME L5 margins -11 | +3 | +11 | +10 | -11
+
+CAL @ UTAH | California Golden Bears @ Utah Utes
+  UTAH -1.5 | O/U 141.5 | ML -105/-115 | rec {'away': '6-2', 'home': '3-3'} | start 2026-12-03T02:00Z
+  SIDE [PASS] UTAH ML / CAL +1.5 :: fav 3/6 cover 3/6 · dog cover 6/8; coin number
+  TOTAL [PASS] OVER 141.5 :: combo O 3/6 U 3/6 pacePF≈147.9
+  AWAY L5 margins -12 | +6 | +32 | +42 | +12
+  HOME L5 margins +10 | +21 | -4 | -17 | -15
+
+APSU @ WYO | Austin Peay Governors @ Wyoming Cowboys
+  WYO -13.5 | O/U 148.5 | ML +700/-1100 | rec {'away': '3-4', 'home': '6-2'} | start 2026-12-03T02:00Z
+  SIDE [DOG-ALT] APSU +13.5 :: teen chalk; fav cover 5/8 dog cover 6/7
+  TOTAL [PASS] OVER 148.5 :: combo O 4/7 U 3/7 pacePF≈159.7
+  AWAY L5 margins +21 | -16 | +13 | -6 | -4
+  HOME L5 margins +23 | +2 | +18 | -3 | +43
+
+ALA @ MIA | Alabama Crimson Tide @ Miami Hurricanes
+  MIA -5.5 | O/U 168.5 | ML +205/-250 | rec {'away': '6-2', 'home': '7-2'} | start 2026-12-03T02:15Z
+  SIDE [RISK-KEEP] MIA -5.5 :: fav L10 7/9 cover 7/9
+  TOTAL [PASS] OVER 168.5 :: combo O 6/8 U 2/8 pacePF≈180.8
+  AWAY L5 margins +6 | +18 | -5 | +13 | -6
+  HOME L5 margins +47 | +52 | -13 | +27 | +6
+
+STAN @ TA&M | Stanford Cardinal @ Texas A&M Aggies
+  TA&M -11.5 | O/U 155.5 | ML +490/-675 | rec {'away': '6-3', 'home': '7-1'} | start 2026-12-03T02:15Z
+  SIDE [DOG-ALT] STAN +11.5 :: teen chalk; fav cover 5/8 dog cover 9/9
+  TOTAL [PASS] OVER 155.5 :: combo O 6/8 U 2/8 pacePF≈168.6
+  AWAY L5 margins +4 | +13 | -5 | -2 | +21
+  HOME L5 margins +19 | +32 | +5 | -5 | +2
+
+GT @ MSST | Georgia Tech Yellow Jackets @ Mississippi State Bulldogs
+  MSST -13.5 | O/U 160.5 | ML +675/-1050 | rec {'away': '6-2', 'home': '5-3'} | start 2026-12-03T02:15Z
+  SIDE [DOG-ALT] GT +13.5 :: teen chalk; fav cover 3/8 dog cover 8/8
+  TOTAL [PASS] OVER 160.5 :: combo O 4/8 U 4/8 pacePF≈165.5
+  AWAY L5 margins +1 | +14 | -6 | -11 | +20
+  HOME L5 margins -18 | +3 | +11 | -7 | -5
+
+EOU @ GONZ | Eastern Oregon Mountaineers @ Gonzaga Bulldogs
+  None | O/U None | ML None/None | rec {'away': None, 'home': '5-2'} | start 2026-12-03T03:00Z
+  SIDE [PASS] None :: 
+  TOTAL [PASS] None :: 
+  AWAY L5 margins 
+  HOME L5 margins -1 | +12 | +40 | +8 | -8
+
+UNLV @ SF | UNLV Rebels @ San Francisco Dons
+  UNLV -1.5 | O/U 152.5 | ML -110/-110 | rec {'away': '5-3', 'home': '5-3'} | start 2026-12-03T03:00Z
+  SIDE [PASS] UNLV ML / SF +1.5 :: fav 5/8 cover 5/8 · dog cover 5/8; coin number
+  TOTAL [PASS] OVER 152.5 :: combo O 4/8 U 4/8 pacePF≈153.1
+  AWAY L5 margins -25 | -15 | -19 | +21 | +23
+  HOME L5 margins -16 | +21 | -9 | -14 | +1
+
+FRES @ SCU | Fresno State Bulldogs @ Santa Clara Broncos
+  SCU -13.5 | O/U 161.5 | ML +575/-850 | rec {'away': '6-2', 'home': '7-2'} | start 2026-12-03T03:00Z
+  SIDE [DOG-ALT] FRES +13.5 :: teen chalk; fav cover 3/9 dog cover 7/8
+  TOTAL [PASS] OVER 161.5 :: combo O 5/8 U 3/8 pacePF≈167.2
+  AWAY L5 margins +9 | -6 | +12 | +20 | +2
+  HOME L5 margins +5 | -6 | +3 | -19 | +27
+
+PAC @ NEV | Pacific Tigers @ Nevada Wolf Pack
+  NEV -11.5 | O/U 140.5 | ML +490/-675 | rec {'away': '7-2', 'home': '6-2'} | start 2026-12-03T03:00Z
+  SIDE [DOG-ALT] PAC +11.5 :: teen chalk; fav cover 4/8 dog cover 9/9
+  TOTAL [LEAN] OVER 140.5 :: combo O 8/8 U 0/8 pacePF≈159.1
+  AWAY L5 margins +55 | +1 | -7 | +9 | +17
+  HOME L5 margins -2 | +17 | +9 | +19 | +36
+
+WASH @ USC | Washington Huskies @ USC Trojans
+  USC -13.5 | O/U 149.5 | ML +750/-1200 | rec {'away': '6-2', 'home': '7-1'} | start 2026-12-03T03:30Z
+  SIDE [DOG-ALT] WASH +13.5 :: teen chalk; fav cover 4/8 dog cover 8/8
+  TOTAL [PASS] OVER 149.5 :: combo O 5/8 U 3/8 pacePF≈167.8
+  AWAY L5 margins +13 | -6 | +1 | -2 | +9
+  HOME L5 margins +76 | +45 | +26 | +2 | -4
+
+=== KEEP / DOG-ALT ===
+  [DOG-ALT] UMES @ STBK · UMES +17.5 · side · ['teen chalk; fav cover 2/7 dog cover 4/10']
+  [DOG-ALT] UML @ GTWN · UML +18.5 · side · ['teen chalk; fav cover 3/8 dog cover 9/9']
+  [DOG-ALT] HC @ NE · HC +14.5 · side · ['teen chalk; fav cover 0/8 dog cover 6/8']
+  [DOG-ALT] DART @ DAV · DART +14.5 · side · ['teen chalk; fav cover 4/8 dog cover 7/8']
+  [DOG-ALT] DETM @ PFW · DETM +11.5 · side · ['teen chalk; fav cover 3/8 dog cover 2/7']
+  [DOG-ALT] UWF @ USF · UWF +17.5 · side · ['teen chalk; fav cover 3/8 dog cover 8/9']
+  [DOG-ALT] ULM @ LAM · ULM +16.5 · side · ['teen chalk; fav cover 4/6 dog cover 5/10']
+  [DOG-ALT] AMER @ MD · AMER +18.5 · side · ['teen chalk; fav cover 2/8 dog cover 8/9']
+  [DOG-ALT] CMU @ M-OH · CMU +13.5 · side · ['teen chalk; fav cover 1/6 dog cover 4/7']
+  [DOG-ALT] BALL @ AKR · BALL +12.5 · side · ['teen chalk; fav cover 4/8 dog cover 5/7']
+  [DOG-ALT] PRES @ BTLR · PRES +18.5 · side · ['teen chalk; fav cover 4/8 dog cover 5/7']
+  [DOG-ALT] UK @ UVA · UK +13.5 · side · ['teen chalk; fav cover 6/9 dog cover 5/7']
+  [DOG-ALT] ILST @ EIU · EIU +17.5 · side · ['teen chalk; fav cover 2/8 dog cover 4/9']
+  [DOG-ALT] APSU @ WYO · APSU +13.5 · side · ['teen chalk; fav cover 5/8 dog cover 6/7']
+  [DOG-ALT] STAN @ TA&M · STAN +11.5 · side · ['teen chalk; fav cover 5/8 dog cover 9/9']
+  [DOG-ALT] GT @ MSST · GT +13.5 · side · ['teen chalk; fav cover 3/8 dog cover 8/8']
+  [DOG-ALT] FRES @ SCU · FRES +13.5 · side · ['teen chalk; fav cover 3/9 dog cover 7/8']
+  [DOG-ALT] PAC @ NEV · PAC +11.5 · side · ['teen chalk; fav cover 4/8 dog cover 9/9']
+  [DOG-ALT] WASH @ USC · WASH +13.5 · side · ['teen chalk; fav cover 4/8 dog cover 8/8']
+
+=== RISK-KEEP / LEAN ===
+  [LEAN] MINN @ MSU · MINN +8.5 · side · ['dog cover 7/8']
+  [RISK-KEEP] UTM @ EKU · OVER 147.5 · total · ['combo O 9/9 U 0/9 pacePF≈178.1']
+  [RISK-KEEP] MONM @ CIN · CIN ML (-6500) · side · ['spread ≥20.5 ban for parlays', 'use ML not monster spread']
+  [LEAN] GASO @ UPST · UNDER 155.5 · total · ['combo O 2/9 U 7/9 pacePF≈151.9']
+  [RISK-KEEP] UNCW @ MRSH · UNCW -2.5 · side · ['fav L10 8/9 cover 7/9']
+  [LEAN] HC @ NE · UNDER 154.5 · total · ['combo O 0/8 U 8/8 pacePF≈137.5']
+  [RISK-KEEP] GMU @ HPU · HPU -3.5 · side · ['fav L10 8/8 cover 8/8']
+  [LEAN] GMU @ HPU · OVER 144.5 · total · ['combo O 7/8 U 1/8 pacePF≈155.0']
+  [RISK-KEEP] VAN @ ND · VAN -5.5 · side · ['fav L10 8/8 cover 8/8']
+  [LEAN] VAN @ ND · OVER 152.5 · total · ['combo O 8/8 U 0/8 pacePF≈176.2']
+  [LEAN] BELL @ MORE · OVER 142.5 · total · ['combo O 7/9 U 2/9 pacePF≈148.6']
+  [RISK-KEEP] CARK @ HOU · HOU ML (OFF) · side · ['spread ≥20.5 ban for parlays', 'use ML not monster spread']
+  [LEAN] CARK @ HOU · OVER 142.5 · total · ['combo O 8/8 U 0/8 pacePF≈174.1']
+  [LEAN] LT @ TXST · LT +9.5 · side · ['dog cover 7/8']
+  [LEAN] LT @ TXST · OVER 139.5 · total · ['combo O 7/8 U 1/8 pacePF≈159.9']
+  [LEAN] HCU @ UL · OVER 128.5 · total · ['combo O 7/7 U 0/7 pacePF≈149.9']
+  [RISK-KEEP] CHST @ MUR · MUR ML (-20000) · side · ['spread ≥20.5 ban for parlays', 'use ML not monster spread']
+  [LEAN] GCU @ OKST · GCU +5.5 · side · ['dog cover 7/7']
+  [LEAN] UAPB @ SLU · UNDER 161.5 · total · ['combo O 1/8 U 7/8 pacePF≈139.8']
+  [RISK-KEEP] OSU @ NEB · NEB -7.5 · side · ['fav L10 7/7 cover 6/7']
+  [RISK-KEEP] ALA @ MIA · MIA -5.5 · side · ['fav L10 7/9 cover 7/9']
+  [LEAN] PAC @ NEV · OVER 140.5 · total · ['combo O 8/8 U 0/8 pacePF≈159.1']
+
+=== HR NCAAB MIRROR ===
+  Harvard Crimson @ New Hampshire Wildcats | Dec 2, 6:00 PM EST | ML -240/+190 | spr +5.5 (-110) | tot 132.5 (-110 / -110)
+  Massachusetts Minutemen @ Eastern Michigan Eagles | Dec 2, 6:30 PM EST | ML +115/★ | spr -145 | tot -1.5 (-120)

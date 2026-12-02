@@ -4,19 +4,13 @@ Verify before bet — mirrors lag. Soft alts / SGP / live = screenshot only.
 
 === HR GAME LINES (confirmed hardrockbet) ===
 
--- NBA --
-  Denver Nuggets @ Philadelphia 76ers | Dec 2, 7:10 PM EST | ML -240/+195 | spr +6.5 (-110) | tot 227.5 (-110 / -110)
-  Memphis Grizzlies @ Detroit Pistons | Dec 2, 7:10 PM EST | ML +220/-275 | spr -7.5 (-105) | tot 216.5 (-115 / -105)
-  Charlotte Hornets @ Boston Celtics | Dec 2, 7:40 PM EST | ML +450/-600 | spr -11.5 (-115) | tot 207.5 (-110 / -110)
-  Indiana Pacers @ Atlanta Hawks | Dec 2, 8:10 PM EST | ML +195/-240 | spr -6.5 (-115) | tot 226.5 (-115 / -105)
-  Brooklyn Nets @ Oklahoma City Thunder | Dec 2, 8:10 PM EST | ML +450/-600 | spr -11.5 (-115) | tot 222.5 (-110 / -110)
-  Orlando Magic @ Dallas Mavericks | Dec 2, 8:10 PM EST | ML +100/-120 | spr -1.5 (-110) | tot 218.5 (-105 / -115)
-  Los Angeles Lakers @ New Orleans Pelicans | Dec 2, 8:10 PM EST | ML -400/+300 | spr +9.5 (-115) | tot 229.5 (-110 / -110)
-  New York Knicks @ Milwaukee Bucks | Dec 2, 8:10 PM EST | ML -325/+260 | spr ★ | tot +7.5 (+100)
+-- NCAAB --
+  Harvard Crimson @ New Hampshire Wildcats | Dec 2, 6:00 PM EST | ML -240/+190 | spr +5.5 (-110) | tot 132.5 (-110 / -110)
+  Massachusetts Minutemen @ Eastern Michigan Eagles | Dec 2, 6:30 PM EST | ML +115/★ | spr -145 | tot -1.5 (-120)
 
 === HR-CITED PLAYER PROPS (dynatyze best-price = Hard Rock) ===
   (none on mirror right now — screenshot props you care about)
 
 === PROPS ON OTHER BOOKS ONLY (NOT HR-confirmed — do not bet as HR) ===
-  12 props mirrored without Hard Rock as best price.
+  0 props mirrored without Hard Rock as best price.
   Use for research; HR number needs app/API/screenshot.
