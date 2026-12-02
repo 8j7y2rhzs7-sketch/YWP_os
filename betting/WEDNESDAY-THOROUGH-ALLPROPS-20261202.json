@@ -1,0 +1,27 @@
+{
+  "date": "20261202",
+  "when": "morning",
+  "gate": "PASS",
+  "sheets": "2722/2722",
+  "pass_hostile": [],
+  "ban_out": [],
+  "ban_gtd": [
+    "Christian Braun",
+    "Herbert Jones",
+    "Jaime Jaquez Jr.",
+    "Julian Champagnie",
+    "Matisse Thybulle",
+    "Trey Murphy III",
+    "Yves Missi"
+  ],
+  "hooks": [
+    "VJ Edgecombe O4.5 AST",
+    "Kyle Kuzma O1.5 3PT"
+  ],
+  "safe": [
+    "Connor O1.5 SOG",
+    "Larkin O1.5 SOG",
+    "OKC ML",
+    "Raynaud O4.5 REB"
+  ]
+}

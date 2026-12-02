@@ -1,0 +1,18 @@
+GAME CONDITIONS — 20261202
+pass_hostile: none
+weather_missing_outdoor: none
+
+  [INDOOR/NA] nba MEM @ DET | Little Caesars Arena (Detroit, MI) indoor=True | None NoneF precip=None gust=None | DET -7.5 O/U 217.5 | notes=[]
+  [INDOOR/NA] nba DEN @ PHI | Xfinity Mobile Arena (Philadelphia, PA) indoor=True | None NoneF precip=None gust=None | DEN -6.5 O/U 226.5 | notes=[]
+  [INDOOR/NA] nba CHA @ BOS | TD Garden (Boston, MA) indoor=True | None NoneF precip=None gust=None | BOS -12.5 O/U 206.5 | notes=[]
+  [INDOOR/NA] nba ORL @ DAL | American Airlines Center (Dallas, TX) indoor=True | None NoneF precip=None gust=None | DAL -1.5 O/U 218.5 | notes=[]
+  [INDOOR/NA] nba NY @ MIL | Fiserv Forum (Milwaukee, WI) indoor=True | None NoneF precip=None gust=None | NY -8.5 O/U 221.5 | notes=[]
+  [INDOOR/NA] nba LAL @ NO | Smoothie King Center (New Orleans, LA) indoor=True | None NoneF precip=None gust=None | LAL -9.5 O/U 229.5 | notes=[]
+  [INDOOR/NA] nba BKN @ OKC | Paycom Center (Oklahoma City, OK) indoor=True | None NoneF precip=None gust=None | OKC -11.5 O/U 221.5 | notes=[]
+  [INDOOR/NA] nba IND @ ATL | State Farm Arena (Atlanta, GA) indoor=True | None NoneF precip=None gust=None | ATL -6.5 O/U 228.5 | notes=[]
+  [INDOOR/NA] nba TOR @ SA | Frost Bank Center (San Antonio, TX) indoor=True | None NoneF precip=None gust=None | SA -13.5 O/U 216.5 | notes=[]
+  [INDOOR/NA] nba SAC @ PHX | Mortgage Matchup Center (Phoenix, AZ) indoor=True | None NoneF precip=None gust=None | PHX -10.5 O/U 224.5 | notes=[]
+  [INDOOR/NA] nba MIN @ LAC | Intuit Dome (Inglewood, CA) indoor=True | None NoneF precip=None gust=None | MIN -4.5 O/U 216.5 | notes=[]
+  [INDOOR/NA] nhl TB @ MTL | Bell Centre (Montreal, QC) indoor=True | None NoneF precip=None gust=None | MTL -135 O/U 5.5 | notes=[]
+  [INDOOR/NA] nhl PIT @ STL | Enterprise Center (St. Louis, MO) indoor=True | None NoneF precip=None gust=None | STL -142 O/U 6.5 | notes=[]
+  [INDOOR/NA] nhl WPG @ UTA | Delta Center (Salt Lake City, UT) indoor=True | None NoneF precip=None gust=None | UTAH -130 O/U 6.5 | notes=[]
