@@ -1,0 +1,170 @@
+EPL + LA LIGA STRESS — 2026-12-02
+method: espn L10 GF/GA + DK consensus 1X2/OU; TT/BTTS/OU stress; mega-fav ML skip
+games: 10
+
+=== RULES ===
+  · Category order: team totals → priced ML/AH → BTTS/O/U adds
+  · Mega-fav ML (-250+) = SKIP spine → prefer TT O1.5
+  · Coin 3-way (-120 to +100) = CUT from parlays (draw death)
+  · BTTS never SAFE spine
+  · Cold fav L5 (≤1 win) = CUT ML
+
+=== KEEP ===
+  [KEEP] La Liga RMA @ RSO · RMA TT O0.5 · team_total · 10/10 · Real Madrid L10 GF=[1, 2, 3, 3, 2]
+  [KEEP] La Liga ATM @ BAR · ATM TT O0.5 · team_total · 10/10 · Atlético Madrid L10 GF=[3, 3, 1, 2, 1]
+  [KEEP] La Liga ATM @ BAR · BAR TT O0.5 · team_total · 10/10 · Barcelona L10 GF=[5, 3, 2, 6, 1]
+
+=== RISK-KEEP / LEAN ===
+  [RISK-KEEP] EPL LEE @ MNC · MNC TT O0.5 · team_total · 9/10 · Manchester City L10 GF=[2, 1, 1, 0, 1]
+  [RISK-KEEP] EPL BHA @ BOU · BOU TT O0.5 · team_total · 9/10 · AFC Bournemouth L10 GF=[2, 2, 2, 2, 3]
+  [RISK-KEEP] EPL ARS @ BRE · ARS TT O0.5 · team_total · 9/10 · Arsenal L10 GF=[2, 2, 1, 1, 2]
+  [RISK-KEEP] EPL ARS @ BRE · BRE TT O0.5 · team_total · 9/10 · Brentford L10 GF=[4, 4, 0, 2, 1]
+  [RISK-KEEP] La Liga RMA @ RSO · RSO TT O0.5 · team_total · 9/10 · Real Sociedad L10 GF=[2, 2, 1, 1, 2]
+  [RISK-KEEP] La Liga ATM @ BAR · BAR TT O1.5 · team_total · 9/10 · Barcelona L10 GF=[5, 3, 2, 6, 1]
+  [RISK-KEEP] La Liga RMA @ RSO · RMA ML (-235) · ml · 8-0-2 · L10 8-0-2 L5w=4
+  [RISK-KEEP] La Liga RMA @ RSO · BTTS Yes · btts · 9/10 · independent GF proxy
+  [RISK-KEEP] La Liga ATM @ BAR · BTTS Yes · btts · 10/10 · independent GF proxy
+  [LEAN] EPL CRY @ CHE · CHE TT O0.5 · team_total · 7/10 · Chelsea L10 GF=[2, 1, 0, 2, 0]
+  [LEAN] EPL NFO @ HUL · HUL TT O0.5 · team_total · 7/10 · Hull City L10 GF=[3, 2, 0, 2, 1]
+  [LEAN] EPL SUN @ LIV · LIV TT O0.5 · team_total · 7/10 · Liverpool L10 GF=[1, 4, 3, 0, 2]
+  [LEAN] EPL LEE @ MNC · LEE TT O0.5 · team_total · 7/10 · Leeds United L10 GF=[3, 4, 1, 0, 0]
+  [LEAN] EPL BHA @ BOU · BHA TT O0.5 · team_total · 7/10 · Brighton & Hove Albion L10 GF=[0, 0, 2, 1, 0]
+  [LEAN] EPL BHA @ BOU · BOU TT O1.5 · team_total · 8/10 · AFC Bournemouth L10 GF=[2, 2, 2, 2, 3]
+  [LEAN] EPL EVE @ AVL · AVL TT O0.5 · team_total · 8/10 · Aston Villa L10 GF=[2, 0, 4, 1, 2]
+  [LEAN] EPL MAN @ NEW · NEW TT O0.5 · team_total · 8/10 · Newcastle United L10 GF=[1, 2, 1, 0, 2]
+  [LEAN] La Liga RMA @ RSO · RMA TT O1.5 · team_total · 7/10 · Real Madrid L10 GF=[1, 2, 3, 3, 2]
+  [LEAN] La Liga RMA @ RSO · RSO TT O1.5 · team_total · 7/10 · Real Sociedad L10 GF=[2, 2, 1, 1, 2]
+  [LEAN] La Liga ATM @ BAR · ATM TT O1.5 · team_total · 7/10 · Atlético Madrid L10 GF=[3, 3, 1, 2, 1]
+  [LEAN] EPL MAN @ NEW · MAN ML (+175) · ml_dog · 0-5-5 · opponent form collapse
+  [LEAN] EPL CRY @ CHE · CRY ML (+400) · ml · 3-1-6 · dog opp cold L5L=5
+  [LEAN] EPL MAN @ NEW · MAN ML (+175) · ml · 3-3-4 · dog opp cold L5L=4
+  [LEAN] EPL BHA @ BOU · OVER 2.5 · match_total · 8/10 · pace≈2.75
+  [LEAN] EPL ARS @ BRE · OVER 2.5 · match_total · 8/10 · pace≈2.70
+  [LEAN] EPL MAN @ NEW · UNDER 3.5 · match_total · 8/10 · pace≈3.00
+  [LEAN] La Liga RMA @ RSO · OVER 3.5 · match_total · 8/10 · pace≈3.85
+  [LEAN] La Liga ATM @ BAR · OVER 3.5 · match_total · 8/10 · pace≈4.05
+
+=== GAME-BY-GAME ===
+
+EPL | CRY @ CHE | Crystal Palace @ Chelsea
+  CHE -160 | O/U 3.5 | ML +400/330/-160 | 2026-12-02T19:30Z
+  AWAY L10 2-1-7 GF[2, 2, 1, 0, 0] TT0.5 6/10 TT1.5 5/10 BTTS-own 6/10
+  HOME L10 3-1-6 GF[2, 1, 0, 2, 0] TT0.5 7/10 TT1.5 5/10 BTTS-own 5/10
+  [PASS] CRY TT O0.5 (team_total) hits=6/10 Crystal Palace L10 GF=[2, 2, 1, 0, 0]
+  [PASS] CRY TT O1.5 (team_total) hits=5/10 Crystal Palace L10 GF=[2, 2, 1, 0, 0]
+  [LEAN] CHE TT O0.5 (team_total) hits=7/10 Chelsea L10 GF=[2, 1, 0, 2, 0]
+  [PASS] CHE TT O1.5 (team_total) hits=5/10 Chelsea L10 GF=[2, 1, 0, 2, 0]
+  [PASS] UNDER 3.5 (match_total) hits=6/10 pace≈3.50
+  [PASS] BTTS Yes (btts) hits=5/10 independent GF proxy
+  [LEAN] CRY ML (+400) (ml) hits=3-1-6 dog opp cold L5L=5
+  [PASS] CRY ML (+400) (ml_dog) hits=2-1-7 opponent form collapse
+
+EPL | NFO @ HUL | Nottingham Forest @ Hull City
+  NFO -105 | O/U 2.5 | ML -105/250/+300 | 2026-12-02T19:30Z
+  AWAY L10 3-2-5 GF[3, 0, 3, 0, 1] TT0.5 5/10 TT1.5 3/10 BTTS-own 5/10
+  HOME L10 2-5-3 GF[3, 2, 0, 2, 1] TT0.5 7/10 TT1.5 5/10 BTTS-own 6/10
+  [PASS] NFO TT O0.5 (team_total) hits=5/10 Nottingham Forest L10 GF=[3, 0, 3, 0, 1]
+  [FADE] NFO TT O1.5 (team_total) hits=3/10 Nottingham Forest L10 GF=[3, 0, 3, 0, 1]
+  [LEAN] HUL TT O0.5 (team_total) hits=7/10 Hull City L10 GF=[3, 2, 0, 2, 1]
+  [PASS] HUL TT O1.5 (team_total) hits=5/10 Hull City L10 GF=[3, 2, 0, 2, 1]
+  [PASS] UNDER 2.5 (match_total) hits=6/10 pace≈2.50
+  [PASS] BTTS No (btts) hits=6/10 independent GF proxy
+  [CUT] NFO ML (-105) (ml) hits=3-2-5 coin 3-way price — draw death; away thin 3-way
+  [PASS] HUL ML (+300) (ml_dog) hits=2-5-3 opponent form collapse
+
+EPL | SUN @ LIV | Sunderland @ Liverpool
+  LIV -330 | O/U 2.5 | ML +900/475/-330 | 2026-12-02T19:30Z
+  AWAY L10 1-3-6 GF[0, 0, 1, 1, 0] TT0.5 4/10 TT1.5 1/10 BTTS-own 3/10
+  HOME L10 6-2-2 GF[1, 4, 3, 0, 2] TT0.5 7/10 TT1.5 5/10 BTTS-own 3/10
+  [PASS] SUN TT O0.5 (team_total) hits=4/10 Sunderland L10 GF=[0, 0, 1, 1, 0]
+  [FADE] SUN TT O1.5 (team_total) hits=1/10 Sunderland L10 GF=[0, 0, 1, 1, 0]
+  [LEAN] LIV TT O0.5 (team_total) hits=7/10 Liverpool L10 GF=[1, 4, 3, 0, 2]
+  [PASS] LIV TT O1.5 (team_total) hits=5/10 Liverpool L10 GF=[1, 4, 3, 0, 2]
+  [PASS] UNDER 2.5 (match_total) hits=6/10 pace≈2.25
+  [LEAN] BTTS No (btts) hits=7/10 independent GF proxy
+  [SKIP-JUICE] LIV ML (-330) (ml) hits=6-2-2 mega-fav ML — prefer TT/AH
+
+EPL | LEE @ MNC | Leeds United @ Manchester City
+  MNC -150 | O/U 2.5 | ML +390/310/-150 | 2026-12-02T19:30Z
+  AWAY L10 4-4-2 GF[3, 4, 1, 0, 0] TT0.5 7/10 TT1.5 3/10 BTTS-own 5/10
+  HOME L10 5-2-3 GF[2, 1, 1, 0, 1] TT0.5 9/10 TT1.5 4/10 BTTS-own 6/10
+  [LEAN] LEE TT O0.5 (team_total) hits=7/10 Leeds United L10 GF=[3, 4, 1, 0, 0]
+  [FADE] LEE TT O1.5 (team_total) hits=3/10 Leeds United L10 GF=[3, 4, 1, 0, 0]
+  [RISK-KEEP] MNC TT O0.5 (team_total) hits=9/10 Manchester City L10 GF=[2, 1, 1, 0, 1]
+  [PASS] MNC TT O1.5 (team_total) hits=4/10 Manchester City L10 GF=[2, 1, 1, 0, 1]
+  [PASS] OVER 2.5 (match_total) hits=6/10 pace≈2.75
+  [LEAN] BTTS Yes (btts) hits=7/10 independent GF proxy
+  [CUT] MNC ML (-150) (ml) hits=5-2-3 cold form L5 W=0 D=2
+
+EPL | BHA @ BOU | Brighton & Hove Albion @ AFC Bournemouth
+  BOU +115 | O/U 2.5 | ML +230/250/+115 | 2026-12-02T20:15Z
+  AWAY L10 6-1-3 GF[0, 0, 2, 1, 0] TT0.5 7/10 TT1.5 5/10 BTTS-own 1/10
+  HOME L10 6-2-2 GF[2, 2, 2, 2, 3] TT0.5 9/10 TT1.5 8/10 BTTS-own 5/10
+  [LEAN] BHA TT O0.5 (team_total) hits=7/10 Brighton & Hove Albion L10 GF=[0, 0, 2, 1, 0]
+  [PASS] BHA TT O1.5 (team_total) hits=5/10 Brighton & Hove Albion L10 GF=[0, 0, 2, 1, 0]
+  [RISK-KEEP] BOU TT O0.5 (team_total) hits=9/10 AFC Bournemouth L10 GF=[2, 2, 2, 2, 3]
+  [LEAN] BOU TT O1.5 (team_total) hits=8/10 AFC Bournemouth L10 GF=[2, 2, 2, 2, 3]
+  [LEAN] OVER 2.5 (match_total) hits=8/10 pace≈2.75
+  [PASS] BTTS Yes (btts) hits=6/10 independent GF proxy
+  [PASS] BOU ML (+115) (ml) hits=6-2-2 L10 6-2-2
+
+EPL | EVE @ AVL | Everton @ Aston Villa
+  AVL -105 | O/U 2.5 | ML +280/270/-105 | 2026-12-02T20:15Z
+  AWAY L10 3-4-3 GF[1, 0, 3, 1, 0] TT0.5 6/10 TT1.5 3/10 BTTS-own 4/10
+  HOME L10 3-6-1 GF[2, 0, 4, 1, 2] TT0.5 8/10 TT1.5 5/10 BTTS-own 7/10
+  [PASS] EVE TT O0.5 (team_total) hits=6/10 Everton L10 GF=[1, 0, 3, 1, 0]
+  [FADE] EVE TT O1.5 (team_total) hits=3/10 Everton L10 GF=[1, 0, 3, 1, 0]
+  [LEAN] AVL TT O0.5 (team_total) hits=8/10 Aston Villa L10 GF=[2, 0, 4, 1, 2]
+  [PASS] AVL TT O1.5 (team_total) hits=5/10 Aston Villa L10 GF=[2, 0, 4, 1, 2]
+  [PASS] UNDER 2.5 (match_total) hits=6/10 pace≈2.70
+  [PASS] BTTS Yes (btts) hits=5/10 independent GF proxy
+  [CUT] AVL ML (-105) (ml) hits=3-6-1 cold form L5 W=1 D=4
+
+EPL | ARS @ BRE | Arsenal @ Brentford
+  ARS +100 | O/U 2.5 | ML +100/260/+275 | 2026-12-02T20:15Z
+  AWAY L10 7-2-1 GF[2, 2, 1, 1, 2] TT0.5 9/10 TT1.5 6/10 BTTS-own 4/10
+  HOME L10 4-4-2 GF[4, 4, 0, 2, 1] TT0.5 9/10 TT1.5 6/10 BTTS-own 5/10
+  [RISK-KEEP] ARS TT O0.5 (team_total) hits=9/10 Arsenal L10 GF=[2, 2, 1, 1, 2]
+  [PASS] ARS TT O1.5 (team_total) hits=6/10 Arsenal L10 GF=[2, 2, 1, 1, 2]
+  [RISK-KEEP] BRE TT O0.5 (team_total) hits=9/10 Brentford L10 GF=[4, 4, 0, 2, 1]
+  [PASS] BRE TT O1.5 (team_total) hits=6/10 Brentford L10 GF=[4, 4, 0, 2, 1]
+  [LEAN] OVER 2.5 (match_total) hits=8/10 pace≈2.70
+  [LEAN] BTTS Yes (btts) hits=8/10 independent GF proxy
+  [CUT] ARS ML (+100) (ml) hits=7-2-1 L10 7-2-1 L5w=3; away thin 3-way
+
+EPL | MAN @ NEW | Manchester United @ Newcastle United
+  NEW +140 | O/U 3.5 | ML +175/275/+140 | 2026-12-02T20:15Z
+  AWAY L10 0-5-5 GF[0, 0, 4, 0, 0] TT0.5 5/10 TT1.5 2/10 BTTS-own 5/10
+  HOME L10 3-3-4 GF[1, 2, 1, 0, 2] TT0.5 8/10 TT1.5 4/10 BTTS-own 6/10
+  [PASS] MAN TT O0.5 (team_total) hits=5/10 Manchester United L10 GF=[0, 0, 4, 0, 0]
+  [FADE] MAN TT O1.5 (team_total) hits=2/10 Manchester United L10 GF=[0, 0, 4, 0, 0]
+  [LEAN] NEW TT O0.5 (team_total) hits=8/10 Newcastle United L10 GF=[1, 2, 1, 0, 2]
+  [PASS] NEW TT O1.5 (team_total) hits=4/10 Newcastle United L10 GF=[1, 2, 1, 0, 2]
+  [LEAN] UNDER 3.5 (match_total) hits=8/10 pace≈3.00
+  [PASS] BTTS No (btts) hits=6/10 independent GF proxy
+  [LEAN] MAN ML (+175) (ml) hits=3-3-4 dog opp cold L5L=4
+  [LEAN] MAN ML (+175) (ml_dog) hits=0-5-5 opponent form collapse
+
+La Liga | RMA @ RSO | Real Madrid @ Real Sociedad
+  RMA -235 | O/U 3.5 | ML -235/450/+500 | 2026-12-02T18:00Z
+  AWAY L10 8-0-2 GF[1, 2, 3, 3, 2] TT0.5 10/10 TT1.5 7/10 BTTS-own 7/10
+  HOME L10 6-0-4 GF[2, 2, 1, 1, 2] TT0.5 9/10 TT1.5 7/10 BTTS-own 8/10
+  [KEEP] RMA TT O0.5 (team_total) hits=10/10 Real Madrid L10 GF=[1, 2, 3, 3, 2]
+  [LEAN] RMA TT O1.5 (team_total) hits=7/10 Real Madrid L10 GF=[1, 2, 3, 3, 2]
+  [RISK-KEEP] RSO TT O0.5 (team_total) hits=9/10 Real Sociedad L10 GF=[2, 2, 1, 1, 2]
+  [LEAN] RSO TT O1.5 (team_total) hits=7/10 Real Sociedad L10 GF=[2, 2, 1, 1, 2]
+  [LEAN] OVER 3.5 (match_total) hits=8/10 pace≈3.85
+  [RISK-KEEP] BTTS Yes (btts) hits=9/10 independent GF proxy
+  [RISK-KEEP] RMA ML (-235) (ml) hits=8-0-2 L10 8-0-2 L5w=4
+
+La Liga | ATM @ BAR | Atlético Madrid @ Barcelona
+  BAR -250 | O/U 3.5 | ML +550/450/-250 | 2026-12-02T20:30Z
+  AWAY L10 9-0-1 GF[3, 3, 1, 2, 1] TT0.5 10/10 TT1.5 7/10 BTTS-own 4/10
+  HOME L10 9-0-1 GF[5, 3, 2, 6, 1] TT0.5 10/10 TT1.5 9/10 BTTS-own 9/10
+  [KEEP] ATM TT O0.5 (team_total) hits=10/10 Atlético Madrid L10 GF=[3, 3, 1, 2, 1]
+  [LEAN] ATM TT O1.5 (team_total) hits=7/10 Atlético Madrid L10 GF=[3, 3, 1, 2, 1]
+  [KEEP] BAR TT O0.5 (team_total) hits=10/10 Barcelona L10 GF=[5, 3, 2, 6, 1]
+  [RISK-KEEP] BAR TT O1.5 (team_total) hits=9/10 Barcelona L10 GF=[5, 3, 2, 6, 1]
+  [LEAN] OVER 3.5 (match_total) hits=8/10 pace≈4.05
+  [RISK-KEEP] BTTS Yes (btts) hits=10/10 independent GF proxy
+  [SKIP-JUICE] BAR ML (-250) (ml) hits=9-0-1 mega-fav ML — prefer TT/AH

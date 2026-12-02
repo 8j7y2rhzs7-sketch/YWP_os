@@ -1,0 +1,1940 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T15:38:09.288779+00:00",
+  "method": "espn L10 GF/GA + DK consensus 1X2/OU; TT/BTTS/OU stress; mega-fav ML skip",
+  "n_games": 10,
+  "board": [
+    {
+      "league": "EPL",
+      "game": "CRY @ CHE",
+      "names": "Crystal Palace @ Chelsea",
+      "start": "2026-12-02T19:30Z",
+      "status": "STATUS_SCHEDULED",
+      "details": "CHE -160",
+      "total": 3.5,
+      "ml": {
+        "away": "+400",
+        "home": "-160",
+        "draw": 330
+      },
+      "away_form": {
+        "wdl": "2-1-7",
+        "gf": [
+          2,
+          2,
+          1,
+          0,
+          0
+        ],
+        "ga": [
+          3,
+          3,
+          3,
+          2,
+          2
+        ],
+        "avg_gf": 1.3,
+        "avg_ga": 2.4,
+        "tt05": "6/10",
+        "tt15": "5/10",
+        "tt05_n": 6,
+        "tt15_n": 5,
+        "n": 10,
+        "o25": "7/10",
+        "u25": "3/10",
+        "o35": "7/10",
+        "btts_y": "6/10",
+        "btts_n": 6,
+        "wins": 2,
+        "draws": 1,
+        "losses": 7
+      },
+      "home_form": {
+        "wdl": "3-1-6",
+        "gf": [
+          2,
+          1,
+          0,
+          2,
+          0
+        ],
+        "ga": [
+          3,
+          4,
+          1,
+          0,
+          2
+        ],
+        "avg_gf": 1.5,
+        "avg_ga": 1.8,
+        "tt05": "7/10",
+        "tt15": "5/10",
+        "tt05_n": 7,
+        "tt15_n": 5,
+        "n": 10,
+        "o25": "6/10",
+        "u25": "4/10",
+        "o35": "4/10",
+        "btts_y": "5/10",
+        "btts_n": 5,
+        "wins": 3,
+        "draws": 1,
+        "losses": 6
+      },
+      "markets": [
+        {
+          "market": "team_total",
+          "pick": "CRY TT O0.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "Crystal Palace L10 GF=[2, 2, 1, 0, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "CRY TT O1.5",
+          "tag": "PASS",
+          "hits": "5/10",
+          "notes": "Crystal Palace L10 GF=[2, 2, 1, 0, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "CHE TT O0.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "notes": "Chelsea L10 GF=[2, 1, 0, 2, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "CHE TT O1.5",
+          "tag": "PASS",
+          "hits": "5/10",
+          "notes": "Chelsea L10 GF=[2, 1, 0, 2, 0]"
+        },
+        {
+          "market": "match_total",
+          "pick": "UNDER 3.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "pace\u22483.50",
+          "misses": [
+            4.0,
+            8.0,
+            4.0,
+            4.0
+          ],
+          "O": "4/10",
+          "U": "6/10"
+        },
+        {
+          "market": "btts",
+          "pick": "BTTS Yes",
+          "tag": "PASS",
+          "hits": "5/10",
+          "notes": "independent GF proxy"
+        },
+        {
+          "market": "ml",
+          "pick": "CRY ML (+400)",
+          "tag": "LEAN",
+          "hits": "3-1-6",
+          "notes": "dog opp cold L5L=5"
+        },
+        {
+          "market": "ml_dog",
+          "pick": "CRY ML (+400)",
+          "tag": "PASS",
+          "hits": "2-1-7",
+          "notes": "opponent form collapse"
+        }
+      ]
+    },
+    {
+      "league": "EPL",
+      "game": "NFO @ HUL",
+      "names": "Nottingham Forest @ Hull City",
+      "start": "2026-12-02T19:30Z",
+      "status": "STATUS_SCHEDULED",
+      "details": "NFO -105",
+      "total": 2.5,
+      "ml": {
+        "away": "-105",
+        "home": "+300",
+        "draw": 250
+      },
+      "away_form": {
+        "wdl": "3-2-5",
+        "gf": [
+          3,
+          0,
+          3,
+          0,
+          1
+        ],
+        "ga": [
+          2,
+          2,
+          1,
+          2,
+          1
+        ],
+        "avg_gf": 1.0,
+        "avg_ga": 1.4,
+        "tt05": "5/10",
+        "tt15": "3/10",
+        "tt05_n": 5,
+        "tt15_n": 3,
+        "n": 10,
+        "o25": "4/10",
+        "u25": "6/10",
+        "o35": "3/10",
+        "btts_y": "5/10",
+        "btts_n": 5,
+        "wins": 3,
+        "draws": 2,
+        "losses": 5
+      },
+      "home_form": {
+        "wdl": "2-5-3",
+        "gf": [
+          3,
+          2,
+          0,
+          2,
+          1
+        ],
+        "ga": [
+          2,
+          0,
+          1,
+          2,
+          1
+        ],
+        "avg_gf": 1.3,
+        "avg_ga": 1.3,
+        "tt05": "7/10",
+        "tt15": "5/10",
+        "tt05_n": 7,
+        "tt15_n": 5,
+        "n": 10,
+        "o25": "5/10",
+        "u25": "5/10",
+        "o35": "4/10",
+        "btts_y": "6/10",
+        "btts_n": 6,
+        "wins": 2,
+        "draws": 5,
+        "losses": 3
+      },
+      "markets": [
+        {
+          "market": "team_total",
+          "pick": "NFO TT O0.5",
+          "tag": "PASS",
+          "hits": "5/10",
+          "notes": "Nottingham Forest L10 GF=[3, 0, 3, 0, 1]"
+        },
+        {
+          "market": "team_total",
+          "pick": "NFO TT O1.5",
+          "tag": "FADE",
+          "hits": "3/10",
+          "notes": "Nottingham Forest L10 GF=[3, 0, 3, 0, 1]"
+        },
+        {
+          "market": "team_total",
+          "pick": "HUL TT O0.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "notes": "Hull City L10 GF=[3, 2, 0, 2, 1]"
+        },
+        {
+          "market": "team_total",
+          "pick": "HUL TT O1.5",
+          "tag": "PASS",
+          "hits": "5/10",
+          "notes": "Hull City L10 GF=[3, 2, 0, 2, 1]"
+        },
+        {
+          "market": "match_total",
+          "pick": "UNDER 2.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "pace\u22482.50",
+          "misses": [
+            6.0,
+            3.0,
+            3.0,
+            4.0
+          ],
+          "O": "4/10",
+          "U": "6/10"
+        },
+        {
+          "market": "btts",
+          "pick": "BTTS No",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "independent GF proxy"
+        },
+        {
+          "market": "ml",
+          "pick": "NFO ML (-105)",
+          "tag": "CUT",
+          "hits": "3-2-5",
+          "notes": "coin 3-way price \u2014 draw death; away thin 3-way"
+        },
+        {
+          "market": "ml_dog",
+          "pick": "HUL ML (+300)",
+          "tag": "PASS",
+          "hits": "2-5-3",
+          "notes": "opponent form collapse"
+        }
+      ]
+    },
+    {
+      "league": "EPL",
+      "game": "SUN @ LIV",
+      "names": "Sunderland @ Liverpool",
+      "start": "2026-12-02T19:30Z",
+      "status": "STATUS_SCHEDULED",
+      "details": "LIV -330",
+      "total": 2.5,
+      "ml": {
+        "away": "+900",
+        "home": "-330",
+        "draw": 475
+      },
+      "away_form": {
+        "wdl": "1-3-6",
+        "gf": [
+          0,
+          0,
+          1,
+          1,
+          0
+        ],
+        "ga": [
+          2,
+          0,
+          0,
+          3,
+          0
+        ],
+        "avg_gf": 0.6,
+        "avg_ga": 1.7,
+        "tt05": "4/10",
+        "tt15": "1/10",
+        "tt05_n": 4,
+        "tt15_n": 1,
+        "n": 10,
+        "o25": "2/10",
+        "u25": "8/10",
+        "o35": "2/10",
+        "btts_y": "3/10",
+        "btts_n": 3,
+        "wins": 1,
+        "draws": 3,
+        "losses": 6
+      },
+      "home_form": {
+        "wdl": "6-2-2",
+        "gf": [
+          1,
+          4,
+          3,
+          0,
+          2
+        ],
+        "ga": [
+          1,
+          0,
+          1,
+          1,
+          0
+        ],
+        "avg_gf": 1.5,
+        "avg_ga": 0.7,
+        "tt05": "7/10",
+        "tt15": "5/10",
+        "tt05_n": 7,
+        "tt15_n": 5,
+        "n": 10,
+        "o25": "4/10",
+        "u25": "6/10",
+        "o35": "2/10",
+        "btts_y": "3/10",
+        "btts_n": 3,
+        "wins": 6,
+        "draws": 2,
+        "losses": 2
+      },
+      "markets": [
+        {
+          "market": "team_total",
+          "pick": "SUN TT O0.5",
+          "tag": "PASS",
+          "hits": "4/10",
+          "notes": "Sunderland L10 GF=[0, 0, 1, 1, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "SUN TT O1.5",
+          "tag": "FADE",
+          "hits": "1/10",
+          "notes": "Sunderland L10 GF=[0, 0, 1, 1, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "LIV TT O0.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "notes": "Liverpool L10 GF=[1, 4, 3, 0, 2]"
+        },
+        {
+          "market": "team_total",
+          "pick": "LIV TT O1.5",
+          "tag": "PASS",
+          "hits": "5/10",
+          "notes": "Liverpool L10 GF=[1, 4, 3, 0, 2]"
+        },
+        {
+          "market": "match_total",
+          "pick": "UNDER 2.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "pace\u22482.25",
+          "misses": [
+            4.0,
+            4.0,
+            4.0,
+            3.0
+          ],
+          "O": "4/10",
+          "U": "6/10"
+        },
+        {
+          "market": "btts",
+          "pick": "BTTS No",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "notes": "independent GF proxy"
+        },
+        {
+          "market": "ml",
+          "pick": "LIV ML (-330)",
+          "tag": "SKIP-JUICE",
+          "hits": "6-2-2",
+          "notes": "mega-fav ML \u2014 prefer TT/AH"
+        }
+      ]
+    },
+    {
+      "league": "EPL",
+      "game": "LEE @ MNC",
+      "names": "Leeds United @ Manchester City",
+      "start": "2026-12-02T19:30Z",
+      "status": "STATUS_SCHEDULED",
+      "details": "MNC -150",
+      "total": 2.5,
+      "ml": {
+        "away": "+390",
+        "home": "-150",
+        "draw": 310
+      },
+      "away_form": {
+        "wdl": "4-4-2",
+        "gf": [
+          3,
+          4,
+          1,
+          0,
+          0
+        ],
+        "ga": [
+          0,
+          1,
+          0,
+          2,
+          0
+        ],
+        "avg_gf": 1.5,
+        "avg_ga": 0.8,
+        "tt05": "7/10",
+        "tt15": "3/10",
+        "tt05_n": 7,
+        "tt15_n": 3,
+        "n": 10,
+        "o25": "4/10",
+        "u25": "6/10",
+        "o35": "2/10",
+        "btts_y": "5/10",
+        "btts_n": 5,
+        "wins": 4,
+        "draws": 4,
+        "losses": 2
+      },
+      "home_form": {
+        "wdl": "5-2-3",
+        "gf": [
+          2,
+          1,
+          1,
+          0,
+          1
+        ],
+        "ga": [
+          2,
+          1,
+          3,
+          1,
+          2
+        ],
+        "avg_gf": 1.8,
+        "avg_ga": 1.4,
+        "tt05": "9/10",
+        "tt15": "4/10",
+        "tt05_n": 9,
+        "tt15_n": 4,
+        "n": 10,
+        "o25": "6/10",
+        "u25": "4/10",
+        "o35": "4/10",
+        "btts_y": "6/10",
+        "btts_n": 6,
+        "wins": 5,
+        "draws": 2,
+        "losses": 3
+      },
+      "markets": [
+        {
+          "market": "team_total",
+          "pick": "LEE TT O0.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "notes": "Leeds United L10 GF=[3, 4, 1, 0, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "LEE TT O1.5",
+          "tag": "FADE",
+          "hits": "3/10",
+          "notes": "Leeds United L10 GF=[3, 4, 1, 0, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "MNC TT O0.5",
+          "tag": "RISK-KEEP",
+          "hits": "9/10",
+          "notes": "Manchester City L10 GF=[2, 1, 1, 0, 1]"
+        },
+        {
+          "market": "team_total",
+          "pick": "MNC TT O1.5",
+          "tag": "PASS",
+          "hits": "4/10",
+          "notes": "Manchester City L10 GF=[2, 1, 1, 0, 1]"
+        },
+        {
+          "market": "match_total",
+          "pick": "OVER 2.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "pace\u22482.75",
+          "misses": [
+            2.0,
+            0.0,
+            1.0,
+            2.0
+          ],
+          "O": "6/10",
+          "U": "4/10"
+        },
+        {
+          "market": "btts",
+          "pick": "BTTS Yes",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "notes": "independent GF proxy"
+        },
+        {
+          "market": "ml",
+          "pick": "MNC ML (-150)",
+          "tag": "CUT",
+          "hits": "5-2-3",
+          "notes": "cold form L5 W=0 D=2"
+        }
+      ]
+    },
+    {
+      "league": "EPL",
+      "game": "BHA @ BOU",
+      "names": "Brighton & Hove Albion @ AFC Bournemouth",
+      "start": "2026-12-02T20:15Z",
+      "status": "STATUS_SCHEDULED",
+      "details": "BOU +115",
+      "total": 2.5,
+      "ml": {
+        "away": "+230",
+        "home": "+115",
+        "draw": 250
+      },
+      "away_form": {
+        "wdl": "6-1-3",
+        "gf": [
+          0,
+          0,
+          2,
+          1,
+          0
+        ],
+        "ga": [
+          1,
+          2,
+          0,
+          0,
+          2
+        ],
+        "avg_gf": 1.9,
+        "avg_ga": 0.6,
+        "tt05": "7/10",
+        "tt15": "5/10",
+        "tt05_n": 7,
+        "tt15_n": 5,
+        "n": 10,
+        "o25": "3/10",
+        "u25": "7/10",
+        "o35": "2/10",
+        "btts_y": "1/10",
+        "btts_n": 1,
+        "wins": 6,
+        "draws": 1,
+        "losses": 3
+      },
+      "home_form": {
+        "wdl": "6-2-2",
+        "gf": [
+          2,
+          2,
+          2,
+          2,
+          3
+        ],
+        "ga": [
+          1,
+          0,
+          1,
+          0,
+          0
+        ],
+        "avg_gf": 1.8,
+        "avg_ga": 1.2,
+        "tt05": "9/10",
+        "tt15": "8/10",
+        "tt05_n": 9,
+        "tt15_n": 8,
+        "n": 10,
+        "o25": "6/10",
+        "u25": "4/10",
+        "o35": "3/10",
+        "btts_y": "5/10",
+        "btts_n": 5,
+        "wins": 6,
+        "draws": 2,
+        "losses": 2
+      },
+      "markets": [
+        {
+          "market": "team_total",
+          "pick": "BHA TT O0.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "notes": "Brighton & Hove Albion L10 GF=[0, 0, 2, 1, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "BHA TT O1.5",
+          "tag": "PASS",
+          "hits": "5/10",
+          "notes": "Brighton & Hove Albion L10 GF=[0, 0, 2, 1, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "BOU TT O0.5",
+          "tag": "RISK-KEEP",
+          "hits": "9/10",
+          "notes": "AFC Bournemouth L10 GF=[2, 2, 2, 2, 3]"
+        },
+        {
+          "market": "team_total",
+          "pick": "BOU TT O1.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "notes": "AFC Bournemouth L10 GF=[2, 2, 2, 2, 3]"
+        },
+        {
+          "market": "match_total",
+          "pick": "OVER 2.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "notes": "pace\u22482.75",
+          "misses": [
+            2.0,
+            2.0
+          ],
+          "O": "8/10",
+          "U": "2/10"
+        },
+        {
+          "market": "btts",
+          "pick": "BTTS Yes",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "independent GF proxy"
+        },
+        {
+          "market": "ml",
+          "pick": "BOU ML (+115)",
+          "tag": "PASS",
+          "hits": "6-2-2",
+          "notes": "L10 6-2-2"
+        }
+      ]
+    },
+    {
+      "league": "EPL",
+      "game": "EVE @ AVL",
+      "names": "Everton @ Aston Villa",
+      "start": "2026-12-02T20:15Z",
+      "status": "STATUS_SCHEDULED",
+      "details": "AVL -105",
+      "total": 2.5,
+      "ml": {
+        "away": "+280",
+        "home": "-105",
+        "draw": 270
+      },
+      "away_form": {
+        "wdl": "3-4-3",
+        "gf": [
+          1,
+          0,
+          3,
+          1,
+          0
+        ],
+        "ga": [
+          1,
+          4,
+          1,
+          0,
+          2
+        ],
+        "avg_gf": 1.0,
+        "avg_ga": 1.4,
+        "tt05": "6/10",
+        "tt15": "3/10",
+        "tt05_n": 6,
+        "tt15_n": 3,
+        "n": 10,
+        "o25": "4/10",
+        "u25": "6/10",
+        "o35": "4/10",
+        "btts_y": "4/10",
+        "btts_n": 4,
+        "wins": 3,
+        "draws": 4,
+        "losses": 3
+      },
+      "home_form": {
+        "wdl": "3-6-1",
+        "gf": [
+          2,
+          0,
+          4,
+          1,
+          2
+        ],
+        "ga": [
+          2,
+          0,
+          4,
+          1,
+          1
+        ],
+        "avg_gf": 1.6,
+        "avg_ga": 1.4,
+        "tt05": "8/10",
+        "tt15": "5/10",
+        "tt05_n": 8,
+        "tt15_n": 5,
+        "n": 10,
+        "o25": "6/10",
+        "u25": "4/10",
+        "o35": "4/10",
+        "btts_y": "7/10",
+        "btts_n": 7,
+        "wins": 3,
+        "draws": 6,
+        "losses": 1
+      },
+      "markets": [
+        {
+          "market": "team_total",
+          "pick": "EVE TT O0.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "Everton L10 GF=[1, 0, 3, 1, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "EVE TT O1.5",
+          "tag": "FADE",
+          "hits": "3/10",
+          "notes": "Everton L10 GF=[1, 0, 3, 1, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "AVL TT O0.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "notes": "Aston Villa L10 GF=[2, 0, 4, 1, 2]"
+        },
+        {
+          "market": "team_total",
+          "pick": "AVL TT O1.5",
+          "tag": "PASS",
+          "hits": "5/10",
+          "notes": "Aston Villa L10 GF=[2, 0, 4, 1, 2]"
+        },
+        {
+          "market": "match_total",
+          "pick": "UNDER 2.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "pace\u22482.70",
+          "misses": [
+            3.0,
+            7.0,
+            4.0,
+            4.0
+          ],
+          "O": "4/10",
+          "U": "6/10"
+        },
+        {
+          "market": "btts",
+          "pick": "BTTS Yes",
+          "tag": "PASS",
+          "hits": "5/10",
+          "notes": "independent GF proxy"
+        },
+        {
+          "market": "ml",
+          "pick": "AVL ML (-105)",
+          "tag": "CUT",
+          "hits": "3-6-1",
+          "notes": "cold form L5 W=1 D=4"
+        }
+      ]
+    },
+    {
+      "league": "EPL",
+      "game": "ARS @ BRE",
+      "names": "Arsenal @ Brentford",
+      "start": "2026-12-02T20:15Z",
+      "status": "STATUS_SCHEDULED",
+      "details": "ARS +100",
+      "total": 2.5,
+      "ml": {
+        "away": "+100",
+        "home": "+275",
+        "draw": 260
+      },
+      "away_form": {
+        "wdl": "7-2-1",
+        "gf": [
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "ga": [
+          2,
+          2,
+          0,
+          0,
+          0
+        ],
+        "avg_gf": 1.5,
+        "avg_ga": 0.9,
+        "tt05": "9/10",
+        "tt15": "6/10",
+        "tt05_n": 9,
+        "tt15_n": 6,
+        "n": 10,
+        "o25": "5/10",
+        "u25": "5/10",
+        "o35": "2/10",
+        "btts_y": "4/10",
+        "btts_n": 4,
+        "wins": 7,
+        "draws": 2,
+        "losses": 1
+      },
+      "home_form": {
+        "wdl": "4-4-2",
+        "gf": [
+          4,
+          4,
+          0,
+          2,
+          1
+        ],
+        "ga": [
+          0,
+          0,
+          2,
+          0,
+          1
+        ],
+        "avg_gf": 2.0,
+        "avg_ga": 1.0,
+        "tt05": "9/10",
+        "tt15": "6/10",
+        "tt05_n": 9,
+        "tt15_n": 6,
+        "n": 10,
+        "o25": "6/10",
+        "u25": "4/10",
+        "o35": "4/10",
+        "btts_y": "5/10",
+        "btts_n": 5,
+        "wins": 4,
+        "draws": 4,
+        "losses": 2
+      },
+      "markets": [
+        {
+          "market": "team_total",
+          "pick": "ARS TT O0.5",
+          "tag": "RISK-KEEP",
+          "hits": "9/10",
+          "notes": "Arsenal L10 GF=[2, 2, 1, 1, 2]"
+        },
+        {
+          "market": "team_total",
+          "pick": "ARS TT O1.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "Arsenal L10 GF=[2, 2, 1, 1, 2]"
+        },
+        {
+          "market": "team_total",
+          "pick": "BRE TT O0.5",
+          "tag": "RISK-KEEP",
+          "hits": "9/10",
+          "notes": "Brentford L10 GF=[4, 4, 0, 2, 1]"
+        },
+        {
+          "market": "team_total",
+          "pick": "BRE TT O1.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "Brentford L10 GF=[4, 4, 0, 2, 1]"
+        },
+        {
+          "market": "match_total",
+          "pick": "OVER 2.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "notes": "pace\u22482.70",
+          "misses": [
+            1.0,
+            2.0
+          ],
+          "O": "8/10",
+          "U": "2/10"
+        },
+        {
+          "market": "btts",
+          "pick": "BTTS Yes",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "notes": "independent GF proxy"
+        },
+        {
+          "market": "ml",
+          "pick": "ARS ML (+100)",
+          "tag": "CUT",
+          "hits": "7-2-1",
+          "notes": "L10 7-2-1 L5w=3; away thin 3-way"
+        }
+      ]
+    },
+    {
+      "league": "EPL",
+      "game": "MAN @ NEW",
+      "names": "Manchester United @ Newcastle United",
+      "start": "2026-12-02T20:15Z",
+      "status": "STATUS_SCHEDULED",
+      "details": "NEW +140",
+      "total": 3.5,
+      "ml": {
+        "away": "+175",
+        "home": "+140",
+        "draw": 275
+      },
+      "away_form": {
+        "wdl": "0-5-5",
+        "gf": [
+          0,
+          0,
+          4,
+          0,
+          0
+        ],
+        "ga": [
+          4,
+          4,
+          4,
+          2,
+          3
+        ],
+        "avg_gf": 0.9,
+        "avg_ga": 2.3,
+        "tt05": "5/10",
+        "tt15": "2/10",
+        "tt05_n": 5,
+        "tt15_n": 2,
+        "n": 10,
+        "o25": "5/10",
+        "u25": "5/10",
+        "o35": "4/10",
+        "btts_y": "5/10",
+        "btts_n": 5,
+        "wins": 0,
+        "draws": 5,
+        "losses": 5
+      },
+      "home_form": {
+        "wdl": "3-3-4",
+        "gf": [
+          1,
+          2,
+          1,
+          0,
+          2
+        ],
+        "ga": [
+          0,
+          2,
+          1,
+          1,
+          0
+        ],
+        "avg_gf": 1.2,
+        "avg_ga": 1.6,
+        "tt05": "8/10",
+        "tt15": "4/10",
+        "tt05_n": 8,
+        "tt15_n": 4,
+        "n": 10,
+        "o25": "5/10",
+        "u25": "5/10",
+        "o35": "4/10",
+        "btts_y": "6/10",
+        "btts_n": 6,
+        "wins": 3,
+        "draws": 3,
+        "losses": 4
+      },
+      "markets": [
+        {
+          "market": "team_total",
+          "pick": "MAN TT O0.5",
+          "tag": "PASS",
+          "hits": "5/10",
+          "notes": "Manchester United L10 GF=[0, 0, 4, 0, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "MAN TT O1.5",
+          "tag": "FADE",
+          "hits": "2/10",
+          "notes": "Manchester United L10 GF=[0, 0, 4, 0, 0]"
+        },
+        {
+          "market": "team_total",
+          "pick": "NEW TT O0.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "notes": "Newcastle United L10 GF=[1, 2, 1, 0, 2]"
+        },
+        {
+          "market": "team_total",
+          "pick": "NEW TT O1.5",
+          "tag": "PASS",
+          "hits": "4/10",
+          "notes": "Newcastle United L10 GF=[1, 2, 1, 0, 2]"
+        },
+        {
+          "market": "match_total",
+          "pick": "UNDER 3.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "notes": "pace\u22483.00",
+          "misses": [
+            5.0,
+            4.0
+          ],
+          "O": "2/10",
+          "U": "8/10"
+        },
+        {
+          "market": "btts",
+          "pick": "BTTS No",
+          "tag": "PASS",
+          "hits": "6/10",
+          "notes": "independent GF proxy"
+        },
+        {
+          "market": "ml",
+          "pick": "MAN ML (+175)",
+          "tag": "LEAN",
+          "hits": "3-3-4",
+          "notes": "dog opp cold L5L=4"
+        },
+        {
+          "market": "ml_dog",
+          "pick": "MAN ML (+175)",
+          "tag": "LEAN",
+          "hits": "0-5-5",
+          "notes": "opponent form collapse"
+        }
+      ]
+    },
+    {
+      "league": "La Liga",
+      "game": "RMA @ RSO",
+      "names": "Real Madrid @ Real Sociedad",
+      "start": "2026-12-02T18:00Z",
+      "status": "STATUS_SCHEDULED",
+      "details": "RMA -235",
+      "total": 3.5,
+      "ml": {
+        "away": "-235",
+        "home": "+500",
+        "draw": 450
+      },
+      "away_form": {
+        "wdl": "8-0-2",
+        "gf": [
+          1,
+          2,
+          3,
+          3,
+          2
+        ],
+        "ga": [
+          2,
+          1,
+          0,
+          0,
+          1
+        ],
+        "avg_gf": 2.4,
+        "avg_ga": 1.0,
+        "tt05": "10/10",
+        "tt15": "7/10",
+        "tt05_n": 10,
+        "tt15_n": 7,
+        "n": 10,
+        "o25": "9/10",
+        "u25": "1/10",
+        "o35": "3/10",
+        "btts_y": "7/10",
+        "btts_n": 7,
+        "wins": 8,
+        "draws": 0,
+        "losses": 2
+      },
+      "home_form": {
+        "wdl": "6-0-4",
+        "gf": [
+          2,
+          2,
+          1,
+          1,
+          2
+        ],
+        "ga": [
+          4,
+          3,
+          0,
+          2,
+          1
+        ],
+        "avg_gf": 2.2,
+        "avg_ga": 2.1,
+        "tt05": "9/10",
+        "tt15": "7/10",
+        "tt05_n": 9,
+        "tt15_n": 7,
+        "n": 10,
+        "o25": "9/10",
+        "u25": "1/10",
+        "o35": "6/10",
+        "btts_y": "8/10",
+        "btts_n": 8,
+        "wins": 6,
+        "draws": 0,
+        "losses": 4
+      },
+      "markets": [
+        {
+          "market": "team_total",
+          "pick": "RMA TT O0.5",
+          "tag": "KEEP",
+          "hits": "10/10",
+          "notes": "Real Madrid L10 GF=[1, 2, 3, 3, 2]"
+        },
+        {
+          "market": "team_total",
+          "pick": "RMA TT O1.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "notes": "Real Madrid L10 GF=[1, 2, 3, 3, 2]"
+        },
+        {
+          "market": "team_total",
+          "pick": "RSO TT O0.5",
+          "tag": "RISK-KEEP",
+          "hits": "9/10",
+          "notes": "Real Sociedad L10 GF=[2, 2, 1, 1, 2]"
+        },
+        {
+          "market": "team_total",
+          "pick": "RSO TT O1.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "notes": "Real Sociedad L10 GF=[2, 2, 1, 1, 2]"
+        },
+        {
+          "market": "match_total",
+          "pick": "OVER 3.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "notes": "pace\u22483.85",
+          "misses": [
+            3.0,
+            3.0
+          ],
+          "O": "8/10",
+          "U": "2/10"
+        },
+        {
+          "market": "btts",
+          "pick": "BTTS Yes",
+          "tag": "RISK-KEEP",
+          "hits": "9/10",
+          "notes": "independent GF proxy"
+        },
+        {
+          "market": "ml",
+          "pick": "RMA ML (-235)",
+          "tag": "RISK-KEEP",
+          "hits": "8-0-2",
+          "notes": "L10 8-0-2 L5w=4"
+        }
+      ]
+    },
+    {
+      "league": "La Liga",
+      "game": "ATM @ BAR",
+      "names": "Atl\u00e9tico Madrid @ Barcelona",
+      "start": "2026-12-02T20:30Z",
+      "status": "STATUS_SCHEDULED",
+      "details": "BAR -250",
+      "total": 3.5,
+      "ml": {
+        "away": "+550",
+        "home": "-250",
+        "draw": 450
+      },
+      "away_form": {
+        "wdl": "9-0-1",
+        "gf": [
+          3,
+          3,
+          1,
+          2,
+          1
+        ],
+        "ga": [
+          2,
+          0,
+          2,
+          0,
+          0
+        ],
+        "avg_gf": 2.2,
+        "avg_ga": 0.6,
+        "tt05": "10/10",
+        "tt15": "7/10",
+        "tt05_n": 10,
+        "tt15_n": 7,
+        "n": 10,
+        "o25": "7/10",
+        "u25": "3/10",
+        "o35": "2/10",
+        "btts_y": "4/10",
+        "btts_n": 4,
+        "wins": 9,
+        "draws": 0,
+        "losses": 1
+      },
+      "home_form": {
+        "wdl": "9-0-1",
+        "gf": [
+          5,
+          3,
+          2,
+          6,
+          1
+        ],
+        "ga": [
+          1,
+          2,
+          1,
+          1,
+          2
+        ],
+        "avg_gf": 3.9,
+        "avg_ga": 1.4,
+        "tt05": "10/10",
+        "tt15": "9/10",
+        "tt05_n": 10,
+        "tt15_n": 9,
+        "n": 10,
+        "o25": "10/10",
+        "u25": "0/10",
+        "o35": "7/10",
+        "btts_y": "9/10",
+        "btts_n": 9,
+        "wins": 9,
+        "draws": 0,
+        "losses": 1
+      },
+      "markets": [
+        {
+          "market": "team_total",
+          "pick": "ATM TT O0.5",
+          "tag": "KEEP",
+          "hits": "10/10",
+          "notes": "Atl\u00e9tico Madrid L10 GF=[3, 3, 1, 2, 1]"
+        },
+        {
+          "market": "team_total",
+          "pick": "ATM TT O1.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "notes": "Atl\u00e9tico Madrid L10 GF=[3, 3, 1, 2, 1]"
+        },
+        {
+          "market": "team_total",
+          "pick": "BAR TT O0.5",
+          "tag": "KEEP",
+          "hits": "10/10",
+          "notes": "Barcelona L10 GF=[5, 3, 2, 6, 1]"
+        },
+        {
+          "market": "team_total",
+          "pick": "BAR TT O1.5",
+          "tag": "RISK-KEEP",
+          "hits": "9/10",
+          "notes": "Barcelona L10 GF=[5, 3, 2, 6, 1]"
+        },
+        {
+          "market": "match_total",
+          "pick": "OVER 3.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "notes": "pace\u22484.05",
+          "misses": [
+            3.0,
+            2.0
+          ],
+          "O": "8/10",
+          "U": "2/10"
+        },
+        {
+          "market": "btts",
+          "pick": "BTTS Yes",
+          "tag": "RISK-KEEP",
+          "hits": "10/10",
+          "notes": "independent GF proxy"
+        },
+        {
+          "market": "ml",
+          "pick": "BAR ML (-250)",
+          "tag": "SKIP-JUICE",
+          "hits": "9-0-1",
+          "notes": "mega-fav ML \u2014 prefer TT/AH"
+        }
+      ]
+    }
+  ],
+  "keep": [
+    {
+      "league": "La Liga",
+      "game": "RMA @ RSO",
+      "market": "team_total",
+      "pick": "RMA TT O0.5",
+      "tag": "KEEP",
+      "hits": "10/10",
+      "notes": "Real Madrid L10 GF=[1, 2, 3, 3, 2]",
+      "details": "RMA -235",
+      "ml": {
+        "away": "-235",
+        "home": "+500",
+        "draw": 450
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "ATM @ BAR",
+      "market": "team_total",
+      "pick": "ATM TT O0.5",
+      "tag": "KEEP",
+      "hits": "10/10",
+      "notes": "Atl\u00e9tico Madrid L10 GF=[3, 3, 1, 2, 1]",
+      "details": "BAR -250",
+      "ml": {
+        "away": "+550",
+        "home": "-250",
+        "draw": 450
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "ATM @ BAR",
+      "market": "team_total",
+      "pick": "BAR TT O0.5",
+      "tag": "KEEP",
+      "hits": "10/10",
+      "notes": "Barcelona L10 GF=[5, 3, 2, 6, 1]",
+      "details": "BAR -250",
+      "ml": {
+        "away": "+550",
+        "home": "-250",
+        "draw": 450
+      }
+    }
+  ],
+  "risk_keep": [
+    {
+      "league": "EPL",
+      "game": "LEE @ MNC",
+      "market": "team_total",
+      "pick": "MNC TT O0.5",
+      "tag": "RISK-KEEP",
+      "hits": "9/10",
+      "notes": "Manchester City L10 GF=[2, 1, 1, 0, 1]",
+      "details": "MNC -150",
+      "ml": {
+        "away": "+390",
+        "home": "-150",
+        "draw": 310
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "BHA @ BOU",
+      "market": "team_total",
+      "pick": "BOU TT O0.5",
+      "tag": "RISK-KEEP",
+      "hits": "9/10",
+      "notes": "AFC Bournemouth L10 GF=[2, 2, 2, 2, 3]",
+      "details": "BOU +115",
+      "ml": {
+        "away": "+230",
+        "home": "+115",
+        "draw": 250
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "ARS @ BRE",
+      "market": "team_total",
+      "pick": "ARS TT O0.5",
+      "tag": "RISK-KEEP",
+      "hits": "9/10",
+      "notes": "Arsenal L10 GF=[2, 2, 1, 1, 2]",
+      "details": "ARS +100",
+      "ml": {
+        "away": "+100",
+        "home": "+275",
+        "draw": 260
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "ARS @ BRE",
+      "market": "team_total",
+      "pick": "BRE TT O0.5",
+      "tag": "RISK-KEEP",
+      "hits": "9/10",
+      "notes": "Brentford L10 GF=[4, 4, 0, 2, 1]",
+      "details": "ARS +100",
+      "ml": {
+        "away": "+100",
+        "home": "+275",
+        "draw": 260
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "RMA @ RSO",
+      "market": "team_total",
+      "pick": "RSO TT O0.5",
+      "tag": "RISK-KEEP",
+      "hits": "9/10",
+      "notes": "Real Sociedad L10 GF=[2, 2, 1, 1, 2]",
+      "details": "RMA -235",
+      "ml": {
+        "away": "-235",
+        "home": "+500",
+        "draw": 450
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "ATM @ BAR",
+      "market": "team_total",
+      "pick": "BAR TT O1.5",
+      "tag": "RISK-KEEP",
+      "hits": "9/10",
+      "notes": "Barcelona L10 GF=[5, 3, 2, 6, 1]",
+      "details": "BAR -250",
+      "ml": {
+        "away": "+550",
+        "home": "-250",
+        "draw": 450
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "RMA @ RSO",
+      "market": "ml",
+      "pick": "RMA ML (-235)",
+      "tag": "RISK-KEEP",
+      "hits": "8-0-2",
+      "notes": "L10 8-0-2 L5w=4",
+      "details": "RMA -235",
+      "ml": {
+        "away": "-235",
+        "home": "+500",
+        "draw": 450
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "RMA @ RSO",
+      "market": "btts",
+      "pick": "BTTS Yes",
+      "tag": "RISK-KEEP",
+      "hits": "9/10",
+      "notes": "independent GF proxy",
+      "details": "RMA -235",
+      "ml": {
+        "away": "-235",
+        "home": "+500",
+        "draw": 450
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "ATM @ BAR",
+      "market": "btts",
+      "pick": "BTTS Yes",
+      "tag": "RISK-KEEP",
+      "hits": "10/10",
+      "notes": "independent GF proxy",
+      "details": "BAR -250",
+      "ml": {
+        "away": "+550",
+        "home": "-250",
+        "draw": 450
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "CRY @ CHE",
+      "market": "team_total",
+      "pick": "CHE TT O0.5",
+      "tag": "LEAN",
+      "hits": "7/10",
+      "notes": "Chelsea L10 GF=[2, 1, 0, 2, 0]",
+      "details": "CHE -160",
+      "ml": {
+        "away": "+400",
+        "home": "-160",
+        "draw": 330
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "NFO @ HUL",
+      "market": "team_total",
+      "pick": "HUL TT O0.5",
+      "tag": "LEAN",
+      "hits": "7/10",
+      "notes": "Hull City L10 GF=[3, 2, 0, 2, 1]",
+      "details": "NFO -105",
+      "ml": {
+        "away": "-105",
+        "home": "+300",
+        "draw": 250
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "SUN @ LIV",
+      "market": "team_total",
+      "pick": "LIV TT O0.5",
+      "tag": "LEAN",
+      "hits": "7/10",
+      "notes": "Liverpool L10 GF=[1, 4, 3, 0, 2]",
+      "details": "LIV -330",
+      "ml": {
+        "away": "+900",
+        "home": "-330",
+        "draw": 475
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "LEE @ MNC",
+      "market": "team_total",
+      "pick": "LEE TT O0.5",
+      "tag": "LEAN",
+      "hits": "7/10",
+      "notes": "Leeds United L10 GF=[3, 4, 1, 0, 0]",
+      "details": "MNC -150",
+      "ml": {
+        "away": "+390",
+        "home": "-150",
+        "draw": 310
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "BHA @ BOU",
+      "market": "team_total",
+      "pick": "BHA TT O0.5",
+      "tag": "LEAN",
+      "hits": "7/10",
+      "notes": "Brighton & Hove Albion L10 GF=[0, 0, 2, 1, 0]",
+      "details": "BOU +115",
+      "ml": {
+        "away": "+230",
+        "home": "+115",
+        "draw": 250
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "BHA @ BOU",
+      "market": "team_total",
+      "pick": "BOU TT O1.5",
+      "tag": "LEAN",
+      "hits": "8/10",
+      "notes": "AFC Bournemouth L10 GF=[2, 2, 2, 2, 3]",
+      "details": "BOU +115",
+      "ml": {
+        "away": "+230",
+        "home": "+115",
+        "draw": 250
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "EVE @ AVL",
+      "market": "team_total",
+      "pick": "AVL TT O0.5",
+      "tag": "LEAN",
+      "hits": "8/10",
+      "notes": "Aston Villa L10 GF=[2, 0, 4, 1, 2]",
+      "details": "AVL -105",
+      "ml": {
+        "away": "+280",
+        "home": "-105",
+        "draw": 270
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "MAN @ NEW",
+      "market": "team_total",
+      "pick": "NEW TT O0.5",
+      "tag": "LEAN",
+      "hits": "8/10",
+      "notes": "Newcastle United L10 GF=[1, 2, 1, 0, 2]",
+      "details": "NEW +140",
+      "ml": {
+        "away": "+175",
+        "home": "+140",
+        "draw": 275
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "RMA @ RSO",
+      "market": "team_total",
+      "pick": "RMA TT O1.5",
+      "tag": "LEAN",
+      "hits": "7/10",
+      "notes": "Real Madrid L10 GF=[1, 2, 3, 3, 2]",
+      "details": "RMA -235",
+      "ml": {
+        "away": "-235",
+        "home": "+500",
+        "draw": 450
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "RMA @ RSO",
+      "market": "team_total",
+      "pick": "RSO TT O1.5",
+      "tag": "LEAN",
+      "hits": "7/10",
+      "notes": "Real Sociedad L10 GF=[2, 2, 1, 1, 2]",
+      "details": "RMA -235",
+      "ml": {
+        "away": "-235",
+        "home": "+500",
+        "draw": 450
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "ATM @ BAR",
+      "market": "team_total",
+      "pick": "ATM TT O1.5",
+      "tag": "LEAN",
+      "hits": "7/10",
+      "notes": "Atl\u00e9tico Madrid L10 GF=[3, 3, 1, 2, 1]",
+      "details": "BAR -250",
+      "ml": {
+        "away": "+550",
+        "home": "-250",
+        "draw": 450
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "MAN @ NEW",
+      "market": "ml_dog",
+      "pick": "MAN ML (+175)",
+      "tag": "LEAN",
+      "hits": "0-5-5",
+      "notes": "opponent form collapse",
+      "details": "NEW +140",
+      "ml": {
+        "away": "+175",
+        "home": "+140",
+        "draw": 275
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "CRY @ CHE",
+      "market": "ml",
+      "pick": "CRY ML (+400)",
+      "tag": "LEAN",
+      "hits": "3-1-6",
+      "notes": "dog opp cold L5L=5",
+      "details": "CHE -160",
+      "ml": {
+        "away": "+400",
+        "home": "-160",
+        "draw": 330
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "MAN @ NEW",
+      "market": "ml",
+      "pick": "MAN ML (+175)",
+      "tag": "LEAN",
+      "hits": "3-3-4",
+      "notes": "dog opp cold L5L=4",
+      "details": "NEW +140",
+      "ml": {
+        "away": "+175",
+        "home": "+140",
+        "draw": 275
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "BHA @ BOU",
+      "market": "match_total",
+      "pick": "OVER 2.5",
+      "tag": "LEAN",
+      "hits": "8/10",
+      "notes": "pace\u22482.75",
+      "misses": [
+        2.0,
+        2.0
+      ],
+      "O": "8/10",
+      "U": "2/10",
+      "details": "BOU +115",
+      "ml": {
+        "away": "+230",
+        "home": "+115",
+        "draw": 250
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "ARS @ BRE",
+      "market": "match_total",
+      "pick": "OVER 2.5",
+      "tag": "LEAN",
+      "hits": "8/10",
+      "notes": "pace\u22482.70",
+      "misses": [
+        1.0,
+        2.0
+      ],
+      "O": "8/10",
+      "U": "2/10",
+      "details": "ARS +100",
+      "ml": {
+        "away": "+100",
+        "home": "+275",
+        "draw": 260
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "MAN @ NEW",
+      "market": "match_total",
+      "pick": "UNDER 3.5",
+      "tag": "LEAN",
+      "hits": "8/10",
+      "notes": "pace\u22483.00",
+      "misses": [
+        5.0,
+        4.0
+      ],
+      "O": "2/10",
+      "U": "8/10",
+      "details": "NEW +140",
+      "ml": {
+        "away": "+175",
+        "home": "+140",
+        "draw": 275
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "RMA @ RSO",
+      "market": "match_total",
+      "pick": "OVER 3.5",
+      "tag": "LEAN",
+      "hits": "8/10",
+      "notes": "pace\u22483.85",
+      "misses": [
+        3.0,
+        3.0
+      ],
+      "O": "8/10",
+      "U": "2/10",
+      "details": "RMA -235",
+      "ml": {
+        "away": "-235",
+        "home": "+500",
+        "draw": 450
+      }
+    },
+    {
+      "league": "La Liga",
+      "game": "ATM @ BAR",
+      "market": "match_total",
+      "pick": "OVER 3.5",
+      "tag": "LEAN",
+      "hits": "8/10",
+      "notes": "pace\u22484.05",
+      "misses": [
+        3.0,
+        2.0
+      ],
+      "O": "8/10",
+      "U": "2/10",
+      "details": "BAR -250",
+      "ml": {
+        "away": "+550",
+        "home": "-250",
+        "draw": 450
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "SUN @ LIV",
+      "market": "btts",
+      "pick": "BTTS No",
+      "tag": "LEAN",
+      "hits": "7/10",
+      "notes": "independent GF proxy",
+      "details": "LIV -330",
+      "ml": {
+        "away": "+900",
+        "home": "-330",
+        "draw": 475
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "LEE @ MNC",
+      "market": "btts",
+      "pick": "BTTS Yes",
+      "tag": "LEAN",
+      "hits": "7/10",
+      "notes": "independent GF proxy",
+      "details": "MNC -150",
+      "ml": {
+        "away": "+390",
+        "home": "-150",
+        "draw": 310
+      }
+    },
+    {
+      "league": "EPL",
+      "game": "ARS @ BRE",
+      "market": "btts",
+      "pick": "BTTS Yes",
+      "tag": "LEAN",
+      "hits": "8/10",
+      "notes": "independent GF proxy",
+      "details": "ARS +100",
+      "ml": {
+        "away": "+100",
+        "home": "+275",
+        "draw": 260
+      }
+    }
+  ],
+  "rules": [
+    "Category order: team totals \u2192 priced ML/AH \u2192 BTTS/O/U adds",
+    "Mega-fav ML (-250+) = SKIP spine \u2192 prefer TT O1.5",
+    "Coin 3-way (-120 to +100) = CUT from parlays (draw death)",
+    "BTTS never SAFE spine",
+    "Cold fav L5 (\u22641 win) = CUT ML"
+  ]
+}
