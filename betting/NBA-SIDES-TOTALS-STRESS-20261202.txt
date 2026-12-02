@@ -32,8 +32,6 @@ HR = hardrockbet via agentbets mirror when present; else ESPN DK consensus resea
          hits=8/10 cush=5.0 miss=[121.0, 117.0]
   [LEAN] NY @ MIL · 1H UNDER 116.0 · first_half_total · HR
          hits=7/10 cush=None miss=[123.0, 125.0, 140.0]
-  [RISK-KEEP] LAL @ NO · LAL ML (-400) · ml · HR
-         notes=fav ML -400 / spr -9.5 — juice chalk not SAFE ML spine; dog depleted/GTD-heavy → fav ML RISK only (still juice); FAV outs: Matisse Thybulle GTD; DOG outs: Yves Missi GTD; Bennedict Mathurin GTD; Trey Murphy III GTD; Herbert Jones GTD; Julian Reese GTD
   [LEAN] LAL @ NO · UNDER 229.5 · game_total · HR
          O=3/10 U=7/10 pace_vs=-7.3
   [LEAN] LAL @ NO · LAL TT U119.5 · team_total · HR
@@ -46,14 +44,10 @@ HR = hardrockbet via agentbets mirror when present; else ESPN DK consensus resea
          notes=FAV outs: Jock Landale OUT; Asa Newell OUT; CJ McCollum OUT; Mouhamed Gueye OUT; Henri Veesaar OUT; DOG outs: Tyrese Haliburton OUT; Johnny Furphy OUT; Ben Sheppard OUT
   [LEAN] IND @ ATL · 1H UNDER 119.0 · first_half_total · HR
          hits=7/10 cush=None miss=[121.0, 125.0, 129.0]
-  [RISK-KEEP] TOR @ SA · SA ML (-670) · ml · ESPN
-         notes=fav ML -670 / spr -13.5 — juice chalk not SAFE ML spine; dog depleted/GTD-heavy → fav ML RISK only (still juice); FAV outs: Stephon Castle OUT; Julian Champagnie GTD; Tobias Harris OUT; Jayden Quaintance OUT; DOG outs: Kawhi Leonard OUT; RJ Barrett OUT
   [LEAN] TOR @ SA · OVER 214.5 · game_total · ESPN
          O=8/10 U=2/10 pace_vs=4.2
   [LEAN] TOR @ SA · TOR TT O100.5 · team_total · ESPN
          hits=8/10 cush=8.1 miss=[93.0, 99.0]
-  [RISK-KEEP] SAC @ PHX · PHX ML (-408) · ml · ESPN
-         notes=fav ML -408 / spr -9.5 — juice chalk not SAFE ML spine; dog depleted/GTD-heavy → fav ML RISK only (still juice); FAV outs: Mark Williams OUT; DOG outs: Zach LaVine OUT; Ben Simmons OUT
   [LEAN] SAC @ PHX · UNDER 223.5 · game_total · ESPN
          O=2/10 U=8/10 pace_vs=-2.5
   [RISK-KEEP] SAC @ PHX · SAC TT U107.0 · team_total · ESPN
@@ -156,7 +150,7 @@ LAL @ NO | NO +9.5 | O/U 229.5 | ML -400/+300 | src=hr+espn hr=True
   implied TT: away 119.5 · home 110.0 · 1H proxy 120.5
   outs A: ['Matisse Thybulle GTD']
   outs H: ['Yves Missi GTD', 'Bennedict Mathurin GTD', 'Trey Murphy III GTD', 'Herbert Jones GTD', 'Julian Reese GTD']
-  ML     [RISK-KEEP] LAL ML (-400) :: fav ML -400 / spr -9.5 — juice chalk not SAFE ML spine; dog depleted/GTD-heavy → fav ML RISK only (still juice); FAV outs: Matisse Thybulle GTD; DOG outs: Yves Missi GTD; Bennedict Mathurin GTD; Trey Murphy III GTD; Herbert Jones GTD; Julian Reese GTD
+  ML     [PASS] LAL -9.5 :: fav ML -400 / spr -9.5 — juice chalk not SAFE ML spine; dog depleted → skip juice ML; spread only if forced; FAV outs: Matisse Thybulle GTD; DOG outs: Yves Missi GTD; Bennedict Mathurin GTD; Trey Murphy III GTD; Herbert Jones GTD; Julian Reese GTD
   TOTAL  [LEAN] UNDER 229.5 :: O 3/10 / U 7/10 · pace_vs -7.3 · miss [235.0, 231.0, 246.0]
   TT     [LEAN] LAL TT U119.5 :: 7/10 cush 8.3 miss [124.0, 123.0, 131.0]
          alt [PASS] NO TT O110.0 5/10 edge 0.0
@@ -207,7 +201,7 @@ TOR @ SA | SA -13.5 | O/U 214.5 | ML +484/-670 | src=espn_dk hr=False
   implied TT: away 100.5 · home 114.0 · 1H proxy 112.5
   outs A: ['Kawhi Leonard OUT', 'RJ Barrett OUT']
   outs H: ['Stephon Castle OUT', 'Julian Champagnie GTD', 'Tobias Harris OUT', 'Jayden Quaintance OUT']
-  ML     [RISK-KEEP] SA ML (-670) :: fav ML -670 / spr -13.5 — juice chalk not SAFE ML spine; dog depleted/GTD-heavy → fav ML RISK only (still juice); FAV outs: Stephon Castle OUT; Julian Champagnie GTD; Tobias Harris OUT; Jayden Quaintance OUT; DOG outs: Kawhi Leonard OUT; RJ Barrett OUT
+  ML     [PASS] SA -13.5 :: fav ML -670 / spr -13.5 — juice chalk not SAFE ML spine; dog depleted → skip juice ML; spread only if forced; FAV outs: Stephon Castle OUT; Julian Champagnie GTD; Tobias Harris OUT; Jayden Quaintance OUT; DOG outs: Kawhi Leonard OUT; RJ Barrett OUT
   TOTAL  [LEAN] OVER 214.5 :: O 8/10 / U 2/10 · pace_vs 4.2 · miss [201.0, 213.0]
   TT     [LEAN] TOR TT O100.5 :: 8/10 cush 8.1 miss [93.0, 99.0]
          alt [PASS] SA TT O114.0 5/9 edge 0.8
@@ -224,7 +218,7 @@ SAC @ PHX | PHX -9.5 | O/U 223.5 | ML +320/-408 | src=espn_dk hr=False
   implied TT: away 107.0 · home 116.5 · 1H proxy 117.5
   outs A: ['Zach LaVine OUT', 'Ben Simmons OUT']
   outs H: ['Mark Williams OUT']
-  ML     [RISK-KEEP] PHX ML (-408) :: fav ML -408 / spr -9.5 — juice chalk not SAFE ML spine; dog depleted/GTD-heavy → fav ML RISK only (still juice); FAV outs: Mark Williams OUT; DOG outs: Zach LaVine OUT; Ben Simmons OUT
+  ML     [PASS] PHX -9.5 :: fav ML -408 / spr -9.5 — juice chalk not SAFE ML spine; dog depleted → skip juice ML; spread only if forced; FAV outs: Mark Williams OUT; DOG outs: Zach LaVine OUT; Ben Simmons OUT
   TOTAL  [LEAN] UNDER 223.5 :: O 2/10 / U 8/10 · pace_vs -2.5 · miss [230.0, 235.0]
   TT     [RISK-KEEP] SAC TT U107.0 :: 6/7 cush 3.2 miss [110.0]
          alt [PASS] PHX TT U116.5 6/10 edge 5.0

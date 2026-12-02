@@ -467,10 +467,15 @@ def main() -> int:
                 ml_tag = "DOG-ALT"
                 ml_note.append("big chalk → dog alt preferred over ML")
             elif abs(fav_spread) >= 9.5 and (dog_gtd_n >= 3 or dog_star_out):
-                # chalk juice but dog is crippled — no dog-alt spine; ML still not SAFE
-                ml_pick = f"{fav} ML ({fav_ml})"
-                ml_tag = "RISK-KEEP"
-                ml_note.append("dog depleted/GTD-heavy → fav ML RISK only (still juice)")
+                # chalk juice but dog is crippled — no dog-alt; still refuse mega-juice ML spine
+                if juice >= 350:
+                    ml_pick = f"{fav} -{abs(fav_spread):.1f}"
+                    ml_tag = "PASS"
+                    ml_note.append("dog depleted → skip juice ML; spread only if forced")
+                else:
+                    ml_pick = f"{fav} ML ({fav_ml})"
+                    ml_tag = "RISK-KEEP"
+                    ml_note.append("dog depleted/GTD-heavy → fav ML RISK only")
             else:
                 ml_pick = f"{fav} ML ({fav_ml})"
         elif fav_star_out:

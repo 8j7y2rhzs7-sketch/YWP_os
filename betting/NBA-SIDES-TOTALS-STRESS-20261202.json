@@ -1,6 +1,6 @@
 {
   "date": "2026-12-02",
-  "generated_at": "2026-12-02T15:08:20.719683+00:00",
+  "generated_at": "2026-12-02T15:09:07.247391+00:00",
   "method": "espn_l10_pf_h1 + hr-web lines + implied TT + 1H proxy",
   "n_games": 11,
   "board": [
@@ -925,11 +925,11 @@
       },
       "markets": {
         "ml": {
-          "pick": "LAL ML (-400)",
-          "tag": "RISK-KEEP",
+          "pick": "LAL -9.5",
+          "tag": "PASS",
           "notes": [
             "fav ML -400 / spr -9.5 \u2014 juice chalk not SAFE ML spine",
-            "dog depleted/GTD-heavy \u2192 fav ML RISK only (still juice)",
+            "dog depleted \u2192 skip juice ML; spread only if forced",
             "FAV outs: Matisse Thybulle GTD",
             "DOG outs: Yves Missi GTD; Bennedict Mathurin GTD; Trey Murphy III GTD; Herbert Jones GTD; Julian Reese GTD"
           ]
@@ -1421,11 +1421,11 @@
       },
       "markets": {
         "ml": {
-          "pick": "SA ML (-670)",
-          "tag": "RISK-KEEP",
+          "pick": "SA -13.5",
+          "tag": "PASS",
           "notes": [
             "fav ML -670 / spr -13.5 \u2014 juice chalk not SAFE ML spine",
-            "dog depleted/GTD-heavy \u2192 fav ML RISK only (still juice)",
+            "dog depleted \u2192 skip juice ML; spread only if forced",
             "FAV outs: Stephon Castle OUT; Julian Champagnie GTD; Tobias Harris OUT; Jayden Quaintance OUT",
             "DOG outs: Kawhi Leonard OUT; RJ Barrett OUT"
           ]
@@ -1581,11 +1581,11 @@
       },
       "markets": {
         "ml": {
-          "pick": "PHX ML (-408)",
-          "tag": "RISK-KEEP",
+          "pick": "PHX -9.5",
+          "tag": "PASS",
           "notes": [
             "fav ML -408 / spr -9.5 \u2014 juice chalk not SAFE ML spine",
-            "dog depleted/GTD-heavy \u2192 fav ML RISK only (still juice)",
+            "dog depleted \u2192 skip juice ML; spread only if forced",
             "FAV outs: Mark Williams OUT",
             "DOG outs: Zach LaVine OUT; Ben Simmons OUT"
           ]
@@ -2062,21 +2062,6 @@
     },
     {
       "game": "LAL @ NO",
-      "market": "ml",
-      "pick": "LAL ML (-400)",
-      "tag": "RISK-KEEP",
-      "hr": true,
-      "extra": {
-        "notes": [
-          "fav ML -400 / spr -9.5 \u2014 juice chalk not SAFE ML spine",
-          "dog depleted/GTD-heavy \u2192 fav ML RISK only (still juice)",
-          "FAV outs: Matisse Thybulle GTD",
-          "DOG outs: Yves Missi GTD; Bennedict Mathurin GTD; Trey Murphy III GTD; Herbert Jones GTD; Julian Reese GTD"
-        ]
-      }
-    },
-    {
-      "game": "LAL @ NO",
       "market": "game_total",
       "pick": "UNDER 229.5",
       "tag": "LEAN",
@@ -2222,21 +2207,6 @@
     },
     {
       "game": "TOR @ SA",
-      "market": "ml",
-      "pick": "SA ML (-670)",
-      "tag": "RISK-KEEP",
-      "hr": false,
-      "extra": {
-        "notes": [
-          "fav ML -670 / spr -13.5 \u2014 juice chalk not SAFE ML spine",
-          "dog depleted/GTD-heavy \u2192 fav ML RISK only (still juice)",
-          "FAV outs: Stephon Castle OUT; Julian Champagnie GTD; Tobias Harris OUT; Jayden Quaintance OUT",
-          "DOG outs: Kawhi Leonard OUT; RJ Barrett OUT"
-        ]
-      }
-    },
-    {
-      "game": "TOR @ SA",
       "market": "game_total",
       "pick": "OVER 214.5",
       "tag": "LEAN",
@@ -2289,21 +2259,6 @@
             "tag": "FADE",
             "edge": -8.1
           }
-        ]
-      }
-    },
-    {
-      "game": "SAC @ PHX",
-      "market": "ml",
-      "pick": "PHX ML (-408)",
-      "tag": "RISK-KEEP",
-      "hr": false,
-      "extra": {
-        "notes": [
-          "fav ML -408 / spr -9.5 \u2014 juice chalk not SAFE ML spine",
-          "dog depleted/GTD-heavy \u2192 fav ML RISK only (still juice)",
-          "FAV outs: Mark Williams OUT",
-          "DOG outs: Zach LaVine OUT; Ben Simmons OUT"
         ]
       }
     },
