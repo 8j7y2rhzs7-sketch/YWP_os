@@ -1,6 +1,6 @@
 {
   "date": "2026-12-03",
-  "generated_at": "2026-12-03T15:23:46.835533+00:00",
+  "generated_at": "2026-12-03T23:39:55.332015+00:00",
   "method": "post-NEB win board: NBA+NHL+EPL+NCAAM CASH3",
   "nba": [
     {
@@ -12,14 +12,14 @@
       "details": "MIA -10.5",
       "ou": 232.5,
       "ml": {
-        "away": "+360",
-        "home": "-467"
+        "away": "+348",
+        "home": "-449"
       },
       "model": {
-        "home": 76.0,
-        "away": 24.0,
+        "home": 76.3,
+        "away": 23.7,
         "fav": "MIA",
-        "pct": 76.0
+        "pct": 76.3
       },
       "form": {
         "fav_w": 9,
@@ -288,23 +288,23 @@
       "names": "Cleveland Cavaliers @ Chicago Bulls",
       "start": "2026-12-04T01:00Z",
       "tip": "8:00 PM ET",
-      "details": "CLE -3.5",
-      "ou": 236.5,
+      "details": "CLE -4.5",
+      "ou": 235.5,
       "ml": {
-        "away": "-162",
-        "home": "+136"
+        "away": "-179",
+        "home": "+150"
       },
       "model": {
-        "home": 38.8,
-        "away": 61.2,
+        "home": 38.9,
+        "away": 61.1,
         "fav": "CLE",
-        "pct": 61.2
+        "pct": 61.1
       },
       "form": {
         "fav_w": 4,
         "dog_w": 7,
         "fav_cover": "4/10",
-        "dog_cover": "7/10",
+        "dog_cover": "8/10",
         "away_l5": [
           9,
           -14,
@@ -331,7 +331,7 @@
           "pick": "CLE ML",
           "tag": "LEAN",
           "kind": "small_ml",
-          "why": "model 61% on 3.5 board \u2014 ML not spread"
+          "why": "model 61% on 4.5 board \u2014 ML not spread"
         }
       ],
       "props": [
@@ -566,16 +566,16 @@
       "start": "2026-12-04T03:00Z",
       "tip": "10:00 PM ET",
       "details": "POR -10.5",
-      "ou": 224.5,
+      "ou": 226.5,
       "ml": {
-        "away": "+320",
-        "home": "-408"
+        "away": "+342",
+        "home": "-440"
       },
       "model": {
-        "home": 81.0,
-        "away": 19.0,
+        "home": 81.4,
+        "away": 18.6,
         "fav": "POR",
-        "pct": 81.0
+        "pct": 81.4
       },
       "form": {
         "fav_w": 6,
@@ -925,11 +925,11 @@
       "names": "New Jersey Devils @ Ottawa Senators",
       "start": "2026-12-04T00:00Z",
       "tip": "7:00 PM ET",
-      "details": "OTT -135",
+      "details": "OTT -142",
       "ou": 5.5,
       "ml": {
-        "away": "+114",
-        "home": "-135"
+        "away": "+120",
+        "home": "-142"
       },
       "form": {
         "away_w": 7,
@@ -1012,11 +1012,11 @@
       "names": "Colorado Avalanche @ Detroit Red Wings",
       "start": "2026-12-04T00:00Z",
       "tip": "7:00 PM ET",
-      "details": "COL -148",
+      "details": "COL -142",
       "ou": 5.5,
       "ml": {
-        "away": "-148",
-        "home": "+124"
+        "away": "-142",
+        "home": "+120"
       },
       "form": {
         "away_w": 8,
@@ -1240,11 +1240,11 @@
       "names": "Columbus Blue Jackets @ Carolina Hurricanes",
       "start": "2026-12-04T00:00Z",
       "tip": "7:00 PM ET",
-      "details": "CAR -310",
-      "ou": 6.5,
+      "details": "CAR -305",
+      "ou": 5.5,
       "ml": {
-        "away": "+250",
-        "home": "-310"
+        "away": "+245",
+        "home": "-305"
       },
       "form": {
         "away_w": 3,
@@ -1271,7 +1271,7 @@
           "pick": "CBJ +1.5",
           "tag": "LEAN",
           "kind": "soft_pl",
-          "why": "mega chalk CAR -310 \u2014 prefer dog PL; chalk L10 9/10 dog 3/10"
+          "why": "mega chalk CAR -305 \u2014 prefer dog PL; chalk L10 9/10 dog 3/10"
         }
       ],
       "props": [
@@ -1323,11 +1323,11 @@
       "names": "New York Islanders @ Philadelphia Flyers",
       "start": "2026-12-04T00:30Z",
       "tip": "7:30 PM ET",
-      "details": "PHI -112",
+      "details": "NYI -112",
       "ou": 5.5,
       "ml": {
-        "away": "-108",
-        "home": "-112"
+        "away": "-112",
+        "home": "-108"
       },
       "form": {
         "away_w": 6,
@@ -1351,10 +1351,10 @@
       },
       "plays": [
         {
-          "pick": "NYI +1.5",
+          "pick": "PHI +1.5",
           "tag": "LEAN",
           "kind": "soft_pl",
-          "why": "near-pickem board dog NYI +1.5"
+          "why": "near-pickem board dog PHI +1.5"
         },
         {
           "pick": "OVER 5.5",
@@ -1392,11 +1392,11 @@
       "names": "Chicago Blackhawks @ Nashville Predators",
       "start": "2026-12-04T01:00Z",
       "tip": "8:00 PM ET",
-      "details": "NSH -218",
+      "details": "NSH -198",
       "ou": 5.5,
       "ml": {
-        "away": "+180",
-        "home": "-218"
+        "away": "+164",
+        "home": "-198"
       },
       "form": {
         "away_w": 8,
@@ -1423,13 +1423,13 @@
           "pick": "NSH ML",
           "tag": "LEAN",
           "kind": "priced_ml",
-          "why": "NSH -218 L10 6/10 \u2014 RISK only, not SAFE spine"
+          "why": "NSH -198 L10 6/10 \u2014 RISK only, not SAFE spine"
         },
         {
           "pick": "CHI +1.5",
           "tag": "RISK-KEEP",
           "kind": "soft_pl",
-          "why": "dog PL vs -218; dog L10 8/10"
+          "why": "dog PL vs -198; dog L10 8/10"
         }
       ],
       "props": [
@@ -1763,11 +1763,11 @@
       "names": "Dallas Stars @ Seattle Kraken",
       "start": "2026-12-04T03:00Z",
       "tip": "10:00 PM ET",
-      "details": "DAL -205",
-      "ou": 5.5,
+      "details": "DAL -230",
+      "ou": 6.5,
       "ml": {
-        "away": "-205",
-        "home": "+170"
+        "away": "-230",
+        "home": "+190"
       },
       "form": {
         "away_w": 7,
@@ -1794,13 +1794,13 @@
           "pick": "DAL ML",
           "tag": "LEAN",
           "kind": "priced_ml",
-          "why": "DAL -205 L10 7/10 \u2014 RISK only, not SAFE spine"
+          "why": "DAL -230 L10 7/10 \u2014 RISK only, not SAFE spine"
         },
         {
           "pick": "SEA +1.5",
           "tag": "LEAN",
           "kind": "soft_pl",
-          "why": "dog PL vs -205; dog L10 3/10"
+          "why": "dog PL vs -230; dog L10 3/10"
         }
       ],
       "props": [
@@ -1932,6 +1932,26 @@
           "tag": "RISK-KEEP"
         },
         {
+          "player": "Anders Lee",
+          "team": "UTA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            1.0,
+            5.0,
+            4.0,
+            5.0,
+            2.0,
+            3.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
           "player": "Jack Eichel",
           "team": "VGK",
           "stat": "SOG",
@@ -1979,11 +1999,11 @@
       "names": "Minnesota Wild @ Los Angeles Kings",
       "start": "2026-12-04T03:00Z",
       "tip": "10:00 PM ET",
-      "details": "MIN -142",
+      "details": "MIN -148",
       "ou": 5.5,
       "ml": {
-        "away": "-142",
-        "home": "+120"
+        "away": "-148",
+        "home": "+124"
       },
       "form": {
         "away_w": 6,
@@ -2098,8 +2118,13 @@
       "names": "Fulham @ Tottenham Hotspur",
       "start": "2026-12-03T20:00Z",
       "tip": "3:00 PM ET",
-      "details": "TOT -125",
-      "ou": 2.5,
+      "details": null,
+      "ou": null,
+      "state": "post",
+      "final": {
+        "away": 1,
+        "home": 1
+      },
       "form": {
         "away_gf": [
           1,
@@ -2131,15 +2156,15 @@
       "plays": [
         {
           "pick": "FUL TT O0.5",
-          "tag": "RISK-KEEP",
+          "tag": "GRADED-WIN",
           "kind": "team_total",
-          "why": "TT0.5 8/10 GF=[1, 0, 2, 0, 2]"
+          "why": "FT 1-1"
         },
         {
-          "pick": "PASS TOT ML/DC",
-          "tag": "PASS",
-          "kind": "cold_chalk",
-          "why": "home TT0.5 only 5/10 GF=[2, 0, 0, 0, 0] \u2014 no Spurs-class cold chalk"
+          "pick": "TOT TT O0.5",
+          "tag": "GRADED-WIN",
+          "kind": "team_total",
+          "why": "FT 1-1"
         }
       ]
     }
@@ -2147,106 +2172,12 @@
   "ncaam": [
     {
       "sport": "NCAAM",
-      "game": "WIU @ IU",
-      "names": "Western Illinois Leathernecks @ Indiana Hoosiers",
-      "start": "2026-12-03T23:00Z",
-      "tip": "6:00 PM ET",
-      "details": "IU -37.5",
-      "ou": 143.5,
-      "model": {
-        "home": 99.4,
-        "away": 0.6,
-        "fav": "IU",
-        "pct": 99.4
-      },
-      "market": {
-        "fav": "IU",
-        "line": -37.5,
-        "abs": 37.5,
-        "agree": true
-      },
-      "form": {
-        "fav_w": 9,
-        "fav_cover": "0/9",
-        "away_l5": [
-          -5,
-          -3,
-          20,
-          -3,
-          -15
-        ],
-        "home_l5": [
-          5,
-          14,
-          18,
-          36,
-          16
-        ]
-      },
-      "plays": [
-        {
-          "pick": "IU ML",
-          "tag": "LEAN",
-          "kind": "monster_ml",
-          "why": "model 99% \u2014 ML only, no \u226520.5 spine"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "PRIN @ UVM",
-      "names": "Princeton Tigers @ Vermont Catamounts",
-      "start": "2026-12-03T23:00Z",
-      "tip": "6:00 PM ET",
-      "details": "PRIN -1.5",
-      "ou": 136.5,
-      "model": {
-        "home": 44.2,
-        "away": 55.8,
-        "fav": "PRIN",
-        "pct": 55.8
-      },
-      "market": {
-        "fav": "PRIN",
-        "line": -1.5,
-        "abs": 1.5,
-        "agree": true
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "5/9",
-        "away_l5": [
-          -7,
-          11,
-          7,
-          -2,
-          1
-        ],
-        "home_l5": [
-          13,
-          -10,
-          -18,
-          -5,
-          -18
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin PRIN -1.5 model 56% \u2014 NEB-night: no coins"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
       "game": "SDAK @ UNF",
       "names": "South Dakota Coyotes @ North Florida Ospreys",
       "start": "2026-12-04T00:00Z",
       "tip": "7:00 PM ET",
-      "details": "UNF -1.5",
-      "ou": 162.5,
+      "details": "SDAK -1.5",
+      "ou": 163.5,
       "model": {
         "home": 56.9,
         "away": 43.1,
@@ -2254,14 +2185,14 @@
         "pct": 56.9
       },
       "market": {
-        "fav": "UNF",
+        "fav": "SDAK",
         "line": -1.5,
         "abs": 1.5,
-        "agree": true
+        "agree": false
       },
       "form": {
-        "fav_w": 5,
-        "fav_cover": "5/9",
+        "fav_w": 4,
+        "fav_cover": "3/10",
         "away_l5": [
           -26,
           1,
@@ -2277,14 +2208,7 @@
           4
         ]
       },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin UNF -1.5 model 57% \u2014 NEB-night: no coins"
-        }
-      ]
+      "plays": []
     },
     {
       "sport": "NCAAM",
@@ -2292,7 +2216,7 @@
       "names": "James Madison Dukes @ Elon Phoenix",
       "start": "2026-12-04T00:00Z",
       "tip": "7:00 PM ET",
-      "details": "JMU -2.5",
+      "details": "JMU -3.5",
       "ou": 148.5,
       "model": {
         "home": 35.8,
@@ -2302,8 +2226,8 @@
       },
       "market": {
         "fav": "JMU",
-        "line": -2.5,
-        "abs": 2.5,
+        "line": -3.5,
+        "abs": 3.5,
         "agree": true
       },
       "form": {
@@ -2333,7 +2257,7 @@
       "start": "2026-12-04T00:00Z",
       "tip": "7:00 PM ET",
       "details": "VCU -30.5",
-      "ou": 137.5,
+      "ou": 139.5,
       "model": {
         "home": 98.5,
         "away": 1.5,
@@ -2379,8 +2303,8 @@
       "names": "Binghamton Bearcats @ Le Moyne Dolphins",
       "start": "2026-12-04T00:00Z",
       "tip": "7:00 PM ET",
-      "details": "LEM -1.5",
-      "ou": 146.5,
+      "details": "LEM -2.5",
+      "ou": 147.5,
       "model": {
         "home": 59.6,
         "away": 40.4,
@@ -2389,8 +2313,8 @@
       },
       "market": {
         "fav": "LEM",
-        "line": -1.5,
-        "abs": 1.5,
+        "line": -2.5,
+        "abs": 2.5,
         "agree": true
       },
       "form": {
@@ -2411,14 +2335,7 @@
           -11
         ]
       },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin LEM -1.5 model 60% \u2014 NEB-night: no coins"
-        }
-      ]
+      "plays": []
     },
     {
       "sport": "NCAAM",
@@ -2474,7 +2391,7 @@
       "start": "2026-12-04T01:00Z",
       "tip": "8:00 PM ET",
       "details": "ARST -10.5",
-      "ou": 159.5,
+      "ou": 158.5,
       "model": {
         "home": 83.1,
         "away": 16.9,
@@ -2513,8 +2430,8 @@
       "names": "Grambling Tigers @ Howard Bison",
       "start": "2026-12-04T01:00Z",
       "tip": "8:00 PM ET",
-      "details": "HOW -9.5",
-      "ou": 145.5,
+      "details": "HOW -8.5",
+      "ou": 144.5,
       "model": {
         "home": 73.9,
         "away": 26.1,
@@ -2523,8 +2440,8 @@
       },
       "market": {
         "fav": "HOW",
-        "line": -9.5,
-        "abs": 9.5,
+        "line": -8.5,
+        "abs": 8.5,
         "agree": true
       },
       "form": {
@@ -2601,7 +2518,7 @@
       "start": "2026-12-04T01:00Z",
       "tip": "8:00 PM ET",
       "details": "WSU -1.5",
-      "ou": 151.5,
+      "ou": 153.5,
       "model": {
         "home": 53.4,
         "away": 46.6,
@@ -2727,7 +2644,7 @@
       "names": "Idaho Vandals @ Northern Colorado Bears",
       "start": "2026-12-04T01:00Z",
       "tip": "8:00 PM ET",
-      "details": "IDHO -1.5",
+      "details": "UNCO -1.5",
       "ou": 149.5,
       "model": {
         "home": 58.6,
@@ -2736,14 +2653,14 @@
         "pct": 58.6
       },
       "market": {
-        "fav": "IDHO",
+        "fav": "UNCO",
         "line": -1.5,
         "abs": 1.5,
-        "agree": false
+        "agree": true
       },
       "form": {
         "fav_w": 4,
-        "fav_cover": "4/8",
+        "fav_cover": "4/9",
         "away_l5": [
           -9,
           -17,
@@ -2759,7 +2676,14 @@
           -12
         ]
       },
-      "plays": []
+      "plays": [
+        {
+          "pick": "PASS",
+          "tag": "PASS",
+          "kind": "coin",
+          "why": "coin UNCO -1.5 model 59% \u2014 NEB-night: no coins"
+        }
+      ]
     },
     {
       "sport": "NCAAM",
@@ -2768,7 +2692,7 @@
       "start": "2026-12-04T01:00Z",
       "tip": "8:00 PM ET",
       "details": "NDSU -4.5",
-      "ou": 141.5,
+      "ou": 143.5,
       "model": {
         "home": 65.3,
         "away": 34.7,
@@ -2808,7 +2732,7 @@
       "start": "2026-12-04T01:30Z",
       "tip": "8:30 PM ET",
       "details": "SUU -2.5",
-      "ou": 151.5,
+      "ou": 149.5,
       "model": {
         "home": 73.0,
         "away": 27.1,
@@ -2854,8 +2778,8 @@
       "names": "Weber State Wildcats @ Utah Tech Trailblazers",
       "start": "2026-12-04T02:00Z",
       "tip": "9:00 PM ET",
-      "details": "UTU -5.5",
-      "ou": 157.5,
+      "details": "UTU -6.5",
+      "ou": 158.5,
       "model": {
         "home": 82.5,
         "away": 17.5,
@@ -2864,8 +2788,8 @@
       },
       "market": {
         "fav": "UTU",
-        "line": -5.5,
-        "abs": 5.5,
+        "line": -6.5,
+        "abs": 6.5,
         "agree": true
       },
       "form": {
@@ -2901,8 +2825,8 @@
       "names": "UC Santa Barbara Gauchos @ Cal State Bakersfield Roadrunners",
       "start": "2026-12-04T02:30Z",
       "tip": "9:30 PM ET",
-      "details": "UCSB -8.5",
-      "ou": 147.5,
+      "details": "UCSB -9.5",
+      "ou": 148.5,
       "model": {
         "home": 17.6,
         "away": 82.4,
@@ -2911,8 +2835,8 @@
       },
       "market": {
         "fav": "UCSB",
-        "line": -8.5,
-        "abs": 8.5,
+        "line": -9.5,
+        "abs": 9.5,
         "agree": true
       },
       "form": {
@@ -2935,10 +2859,10 @@
       },
       "plays": [
         {
-          "pick": "UCSB -8.5",
-          "tag": "RISK-KEEP",
-          "kind": "form_spread",
-          "why": "RISK mid-number: model 82% cover 6/7 \u2014 CASH3 max, not 4-leg"
+          "pick": "UCSB ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 82% \u2014 ML not spread spine"
         }
       ]
     },
@@ -2948,8 +2872,8 @@
       "names": "Cal Poly Mustangs @ Cal State Northridge Matadors",
       "start": "2026-12-04T03:00Z",
       "tip": "10:00 PM ET",
-      "details": "CSUN -5.5",
-      "ou": 173.5,
+      "details": "CSUN -3.5",
+      "ou": 174.5,
       "model": {
         "home": 69.6,
         "away": 30.4,
@@ -2958,8 +2882,8 @@
       },
       "market": {
         "fav": "CSUN",
-        "line": -5.5,
-        "abs": 5.5,
+        "line": -3.5,
+        "abs": 3.5,
         "agree": true
       },
       "form": {
@@ -2988,7 +2912,7 @@
       "names": "UC Riverside Highlanders @ UC Irvine Anteaters",
       "start": "2026-12-04T03:00Z",
       "tip": "10:00 PM ET",
-      "details": "UCI -9.5",
+      "details": "UCI -8.5",
       "ou": 142.5,
       "model": {
         "home": 81.5,
@@ -2998,8 +2922,8 @@
       },
       "market": {
         "fav": "UCI",
-        "line": -9.5,
-        "abs": 9.5,
+        "line": -8.5,
+        "abs": 8.5,
         "agree": true
       },
       "form": {
@@ -3036,7 +2960,7 @@
       "start": "2026-12-04T03:00Z",
       "tip": "10:00 PM ET",
       "details": "UVU -6.5",
-      "ou": 143.5,
+      "ou": 145.5,
       "model": {
         "home": 38.6,
         "away": 61.4,
@@ -3123,7 +3047,7 @@
       "start": "2026-12-04T03:00Z",
       "tip": "10:00 PM ET",
       "details": "PRST -5.5",
-      "ou": 153.5,
+      "ou": 154.5,
       "model": {
         "home": 71.1,
         "away": 28.9,
@@ -3170,7 +3094,7 @@
       "start": "2026-12-04T03:30Z",
       "tip": "10:30 PM ET",
       "details": "UCSD -12.5",
-      "ou": 147.5,
+      "ou": 146.5,
       "model": {
         "home": 86.7,
         "away": 13.3,
@@ -3212,15 +3136,25 @@
     }
   ],
   "tickets": {
-    "SOCCER_CASH": [
+    "SOCCER_CASH": [],
+    "SOCCER_GRADED": [
       {
         "sport": "EPL",
         "game": "FUL @ TOT",
         "tip": "3:00 PM ET",
         "names": "Fulham @ Tottenham Hotspur",
         "pick": "FUL TT O0.5",
-        "tag": "RISK-KEEP",
-        "why": "TT0.5 8/10 GF=[1, 0, 2, 0, 2]"
+        "tag": "GRADED-WIN",
+        "why": "FT 1-1"
+      },
+      {
+        "sport": "EPL",
+        "game": "FUL @ TOT",
+        "tip": "3:00 PM ET",
+        "names": "Fulham @ Tottenham Hotspur",
+        "pick": "TOT TT O0.5",
+        "tag": "GRADED-WIN",
+        "why": "FT 1-1"
       }
     ],
     "NBA_SIDES": [
@@ -3325,7 +3259,7 @@
         "names": "Chicago Blackhawks @ Nashville Predators",
         "pick": "CHI +1.5",
         "tag": "RISK-KEEP",
-        "why": "dog PL vs -218; dog L10 8/10"
+        "why": "dog PL vs -198; dog L10 8/10"
       },
       {
         "sport": "NHL",
@@ -3357,17 +3291,7 @@
         "why": "7/7"
       }
     ],
-    "NCAAM_CASH3": [
-      {
-        "sport": "NCAAM",
-        "game": "UCSB @ CSUB",
-        "tip": "9:30 PM ET",
-        "names": "UC Santa Barbara Gauchos @ Cal State Bakersfield Roadrunners",
-        "pick": "UCSB -8.5",
-        "tag": "RISK-KEEP",
-        "why": "RISK mid-number: model 82% cover 6/7 \u2014 CASH3 max, not 4-leg"
-      }
-    ],
+    "NCAAM_CASH3": [],
     "NBA_BEST_ALT": [
       {
         "sport": "NBA",
@@ -3414,19 +3338,10 @@
         "names": "Chicago Blackhawks @ Nashville Predators",
         "pick": "CHI +1.5",
         "tag": "RISK-KEEP",
-        "why": "dog PL vs -218; dog L10 8/10"
+        "why": "dog PL vs -198; dog L10 8/10"
       }
     ],
     "ULTIMATE": [
-      {
-        "sport": "EPL",
-        "game": "FUL @ TOT",
-        "tip": "3:00 PM ET",
-        "names": "Fulham @ Tottenham Hotspur",
-        "pick": "FUL TT O0.5",
-        "tag": "RISK-KEEP",
-        "why": "TT0.5 8/10 GF=[1, 0, 2, 0, 2]"
-      },
       {
         "sport": "NBA",
         "game": "UTAH @ POR",
@@ -3444,15 +3359,6 @@
         "pick": "COL ML",
         "tag": "RISK-KEEP",
         "why": "form edge away W8/10 home W3/10"
-      },
-      {
-        "sport": "NCAAM",
-        "game": "UCSB @ CSUB",
-        "tip": "9:30 PM ET",
-        "names": "UC Santa Barbara Gauchos @ Cal State Bakersfield Roadrunners",
-        "pick": "UCSB -8.5",
-        "tag": "RISK-KEEP",
-        "why": "RISK mid-number: model 82% cover 6/7 \u2014 CASH3 max, not 4-leg"
       }
     ]
   }

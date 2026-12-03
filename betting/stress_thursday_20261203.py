@@ -515,8 +515,9 @@ def soccer_board():
         c = e["competitions"][0]
         away = next(t for t in c["competitors"] if t["homeAway"] == "away")
         home = next(t for t in c["competitors"] if t["homeAway"] == "home")
-        odds = (c.get("odds") or [{}])[0]
+        odds = (c.get("odds") or [None])[0] or {}
         a, h = away["team"], home["team"]
+        state = (e.get("status") or {}).get("type", {}).get("state")
         # recent GF from schedule
         def gf_ga(tid):
             d = get(f"https://site.api.espn.com/apis/site/v2/sports/{path}/teams/{tid}/schedule")
@@ -580,6 +581,23 @@ def soccer_board():
                     "why": f"home TT0.5 only {h_tt05}/10 GF={h_gf[-5:]} — no Spurs-class cold chalk",
                 }
             )
+        # if already final, grade TT O0.5 and skip new plays
+        final = None
+        if state == "post":
+            final = {
+                "away": int(float(away.get("score") or 0)),
+                "home": int(float(home.get("score") or 0)),
+            }
+            plays = []
+            for abbr, sc in ((a["abbreviation"], final["away"]), (h["abbreviation"], final["home"])):
+                plays.append(
+                    {
+                        "pick": f"{abbr} TT O0.5",
+                        "tag": "GRADED-WIN" if sc >= 1 else "GRADED-LOSS",
+                        "kind": "team_total",
+                        "why": f"FT {final['away']}-{final['home']}",
+                    }
+                )
         games.append(
             {
                 "sport": "EPL",
@@ -589,6 +607,8 @@ def soccer_board():
                 "tip": et_str(e["date"]),
                 "details": odds.get("details"),
                 "ou": odds.get("overUnder"),
+                "state": state,
+                "final": final,
                 "form": {"away_gf": a_gf, "home_gf": h_gf, "away_w": a_w, "home_w": h_w},
                 "plays": plays,
             }
@@ -752,13 +772,17 @@ def build_tickets(nba, nhl, soccer, ncaam):
     """Win-first: short CASH tickets after disaster night."""
     tickets = {}
 
-    # Soccer first (mandatory)
+    # Soccer first (mandatory) — skip already graded finals
     soccer_keeps = []
+    soccer_graded = []
     for g in soccer:
         for p in g["plays"]:
-            if p["tag"] in ("KEEP", "RISK-KEEP"):
+            if str(p["tag"]).startswith("GRADED"):
+                soccer_graded.append((g, p))
+            elif p["tag"] in ("KEEP", "RISK-KEEP") and g.get("state") != "post":
                 soccer_keeps.append((g, p))
     tickets["SOCCER_CASH"] = soccer_keeps[:3]
+    tickets["SOCCER_GRADED"] = soccer_graded
 
     # NBA dog alts + best props
     nba_sides = []

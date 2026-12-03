@@ -1,21 +1,17 @@
-THURSDAY WIN BOARD — 20261203 (2026-12-03 09:23 AM CT)
+THURSDAY WIN BOARD — 20261203 (2026-12-03 05:39 PM CT)
 Post-NEB rules: NCAAM CASH3 max · model≥82% for spread spines · soccer daily · SOG≤2 · dog alts on ≥9.5 NBA chalk
 
 ========== THE WIN TICKET ==========
-1. [EPL] FUL TT O0.5  |  3:00 PM ET  Fulham @ Tottenham Hotspur
-      board TOT -125 O/U 2.5  [RISK-KEEP] TT0.5 8/10 GF=[1, 0, 2, 0, 2]
-2. [NBA] UTAH +15.5  |  10:00 PM ET  Utah Jazz @ Portland Trail Blazers
-      board POR -10.5 O/U 224.5  [RISK-KEEP] posted POR -10.5; L10 dog would cover +15.5 in 10/10; fav blew +15.5 only 2/10
-3. [NHL] COL ML  |  7:00 PM ET  Colorado Avalanche @ Detroit Red Wings
-      board COL -148 O/U 5.5  [RISK-KEEP] form edge away W8/10 home W3/10
-4. [NCAAM] UCSB -8.5  |  9:30 PM ET  UC Santa Barbara Gauchos @ Cal State Bakersfield Roadrunners
-      board UCSB -8.5 O/U 147.5  [RISK-KEEP] RISK mid-number: model 82% cover 6/7 — CASH3 max, not 4-leg
+1. [NBA] UTAH +15.5  |  10:00 PM ET  Utah Jazz @ Portland Trail Blazers
+      board POR -10.5 O/U 226.5  [RISK-KEEP] posted POR -10.5; L10 dog would cover +15.5 in 10/10; fav blew +15.5 only 2/10
+2. [NHL] COL ML  |  7:00 PM ET  Colorado Avalanche @ Detroit Red Wings
+      board COL -142 O/U 5.5  [RISK-KEEP] form edge away W8/10 home W3/10
 
 === SOCCER (mandatory) ===
-3:00 PM ET | Fulham @ Tottenham Hotspur | TOT -125 O/U 2.5
+3:00 PM ET | Fulham @ Tottenham Hotspur | None O/U None
   GF away [1, 0, 2, 0, 2] home [2, 0, 0, 0, 0]
-  [RISK-KEEP] FUL TT O0.5 — TT0.5 8/10 GF=[1, 0, 2, 0, 2]
-  [PASS] PASS TOT ML/DC — home TT0.5 only 5/10 GF=[2, 0, 0, 0, 0] — no Spurs-class cold chalk
+  [GRADED-WIN] FUL TT O0.5 — FT 1-1
+  [GRADED-WIN] TOT TT O0.5 — FT 1-1
 
 === NBA ===
 7:30 PM ET | Washington Wizards @ Miami Heat | MIA -10.5 O/U 232.5
@@ -29,17 +25,17 @@ Post-NEB rules: NCAAM CASH3 max · model≥82% for spread spines · soccer daily
   PROP [KEEP] 7/7 Davion Mitchell O2.5 AST miss=[]
   PROP [KEEP] 7/7 Davion Mitchell O9.5 PTS miss=[]
   PROP [KEEP] 7/7 Giannis Antetokounmpo O2.5 AST miss=[]
-8:00 PM ET | Cleveland Cavaliers @ Chicago Bulls | CLE -3.5 O/U 236.5
-  model CLE 61% (H39/A61) · fav cover 4/10 dog 7/10
+8:00 PM ET | Cleveland Cavaliers @ Chicago Bulls | CLE -4.5 O/U 235.5
+  model CLE 61% (H39/A61) · fav cover 4/10 dog 8/10
   L5 away [9, -14, -19, -5, -17] home [-6, 14, 2, 1, 6]
-  [LEAN] CLE ML — model 61% on 3.5 board — ML not spread
+  [LEAN] CLE ML — model 61% on 4.5 board — ML not spread
   PROP [KEEP] 7/7 Caleb Wilson O4.5 REB miss=[]
   PROP [KEEP] 7/7 Donovan Mitchell O2.5 AST miss=[]
   PROP [KEEP] 7/7 Donovan Mitchell O9.5 PTS miss=[]
   PROP [KEEP] 7/7 Evan Mobley O2.5 AST miss=[]
   PROP [KEEP] 7/7 James Harden O2.5 AST miss=[]
   PROP [KEEP] 7/7 Josh Giddey O2.5 AST miss=[]
-10:00 PM ET | Utah Jazz @ Portland Trail Blazers | POR -10.5 O/U 224.5
+10:00 PM ET | Utah Jazz @ Portland Trail Blazers | POR -10.5 O/U 226.5
   model POR 81% (H81/A19) · fav cover 3/10 dog 8/10
   L5 away [-2, -15, -13, 7, 4] home [17, 5, 22, 3, -9]
   [RISK-KEEP] UTAH +15.5 — posted POR -10.5; L10 dog would cover +15.5 in 10/10; fav blew +15.5 only 2/10
@@ -57,13 +53,13 @@ Post-NEB rules: NCAAM CASH3 max · model≥82% for spread spines · soccer daily
   [RISK-KEEP] FLA ML — form edge away W7/10 home W3/10
   [LEAN] TOR +1.5 — near-pickem board dog TOR +1.5
   SOG [RISK-KEEP] 6/7 Matthew Tkachuk O1.5 miss=[0.0]
-7:00 PM ET | New Jersey Devils @ Ottawa Senators | OTT -135 O/U 5.5 ML A+114/H-135
+7:00 PM ET | New Jersey Devils @ Ottawa Senators | OTT -142 O/U 5.5 ML A+120/H-142
   form W away 7/10 home 7/10 · GD 0.8/0.9
   [LEAN] NJ +1.5 — near-pickem board dog NJ +1.5
   [LEAN] OVER 5.5 — proxy O 8/10 avg≈6.65
   SOG [KEEP] 7/7 Timo Meier O1.5 miss=[]
   SOG [RISK-KEEP] 6/7 Jack Hughes O1.5 miss=[0.0]
-7:00 PM ET | Colorado Avalanche @ Detroit Red Wings | COL -148 O/U 5.5 ML A-148/H+124
+7:00 PM ET | Colorado Avalanche @ Detroit Red Wings | COL -142 O/U 5.5 ML A-142/H+120
   form W away 8/10 home 3/10 · GD 2.3/-0.5
   [RISK-KEEP] COL ML — form edge away W8/10 home W3/10
   [LEAN] DET +1.5 — near-pickem board dog DET +1.5
@@ -77,20 +73,20 @@ Post-NEB rules: NCAAM CASH3 max · model≥82% for spread spines · soccer daily
   SOG [RISK-KEEP] 6/7 Alexis Lafreniere O1.5 miss=[0.0]
   SOG [RISK-KEEP] 6/7 Pavel Dorofeyev O1.5 miss=[1.0]
   SOG [RISK-KEEP] 6/7 Macklin Celebrini O1.5 miss=[1.0]
-7:00 PM ET | Columbus Blue Jackets @ Carolina Hurricanes | CAR -310 O/U 6.5 ML A+250/H-310
+7:00 PM ET | Columbus Blue Jackets @ Carolina Hurricanes | CAR -305 O/U 5.5 ML A+245/H-305
   form W away 3/10 home 9/10 · GD -0.9/2.9
-  [LEAN] CBJ +1.5 — mega chalk CAR -310 — prefer dog PL; chalk L10 9/10 dog 3/10
+  [LEAN] CBJ +1.5 — mega chalk CAR -305 — prefer dog PL; chalk L10 9/10 dog 3/10
   SOG [RISK-KEEP] 6/7 Matthew Knies O1.5 miss=[0.0]
   SOG [RISK-KEEP] 6/7 Seth Jarvis O1.5 miss=[1.0]
-7:30 PM ET | New York Islanders @ Philadelphia Flyers | PHI -112 O/U 5.5 ML A-108/H-112
+7:30 PM ET | New York Islanders @ Philadelphia Flyers | NYI -112 O/U 5.5 ML A-112/H-108
   form W away 6/10 home 5/10 · GD 0.6/-0.3
-  [LEAN] NYI +1.5 — near-pickem board dog NYI +1.5
+  [LEAN] PHI +1.5 — near-pickem board dog PHI +1.5
   [LEAN] OVER 5.5 — proxy O 8/10 avg≈6.45
   SOG [RISK-KEEP] 6/7 Mathew Barzal O1.5 miss=[1.0]
-8:00 PM ET | Chicago Blackhawks @ Nashville Predators | NSH -218 O/U 5.5 ML A+180/H-218
+8:00 PM ET | Chicago Blackhawks @ Nashville Predators | NSH -198 O/U 5.5 ML A+164/H-198
   form W away 8/10 home 6/10 · GD 1.0/0.2
-  [LEAN] NSH ML — NSH -218 L10 6/10 — RISK only, not SAFE spine
-  [RISK-KEEP] CHI +1.5 — dog PL vs -218; dog L10 8/10
+  [LEAN] NSH ML — NSH -198 L10 6/10 — RISK only, not SAFE spine
+  [RISK-KEEP] CHI +1.5 — dog PL vs -198; dog L10 8/10
   SOG [RISK-KEEP] 6/7 Connor Bedard O1.5 miss=[1.0]
   SOG [RISK-KEEP] 6/7 Patrick Kane O1.5 miss=[1.0]
   SOG [RISK-KEEP] 6/7 Filip Forsberg O1.5 miss=[1.0]
@@ -108,10 +104,10 @@ Post-NEB rules: NCAAM CASH3 max · model≥82% for spread spines · soccer daily
   SOG [RISK-KEEP] 6/7 Boone Jenner O1.5 miss=[0.0]
   SOG [RISK-KEEP] 6/7 Aliaksei Protas O1.5 miss=[1.0]
   SOG [RISK-KEEP] 6/7 Leon Draisaitl O1.5 miss=[1.0]
-10:00 PM ET | Dallas Stars @ Seattle Kraken | DAL -205 O/U 5.5 ML A-205/H+170
+10:00 PM ET | Dallas Stars @ Seattle Kraken | DAL -230 O/U 6.5 ML A-230/H+190
   form W away 7/10 home 3/10 · GD 0.2/-0.7
-  [LEAN] DAL ML — DAL -205 L10 7/10 — RISK only, not SAFE spine
-  [LEAN] SEA +1.5 — dog PL vs -205; dog L10 3/10
+  [LEAN] DAL ML — DAL -230 L10 7/10 — RISK only, not SAFE spine
+  [LEAN] SEA +1.5 — dog PL vs -230; dog L10 3/10
   SOG [KEEP] 7/7 Wyatt Johnston O1.5 miss=[]
   SOG [RISK-KEEP] 6/7 Matty Beniers O1.5 miss=[1.0]
   SOG [RISK-KEEP] 6/7 Vince Dunn O1.5 miss=[0.0]
@@ -120,9 +116,10 @@ Post-NEB rules: NCAAM CASH3 max · model≥82% for spread spines · soccer daily
   [LEAN] VGK ML — VGK -185 L10 4/10 — RISK only, not SAFE spine
   [RISK-KEEP] UTA +1.5 — dog PL vs -185; dog L10 6/10
   SOG [RISK-KEEP] 6/7 Vincent Trocheck O1.5 miss=[1.0]
+  SOG [RISK-KEEP] 6/7 Anders Lee O1.5 miss=[1.0]
   SOG [RISK-KEEP] 6/7 Jack Eichel O1.5 miss=[1.0]
   SOG [RISK-KEEP] 6/7 Tomas Hertl O1.5 miss=[1.0]
-10:00 PM ET | Minnesota Wild @ Los Angeles Kings | MIN -142 O/U 5.5 ML A-142/H+120
+10:00 PM ET | Minnesota Wild @ Los Angeles Kings | MIN -148 O/U 5.5 ML A-148/H+124
   form W away 6/10 home 6/10 · GD 1.4/0.0
   [LEAN] LA +1.5 — near-pickem board dog LA +1.5
   SOG [KEEP] 7/7 Alex Laferriere O1.5 miss=[]
@@ -131,12 +128,8 @@ Post-NEB rules: NCAAM CASH3 max · model≥82% for spread spines · soccer daily
   SOG [RISK-KEEP] 6/7 Artemi Panarin O1.5 miss=[1.0]
 
 === NCAAM (CASH3 MAX) ===
-9:30 PM ET | UC Santa Barbara Gauchos @ Cal State Bakersfield Roadrunners | UCSB -8.5 O/U 147.5
-  model UCSB 82% agree=True · cover 6/7 W7
-  [RISK-KEEP] UCSB -8.5 — RISK mid-number: model 82% cover 6/7 — CASH3 max, not 4-leg
 
 NCAAM CASH3:
-  · UCSB -8.5 | 9:30 PM ET UC Santa Barbara Gauchos @ Cal State Bakersfield Roadrunners [RISK-KEEP]
 
 === PASSES / TRAPS ===
   · Any NCAAM coin ≤2.5 — PASS (disaster night)
