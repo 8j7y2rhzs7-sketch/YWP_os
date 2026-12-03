@@ -384,3 +384,19 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 4. **Early NCAAM (openers ≤2 weeks):** no side/ML as SAFE. Troy + KSU outright losses. Skip or RISK-only with ≥90% + ranked chalk.
 5. **Prefer soft PL (+1.5/+2.5 on near-pick'em) over a third star SOG** when building mix length.
 6. **Weed bias check:** dog +1.5 needs an explicit failure mode before CUT (Jets/Perfetti class).
+
+## Locked 2026-12-03 — NCAAM cash4 died on NEB (disaster night grade)
+**User:** “Yesterday was a disaster lost everything but soccer by 1.”
+**NCAAM cash4 grade (2026-12-02):**
+| Pick | Final | Grade |
+|---|---|---|
+| VAN −5.5 @ ND | VAN 82–67 | **WIN** (+15) |
+| NEB −7.5 vs OSU | OSU 85–75 NEB | **LOSS** (lost outright) |
+| MIA −5.5 vs ALA | MIA 101–68 | **WIN** (+33) |
+| HPU −3.5 vs GMU | HPU 72–49 | **WIN** (+23) |
+**Ticket = 3/4 · killed by NEB alone.** Adds: O147.5 UTM/EKU **LOSS** (139) · USC ML **WIN** (77–72). Teen MLs: MSST/TA&M/NEV/MSU **WIN** · UVA ML **LOSS** (UK 76–73).
+### Rules
+1. **NEB-class ban:** early-season home chalk **≤80% model** + facing a Power conf road dog with real offense = **not a 4-leg spine**. Model 79% / 7–0 cover sample still lost outright. Treat as **single / RISK only**, never cash4 identity.
+2. **3/4 ≠ process pass:** when three legs crush and one chalk loses outright, shrink NCAAM ticket length (prefer **CASH3** of the hottest mid-numbers) over forcing a 4th “almost as good” home chalk.
+3. **Split soccer:** soccer almost-hit nights stay on their own unit — do not rebuild confidence by stacking more NCAAM length the same night.
+4. **Next NCAAM cash spine bar:** mid-number fav needs **model ≥82% AND cover ≥7/8 AND opponent not a P4 with recent double-digit wins** — else drop to 3 legs or ML-only pack separate.
