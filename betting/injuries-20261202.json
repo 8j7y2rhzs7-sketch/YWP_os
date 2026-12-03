@@ -1,0 +1,875 @@
+[
+  {
+    "name": "Jalen Duren",
+    "team": "DET",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Cade Cunningham",
+    "team": "DET",
+    "status": "Out",
+    "fantasy": "GTD",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Paul Reed",
+    "team": "DET",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Kevin Huerter",
+    "team": "DET",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Ebuka Okorie",
+    "team": "DET",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Zach Edey",
+    "team": "MEM",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Scotty Pippen Jr.",
+    "team": "MEM",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Cameron Boozer",
+    "team": "MEM",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Jerami Grant",
+    "team": "MEM",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "GG Jackson",
+    "team": "MEM",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Dean Wade",
+    "team": "PHI",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Jaylen Brown",
+    "team": "PHI",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Ariel Hukporti",
+    "team": "PHI",
+    "status": "Out",
+    "fantasy": "OFS",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Christian Braun",
+    "team": "DEN",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Spencer Jones",
+    "team": "DEN",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Dennis Schroder",
+    "team": "CHA",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Kon Knueppel",
+    "team": "CHA",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Tobi Lawal",
+    "team": "DAL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Marcus Sasser",
+    "team": "DAL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Tarik Biberovic",
+    "team": "DAL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Caleb Martin",
+    "team": "DAL",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Dereck Lively II",
+    "team": "DAL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Paolo Banchero",
+    "team": "ORL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Izaiyah Nelson",
+    "team": "ORL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Jonathan Isaac",
+    "team": "ORL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Noah Penda",
+    "team": "ORL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Kasparas Jakucionis",
+    "team": "MIL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Jaime Jaquez Jr.",
+    "team": "MIL",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Myles Turner",
+    "team": "MIL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Josh Hart",
+    "team": "NY",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Jordan Clarkson",
+    "team": "NY",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Andre Drummond",
+    "team": "NY",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Yves Missi",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Bennedict Mathurin",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Trey Murphy III",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Herbert Jones",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Julian Reese",
+    "team": "NO",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Matisse Thybulle",
+    "team": "LAL",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Jaylin Williams",
+    "team": "OKC",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Jalen Williams",
+    "team": "OKC",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Thomas Sorber",
+    "team": "OKC",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Cason Wallace",
+    "team": "OKC",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Chet Holmgren",
+    "team": "OKC",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Moritz Wagner",
+    "team": "BKN",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Nolan Traore",
+    "team": "BKN",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Jock Landale",
+    "team": "ATL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Asa Newell",
+    "team": "ATL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "CJ McCollum",
+    "team": "ATL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Mouhamed Gueye",
+    "team": "ATL",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Henri Veesaar",
+    "team": "ATL",
+    "status": "Out",
+    "fantasy": "OFS",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Tyrese Haliburton",
+    "team": "IND",
+    "status": "Out",
+    "fantasy": "GTD",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Johnny Furphy",
+    "team": "IND",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Ben Sheppard",
+    "team": "IND",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Stephon Castle",
+    "team": "SA",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Julian Champagnie",
+    "team": "SA",
+    "status": "Day-To-Day",
+    "fantasy": "GTD",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Tobias Harris",
+    "team": "SA",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Jayden Quaintance",
+    "team": "SA",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Kawhi Leonard",
+    "team": "TOR",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "RJ Barrett",
+    "team": "TOR",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Mark Williams",
+    "team": "PHX",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Zach LaVine",
+    "team": "SAC",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Ben Simmons",
+    "team": "SAC",
+    "status": "Out",
+    "fantasy": "OFS",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Yanic Konan Niederhauser",
+    "team": "LAC",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Bradley Beal",
+    "team": "LAC",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Jordan Miller",
+    "team": "LAC",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "LaMelo Ball",
+    "team": "MIN",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Jaylen Clark",
+    "team": "MIN",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Donte DiVincenzo",
+    "team": "MIN",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Anthony Edwards",
+    "team": "MIN",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Kaiden Guhle",
+    "team": "MTL",
+    "status": "Day-To-Day",
+    "fantasy": "DAY-TO-DAY",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Zack Bolduc",
+    "team": "MTL",
+    "status": "Day-To-Day",
+    "fantasy": "DAY-TO-DAY",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Mike Matheson",
+    "team": "MTL",
+    "status": "Injured Reserve",
+    "fantasy": "IR-LT",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Josh Anderson",
+    "team": "MTL",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Chris Kreider",
+    "team": "MTL",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Erik Cernak",
+    "team": "TB",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Victor Hedman",
+    "team": "TB",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Nikita Kucherov",
+    "team": "TB",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Brandon Hagel",
+    "team": "TB",
+    "status": "Out",
+    "fantasy": "OUT",
+    "tag": "OUT",
+    "out": true,
+    "gtd": false
+  },
+  {
+    "name": "Pontus Holmberg",
+    "team": "TB",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Brandon Carlo",
+    "team": "STL",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Jimmy Snuggerud",
+    "team": "STL",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Torey Krug",
+    "team": "STL",
+    "status": "Injured Reserve",
+    "fantasy": "IR-LT",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Dillon Dube",
+    "team": "STL",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Tyler Tucker",
+    "team": "STL",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Egor Chinakhov",
+    "team": "PIT",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Nick Robertson",
+    "team": "PIT",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Elmer Soderblom",
+    "team": "PIT",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Ryan Graves",
+    "team": "PIT",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Logan Cooley",
+    "team": "UTA",
+    "status": "Day-To-Day",
+    "fantasy": "DAY-TO-DAY",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Daniil But",
+    "team": "UTA",
+    "status": "Day-To-Day",
+    "fantasy": "DAY-TO-DAY",
+    "tag": "GTD",
+    "out": false,
+    "gtd": true
+  },
+  {
+    "name": "Mikhail Sergachev",
+    "team": "UTA",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Michael Carcone",
+    "team": "UTA",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "John Marino",
+    "team": "UTA",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Dylan DeMelo",
+    "team": "WPG",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Isak Rosen",
+    "team": "WPG",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Vladislav Namestnikov",
+    "team": "WPG",
+    "status": "Injured Reserve",
+    "fantasy": "IR",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  },
+  {
+    "name": "Nick Bjugstad",
+    "team": "WPG",
+    "status": "Injured Reserve",
+    "fantasy": "IR-LT",
+    "tag": "TAGGED",
+    "out": false,
+    "gtd": false
+  }
+]

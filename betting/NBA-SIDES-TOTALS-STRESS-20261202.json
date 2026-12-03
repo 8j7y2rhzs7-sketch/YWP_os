@@ -1,0 +1,2360 @@
+{
+  "date": "2026-12-02",
+  "generated_at": "2026-12-02T15:09:07.247391+00:00",
+  "method": "espn_l10_pf_h1 + hr-web lines + implied TT + 1H proxy",
+  "n_games": 11,
+  "board": [
+    {
+      "game": "MEM @ DET",
+      "start": "2026-12-03T00:00Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "hr+espn",
+      "hr_confirmed": true,
+      "spread": "DET -7.5",
+      "total": 216.5,
+      "ml": {
+        "away": "+220",
+        "home": "-275"
+      },
+      "fav": "DET",
+      "dog": "MEM",
+      "fav_spread": -7.5,
+      "implied_tt": {
+        "away": 104.5,
+        "home": 112.0
+      },
+      "h1_line_proxy": 113.5,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          129.0,
+          136.0,
+          124.0,
+          126.0,
+          95.0,
+          117.0,
+          115.0,
+          114.0,
+          95.0,
+          97.0
+        ],
+        "home_pf_l10": [
+          144.0,
+          117.0,
+          105.0,
+          122.0,
+          102.0,
+          97.0,
+          104.0,
+          113.0,
+          101.0,
+          112.0
+        ],
+        "away_avg_pf": 114.8,
+        "home_avg_pf": 111.7,
+        "away_avg_pa": 107.6,
+        "home_avg_pa": 108.2,
+        "pace_proxy": 221.2,
+        "combos": [
+          273.0,
+          253.0,
+          229.0,
+          248.0,
+          197.0,
+          214.0,
+          219.0,
+          227.0,
+          196.0,
+          209.0
+        ],
+        "fav_w_l10": "6/10",
+        "fav_avg_margin": 3.5,
+        "fav_cover_abs_spread": "5/10",
+        "h1_combos": [
+          135.0,
+          119.0,
+          126.0,
+          122.0,
+          94.0,
+          114.0,
+          98.0,
+          109.0,
+          92.0,
+          115.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "Zach Edey OUT",
+          "Scotty Pippen Jr. OUT",
+          "Cameron Boozer OUT",
+          "Jerami Grant OUT",
+          "GG Jackson OUT"
+        ],
+        "home": [
+          "Jalen Duren OUT",
+          "Cade Cunningham OUT",
+          "Paul Reed GTD",
+          "Kevin Huerter GTD",
+          "Ebuka Okorie OUT"
+        ]
+      },
+      "markets": {
+        "ml": {
+          "pick": "DET ML (-275)",
+          "tag": "CUT",
+          "notes": [
+            "FAV star OUT \u2014 no ML spine",
+            "FAV outs: Jalen Duren OUT; Cade Cunningham OUT; Paul Reed GTD; Kevin Huerter GTD; Ebuka Okorie OUT",
+            "DOG outs: Zach Edey OUT; Scotty Pippen Jr. OUT; Cameron Boozer OUT; Jerami Grant OUT; GG Jackson OUT"
+          ]
+        },
+        "game_total": {
+          "pick": "OVER 216.5",
+          "tag": "PASS",
+          "over_hits": "6/10",
+          "under_hits": "4/10",
+          "misses": [
+            197.0,
+            214.0,
+            196.0,
+            209.0
+          ],
+          "pace_vs_line": 4.7
+        },
+        "team_total": {
+          "pick": "MEM TT O104.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "misses": [
+            95.0,
+            95.0,
+            97.0
+          ],
+          "cushion_avg": 10.3,
+          "all": [
+            {
+              "pick": "MEM TT O104.5",
+              "hits": "7/10",
+              "tag": "LEAN",
+              "edge": 10.3
+            },
+            {
+              "pick": "DET TT U112.0",
+              "hits": "5/9",
+              "tag": "PASS",
+              "edge": 0.3
+            },
+            {
+              "pick": "DET TT O112.0",
+              "hits": "4/9",
+              "tag": "PASS",
+              "edge": -0.3
+            },
+            {
+              "pick": "MEM TT U104.5",
+              "hits": "3/10",
+              "tag": "FADE",
+              "edge": -10.3
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H OVER 113.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "misses": [
+            94.0,
+            98.0,
+            109.0,
+            92.0
+          ],
+          "proxy": true
+        }
+      }
+    },
+    {
+      "game": "DEN @ PHI",
+      "start": "2026-12-03T00:00Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "hr+espn",
+      "hr_confirmed": true,
+      "spread": "PHI +6.5",
+      "total": 227.5,
+      "ml": {
+        "away": "-240",
+        "home": "+195"
+      },
+      "fav": "DEN",
+      "dog": "PHI",
+      "fav_spread": -6.5,
+      "implied_tt": {
+        "away": 117.0,
+        "home": 110.5
+      },
+      "h1_line_proxy": 119.5,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          123.0,
+          116.0,
+          105.0,
+          105.0,
+          133.0,
+          151.0,
+          101.0,
+          120.0,
+          105.0,
+          99.0
+        ],
+        "home_pf_l10": [
+          123.0,
+          131.0,
+          135.0,
+          121.0,
+          132.0,
+          111.0,
+          111.0,
+          111.0,
+          93.0,
+          103.0
+        ],
+        "away_avg_pf": 115.8,
+        "home_avg_pf": 117.1,
+        "away_avg_pa": 117.0,
+        "home_avg_pa": 115.1,
+        "pace_proxy": 232.5,
+        "combos": [
+          246.0,
+          247.0,
+          240.0,
+          226.0,
+          265.0,
+          262.0,
+          212.0,
+          231.0,
+          198.0,
+          202.0
+        ],
+        "fav_w_l10": "6/10",
+        "fav_avg_margin": -1.2,
+        "fav_cover_abs_spread": "3/10",
+        "h1_combos": [
+          125.0,
+          114.0,
+          131.0,
+          113.0,
+          122.0,
+          141.0,
+          101.0,
+          107.0,
+          102.0,
+          99.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "Christian Braun GTD",
+          "Spencer Jones OUT"
+        ],
+        "home": [
+          "Dean Wade OUT",
+          "Jaylen Brown OUT",
+          "Ariel Hukporti OUT"
+        ]
+      },
+      "markets": {
+        "ml": {
+          "pick": "DEN ML (-240)",
+          "tag": "RISK-KEEP",
+          "notes": [
+            "coin / mid form",
+            "DOG star OUT supports fav ML",
+            "FAV outs: Christian Braun GTD; Spencer Jones OUT",
+            "DOG outs: Dean Wade OUT; Jaylen Brown OUT; Ariel Hukporti OUT"
+          ]
+        },
+        "game_total": {
+          "pick": "OVER 227.5",
+          "tag": "PASS",
+          "over_hits": "6/10",
+          "under_hits": "4/10",
+          "misses": [
+            226.0,
+            212.0,
+            198.0,
+            202.0
+          ],
+          "pace_vs_line": 5.0
+        },
+        "team_total": {
+          "pick": "PHI TT O110.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "misses": [
+            93.0,
+            103.0
+          ],
+          "cushion_avg": 6.6,
+          "all": [
+            {
+              "pick": "PHI TT O110.5",
+              "hits": "8/10",
+              "tag": "LEAN",
+              "edge": 6.6
+            },
+            {
+              "pick": "DEN TT U117.0",
+              "hits": "6/10",
+              "tag": "PASS",
+              "edge": 1.2
+            },
+            {
+              "pick": "DEN TT O117.0",
+              "hits": "4/10",
+              "tag": "PASS",
+              "edge": -1.2
+            },
+            {
+              "pick": "PHI TT U110.5",
+              "hits": "2/10",
+              "tag": "FADE",
+              "edge": -6.6
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H UNDER 119.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "misses": [
+            125.0,
+            131.0,
+            122.0,
+            141.0
+          ],
+          "proxy": true
+        }
+      }
+    },
+    {
+      "game": "CHA @ BOS",
+      "start": "2026-12-03T00:30Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "hr+espn",
+      "hr_confirmed": true,
+      "spread": "BOS -11.5",
+      "total": 207.5,
+      "ml": {
+        "away": "+450",
+        "home": "-600"
+      },
+      "fav": "BOS",
+      "dog": "CHA",
+      "fav_spread": -11.5,
+      "implied_tt": {
+        "away": 98.0,
+        "home": 109.5
+      },
+      "h1_line_proxy": 109.0,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          80.0,
+          124.0,
+          96.0,
+          105.0,
+          114.0,
+          97.0,
+          111.0,
+          105.0,
+          116.0,
+          115.0
+        ],
+        "home_pf_l10": [
+          98.0,
+          131.0,
+          105.0,
+          101.0,
+          96.0,
+          87.0,
+          131.0,
+          86.0,
+          105.0,
+          125.0
+        ],
+        "away_avg_pf": 106.3,
+        "home_avg_pf": 106.5,
+        "away_avg_pa": 111.9,
+        "home_avg_pa": 102.2,
+        "pace_proxy": 213.5,
+        "combos": [
+          178.0,
+          255.0,
+          201.0,
+          206.0,
+          210.0,
+          184.0,
+          242.0,
+          191.0,
+          221.0,
+          240.0
+        ],
+        "fav_w_l10": "4/10",
+        "fav_avg_margin": 4.3,
+        "fav_cover_abs_spread": "3/10",
+        "h1_combos": [
+          93.0,
+          136.0,
+          91.0,
+          113.0,
+          120.0,
+          99.0,
+          140.0,
+          99.0,
+          109.0,
+          123.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "Dennis Schroder OUT",
+          "Kon Knueppel OUT"
+        ],
+        "home": []
+      },
+      "markets": {
+        "ml": {
+          "pick": "CHA +11.5",
+          "tag": "DOG-ALT",
+          "notes": [
+            "fav ML -600 / spr -11.5 \u2014 juice chalk not SAFE ML spine",
+            "big chalk \u2192 dog alt preferred over ML",
+            "DOG outs: Dennis Schroder OUT; Kon Knueppel OUT"
+          ]
+        },
+        "game_total": {
+          "pick": "OVER 207.5",
+          "tag": "PASS",
+          "over_hits": "5/10",
+          "under_hits": "5/10",
+          "misses": [
+            178.0,
+            201.0,
+            206.0,
+            184.0,
+            191.0
+          ],
+          "pace_vs_line": 6.0
+        },
+        "team_total": {
+          "pick": "CHA TT O98.0",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "misses": [
+            80.0,
+            96.0,
+            97.0
+          ],
+          "cushion_avg": 8.3,
+          "all": [
+            {
+              "pick": "CHA TT O98.0",
+              "hits": "7/10",
+              "tag": "LEAN",
+              "edge": 8.3
+            },
+            {
+              "pick": "BOS TT U109.5",
+              "hits": "7/10",
+              "tag": "LEAN",
+              "edge": 3.0
+            },
+            {
+              "pick": "BOS TT O109.5",
+              "hits": "3/10",
+              "tag": "FADE",
+              "edge": -3.0
+            },
+            {
+              "pick": "CHA TT U98.0",
+              "hits": "3/10",
+              "tag": "FADE",
+              "edge": -8.3
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H OVER 109.0",
+          "tag": "PASS",
+          "hits": "5/9",
+          "misses": [
+            93.0,
+            91.0,
+            99.0,
+            99.0
+          ],
+          "proxy": true
+        }
+      }
+    },
+    {
+      "game": "ORL @ DAL",
+      "start": "2026-12-03T01:00Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "hr+espn",
+      "hr_confirmed": true,
+      "spread": "DAL -1.5",
+      "total": 218.5,
+      "ml": {
+        "away": "+100",
+        "home": "-120"
+      },
+      "fav": "DAL",
+      "dog": "ORL",
+      "fav_spread": -1.5,
+      "implied_tt": {
+        "away": 108.5,
+        "home": 110.0
+      },
+      "h1_line_proxy": 114.5,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          107.0,
+          123.0,
+          107.0,
+          115.0,
+          116.0,
+          113.0,
+          96.0,
+          86.0,
+          116.0,
+          108.0
+        ],
+        "home_pf_l10": [
+          125.0,
+          94.0,
+          117.0,
+          94.0,
+          116.0,
+          110.0,
+          116.0,
+          120.0,
+          113.0,
+          101.0
+        ],
+        "away_avg_pf": 108.7,
+        "home_avg_pf": 110.6,
+        "away_avg_pa": 105.6,
+        "home_avg_pa": 115.6,
+        "pace_proxy": 220.2,
+        "combos": [
+          232.0,
+          217.0,
+          224.0,
+          209.0,
+          232.0,
+          223.0,
+          212.0,
+          206.0,
+          229.0,
+          209.0
+        ],
+        "fav_w_l10": "6/10",
+        "fav_avg_margin": -5.0,
+        "fav_cover_abs_spread": "6/10",
+        "h1_combos": [
+          113.0,
+          118.0,
+          105.0,
+          87.0,
+          131.0,
+          114.0,
+          115.0,
+          94.0,
+          121.0,
+          101.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "Paolo Banchero OUT",
+          "Izaiyah Nelson OUT",
+          "Jonathan Isaac OUT",
+          "Noah Penda OUT"
+        ],
+        "home": [
+          "Tobi Lawal OUT",
+          "Marcus Sasser OUT",
+          "Tarik Biberovic OUT",
+          "Caleb Martin GTD",
+          "Dereck Lively II OUT"
+        ]
+      },
+      "markets": {
+        "ml": {
+          "pick": "DAL ML (-120)",
+          "tag": "RISK-KEEP",
+          "notes": [
+            "coin / mid form",
+            "DOG star OUT supports fav ML",
+            "FAV outs: Tobi Lawal OUT; Marcus Sasser OUT; Tarik Biberovic OUT; Caleb Martin GTD; Dereck Lively II OUT",
+            "DOG outs: Paolo Banchero OUT; Izaiyah Nelson OUT; Jonathan Isaac OUT; Noah Penda OUT"
+          ]
+        },
+        "game_total": {
+          "pick": "OVER 218.5",
+          "tag": "PASS",
+          "over_hits": "5/10",
+          "under_hits": "5/10",
+          "misses": [
+            217.0,
+            209.0,
+            212.0,
+            206.0,
+            209.0
+          ],
+          "pace_vs_line": 1.8
+        },
+        "team_total": {
+          "pick": "DAL TT O110.0",
+          "tag": "PASS",
+          "hits": "6/9",
+          "misses": [
+            94.0,
+            94.0,
+            101.0
+          ],
+          "cushion_avg": 0.6,
+          "all": [
+            {
+              "pick": "DAL TT O110.0",
+              "hits": "6/9",
+              "tag": "PASS",
+              "edge": 0.6
+            },
+            {
+              "pick": "ORL TT O108.5",
+              "hits": "5/10",
+              "tag": "PASS",
+              "edge": 0.2
+            },
+            {
+              "pick": "ORL TT U108.5",
+              "hits": "5/10",
+              "tag": "PASS",
+              "edge": -0.2
+            },
+            {
+              "pick": "DAL TT U110.0",
+              "hits": "3/9",
+              "tag": "PASS",
+              "edge": -0.6
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H UNDER 114.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "misses": [
+            118.0,
+            131.0,
+            115.0,
+            121.0
+          ],
+          "proxy": true
+        }
+      }
+    },
+    {
+      "game": "NY @ MIL",
+      "start": "2026-12-03T01:00Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "espn_dk+hr_ml",
+      "hr_confirmed": true,
+      "spread": "MIL +7.5",
+      "total": 220.5,
+      "ml": {
+        "away": "-325",
+        "home": "+260"
+      },
+      "fav": "NY",
+      "dog": "MIL",
+      "fav_spread": -7.5,
+      "implied_tt": {
+        "away": 114.0,
+        "home": 106.5
+      },
+      "h1_line_proxy": 116.0,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          104.0,
+          112.0,
+          111.0,
+          102.0,
+          97.0,
+          113.0,
+          121.0,
+          105.0,
+          108.0,
+          117.0
+        ],
+        "home_pf_l10": [
+          99.0,
+          106.0,
+          130.0,
+          114.0,
+          129.0,
+          116.0,
+          97.0,
+          98.0,
+          119.0,
+          132.0
+        ],
+        "away_avg_pf": 109.0,
+        "home_avg_pf": 114.0,
+        "away_avg_pa": 108.2,
+        "home_avg_pa": 117.7,
+        "pace_proxy": 224.4,
+        "combos": [
+          203.0,
+          218.0,
+          241.0,
+          216.0,
+          226.0,
+          229.0,
+          218.0,
+          203.0,
+          227.0,
+          249.0
+        ],
+        "fav_w_l10": "6/10",
+        "fav_avg_margin": 0.8,
+        "fav_cover_abs_spread": "2/10",
+        "h1_combos": [
+          86.0,
+          100.0,
+          102.0,
+          123.0,
+          125.0,
+          104.0,
+          103.0,
+          94.0,
+          110.0,
+          140.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "Josh Hart OUT",
+          "Jordan Clarkson OUT",
+          "Andre Drummond OUT"
+        ],
+        "home": [
+          "Kasparas Jakucionis OUT",
+          "Jaime Jaquez Jr. GTD",
+          "Myles Turner OUT"
+        ]
+      },
+      "markets": {
+        "ml": {
+          "pick": "NY ML (-325)",
+          "tag": "PASS",
+          "notes": [
+            "coin / mid form",
+            "FAV outs: Josh Hart OUT; Jordan Clarkson OUT; Andre Drummond OUT",
+            "DOG outs: Kasparas Jakucionis OUT; Jaime Jaquez Jr. GTD; Myles Turner OUT"
+          ]
+        },
+        "game_total": {
+          "pick": "OVER 220.5",
+          "tag": "PASS",
+          "over_hits": "5/10",
+          "under_hits": "5/10",
+          "misses": [
+            203.0,
+            218.0,
+            216.0,
+            218.0,
+            203.0
+          ],
+          "pace_vs_line": 3.9
+        },
+        "team_total": {
+          "pick": "NY TT U114.0",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "misses": [
+            121.0,
+            117.0
+          ],
+          "cushion_avg": 5.0,
+          "all": [
+            {
+              "pick": "NY TT U114.0",
+              "hits": "8/10",
+              "tag": "LEAN",
+              "edge": 5.0
+            },
+            {
+              "pick": "MIL TT O106.5",
+              "hits": "6/10",
+              "tag": "PASS",
+              "edge": 7.5
+            },
+            {
+              "pick": "MIL TT U106.5",
+              "hits": "4/10",
+              "tag": "PASS",
+              "edge": -7.5
+            },
+            {
+              "pick": "NY TT O114.0",
+              "hits": "2/10",
+              "tag": "FADE",
+              "edge": -5.0
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H UNDER 116.0",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "misses": [
+            123.0,
+            125.0,
+            140.0
+          ],
+          "proxy": true
+        }
+      }
+    },
+    {
+      "game": "LAL @ NO",
+      "start": "2026-12-03T01:00Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "hr+espn",
+      "hr_confirmed": true,
+      "spread": "NO +9.5",
+      "total": 229.5,
+      "ml": {
+        "away": "-400",
+        "home": "+300"
+      },
+      "fav": "LAL",
+      "dog": "NO",
+      "fav_spread": -9.5,
+      "implied_tt": {
+        "away": 119.5,
+        "home": 110.0
+      },
+      "h1_line_proxy": 120.5,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          124.0,
+          123.0,
+          131.0,
+          118.0,
+          97.0,
+          106.0,
+          109.0,
+          96.0,
+          103.0,
+          105.0
+        ],
+        "home_pf_l10": [
+          111.0,
+          108.0,
+          115.0,
+          109.0,
+          120.0,
+          91.0,
+          119.0,
+          105.0,
+          109.0,
+          113.0
+        ],
+        "away_avg_pf": 111.2,
+        "home_avg_pf": 110.0,
+        "away_avg_pa": 107.4,
+        "home_avg_pa": 115.8,
+        "pace_proxy": 222.2,
+        "combos": [
+          235.0,
+          231.0,
+          246.0,
+          227.0,
+          217.0,
+          197.0,
+          228.0,
+          201.0,
+          212.0,
+          218.0
+        ],
+        "fav_w_l10": "7/10",
+        "fav_avg_margin": 3.8,
+        "fav_cover_abs_spread": "3/10",
+        "h1_combos": [
+          126.0,
+          112.0,
+          125.0,
+          119.0,
+          118.0,
+          99.0,
+          107.0,
+          108.0,
+          112.0,
+          106.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "Matisse Thybulle GTD"
+        ],
+        "home": [
+          "Yves Missi GTD",
+          "Bennedict Mathurin GTD",
+          "Trey Murphy III GTD",
+          "Herbert Jones GTD",
+          "Julian Reese GTD"
+        ]
+      },
+      "markets": {
+        "ml": {
+          "pick": "LAL -9.5",
+          "tag": "PASS",
+          "notes": [
+            "fav ML -400 / spr -9.5 \u2014 juice chalk not SAFE ML spine",
+            "dog depleted \u2192 skip juice ML; spread only if forced",
+            "FAV outs: Matisse Thybulle GTD",
+            "DOG outs: Yves Missi GTD; Bennedict Mathurin GTD; Trey Murphy III GTD; Herbert Jones GTD; Julian Reese GTD"
+          ]
+        },
+        "game_total": {
+          "pick": "UNDER 229.5",
+          "tag": "LEAN",
+          "over_hits": "3/10",
+          "under_hits": "7/10",
+          "misses": [
+            235.0,
+            231.0,
+            246.0
+          ],
+          "pace_vs_line": -7.3
+        },
+        "team_total": {
+          "pick": "LAL TT U119.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "misses": [
+            124.0,
+            123.0,
+            131.0
+          ],
+          "cushion_avg": 8.3,
+          "all": [
+            {
+              "pick": "LAL TT U119.5",
+              "hits": "7/10",
+              "tag": "LEAN",
+              "edge": 8.3
+            },
+            {
+              "pick": "NO TT O110.0",
+              "hits": "5/10",
+              "tag": "PASS",
+              "edge": 0.0
+            },
+            {
+              "pick": "NO TT U110.0",
+              "hits": "5/10",
+              "tag": "PASS",
+              "edge": 0.0
+            },
+            {
+              "pick": "LAL TT O119.5",
+              "hits": "3/10",
+              "tag": "FADE",
+              "edge": -8.3
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H UNDER 120.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "misses": [
+            126.0,
+            125.0
+          ],
+          "proxy": true
+        }
+      }
+    },
+    {
+      "game": "BKN @ OKC",
+      "start": "2026-12-03T01:00Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "hr+espn",
+      "hr_confirmed": true,
+      "spread": "OKC -11.5",
+      "total": 222.5,
+      "ml": {
+        "away": "+450",
+        "home": "-600"
+      },
+      "fav": "OKC",
+      "dog": "BKN",
+      "fav_spread": -11.5,
+      "implied_tt": {
+        "away": 105.5,
+        "home": 117.0
+      },
+      "h1_line_proxy": 117.0,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          145.0,
+          110.0,
+          123.0,
+          107.0,
+          111.0,
+          116.0,
+          104.0,
+          100.0,
+          118.0,
+          101.0
+        ],
+        "home_pf_l10": [
+          108.0,
+          112.0,
+          125.0,
+          112.0,
+          126.0,
+          113.0,
+          120.0,
+          106.0,
+          111.0,
+          109.0
+        ],
+        "away_avg_pf": 113.5,
+        "home_avg_pf": 114.2,
+        "away_avg_pa": 121.3,
+        "home_avg_pa": 115.2,
+        "pace_proxy": 232.1,
+        "combos": [
+          253.0,
+          222.0,
+          248.0,
+          219.0,
+          237.0,
+          229.0,
+          224.0,
+          206.0,
+          229.0,
+          210.0
+        ],
+        "fav_w_l10": "3/10",
+        "fav_avg_margin": -1.0,
+        "fav_cover_abs_spread": "1/10",
+        "h1_combos": [
+          133.0,
+          98.0,
+          121.0,
+          102.0,
+          117.0,
+          115.0,
+          102.0,
+          108.0,
+          137.0,
+          112.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "Moritz Wagner OUT",
+          "Nolan Traore OUT"
+        ],
+        "home": [
+          "Jaylin Williams OUT",
+          "Jalen Williams OUT",
+          "Thomas Sorber OUT",
+          "Cason Wallace OUT",
+          "Chet Holmgren OUT"
+        ]
+      },
+      "markets": {
+        "ml": {
+          "pick": "BKN +11.5",
+          "tag": "DOG-ALT",
+          "notes": [
+            "fav ML -600 / spr -11.5 \u2014 juice chalk not SAFE ML spine",
+            "big chalk \u2192 dog alt preferred over ML",
+            "FAV outs: Jaylin Williams OUT; Jalen Williams OUT; Thomas Sorber OUT; Cason Wallace OUT; Chet Holmgren OUT",
+            "DOG outs: Moritz Wagner OUT; Nolan Traore OUT"
+          ]
+        },
+        "game_total": {
+          "pick": "OVER 222.5",
+          "tag": "PASS",
+          "over_hits": "6/10",
+          "under_hits": "4/10",
+          "misses": [
+            222.0,
+            219.0,
+            206.0,
+            210.0
+          ],
+          "pace_vs_line": 9.6
+        },
+        "team_total": {
+          "pick": "BKN TT O105.5",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "misses": [
+            104.0,
+            100.0,
+            101.0
+          ],
+          "cushion_avg": 8.0,
+          "all": [
+            {
+              "pick": "BKN TT O105.5",
+              "hits": "7/10",
+              "tag": "LEAN",
+              "edge": 8.0
+            },
+            {
+              "pick": "OKC TT U117.0",
+              "hits": "7/10",
+              "tag": "LEAN",
+              "edge": 2.8
+            },
+            {
+              "pick": "OKC TT O117.0",
+              "hits": "3/10",
+              "tag": "FADE",
+              "edge": -2.8
+            },
+            {
+              "pick": "BKN TT U105.5",
+              "hits": "3/10",
+              "tag": "FADE",
+              "edge": -8.0
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H UNDER 117.0",
+          "tag": "PASS",
+          "hits": "6/9",
+          "misses": [
+            133.0,
+            121.0,
+            137.0
+          ],
+          "proxy": true
+        }
+      }
+    },
+    {
+      "game": "IND @ ATL",
+      "start": "2026-12-03T01:00Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "hr+espn",
+      "hr_confirmed": true,
+      "spread": "ATL -6.5",
+      "total": 226.5,
+      "ml": {
+        "away": "+195",
+        "home": "-240"
+      },
+      "fav": "ATL",
+      "dog": "IND",
+      "fav_spread": -6.5,
+      "implied_tt": {
+        "away": 110.0,
+        "home": 116.5
+      },
+      "h1_line_proxy": 119.0,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          114.0,
+          106.0,
+          124.0,
+          104.0,
+          119.0,
+          106.0,
+          125.0,
+          87.0,
+          107.0,
+          124.0
+        ],
+        "home_pf_l10": [
+          124.0,
+          114.0,
+          117.0,
+          113.0,
+          117.0,
+          111.0,
+          107.0,
+          87.0,
+          132.0,
+          100.0
+        ],
+        "away_avg_pf": 111.6,
+        "home_avg_pf": 112.2,
+        "away_avg_pa": 114.2,
+        "home_avg_pa": 108.1,
+        "pace_proxy": 223.1,
+        "combos": [
+          238.0,
+          220.0,
+          241.0,
+          217.0,
+          236.0,
+          217.0,
+          232.0,
+          174.0,
+          239.0,
+          224.0
+        ],
+        "fav_w_l10": "7/10",
+        "fav_avg_margin": 4.1,
+        "fav_cover_abs_spread": "4/10",
+        "h1_combos": [
+          121.0,
+          115.0,
+          110.0,
+          101.0,
+          125.0,
+          107.0,
+          107.0,
+          83.0,
+          129.0,
+          110.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "Tyrese Haliburton OUT",
+          "Johnny Furphy OUT",
+          "Ben Sheppard OUT"
+        ],
+        "home": [
+          "Jock Landale OUT",
+          "Asa Newell OUT",
+          "CJ McCollum OUT",
+          "Mouhamed Gueye OUT",
+          "Henri Veesaar OUT"
+        ]
+      },
+      "markets": {
+        "ml": {
+          "pick": "ATL ML (-240)",
+          "tag": "RISK-KEEP",
+          "notes": [
+            "FAV outs: Jock Landale OUT; Asa Newell OUT; CJ McCollum OUT; Mouhamed Gueye OUT; Henri Veesaar OUT",
+            "DOG outs: Tyrese Haliburton OUT; Johnny Furphy OUT; Ben Sheppard OUT"
+          ]
+        },
+        "game_total": {
+          "pick": "OVER 226.5",
+          "tag": "PASS",
+          "over_hits": "5/10",
+          "under_hits": "5/10",
+          "misses": [
+            220.0,
+            217.0,
+            217.0,
+            174.0,
+            224.0
+          ],
+          "pace_vs_line": -3.4
+        },
+        "team_total": {
+          "pick": "ATL TT U116.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "misses": [
+            124.0,
+            117.0,
+            117.0,
+            132.0
+          ],
+          "cushion_avg": 4.3,
+          "all": [
+            {
+              "pick": "ATL TT U116.5",
+              "hits": "6/10",
+              "tag": "PASS",
+              "edge": 4.3
+            },
+            {
+              "pick": "IND TT O110.0",
+              "hits": "5/10",
+              "tag": "PASS",
+              "edge": 1.6
+            },
+            {
+              "pick": "IND TT U110.0",
+              "hits": "5/10",
+              "tag": "PASS",
+              "edge": -1.6
+            },
+            {
+              "pick": "ATL TT O116.5",
+              "hits": "4/10",
+              "tag": "PASS",
+              "edge": -4.3
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H UNDER 119.0",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "misses": [
+            121.0,
+            125.0,
+            129.0
+          ],
+          "proxy": true
+        }
+      }
+    },
+    {
+      "game": "TOR @ SA",
+      "start": "2026-12-03T01:00Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "espn_dk",
+      "hr_confirmed": false,
+      "spread": "SA -13.5",
+      "total": 214.5,
+      "ml": {
+        "away": "+484",
+        "home": "-670"
+      },
+      "fav": "SA",
+      "dog": "TOR",
+      "fav_spread": -13.5,
+      "implied_tt": {
+        "away": 100.5,
+        "home": 114.0
+      },
+      "h1_line_proxy": 112.5,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          93.0,
+          112.0,
+          108.0,
+          102.0,
+          99.0,
+          105.0,
+          111.0,
+          124.0,
+          118.0,
+          114.0
+        ],
+        "home_pf_l10": [
+          123.0,
+          110.0,
+          93.0,
+          124.0,
+          114.0,
+          123.0,
+          111.0,
+          99.0,
+          126.0,
+          125.0
+        ],
+        "away_avg_pf": 108.6,
+        "home_avg_pf": 114.8,
+        "away_avg_pa": 108.9,
+        "home_avg_pa": 105.1,
+        "pace_proxy": 218.7,
+        "combos": [
+          216.0,
+          222.0,
+          201.0,
+          226.0,
+          213.0,
+          228.0,
+          222.0,
+          223.0,
+          244.0,
+          239.0
+        ],
+        "fav_w_l10": "7/10",
+        "fav_avg_margin": 9.7,
+        "fav_cover_abs_spread": "4/10",
+        "h1_combos": [
+          124.0,
+          118.0,
+          97.0,
+          107.0,
+          108.0,
+          114.0,
+          110.0,
+          101.0,
+          112.0,
+          119.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "Kawhi Leonard OUT",
+          "RJ Barrett OUT"
+        ],
+        "home": [
+          "Stephon Castle OUT",
+          "Julian Champagnie GTD",
+          "Tobias Harris OUT",
+          "Jayden Quaintance OUT"
+        ]
+      },
+      "markets": {
+        "ml": {
+          "pick": "SA -13.5",
+          "tag": "PASS",
+          "notes": [
+            "fav ML -670 / spr -13.5 \u2014 juice chalk not SAFE ML spine",
+            "dog depleted \u2192 skip juice ML; spread only if forced",
+            "FAV outs: Stephon Castle OUT; Julian Champagnie GTD; Tobias Harris OUT; Jayden Quaintance OUT",
+            "DOG outs: Kawhi Leonard OUT; RJ Barrett OUT"
+          ]
+        },
+        "game_total": {
+          "pick": "OVER 214.5",
+          "tag": "LEAN",
+          "over_hits": "8/10",
+          "under_hits": "2/10",
+          "misses": [
+            201.0,
+            213.0
+          ],
+          "pace_vs_line": 4.2
+        },
+        "team_total": {
+          "pick": "TOR TT O100.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "misses": [
+            93.0,
+            99.0
+          ],
+          "cushion_avg": 8.1,
+          "all": [
+            {
+              "pick": "TOR TT O100.5",
+              "hits": "8/10",
+              "tag": "LEAN",
+              "edge": 8.1
+            },
+            {
+              "pick": "SA TT O114.0",
+              "hits": "5/9",
+              "tag": "PASS",
+              "edge": 0.8
+            },
+            {
+              "pick": "SA TT U114.0",
+              "hits": "4/9",
+              "tag": "PASS",
+              "edge": -0.8
+            },
+            {
+              "pick": "TOR TT U100.5",
+              "hits": "2/10",
+              "tag": "FADE",
+              "edge": -8.1
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H UNDER 112.5",
+          "tag": "PASS",
+          "hits": "6/10",
+          "misses": [
+            124.0,
+            118.0,
+            114.0,
+            119.0
+          ],
+          "proxy": true
+        }
+      }
+    },
+    {
+      "game": "SAC @ PHX",
+      "start": "2026-12-03T02:00Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "espn_dk",
+      "hr_confirmed": false,
+      "spread": "PHX -9.5",
+      "total": 223.5,
+      "ml": {
+        "away": "+320",
+        "home": "-408"
+      },
+      "fav": "PHX",
+      "dog": "SAC",
+      "fav_spread": -9.5,
+      "implied_tt": {
+        "away": 107.0,
+        "home": 116.5
+      },
+      "h1_line_proxy": 117.5,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          100.0,
+          107.0,
+          103.0,
+          107.0,
+          104.0,
+          97.0,
+          107.0,
+          110.0,
+          98.0,
+          105.0
+        ],
+        "home_pf_l10": [
+          101.0,
+          123.0,
+          117.0,
+          128.0,
+          111.0,
+          123.0,
+          104.0,
+          109.0,
+          105.0,
+          94.0
+        ],
+        "away_avg_pf": 103.8,
+        "home_avg_pf": 111.5,
+        "away_avg_pa": 116.3,
+        "home_avg_pa": 110.4,
+        "pace_proxy": 221.0,
+        "combos": [
+          201.0,
+          230.0,
+          220.0,
+          235.0,
+          215.0,
+          220.0,
+          211.0,
+          219.0,
+          203.0,
+          199.0
+        ],
+        "fav_w_l10": "5/10",
+        "fav_avg_margin": 1.1,
+        "fav_cover_abs_spread": "3/10",
+        "h1_combos": [
+          107.0,
+          107.0,
+          106.0,
+          125.0,
+          123.0,
+          97.0,
+          107.0,
+          116.0,
+          99.0,
+          87.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "Zach LaVine OUT",
+          "Ben Simmons OUT"
+        ],
+        "home": [
+          "Mark Williams OUT"
+        ]
+      },
+      "markets": {
+        "ml": {
+          "pick": "PHX -9.5",
+          "tag": "PASS",
+          "notes": [
+            "fav ML -408 / spr -9.5 \u2014 juice chalk not SAFE ML spine",
+            "dog depleted \u2192 skip juice ML; spread only if forced",
+            "FAV outs: Mark Williams OUT",
+            "DOG outs: Zach LaVine OUT; Ben Simmons OUT"
+          ]
+        },
+        "game_total": {
+          "pick": "UNDER 223.5",
+          "tag": "LEAN",
+          "over_hits": "2/10",
+          "under_hits": "8/10",
+          "misses": [
+            230.0,
+            235.0
+          ],
+          "pace_vs_line": -2.5
+        },
+        "team_total": {
+          "pick": "SAC TT U107.0",
+          "tag": "RISK-KEEP",
+          "hits": "6/7",
+          "misses": [
+            110.0
+          ],
+          "cushion_avg": 3.2,
+          "all": [
+            {
+              "pick": "SAC TT U107.0",
+              "hits": "6/7",
+              "tag": "RISK-KEEP",
+              "edge": 3.2
+            },
+            {
+              "pick": "PHX TT U116.5",
+              "hits": "6/10",
+              "tag": "PASS",
+              "edge": 5.0
+            },
+            {
+              "pick": "PHX TT O116.5",
+              "hits": "4/10",
+              "tag": "PASS",
+              "edge": -5.0
+            },
+            {
+              "pick": "SAC TT O107.0",
+              "hits": "1/7",
+              "tag": "FADE",
+              "edge": -3.2
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H UNDER 117.5",
+          "tag": "LEAN",
+          "hits": "8/10",
+          "misses": [
+            125.0,
+            123.0
+          ],
+          "proxy": true
+        }
+      }
+    },
+    {
+      "game": "MIN @ LAC",
+      "start": "2026-12-03T03:30Z",
+      "status": "STATUS_SCHEDULED",
+      "source": "espn_dk",
+      "hr_confirmed": false,
+      "spread": "LAC +5.5",
+      "total": 215.5,
+      "ml": {
+        "away": "-216",
+        "home": "+179"
+      },
+      "fav": "MIN",
+      "dog": "LAC",
+      "fav_spread": -5.5,
+      "implied_tt": {
+        "away": 110.5,
+        "home": 105.0
+      },
+      "h1_line_proxy": 113.0,
+      "h1_note": "proxy 0.525*FG; confirm HR 1H number before bet",
+      "form": {
+        "away_pf_l10": [
+          106.0,
+          106.0,
+          106.0,
+          99.0,
+          104.0,
+          142.0,
+          113.0,
+          109.0,
+          116.0,
+          113.0
+        ],
+        "home_pf_l10": [
+          113.0,
+          113.0,
+          107.0,
+          112.0,
+          100.0,
+          104.0,
+          97.0,
+          104.0,
+          103.0,
+          104.0
+        ],
+        "away_avg_pf": 111.4,
+        "home_avg_pf": 105.7,
+        "away_avg_pa": 105.5,
+        "home_avg_pa": 111.8,
+        "pace_proxy": 217.2,
+        "combos": [
+          219.0,
+          219.0,
+          213.0,
+          211.0,
+          204.0,
+          246.0,
+          210.0,
+          213.0,
+          219.0,
+          217.0
+        ],
+        "fav_w_l10": "7/10",
+        "fav_avg_margin": 5.9,
+        "fav_cover_abs_spread": "6/10",
+        "h1_combos": [
+          102.0,
+          110.0,
+          111.0,
+          104.0,
+          100.0,
+          117.0,
+          90.0,
+          100.0,
+          120.0,
+          114.0
+        ]
+      },
+      "injuries": {
+        "away": [
+          "LaMelo Ball OUT",
+          "Jaylen Clark OUT",
+          "Donte DiVincenzo OUT",
+          "Anthony Edwards OUT"
+        ],
+        "home": [
+          "Yanic Konan Niederhauser OUT",
+          "Bradley Beal OUT",
+          "Jordan Miller OUT"
+        ]
+      },
+      "markets": {
+        "ml": {
+          "pick": "MIN ML (-216)",
+          "tag": "CUT",
+          "notes": [
+            "FAV star OUT \u2014 no ML spine",
+            "FAV outs: LaMelo Ball OUT; Jaylen Clark OUT; Donte DiVincenzo OUT; Anthony Edwards OUT",
+            "DOG outs: Yanic Konan Niederhauser OUT; Bradley Beal OUT; Jordan Miller OUT"
+          ]
+        },
+        "game_total": {
+          "pick": "OVER 215.5",
+          "tag": "PASS",
+          "over_hits": "5/10",
+          "under_hits": "5/10",
+          "misses": [
+            213.0,
+            211.0,
+            204.0,
+            210.0,
+            213.0
+          ],
+          "pace_vs_line": 1.7
+        },
+        "team_total": {
+          "pick": "LAC TT U105.0",
+          "tag": "PASS",
+          "hits": "6/10",
+          "misses": [
+            113.0,
+            113.0,
+            107.0,
+            112.0
+          ],
+          "cushion_avg": -0.7,
+          "all": [
+            {
+              "pick": "LAC TT U105.0",
+              "hits": "6/10",
+              "tag": "PASS",
+              "edge": -0.7
+            },
+            {
+              "pick": "MIN TT U110.5",
+              "hits": "6/10",
+              "tag": "PASS",
+              "edge": -0.9
+            },
+            {
+              "pick": "MIN TT O110.5",
+              "hits": "4/10",
+              "tag": "PASS",
+              "edge": 0.9
+            },
+            {
+              "pick": "LAC TT O105.0",
+              "hits": "4/10",
+              "tag": "PASS",
+              "edge": 0.7
+            }
+          ]
+        },
+        "first_half_total": {
+          "pick": "1H UNDER 113.0",
+          "tag": "LEAN",
+          "hits": "7/10",
+          "misses": [
+            117.0,
+            120.0,
+            114.0
+          ],
+          "proxy": true
+        }
+      }
+    }
+  ],
+  "keep": [
+    {
+      "game": "CHA @ BOS",
+      "market": "ml",
+      "pick": "CHA +11.5",
+      "tag": "DOG-ALT",
+      "hr": true,
+      "extra": {
+        "notes": [
+          "fav ML -600 / spr -11.5 \u2014 juice chalk not SAFE ML spine",
+          "big chalk \u2192 dog alt preferred over ML",
+          "DOG outs: Dennis Schroder OUT; Kon Knueppel OUT"
+        ]
+      }
+    },
+    {
+      "game": "BKN @ OKC",
+      "market": "ml",
+      "pick": "BKN +11.5",
+      "tag": "DOG-ALT",
+      "hr": true,
+      "extra": {
+        "notes": [
+          "fav ML -600 / spr -11.5 \u2014 juice chalk not SAFE ML spine",
+          "big chalk \u2192 dog alt preferred over ML",
+          "FAV outs: Jaylin Williams OUT; Jalen Williams OUT; Thomas Sorber OUT; Cason Wallace OUT; Chet Holmgren OUT",
+          "DOG outs: Moritz Wagner OUT; Nolan Traore OUT"
+        ]
+      }
+    }
+  ],
+  "risk_keep": [
+    {
+      "game": "MEM @ DET",
+      "market": "team_total",
+      "pick": "MEM TT O104.5",
+      "tag": "LEAN",
+      "hr": true,
+      "extra": {
+        "hits": "7/10",
+        "misses": [
+          95.0,
+          95.0,
+          97.0
+        ],
+        "cushion_avg": 10.3,
+        "all": [
+          {
+            "pick": "MEM TT O104.5",
+            "hits": "7/10",
+            "tag": "LEAN",
+            "edge": 10.3
+          },
+          {
+            "pick": "DET TT U112.0",
+            "hits": "5/9",
+            "tag": "PASS",
+            "edge": 0.3
+          },
+          {
+            "pick": "DET TT O112.0",
+            "hits": "4/9",
+            "tag": "PASS",
+            "edge": -0.3
+          },
+          {
+            "pick": "MEM TT U104.5",
+            "hits": "3/10",
+            "tag": "FADE",
+            "edge": -10.3
+          }
+        ]
+      }
+    },
+    {
+      "game": "DEN @ PHI",
+      "market": "ml",
+      "pick": "DEN ML (-240)",
+      "tag": "RISK-KEEP",
+      "hr": true,
+      "extra": {
+        "notes": [
+          "coin / mid form",
+          "DOG star OUT supports fav ML",
+          "FAV outs: Christian Braun GTD; Spencer Jones OUT",
+          "DOG outs: Dean Wade OUT; Jaylen Brown OUT; Ariel Hukporti OUT"
+        ]
+      }
+    },
+    {
+      "game": "DEN @ PHI",
+      "market": "team_total",
+      "pick": "PHI TT O110.5",
+      "tag": "LEAN",
+      "hr": true,
+      "extra": {
+        "hits": "8/10",
+        "misses": [
+          93.0,
+          103.0
+        ],
+        "cushion_avg": 6.6,
+        "all": [
+          {
+            "pick": "PHI TT O110.5",
+            "hits": "8/10",
+            "tag": "LEAN",
+            "edge": 6.6
+          },
+          {
+            "pick": "DEN TT U117.0",
+            "hits": "6/10",
+            "tag": "PASS",
+            "edge": 1.2
+          },
+          {
+            "pick": "DEN TT O117.0",
+            "hits": "4/10",
+            "tag": "PASS",
+            "edge": -1.2
+          },
+          {
+            "pick": "PHI TT U110.5",
+            "hits": "2/10",
+            "tag": "FADE",
+            "edge": -6.6
+          }
+        ]
+      }
+    },
+    {
+      "game": "CHA @ BOS",
+      "market": "team_total",
+      "pick": "CHA TT O98.0",
+      "tag": "LEAN",
+      "hr": true,
+      "extra": {
+        "hits": "7/10",
+        "misses": [
+          80.0,
+          96.0,
+          97.0
+        ],
+        "cushion_avg": 8.3,
+        "all": [
+          {
+            "pick": "CHA TT O98.0",
+            "hits": "7/10",
+            "tag": "LEAN",
+            "edge": 8.3
+          },
+          {
+            "pick": "BOS TT U109.5",
+            "hits": "7/10",
+            "tag": "LEAN",
+            "edge": 3.0
+          },
+          {
+            "pick": "BOS TT O109.5",
+            "hits": "3/10",
+            "tag": "FADE",
+            "edge": -3.0
+          },
+          {
+            "pick": "CHA TT U98.0",
+            "hits": "3/10",
+            "tag": "FADE",
+            "edge": -8.3
+          }
+        ]
+      }
+    },
+    {
+      "game": "ORL @ DAL",
+      "market": "ml",
+      "pick": "DAL ML (-120)",
+      "tag": "RISK-KEEP",
+      "hr": true,
+      "extra": {
+        "notes": [
+          "coin / mid form",
+          "DOG star OUT supports fav ML",
+          "FAV outs: Tobi Lawal OUT; Marcus Sasser OUT; Tarik Biberovic OUT; Caleb Martin GTD; Dereck Lively II OUT",
+          "DOG outs: Paolo Banchero OUT; Izaiyah Nelson OUT; Jonathan Isaac OUT; Noah Penda OUT"
+        ]
+      }
+    },
+    {
+      "game": "NY @ MIL",
+      "market": "team_total",
+      "pick": "NY TT U114.0",
+      "tag": "LEAN",
+      "hr": true,
+      "extra": {
+        "hits": "8/10",
+        "misses": [
+          121.0,
+          117.0
+        ],
+        "cushion_avg": 5.0,
+        "all": [
+          {
+            "pick": "NY TT U114.0",
+            "hits": "8/10",
+            "tag": "LEAN",
+            "edge": 5.0
+          },
+          {
+            "pick": "MIL TT O106.5",
+            "hits": "6/10",
+            "tag": "PASS",
+            "edge": 7.5
+          },
+          {
+            "pick": "MIL TT U106.5",
+            "hits": "4/10",
+            "tag": "PASS",
+            "edge": -7.5
+          },
+          {
+            "pick": "NY TT O114.0",
+            "hits": "2/10",
+            "tag": "FADE",
+            "edge": -5.0
+          }
+        ]
+      }
+    },
+    {
+      "game": "NY @ MIL",
+      "market": "first_half_total",
+      "pick": "1H UNDER 116.0",
+      "tag": "LEAN",
+      "hr": true,
+      "extra": {
+        "hits": "7/10",
+        "misses": [
+          123.0,
+          125.0,
+          140.0
+        ],
+        "proxy": true
+      }
+    },
+    {
+      "game": "LAL @ NO",
+      "market": "game_total",
+      "pick": "UNDER 229.5",
+      "tag": "LEAN",
+      "hr": true,
+      "extra": {
+        "over_hits": "3/10",
+        "under_hits": "7/10",
+        "misses": [
+          235.0,
+          231.0,
+          246.0
+        ],
+        "pace_vs_line": -7.3
+      }
+    },
+    {
+      "game": "LAL @ NO",
+      "market": "team_total",
+      "pick": "LAL TT U119.5",
+      "tag": "LEAN",
+      "hr": true,
+      "extra": {
+        "hits": "7/10",
+        "misses": [
+          124.0,
+          123.0,
+          131.0
+        ],
+        "cushion_avg": 8.3,
+        "all": [
+          {
+            "pick": "LAL TT U119.5",
+            "hits": "7/10",
+            "tag": "LEAN",
+            "edge": 8.3
+          },
+          {
+            "pick": "NO TT O110.0",
+            "hits": "5/10",
+            "tag": "PASS",
+            "edge": 0.0
+          },
+          {
+            "pick": "NO TT U110.0",
+            "hits": "5/10",
+            "tag": "PASS",
+            "edge": 0.0
+          },
+          {
+            "pick": "LAL TT O119.5",
+            "hits": "3/10",
+            "tag": "FADE",
+            "edge": -8.3
+          }
+        ]
+      }
+    },
+    {
+      "game": "LAL @ NO",
+      "market": "first_half_total",
+      "pick": "1H UNDER 120.5",
+      "tag": "LEAN",
+      "hr": true,
+      "extra": {
+        "hits": "8/10",
+        "misses": [
+          126.0,
+          125.0
+        ],
+        "proxy": true
+      }
+    },
+    {
+      "game": "BKN @ OKC",
+      "market": "team_total",
+      "pick": "BKN TT O105.5",
+      "tag": "LEAN",
+      "hr": true,
+      "extra": {
+        "hits": "7/10",
+        "misses": [
+          104.0,
+          100.0,
+          101.0
+        ],
+        "cushion_avg": 8.0,
+        "all": [
+          {
+            "pick": "BKN TT O105.5",
+            "hits": "7/10",
+            "tag": "LEAN",
+            "edge": 8.0
+          },
+          {
+            "pick": "OKC TT U117.0",
+            "hits": "7/10",
+            "tag": "LEAN",
+            "edge": 2.8
+          },
+          {
+            "pick": "OKC TT O117.0",
+            "hits": "3/10",
+            "tag": "FADE",
+            "edge": -2.8
+          },
+          {
+            "pick": "BKN TT U105.5",
+            "hits": "3/10",
+            "tag": "FADE",
+            "edge": -8.0
+          }
+        ]
+      }
+    },
+    {
+      "game": "IND @ ATL",
+      "market": "ml",
+      "pick": "ATL ML (-240)",
+      "tag": "RISK-KEEP",
+      "hr": true,
+      "extra": {
+        "notes": [
+          "FAV outs: Jock Landale OUT; Asa Newell OUT; CJ McCollum OUT; Mouhamed Gueye OUT; Henri Veesaar OUT",
+          "DOG outs: Tyrese Haliburton OUT; Johnny Furphy OUT; Ben Sheppard OUT"
+        ]
+      }
+    },
+    {
+      "game": "IND @ ATL",
+      "market": "first_half_total",
+      "pick": "1H UNDER 119.0",
+      "tag": "LEAN",
+      "hr": true,
+      "extra": {
+        "hits": "7/10",
+        "misses": [
+          121.0,
+          125.0,
+          129.0
+        ],
+        "proxy": true
+      }
+    },
+    {
+      "game": "TOR @ SA",
+      "market": "game_total",
+      "pick": "OVER 214.5",
+      "tag": "LEAN",
+      "hr": false,
+      "extra": {
+        "over_hits": "8/10",
+        "under_hits": "2/10",
+        "misses": [
+          201.0,
+          213.0
+        ],
+        "pace_vs_line": 4.2
+      }
+    },
+    {
+      "game": "TOR @ SA",
+      "market": "team_total",
+      "pick": "TOR TT O100.5",
+      "tag": "LEAN",
+      "hr": false,
+      "extra": {
+        "hits": "8/10",
+        "misses": [
+          93.0,
+          99.0
+        ],
+        "cushion_avg": 8.1,
+        "all": [
+          {
+            "pick": "TOR TT O100.5",
+            "hits": "8/10",
+            "tag": "LEAN",
+            "edge": 8.1
+          },
+          {
+            "pick": "SA TT O114.0",
+            "hits": "5/9",
+            "tag": "PASS",
+            "edge": 0.8
+          },
+          {
+            "pick": "SA TT U114.0",
+            "hits": "4/9",
+            "tag": "PASS",
+            "edge": -0.8
+          },
+          {
+            "pick": "TOR TT U100.5",
+            "hits": "2/10",
+            "tag": "FADE",
+            "edge": -8.1
+          }
+        ]
+      }
+    },
+    {
+      "game": "SAC @ PHX",
+      "market": "game_total",
+      "pick": "UNDER 223.5",
+      "tag": "LEAN",
+      "hr": false,
+      "extra": {
+        "over_hits": "2/10",
+        "under_hits": "8/10",
+        "misses": [
+          230.0,
+          235.0
+        ],
+        "pace_vs_line": -2.5
+      }
+    },
+    {
+      "game": "SAC @ PHX",
+      "market": "team_total",
+      "pick": "SAC TT U107.0",
+      "tag": "RISK-KEEP",
+      "hr": false,
+      "extra": {
+        "hits": "6/7",
+        "misses": [
+          110.0
+        ],
+        "cushion_avg": 3.2,
+        "all": [
+          {
+            "pick": "SAC TT U107.0",
+            "hits": "6/7",
+            "tag": "RISK-KEEP",
+            "edge": 3.2
+          },
+          {
+            "pick": "PHX TT U116.5",
+            "hits": "6/10",
+            "tag": "PASS",
+            "edge": 5.0
+          },
+          {
+            "pick": "PHX TT O116.5",
+            "hits": "4/10",
+            "tag": "PASS",
+            "edge": -5.0
+          },
+          {
+            "pick": "SAC TT O107.0",
+            "hits": "1/7",
+            "tag": "FADE",
+            "edge": -3.2
+          }
+        ]
+      }
+    },
+    {
+      "game": "SAC @ PHX",
+      "market": "first_half_total",
+      "pick": "1H UNDER 117.5",
+      "tag": "LEAN",
+      "hr": false,
+      "extra": {
+        "hits": "8/10",
+        "misses": [
+          125.0,
+          123.0
+        ],
+        "proxy": true
+      }
+    },
+    {
+      "game": "MIN @ LAC",
+      "market": "first_half_total",
+      "pick": "1H UNDER 113.0",
+      "tag": "LEAN",
+      "hr": false,
+      "extra": {
+        "hits": "7/10",
+        "misses": [
+          117.0,
+          120.0,
+          114.0
+        ],
+        "proxy": true
+      }
+    }
+  ],
+  "rules": [
+    "Mega-fav ML (-400+) = SKIP / prefer dog alt",
+    "Team totals implied from spread+total \u2014 confirm posted TT on HR",
+    "1H line is PROXY (0.525*FG) \u2014 confirm HR 1H before betting",
+    "Game total graded on paired L10 PF sums (independent samples)",
+    "No SAFE spine on 1H (auto demote KEEP\u2192RISK-KEEP)"
+  ]
+}

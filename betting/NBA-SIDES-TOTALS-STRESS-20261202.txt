@@ -1,0 +1,249 @@
+NBA SIDES / TOTALS STRESS — 2026-12-02
+method: espn_l10_pf_h1 + hr-web lines + implied TT + 1H proxy
+games: 11
+Markets: ML · Game O/U · Team totals (implied) · 1H totals (proxy)
+HR = hardrockbet via agentbets mirror when present; else ESPN DK consensus research.
+
+=== RULES ===
+  · Mega-fav ML (-400+) = SKIP / prefer dog alt
+  · Team totals implied from spread+total — confirm posted TT on HR
+  · 1H line is PROXY (0.525*FG) — confirm HR 1H before betting
+  · Game total graded on paired L10 PF sums (independent samples)
+  · No SAFE spine on 1H (auto demote KEEP→RISK-KEEP)
+
+=== KEEP / DOG-ALT ===
+  [DOG-ALT] CHA @ BOS · CHA +11.5 · ml · HR
+         notes=fav ML -600 / spr -11.5 — juice chalk not SAFE ML spine; big chalk → dog alt preferred over ML; DOG outs: Dennis Schroder OUT; Kon Knueppel OUT
+  [DOG-ALT] BKN @ OKC · BKN +11.5 · ml · HR
+         notes=fav ML -600 / spr -11.5 — juice chalk not SAFE ML spine; big chalk → dog alt preferred over ML; FAV outs: Jaylin Williams OUT; Jalen Williams OUT; Thomas Sorber OUT; Cason Wallace OUT; Chet Holmgren OUT; DOG outs: Moritz Wagner OUT; Nolan Traore OUT
+
+=== RISK-KEEP / LEAN ===
+  [LEAN] MEM @ DET · MEM TT O104.5 · team_total · HR
+         hits=7/10 cush=10.3 miss=[95.0, 95.0, 97.0]
+  [RISK-KEEP] DEN @ PHI · DEN ML (-240) · ml · HR
+         notes=coin / mid form; DOG star OUT supports fav ML; FAV outs: Christian Braun GTD; Spencer Jones OUT; DOG outs: Dean Wade OUT; Jaylen Brown OUT; Ariel Hukporti OUT
+  [LEAN] DEN @ PHI · PHI TT O110.5 · team_total · HR
+         hits=8/10 cush=6.6 miss=[93.0, 103.0]
+  [LEAN] CHA @ BOS · CHA TT O98.0 · team_total · HR
+         hits=7/10 cush=8.3 miss=[80.0, 96.0, 97.0]
+  [RISK-KEEP] ORL @ DAL · DAL ML (-120) · ml · HR
+         notes=coin / mid form; DOG star OUT supports fav ML; FAV outs: Tobi Lawal OUT; Marcus Sasser OUT; Tarik Biberovic OUT; Caleb Martin GTD; Dereck Lively II OUT; DOG outs: Paolo Banchero OUT; Izaiyah Nelson OUT; Jonathan Isaac OUT; Noah Penda OUT
+  [LEAN] NY @ MIL · NY TT U114.0 · team_total · HR
+         hits=8/10 cush=5.0 miss=[121.0, 117.0]
+  [LEAN] NY @ MIL · 1H UNDER 116.0 · first_half_total · HR
+         hits=7/10 cush=None miss=[123.0, 125.0, 140.0]
+  [LEAN] LAL @ NO · UNDER 229.5 · game_total · HR
+         O=3/10 U=7/10 pace_vs=-7.3
+  [LEAN] LAL @ NO · LAL TT U119.5 · team_total · HR
+         hits=7/10 cush=8.3 miss=[124.0, 123.0, 131.0]
+  [LEAN] LAL @ NO · 1H UNDER 120.5 · first_half_total · HR
+         hits=8/10 cush=None miss=[126.0, 125.0]
+  [LEAN] BKN @ OKC · BKN TT O105.5 · team_total · HR
+         hits=7/10 cush=8.0 miss=[104.0, 100.0, 101.0]
+  [RISK-KEEP] IND @ ATL · ATL ML (-240) · ml · HR
+         notes=FAV outs: Jock Landale OUT; Asa Newell OUT; CJ McCollum OUT; Mouhamed Gueye OUT; Henri Veesaar OUT; DOG outs: Tyrese Haliburton OUT; Johnny Furphy OUT; Ben Sheppard OUT
+  [LEAN] IND @ ATL · 1H UNDER 119.0 · first_half_total · HR
+         hits=7/10 cush=None miss=[121.0, 125.0, 129.0]
+  [LEAN] TOR @ SA · OVER 214.5 · game_total · ESPN
+         O=8/10 U=2/10 pace_vs=4.2
+  [LEAN] TOR @ SA · TOR TT O100.5 · team_total · ESPN
+         hits=8/10 cush=8.1 miss=[93.0, 99.0]
+  [LEAN] SAC @ PHX · UNDER 223.5 · game_total · ESPN
+         O=2/10 U=8/10 pace_vs=-2.5
+  [RISK-KEEP] SAC @ PHX · SAC TT U107.0 · team_total · ESPN
+         hits=6/7 cush=3.2 miss=[110.0]
+  [LEAN] SAC @ PHX · 1H UNDER 117.5 · first_half_total · ESPN
+         hits=8/10 cush=None miss=[125.0, 123.0]
+  [LEAN] MIN @ LAC · 1H UNDER 113.0 · first_half_total · ESPN
+         hits=7/10 cush=None miss=[117.0, 120.0, 114.0]
+
+=== GAME-BY-GAME ===
+
+MEM @ DET | DET -7.5 | O/U 216.5 | ML +220/-275 | src=hr+espn hr=True
+  form: MEM PF L10 avg 114.8 (PA 107.6) · DET PF L10 avg 111.7 (PA 108.2) · pace_proxy 221.2
+  fav DET L10 6/10 avg_margin 3.5 cover_vs_|spr| 5/10
+  implied TT: away 104.5 · home 112.0 · 1H proxy 113.5
+  outs A: ['Zach Edey OUT', 'Scotty Pippen Jr. OUT', 'Cameron Boozer OUT', 'Jerami Grant OUT', 'GG Jackson OUT']
+  outs H: ['Jalen Duren OUT', 'Cade Cunningham OUT', 'Paul Reed GTD', 'Kevin Huerter GTD', 'Ebuka Okorie OUT']
+  ML     [CUT] DET ML (-275) :: FAV star OUT — no ML spine; FAV outs: Jalen Duren OUT; Cade Cunningham OUT; Paul Reed GTD; Kevin Huerter GTD; Ebuka Okorie OUT; DOG outs: Zach Edey OUT; Scotty Pippen Jr. OUT; Cameron Boozer OUT; Jerami Grant OUT; GG Jackson OUT
+  TOTAL  [PASS] OVER 216.5 :: O 6/10 / U 4/10 · pace_vs 4.7 · miss [197.0, 214.0, 196.0, 209.0]
+  TT     [LEAN] MEM TT O104.5 :: 7/10 cush 10.3 miss [95.0, 95.0, 97.0]
+         alt [PASS] DET TT U112.0 5/9 edge 0.3
+         alt [PASS] DET TT O112.0 4/9 edge -0.3
+  1H     [PASS] 1H OVER 113.5 :: 6/10 miss [94.0, 98.0, 109.0, 92.0] · CONFIRM HR LINE
+  PF L10 away [129.0, 136.0, 124.0, 126.0, 95.0, 117.0, 115.0, 114.0, 95.0, 97.0]
+  PF L10 home [144.0, 117.0, 105.0, 122.0, 102.0, 97.0, 104.0, 113.0, 101.0, 112.0]
+  combo L10 [273.0, 253.0, 229.0, 248.0, 197.0, 214.0, 219.0, 227.0, 196.0, 209.0]
+  1H combo L10 [135.0, 119.0, 126.0, 122.0, 94.0, 114.0, 98.0, 109.0, 92.0, 115.0]
+
+DEN @ PHI | PHI +6.5 | O/U 227.5 | ML -240/+195 | src=hr+espn hr=True
+  form: DEN PF L10 avg 115.8 (PA 117.0) · PHI PF L10 avg 117.1 (PA 115.1) · pace_proxy 232.5
+  fav DEN L10 6/10 avg_margin -1.2 cover_vs_|spr| 3/10
+  implied TT: away 117.0 · home 110.5 · 1H proxy 119.5
+  outs A: ['Christian Braun GTD', 'Spencer Jones OUT']
+  outs H: ['Dean Wade OUT', 'Jaylen Brown OUT', 'Ariel Hukporti OUT']
+  ML     [RISK-KEEP] DEN ML (-240) :: coin / mid form; DOG star OUT supports fav ML; FAV outs: Christian Braun GTD; Spencer Jones OUT; DOG outs: Dean Wade OUT; Jaylen Brown OUT; Ariel Hukporti OUT
+  TOTAL  [PASS] OVER 227.5 :: O 6/10 / U 4/10 · pace_vs 5.0 · miss [226.0, 212.0, 198.0, 202.0]
+  TT     [LEAN] PHI TT O110.5 :: 8/10 cush 6.6 miss [93.0, 103.0]
+         alt [PASS] DEN TT U117.0 6/10 edge 1.2
+         alt [PASS] DEN TT O117.0 4/10 edge -1.2
+  1H     [PASS] 1H UNDER 119.5 :: 6/10 miss [125.0, 131.0, 122.0, 141.0] · CONFIRM HR LINE
+  PF L10 away [123.0, 116.0, 105.0, 105.0, 133.0, 151.0, 101.0, 120.0, 105.0, 99.0]
+  PF L10 home [123.0, 131.0, 135.0, 121.0, 132.0, 111.0, 111.0, 111.0, 93.0, 103.0]
+  combo L10 [246.0, 247.0, 240.0, 226.0, 265.0, 262.0, 212.0, 231.0, 198.0, 202.0]
+  1H combo L10 [125.0, 114.0, 131.0, 113.0, 122.0, 141.0, 101.0, 107.0, 102.0, 99.0]
+
+CHA @ BOS | BOS -11.5 | O/U 207.5 | ML +450/-600 | src=hr+espn hr=True
+  form: CHA PF L10 avg 106.3 (PA 111.9) · BOS PF L10 avg 106.5 (PA 102.2) · pace_proxy 213.5
+  fav BOS L10 4/10 avg_margin 4.3 cover_vs_|spr| 3/10
+  implied TT: away 98.0 · home 109.5 · 1H proxy 109.0
+  outs A: ['Dennis Schroder OUT', 'Kon Knueppel OUT']
+  outs H: []
+  ML     [DOG-ALT] CHA +11.5 :: fav ML -600 / spr -11.5 — juice chalk not SAFE ML spine; big chalk → dog alt preferred over ML; DOG outs: Dennis Schroder OUT; Kon Knueppel OUT
+  TOTAL  [PASS] OVER 207.5 :: O 5/10 / U 5/10 · pace_vs 6.0 · miss [178.0, 201.0, 206.0, 184.0, 191.0]
+  TT     [LEAN] CHA TT O98.0 :: 7/10 cush 8.3 miss [80.0, 96.0, 97.0]
+         alt [LEAN] BOS TT U109.5 7/10 edge 3.0
+         alt [FADE] BOS TT O109.5 3/10 edge -3.0
+  1H     [PASS] 1H OVER 109.0 :: 5/9 miss [93.0, 91.0, 99.0, 99.0] · CONFIRM HR LINE
+  PF L10 away [80.0, 124.0, 96.0, 105.0, 114.0, 97.0, 111.0, 105.0, 116.0, 115.0]
+  PF L10 home [98.0, 131.0, 105.0, 101.0, 96.0, 87.0, 131.0, 86.0, 105.0, 125.0]
+  combo L10 [178.0, 255.0, 201.0, 206.0, 210.0, 184.0, 242.0, 191.0, 221.0, 240.0]
+  1H combo L10 [93.0, 136.0, 91.0, 113.0, 120.0, 99.0, 140.0, 99.0, 109.0, 123.0]
+
+ORL @ DAL | DAL -1.5 | O/U 218.5 | ML +100/-120 | src=hr+espn hr=True
+  form: ORL PF L10 avg 108.7 (PA 105.6) · DAL PF L10 avg 110.6 (PA 115.6) · pace_proxy 220.2
+  fav DAL L10 6/10 avg_margin -5.0 cover_vs_|spr| 6/10
+  implied TT: away 108.5 · home 110.0 · 1H proxy 114.5
+  outs A: ['Paolo Banchero OUT', 'Izaiyah Nelson OUT', 'Jonathan Isaac OUT', 'Noah Penda OUT']
+  outs H: ['Tobi Lawal OUT', 'Marcus Sasser OUT', 'Tarik Biberovic OUT', 'Caleb Martin GTD', 'Dereck Lively II OUT']
+  ML     [RISK-KEEP] DAL ML (-120) :: coin / mid form; DOG star OUT supports fav ML; FAV outs: Tobi Lawal OUT; Marcus Sasser OUT; Tarik Biberovic OUT; Caleb Martin GTD; Dereck Lively II OUT; DOG outs: Paolo Banchero OUT; Izaiyah Nelson OUT; Jonathan Isaac OUT; Noah Penda OUT
+  TOTAL  [PASS] OVER 218.5 :: O 5/10 / U 5/10 · pace_vs 1.8 · miss [217.0, 209.0, 212.0, 206.0, 209.0]
+  TT     [PASS] DAL TT O110.0 :: 6/9 cush 0.6 miss [94.0, 94.0, 101.0]
+         alt [PASS] ORL TT O108.5 5/10 edge 0.2
+         alt [PASS] ORL TT U108.5 5/10 edge -0.2
+  1H     [PASS] 1H UNDER 114.5 :: 6/10 miss [118.0, 131.0, 115.0, 121.0] · CONFIRM HR LINE
+  PF L10 away [107.0, 123.0, 107.0, 115.0, 116.0, 113.0, 96.0, 86.0, 116.0, 108.0]
+  PF L10 home [125.0, 94.0, 117.0, 94.0, 116.0, 110.0, 116.0, 120.0, 113.0, 101.0]
+  combo L10 [232.0, 217.0, 224.0, 209.0, 232.0, 223.0, 212.0, 206.0, 229.0, 209.0]
+  1H combo L10 [113.0, 118.0, 105.0, 87.0, 131.0, 114.0, 115.0, 94.0, 121.0, 101.0]
+
+NY @ MIL | MIL +7.5 | O/U 220.5 | ML -325/+260 | src=espn_dk+hr_ml hr=True
+  form: NY PF L10 avg 109.0 (PA 108.2) · MIL PF L10 avg 114.0 (PA 117.7) · pace_proxy 224.4
+  fav NY L10 6/10 avg_margin 0.8 cover_vs_|spr| 2/10
+  implied TT: away 114.0 · home 106.5 · 1H proxy 116.0
+  outs A: ['Josh Hart OUT', 'Jordan Clarkson OUT', 'Andre Drummond OUT']
+  outs H: ['Kasparas Jakucionis OUT', 'Jaime Jaquez Jr. GTD', 'Myles Turner OUT']
+  ML     [PASS] NY ML (-325) :: coin / mid form; FAV outs: Josh Hart OUT; Jordan Clarkson OUT; Andre Drummond OUT; DOG outs: Kasparas Jakucionis OUT; Jaime Jaquez Jr. GTD; Myles Turner OUT
+  TOTAL  [PASS] OVER 220.5 :: O 5/10 / U 5/10 · pace_vs 3.9 · miss [203.0, 218.0, 216.0, 218.0, 203.0]
+  TT     [LEAN] NY TT U114.0 :: 8/10 cush 5.0 miss [121.0, 117.0]
+         alt [PASS] MIL TT O106.5 6/10 edge 7.5
+         alt [PASS] MIL TT U106.5 4/10 edge -7.5
+  1H     [LEAN] 1H UNDER 116.0 :: 7/10 miss [123.0, 125.0, 140.0] · CONFIRM HR LINE
+  PF L10 away [104.0, 112.0, 111.0, 102.0, 97.0, 113.0, 121.0, 105.0, 108.0, 117.0]
+  PF L10 home [99.0, 106.0, 130.0, 114.0, 129.0, 116.0, 97.0, 98.0, 119.0, 132.0]
+  combo L10 [203.0, 218.0, 241.0, 216.0, 226.0, 229.0, 218.0, 203.0, 227.0, 249.0]
+  1H combo L10 [86.0, 100.0, 102.0, 123.0, 125.0, 104.0, 103.0, 94.0, 110.0, 140.0]
+
+LAL @ NO | NO +9.5 | O/U 229.5 | ML -400/+300 | src=hr+espn hr=True
+  form: LAL PF L10 avg 111.2 (PA 107.4) · NO PF L10 avg 110.0 (PA 115.8) · pace_proxy 222.2
+  fav LAL L10 7/10 avg_margin 3.8 cover_vs_|spr| 3/10
+  implied TT: away 119.5 · home 110.0 · 1H proxy 120.5
+  outs A: ['Matisse Thybulle GTD']
+  outs H: ['Yves Missi GTD', 'Bennedict Mathurin GTD', 'Trey Murphy III GTD', 'Herbert Jones GTD', 'Julian Reese GTD']
+  ML     [PASS] LAL -9.5 :: fav ML -400 / spr -9.5 — juice chalk not SAFE ML spine; dog depleted → skip juice ML; spread only if forced; FAV outs: Matisse Thybulle GTD; DOG outs: Yves Missi GTD; Bennedict Mathurin GTD; Trey Murphy III GTD; Herbert Jones GTD; Julian Reese GTD
+  TOTAL  [LEAN] UNDER 229.5 :: O 3/10 / U 7/10 · pace_vs -7.3 · miss [235.0, 231.0, 246.0]
+  TT     [LEAN] LAL TT U119.5 :: 7/10 cush 8.3 miss [124.0, 123.0, 131.0]
+         alt [PASS] NO TT O110.0 5/10 edge 0.0
+         alt [PASS] NO TT U110.0 5/10 edge 0.0
+  1H     [LEAN] 1H UNDER 120.5 :: 8/10 miss [126.0, 125.0] · CONFIRM HR LINE
+  PF L10 away [124.0, 123.0, 131.0, 118.0, 97.0, 106.0, 109.0, 96.0, 103.0, 105.0]
+  PF L10 home [111.0, 108.0, 115.0, 109.0, 120.0, 91.0, 119.0, 105.0, 109.0, 113.0]
+  combo L10 [235.0, 231.0, 246.0, 227.0, 217.0, 197.0, 228.0, 201.0, 212.0, 218.0]
+  1H combo L10 [126.0, 112.0, 125.0, 119.0, 118.0, 99.0, 107.0, 108.0, 112.0, 106.0]
+
+BKN @ OKC | OKC -11.5 | O/U 222.5 | ML +450/-600 | src=hr+espn hr=True
+  form: BKN PF L10 avg 113.5 (PA 121.3) · OKC PF L10 avg 114.2 (PA 115.2) · pace_proxy 232.1
+  fav OKC L10 3/10 avg_margin -1.0 cover_vs_|spr| 1/10
+  implied TT: away 105.5 · home 117.0 · 1H proxy 117.0
+  outs A: ['Moritz Wagner OUT', 'Nolan Traore OUT']
+  outs H: ['Jaylin Williams OUT', 'Jalen Williams OUT', 'Thomas Sorber OUT', 'Cason Wallace OUT', 'Chet Holmgren OUT']
+  ML     [DOG-ALT] BKN +11.5 :: fav ML -600 / spr -11.5 — juice chalk not SAFE ML spine; big chalk → dog alt preferred over ML; FAV outs: Jaylin Williams OUT; Jalen Williams OUT; Thomas Sorber OUT; Cason Wallace OUT; Chet Holmgren OUT; DOG outs: Moritz Wagner OUT; Nolan Traore OUT
+  TOTAL  [PASS] OVER 222.5 :: O 6/10 / U 4/10 · pace_vs 9.6 · miss [222.0, 219.0, 206.0, 210.0]
+  TT     [LEAN] BKN TT O105.5 :: 7/10 cush 8.0 miss [104.0, 100.0, 101.0]
+         alt [LEAN] OKC TT U117.0 7/10 edge 2.8
+         alt [FADE] OKC TT O117.0 3/10 edge -2.8
+  1H     [PASS] 1H UNDER 117.0 :: 6/9 miss [133.0, 121.0, 137.0] · CONFIRM HR LINE
+  PF L10 away [145.0, 110.0, 123.0, 107.0, 111.0, 116.0, 104.0, 100.0, 118.0, 101.0]
+  PF L10 home [108.0, 112.0, 125.0, 112.0, 126.0, 113.0, 120.0, 106.0, 111.0, 109.0]
+  combo L10 [253.0, 222.0, 248.0, 219.0, 237.0, 229.0, 224.0, 206.0, 229.0, 210.0]
+  1H combo L10 [133.0, 98.0, 121.0, 102.0, 117.0, 115.0, 102.0, 108.0, 137.0, 112.0]
+
+IND @ ATL | ATL -6.5 | O/U 226.5 | ML +195/-240 | src=hr+espn hr=True
+  form: IND PF L10 avg 111.6 (PA 114.2) · ATL PF L10 avg 112.2 (PA 108.1) · pace_proxy 223.1
+  fav ATL L10 7/10 avg_margin 4.1 cover_vs_|spr| 4/10
+  implied TT: away 110.0 · home 116.5 · 1H proxy 119.0
+  outs A: ['Tyrese Haliburton OUT', 'Johnny Furphy OUT', 'Ben Sheppard OUT']
+  outs H: ['Jock Landale OUT', 'Asa Newell OUT', 'CJ McCollum OUT', 'Mouhamed Gueye OUT', 'Henri Veesaar OUT']
+  ML     [RISK-KEEP] ATL ML (-240) :: FAV outs: Jock Landale OUT; Asa Newell OUT; CJ McCollum OUT; Mouhamed Gueye OUT; Henri Veesaar OUT; DOG outs: Tyrese Haliburton OUT; Johnny Furphy OUT; Ben Sheppard OUT
+  TOTAL  [PASS] OVER 226.5 :: O 5/10 / U 5/10 · pace_vs -3.4 · miss [220.0, 217.0, 217.0, 174.0, 224.0]
+  TT     [PASS] ATL TT U116.5 :: 6/10 cush 4.3 miss [124.0, 117.0, 117.0, 132.0]
+         alt [PASS] IND TT O110.0 5/10 edge 1.6
+         alt [PASS] IND TT U110.0 5/10 edge -1.6
+  1H     [LEAN] 1H UNDER 119.0 :: 7/10 miss [121.0, 125.0, 129.0] · CONFIRM HR LINE
+  PF L10 away [114.0, 106.0, 124.0, 104.0, 119.0, 106.0, 125.0, 87.0, 107.0, 124.0]
+  PF L10 home [124.0, 114.0, 117.0, 113.0, 117.0, 111.0, 107.0, 87.0, 132.0, 100.0]
+  combo L10 [238.0, 220.0, 241.0, 217.0, 236.0, 217.0, 232.0, 174.0, 239.0, 224.0]
+  1H combo L10 [121.0, 115.0, 110.0, 101.0, 125.0, 107.0, 107.0, 83.0, 129.0, 110.0]
+
+TOR @ SA | SA -13.5 | O/U 214.5 | ML +484/-670 | src=espn_dk hr=False
+  form: TOR PF L10 avg 108.6 (PA 108.9) · SA PF L10 avg 114.8 (PA 105.1) · pace_proxy 218.7
+  fav SA L10 7/10 avg_margin 9.7 cover_vs_|spr| 4/10
+  implied TT: away 100.5 · home 114.0 · 1H proxy 112.5
+  outs A: ['Kawhi Leonard OUT', 'RJ Barrett OUT']
+  outs H: ['Stephon Castle OUT', 'Julian Champagnie GTD', 'Tobias Harris OUT', 'Jayden Quaintance OUT']
+  ML     [PASS] SA -13.5 :: fav ML -670 / spr -13.5 — juice chalk not SAFE ML spine; dog depleted → skip juice ML; spread only if forced; FAV outs: Stephon Castle OUT; Julian Champagnie GTD; Tobias Harris OUT; Jayden Quaintance OUT; DOG outs: Kawhi Leonard OUT; RJ Barrett OUT
+  TOTAL  [LEAN] OVER 214.5 :: O 8/10 / U 2/10 · pace_vs 4.2 · miss [201.0, 213.0]
+  TT     [LEAN] TOR TT O100.5 :: 8/10 cush 8.1 miss [93.0, 99.0]
+         alt [PASS] SA TT O114.0 5/9 edge 0.8
+         alt [PASS] SA TT U114.0 4/9 edge -0.8
+  1H     [PASS] 1H UNDER 112.5 :: 6/10 miss [124.0, 118.0, 114.0, 119.0] · CONFIRM HR LINE
+  PF L10 away [93.0, 112.0, 108.0, 102.0, 99.0, 105.0, 111.0, 124.0, 118.0, 114.0]
+  PF L10 home [123.0, 110.0, 93.0, 124.0, 114.0, 123.0, 111.0, 99.0, 126.0, 125.0]
+  combo L10 [216.0, 222.0, 201.0, 226.0, 213.0, 228.0, 222.0, 223.0, 244.0, 239.0]
+  1H combo L10 [124.0, 118.0, 97.0, 107.0, 108.0, 114.0, 110.0, 101.0, 112.0, 119.0]
+
+SAC @ PHX | PHX -9.5 | O/U 223.5 | ML +320/-408 | src=espn_dk hr=False
+  form: SAC PF L10 avg 103.8 (PA 116.3) · PHX PF L10 avg 111.5 (PA 110.4) · pace_proxy 221.0
+  fav PHX L10 5/10 avg_margin 1.1 cover_vs_|spr| 3/10
+  implied TT: away 107.0 · home 116.5 · 1H proxy 117.5
+  outs A: ['Zach LaVine OUT', 'Ben Simmons OUT']
+  outs H: ['Mark Williams OUT']
+  ML     [PASS] PHX -9.5 :: fav ML -408 / spr -9.5 — juice chalk not SAFE ML spine; dog depleted → skip juice ML; spread only if forced; FAV outs: Mark Williams OUT; DOG outs: Zach LaVine OUT; Ben Simmons OUT
+  TOTAL  [LEAN] UNDER 223.5 :: O 2/10 / U 8/10 · pace_vs -2.5 · miss [230.0, 235.0]
+  TT     [RISK-KEEP] SAC TT U107.0 :: 6/7 cush 3.2 miss [110.0]
+         alt [PASS] PHX TT U116.5 6/10 edge 5.0
+         alt [PASS] PHX TT O116.5 4/10 edge -5.0
+  1H     [LEAN] 1H UNDER 117.5 :: 8/10 miss [125.0, 123.0] · CONFIRM HR LINE
+  PF L10 away [100.0, 107.0, 103.0, 107.0, 104.0, 97.0, 107.0, 110.0, 98.0, 105.0]
+  PF L10 home [101.0, 123.0, 117.0, 128.0, 111.0, 123.0, 104.0, 109.0, 105.0, 94.0]
+  combo L10 [201.0, 230.0, 220.0, 235.0, 215.0, 220.0, 211.0, 219.0, 203.0, 199.0]
+  1H combo L10 [107.0, 107.0, 106.0, 125.0, 123.0, 97.0, 107.0, 116.0, 99.0, 87.0]
+
+MIN @ LAC | LAC +5.5 | O/U 215.5 | ML -216/+179 | src=espn_dk hr=False
+  form: MIN PF L10 avg 111.4 (PA 105.5) · LAC PF L10 avg 105.7 (PA 111.8) · pace_proxy 217.2
+  fav MIN L10 7/10 avg_margin 5.9 cover_vs_|spr| 6/10
+  implied TT: away 110.5 · home 105.0 · 1H proxy 113.0
+  outs A: ['LaMelo Ball OUT', 'Jaylen Clark OUT', 'Donte DiVincenzo OUT', 'Anthony Edwards OUT']
+  outs H: ['Yanic Konan Niederhauser OUT', 'Bradley Beal OUT', 'Jordan Miller OUT']
+  ML     [CUT] MIN ML (-216) :: FAV star OUT — no ML spine; FAV outs: LaMelo Ball OUT; Jaylen Clark OUT; Donte DiVincenzo OUT; Anthony Edwards OUT; DOG outs: Yanic Konan Niederhauser OUT; Bradley Beal OUT; Jordan Miller OUT
+  TOTAL  [PASS] OVER 215.5 :: O 5/10 / U 5/10 · pace_vs 1.7 · miss [213.0, 211.0, 204.0, 210.0, 213.0]
+  TT     [PASS] LAC TT U105.0 :: 6/10 cush -0.7 miss [113.0, 113.0, 107.0, 112.0]
+         alt [PASS] MIN TT U110.5 6/10 edge -0.9
+         alt [PASS] MIN TT O110.5 4/10 edge 0.9
+  1H     [LEAN] 1H UNDER 113.0 :: 7/10 miss [117.0, 120.0, 114.0] · CONFIRM HR LINE
+  PF L10 away [106.0, 106.0, 106.0, 99.0, 104.0, 142.0, 113.0, 109.0, 116.0, 113.0]
+  PF L10 home [113.0, 113.0, 107.0, 112.0, 100.0, 104.0, 97.0, 104.0, 103.0, 104.0]
+  combo L10 [219.0, 219.0, 213.0, 211.0, 204.0, 246.0, 210.0, 213.0, 219.0, 217.0]
+  1H combo L10 [102.0, 110.0, 111.0, 104.0, 100.0, 117.0, 90.0, 100.0, 120.0, 114.0]
+
+=== END ===

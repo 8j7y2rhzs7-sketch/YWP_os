@@ -1,0 +1,246 @@
+NCAAM EDGES FROM SCRATCH — 2026-12-02 (18:20 ET)
+Open pregame: 66 · with odds: 60
+Method: model vs market · L10 cover · totals · props · matchup-first · no ≥20.5 spines
+
+=== LIST 2 BETTER ===
+[EDGE] COR @ LIU · COR +1.5 · model_dog_gets_pts
+         model COR 65% (H35/A65) · market LIU -1.5 · agree=False
+         form fav W1/8 cover 0/8 · dog cover 5/8 · rec {'away': '5-3', 'home': '1-7'}
+         why: model 65% on COR but market favors LIU -1.5
+         L5 m away [-24, -9, 21, 21, 33] · home [-20, -22, -9, 1, -3]
+[EDGE] NAVY @ NJIT · NAVY +1.5 · model_dog_gets_pts
+         model NAVY 60% (H40/A60) · market NJIT -1.5 · agree=False
+         form fav W1/10 cover 1/10 · dog cover 6/10 · rec {'away': '6-4', 'home': '1-9'}
+         why: model 60% on NAVY but market favors NJIT -1.5
+         L5 m away [-31, -3, 51, -16, 1] · home [-3, -12, -20, -11, -5]
+[EDGE] UNCW @ MRSH · MRSH +2.5 · model_dog_gets_pts
+         model MRSH 57% (H57/A43) · market UNCW -2.5 · agree=False
+         form fav W8/9 cover 7/9 · dog cover 4/8 · rec {'away': '8-1', 'home': '4-4'}
+         why: model 57% on MRSH but market favors UNCW -2.5
+         L5 m away [-1, 9, 9, 2, 3] · home [-3, 12, -16, 6, 29]
+[EDGE] BELL @ MORE · MORE +1.5 · model_dog_gets_pts
+         model MORE 55% (H55/A45) · market BELL -1.5 · agree=False
+         form fav W4/10 cover 4/10 · dog cover 3/9 · rec {'away': '4-6', 'home': '3-6'}
+         why: model 55% on MORE but market favors BELL -1.5
+         L5 m away [-17, 3, 15, 14, -36] · home [35, -14, -23, -2, -4]
+[RISK-KEEP] ALA @ MIA · MIA -5.5 · form_spread
+         model MIA 77% (H77/A23) · market MIA -5.5 · agree=True
+         form fav W7/9 cover 7/9 · dog cover 7/8 · rec {'away': '6-2', 'home': '7-2'}
+         why: hot fav W7/9 cover 7/9 model 77%
+         L5 m away [6, 18, -5, 13, -6] · home [47, 52, -13, 27, 6]
+[RISK-KEEP] VAN @ ND · VAN -5.5 · form_spread
+         model VAN 74% (H26/A74) · market VAN -5.5 · agree=True
+         form fav W8/8 cover 8/8 · dog cover 8/9 · rec {'away': '8-0', 'home': '8-1'}
+         why: hot fav W8/8 cover 8/8 model 74%
+         L5 m away [27, 46, 8, 6, 55] · home [-8, 10, 5, 18, 19]
+[RISK-KEEP] GMU @ HPU · HPU -3.5 · form_spread
+         model HPU 71% (H71/A29) · market HPU -3.5 · agree=True
+         form fav W8/8 cover 8/8 · dog cover 8/8 · rec {'away': '7-1', 'home': '8-0'}
+         why: hot fav W8/8 cover 8/8 model 71%
+         L5 m away [-1, 23, 11, 35, 33] · home [29, 10, 11, 5, 6]
+[RISK-KEEP] OSU @ NEB · NEB -7.5 · cover_ok
+         model NEB 79% (H79/A21) · market NEB -7.5 · agree=True
+         form fav W7/7 cover 6/7 · dog cover 6/8 · rec {'away': '5-3', 'home': '7-0'}
+         why: model 79% · cover 6/7 · W 7/7
+         L5 m away [-16, 27, 39, -6, 22] · home [34, 27, 26, 2, 29]
+[RISK-KEEP] UTM @ EKU · OVER 147.5 · total
+         model UTM 57% (H43/A57) · market UTM -3.5 · agree=True
+         form fav W6/9 cover 5/9 · dog cover 6/9 · rec {'away': '6-3', 'home': '5-4'}
+         why: O 9/9 pacePF≈178.1
+         L5 m away [84, 3, -2, 9, 43] · home [16, -3, 29, -13, -25]
+[RISK-KEEP] UWF @ USF · USF ML · teen_ml
+         model USF 96% (H96/A4) · market USF -17.5 · agree=True
+         form fav W5/8 cover 3/8 · dog cover 8/9 · rec {'away': '3-6', 'home': '5-3'}
+         why: model 96% · prefer ML over -17.5
+         L5 m away [-2, 18, -13, -14, -21] · home [10, 27, -11, 33, 3]
+[RISK-KEEP] ILST @ EIU · ILST ML · teen_ml
+         model ILST 94% (H6/A94) · market ILST -18.5 · agree=True
+         form fav W4/8 cover 2/8 · dog cover 4/9 · rec {'away': '4-4', 'home': '2-7'}
+         why: model 94% · prefer ML over -18.5
+         L5 m away [-1, 17, 75, -3, 12] · home [-12, -46, -62, 17, -4]
+[RISK-KEEP] UMES @ STBK · STBK ML · teen_ml
+         model STBK 94% (H94/A6) · market STBK -17.5 · agree=True
+         form fav W5/7 cover 2/7 · dog cover 4/10 · rec {'away': '2-8', 'home': '5-2'}
+         why: model 94% · prefer ML over -17.5
+         L5 m away [-44, 10, -20, -4, -18] · home [-10, 57, 15, 6, 5]
+[RISK-KEEP] PRES @ BTLR · BTLR ML · teen_ml
+         model BTLR 93% (H93/A7) · market BTLR -18.5 · agree=True
+         form fav W5/8 cover 4/8 · dog cover 5/7 · rec {'away': '3-4', 'home': '5-3'}
+         why: model 93% · prefer ML over -18.5
+         L5 m away [-34, 4, -28, 77, 2] · home [-12, 25, 7, -2, 36]
+[RISK-KEEP] DART @ DAV · DAV ML · teen_ml
+         model DAV 92% (H92/A8) · market DAV -14.5 · agree=True
+         form fav W6/8 cover 4/8 · dog cover 7/8 · rec {'away': '4-4', 'home': '6-2'}
+         why: model 92% · prefer ML over -14.5
+         L5 m away [9, -15, 50, -2, -1] · home [-6, -7, 31, 27, 6]
+[RISK-KEEP] APSU @ WYO · WYO ML · teen_ml
+         model WYO 92% (H92/A8) · market WYO -13.5 · agree=True
+         form fav W6/8 cover 5/8 · dog cover 6/7 · rec {'away': '3-4', 'home': '6-2'}
+         why: model 92% · prefer ML over -13.5
+         L5 m away [21, -16, 13, -6, -4] · home [23, 2, 18, -3, 43]
+[RISK-KEEP] ULM @ LAM · LAM ML · teen_ml
+         model LAM 92% (H92/A8) · market LAM -16.5 · agree=True
+         form fav W4/6 cover 4/6 · dog cover 5/10 · rec {'away': '2-8', 'home': '4-2'}
+         why: model 92% · prefer ML over -16.5
+         L5 m away [-36, 37, -12, -26, -20] · home [-2, 65, 30, -4, 25]
+[RISK-KEEP] AMER @ MD · MD ML · teen_ml
+         model MD 92% (H92/A8) · market MD -18.5 · agree=True
+         form fav W3/8 cover 2/8 · dog cover 8/9 · rec {'away': '6-3', 'home': '3-5'}
+         why: model 92% · prefer ML over -18.5
+         L5 m away [31, 11, 2, -3, 17] · home [60, 17, -8, -4, -15]
+[RISK-KEEP] GT @ MSST · MSST ML · teen_ml
+         model MSST 92% (H92/A8) · market MSST -13.5 · agree=True
+         form fav W5/8 cover 3/8 · dog cover 8/8 · rec {'away': '6-2', 'home': '5-3'}
+         why: model 92% · prefer ML over -13.5
+         L5 m away [1, 14, -6, -11, 20] · home [-18, 3, 11, -7, -5]
+[RISK-KEEP] FRES @ SCU · SCU ML · teen_ml
+         model SCU 91% (H91/A9) · market SCU -13.5 · agree=True
+         form fav W7/9 cover 3/9 · dog cover 7/8 · rec {'away': '6-2', 'home': '7-2'}
+         why: model 91% · prefer ML over -13.5
+         L5 m away [9, -6, 12, 20, 2] · home [5, -6, 3, -19, 27]
+[RISK-KEEP] WASH @ USC · USC ML · teen_ml
+         model USC 90% (H90/A10) · market USC -13.5 · agree=True
+         form fav W7/8 cover 4/8 · dog cover 8/8 · rec {'away': '6-2', 'home': '7-1'}
+         why: model 90% · prefer ML over -13.5
+         L5 m away [13, -6, 1, -2, 9] · home [76, 45, 26, 2, -4]
+[RISK-KEEP] DETM @ PFW · PFW ML · teen_ml
+         model PFW 89% (H89/A11) · market PFW -11.5 · agree=True
+         form fav W6/8 cover 3/8 · dog cover 2/7 · rec {'away': '0-7', 'home': '6-2'}
+         why: model 89% · prefer ML over -11.5
+         L5 m away [-13, -37, -21, -10, -10] · home [12, 5, 46, 5, 5]
+[RISK-KEEP] HC @ NE · NE ML · teen_ml
+         model NE 88% (H88/A12) · market NE -14.5 · agree=True
+         form fav W2/8 cover 0/8 · dog cover 6/8 · rec {'away': '1-7', 'home': '2-6'}
+         why: model 88% · prefer ML over -14.5
+         L5 m away [-2, -11, -12, 2, -6] · home [11, -7, -13, -37, -4]
+[RISK-KEEP] UML @ GTWN · GTWN ML · teen_ml
+         model GTWN 87% (H87/A13) · market GTWN -18.5 · agree=True
+         form fav W6/8 cover 3/8 · dog cover 9/9 · rec {'away': '6-3', 'home': '6-2'}
+         why: model 87% · prefer ML over -18.5
+         L5 m away [15, -10, 17, 3, -7] · home [7, 31, 24, -9, -12]
+[RISK-KEEP] PAC @ NEV · NEV ML · teen_ml
+         model NEV 87% (H87/A13) · market NEV -11.5 · agree=True
+         form fav W6/8 cover 4/8 · dog cover 9/9 · rec {'away': '7-2', 'home': '6-2'}
+         why: model 87% · prefer ML over -11.5
+         L5 m away [55, 1, -7, 9, 17] · home [-2, 17, 9, 19, 36]
+[RISK-KEEP] STAN @ TA&M · TA&M ML · teen_ml
+         model TA&M 87% (H87/A13) · market TA&M -11.5 · agree=True
+         form fav W7/8 cover 5/8 · dog cover 9/9 · rec {'away': '6-3', 'home': '7-1'}
+         why: model 87% · prefer ML over -11.5
+         L5 m away [4, 13, -5, -2, 21] · home [19, 32, 5, -5, 2]
+[RISK-KEEP] CMU @ M-OH · M-OH ML · teen_ml
+         model M-OH 86% (H86/A14) · market M-OH -13.5 · agree=True
+         form fav W6/6 cover 1/6 · dog cover 4/7 · rec {'away': '4-3', 'home': '6-0'}
+         why: model 86% · prefer ML over -13.5
+         L5 m away [13, 11, -25, -22, -18] · home [7, 8, 22, 11, 13]
+[RISK-KEEP] BALL @ AKR · AKR ML · teen_ml
+         model AKR 84% (H84/A16) · market AKR -12.5 · agree=True
+         form fav W5/8 cover 4/8 · dog cover 5/7 · rec {'away': '3-4', 'home': '5-3'}
+         why: model 84% · prefer ML over -12.5
+         L5 m away [25, -25, -14, 58, 2] · home [-4, 45, -2, 23, -10]
+[RISK-KEEP] UK @ UVA · UVA ML · teen_ml
+         model UVA 83% (H83/A17) · market UVA -13.5 · agree=True
+         form fav W9/9 cover 6/9 · dog cover 5/7 · rec {'away': '4-3', 'home': '9-0'}
+         why: model 83% · prefer ML over -13.5
+         L5 m away [-20, 1, 29, -14, -2] · home [4, 20, 42, 6, 12]
+[RISK-KEEP] UAPB @ SLU · SLU ML · monster_ml
+         model SLU 100% (H100/A0) · market SLU -43.5 · agree=True
+         form fav W4/8 cover 1/8 · dog cover 4/8 · rec {'away': '0-8', 'home': '4-4'}
+         why: model 100% · no ≥20.5 spine
+         L5 m away [-14, -76, -31, -36, -36] · home [-10, -17, -3, 2, -3]
+[RISK-KEEP] TXSO @ XAV · XAV ML · monster_ml
+         model XAV 99% (H99/A1) · market XAV -36.5 · agree=True
+         form fav W6/8 cover 2/8 · dog cover 6/8 · rec {'away': '1-7', 'home': '6-2'}
+         why: model 99% · no ≥20.5 spine
+         L5 m away [-21, -5, -46, -5, -21] · home [18, 8, -18, 5, -12]
+[RISK-KEEP] CARK @ HOU · HOU ML · monster_ml
+         model HOU 98% (H98/A2) · market HOU -31.5 · agree=True
+         form fav W8/8 cover 3/8 · dog cover 6/8 · rec {'away': '5-3', 'home': '8-0'}
+         why: model 98% · no ≥20.5 spine
+         L5 m away [-13, -33, 15, 14, 52] · home [12, 10, 9, 31, 35]
+[RISK-KEEP] MONM @ CIN · CIN ML · monster_ml
+         model CIN 98% (H98/A2) · market CIN -25.5 · agree=True
+         form fav W7/8 cover 2/8 · dog cover 6/7 · rec {'away': '1-6', 'home': '7-1'}
+         why: model 98% · no ≥20.5 spine
+         L5 m away [4, -5, -11, -40, -11] · home [23, 37, 10, 2, 11]
+[RISK-KEEP] CHST @ MUR · MUR ML · monster_ml
+         model MUR 97% (H97/A3) · market MUR -26.5 · agree=True
+         form fav W7/8 cover 2/8 · dog cover 7/10 · rec {'away': '3-7', 'home': '7-1'}
+         why: model 97% · no ≥20.5 spine
+         L5 m away [-37, -8, -44, 8, -4] · home [21, 16, -10, 17, 4]
+[RISK-KEEP] L-MD @ DAY · DAY ML · monster_ml
+         model DAY 96% (H96/A4) · market DAY -22.5 · agree=True
+         form fav W4/8 cover 2/8 · dog cover 6/8 · rec {'away': '3-5', 'home': '4-4'}
+         why: model 96% · no ≥20.5 spine
+         L5 m away [-30, -2, -42, 17, 8] · home [-23, 25, 17, -24, 8]
+
+=== LEANS ===
+[LEAN] CARK @ HOU · OVER 142.5 · O 8/8 pacePF≈174.1 · model 98%
+[LEAN] HC @ NE · UNDER 154.5 · U 8/8 pacePF≈137.5 · model 88%
+[LEAN] PAC @ NEV · OVER 140.5 · O 8/8 pacePF≈159.1 · model 87%
+[LEAN] VAN @ ND · OVER 152.5 · O 8/8 pacePF≈176.2 · model 74%
+[LEAN] LT @ TXST · TXST ML · model 88% · win then cover · model 88%
+[LEAN] BUCK @ DEL · DEL ML · model 88% · win then cover · model 88%
+[LEAN] HC @ NE · HC +14.5 · fav cover only 0/8 · model 88%
+[LEAN] UML @ GTWN · UML +18.5 · fav cover only 3/8 · model 87%
+[LEAN] CMU @ M-OH · CMU +13.5 · fav cover only 1/6 · model 86%
+[LEAN] MINN @ MSU · MSU ML · model 84% · win then cover · model 84%
+[LEAN] BUF @ WMU · WMU ML · model 82% · win then cover · model 82%
+[LEAN] SIUE @ INST · INST ML · model 80% · win then cover · model 80%
+[LEAN] UNCA @ LIP · LIP ML · model 79% · win then cover · model 79%
+
+=== PROP FLOORS (edged-game teams, L7) ===
+  [KEEP] 7/7 Zyree Collins (APSU) O10.5 PTS miss=[]
+  [KEEP] 7/7 Roger Fabrega Urpina (FRES) O3.5 AST miss=[]
+  [KEEP] 7/7 Ross Candelino (FRES) O10.5 PTS miss=[]
+  [KEEP] 7/7 Tylis Jordan (GT) O10.5 PTS miss=[]
+  [KEEP] 7/7 Jaland Lowe (GTWN) O3.5 AST miss=[]
+  [KEEP] 7/7 CJ Brown (HPU) O10.5 PTS miss=[]
+  [KEEP] 7/7 Shelton Henderson (MIA) O10.5 PTS miss=[]
+  [KEEP] 7/7 Josh Hubbard (MSST) O10.5 PTS miss=[]
+  [KEEP] 7/7 Roman Domon (MUR) O10.5 PTS miss=[]
+  [KEEP] 7/7 Rashad King (NE) O10.5 PTS miss=[]
+  [KEEP] 7/7 Pryce Sandfort (NEB) O10.5 PTS miss=[]
+  [KEEP] 7/7 Victor Vanderstraeten (NJIT) O5.5 REB miss=[]
+  [KEEP] 7/7 Patrick Wessler (UNCW) O10.5 PTS miss=[]
+  [KEEP] 7/7 Patrick Wessler (UNCW) O5.5 REB miss=[]
+  [KEEP] 7/7 Alijah Arenas (USC) O10.5 PTS miss=[]
+  [KEEP] 7/7 Rodney Rice (USC) O10.5 PTS miss=[]
+  [KEEP] 7/7 Tyler Tanner (VAN) O10.5 PTS miss=[]
+  [KEEP] 7/7 Nasir Meyer (WYO) O10.5 PTS miss=[]
+  [RISK-KEEP] 6/7 Tahj Staveskie (AKR) O10.5 PTS miss=[10.0]
+  [RISK-KEEP] 6/7 Amari Allen (ALA) O10.5 PTS miss=[6.0]
+  [RISK-KEEP] 6/7 Amari Allen (ALA) O3.5 AST miss=[3.0]
+  [RISK-KEEP] 6/7 Madden Collins (AMER) O10.5 PTS miss=[7.0]
+  [RISK-KEEP] 6/7 Felipe Minzer (APSU) O5.5 REB miss=[3.0]
+  [RISK-KEEP] 6/7 Tyler Doyle (BELL) O10.5 PTS miss=[2.0]
+  [RISK-KEEP] 6/7 Asim Djulovic (BTLR) O10.5 PTS miss=[8.0]
+  [RISK-KEEP] 6/7 Eduardo Klafke (BTLR) O10.5 PTS miss=[1.0]
+  [RISK-KEEP] 6/7 Jalen Jackson (BTLR) O10.5 PTS miss=[8.0]
+  [RISK-KEEP] 6/7 Conrad Luczynski (CMU) O10.5 PTS miss=[5.0]
+  [RISK-KEEP] 6/7 Keenan Garner (CMU) O5.5 REB miss=[4.0]
+  [RISK-KEEP] 6/7 Phat Phat Brooks (CMU) O10.5 PTS miss=[6.0]
+  [RISK-KEEP] 6/7 Josh Scovens (DAV) O10.5 PTS miss=[8.0]
+  [RISK-KEEP] 6/7 Nick Janowski (DAV) O10.5 PTS miss=[7.0]
+  [RISK-KEEP] 6/7 Shadrak Lasu (EKU) O5.5 REB miss=[4.0]
+  [RISK-KEEP] 6/7 Brian Amuneke (FRES) O10.5 PTS miss=[10.0]
+  [RISK-KEEP] 6/7 Baraka Okojie (GMU) O10.5 PTS miss=[7.0]
+
+=== SUGGESTED TICKETS ===
+CASH sides:
+  · COR +1.5 (COR @ LIU) [EDGE] model 65%
+  · NAVY +1.5 (NAVY @ NJIT) [EDGE] model 60%
+  · MRSH +2.5 (UNCW @ MRSH) [EDGE] model 57%
+  · MORE +1.5 (BELL @ MORE) [EDGE] model 55%
+  · MIA -5.5 (ALA @ MIA) [RISK-KEEP] model 77%
+  · VAN -5.5 (VAN @ ND) [RISK-KEEP] model 74%
+Totals adds:
+  · OVER 147.5 (UTM @ EKU) [RISK-KEEP] O 9/9 pacePF≈178.1
+  · OVER 142.5 (CARK @ HOU) [LEAN] O 8/8 pacePF≈174.1
+  · UNDER 154.5 (HC @ NE) [LEAN] U 8/8 pacePF≈137.5
+  · OVER 140.5 (PAC @ NEV) [LEAN] O 8/8 pacePF≈159.1
+Prop adds (confirm HR):
+  · Zyree Collins O10.5 PTS (APSU) 7/7
+  · Roger Fabrega Urpina O3.5 AST (FRES) 7/7
+  · Ross Candelino O10.5 PTS (FRES) 7/7
+  · Tylis Jordan O10.5 PTS (GT) 7/7

@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-02",
+  "method": "web_mirror_no_api_key",
+  "generated_at": "2026-12-02T23:15:54.226663+00:00",
+  "game_lines": [
+    {
+      "source": "agentbets",
+      "book": "hardrockbet",
+      "sport": "ncaab",
+      "game": "Harvard Crimson @ New Hampshire Wildcats",
+      "when": "Dec 2, 6:00 PM EST",
+      "away_ml": "-240",
+      "home_ml": "+190",
+      "home_spread": "+5.5 (-110)",
+      "total": "132.5 (-110 / -110)",
+      "hr_confirmed": true
+    },
+    {
+      "source": "agentbets",
+      "book": "hardrockbet",
+      "sport": "ncaab",
+      "game": "Massachusetts Minutemen @ Eastern Michigan Eagles",
+      "when": "Dec 2, 6:30 PM EST",
+      "away_ml": "+115",
+      "home_ml": "\u2605",
+      "home_spread": "-145",
+      "total": "-1.5 (-120)",
+      "hr_confirmed": true
+    }
+  ],
+  "hr_props": [],
+  "other_props_research_only": [],
+  "gaps": [
+    "soft alt ladders",
+    "SGP prices",
+    "live micros",
+    "most HR props not shown as best price on dynatyze"
+  ]
+}

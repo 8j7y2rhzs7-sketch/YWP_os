@@ -1,0 +1,142 @@
+WEDNESDAY ALL-SPORTS THOROUGH — 2026-12-02 03:47 ET
+GATE PASS date=20261202 sheets_ok=2722/2722 exhaustive
+Posted mains: 546 · Graded: 546 · unmatched: 0 · injuries_tagged: 97
+NFL/NCAAF: none · pass_hostile: none · all NBA/NHL indoor
+
+=== STATUS NBA ===
+  [Scheduled] MEM @ DET | DET -7.5 O/U=217.5
+  [Scheduled] DEN @ PHI | DEN -6.5 O/U=226.5
+  [Scheduled] CHA @ BOS | BOS -12.5 O/U=206.5
+  [Scheduled] ORL @ DAL | DAL -1.5 O/U=218.5
+  [Scheduled] NY @ MIL | NY -8.5 O/U=221.5
+  [Scheduled] LAL @ NO | LAL -9.5 O/U=229.5
+  [Scheduled] BKN @ OKC | OKC -11.5 O/U=221.5
+  [Scheduled] IND @ ATL | ATL -6.5 O/U=228.5
+  [Scheduled] TOR @ SA | SA -13.5 O/U=216.5
+  [Scheduled] SAC @ PHX | PHX -10.5 O/U=224.5
+  [Scheduled] MIN @ LAC | MIN -4.5 O/U=216.5
+=== STATUS NHL ===
+  [Scheduled] TB @ MTL | MTL -135 O/U=5.5
+  [Scheduled] PIT @ STL | STL -142 O/U=6.5
+  [Scheduled] WPG @ UTA | UTAH -130 O/U=6.5
+
+=== BAN OUT ===
+  (none on posted-main tags — still scrub live injury before place)
+=== BAN GTD ===
+  BAN_GTD Christian Braun
+  BAN_GTD Herbert Jones
+  BAN_GTD Jaime Jaquez Jr.
+  BAN_GTD Julian Champagnie
+  BAN_GTD Matisse Thybulle
+  BAN_GTD Trey Murphy III
+  BAN_GTD Yves Missi
+
+=== KEEP HOOK (PRIMARY max) ===
+  7/7 VJ Edgecombe O4.5 AST — team=PHI id=5124612 cush=0.5 L=[6.0, 7.0, 7.0, 5.0, 7.0, 6.0, 6.0]
+  7/7 Moussa Diabaté O1.5 AST — team=CHA id=4433249 cush=0.5 L=[6.0, 2.0, 3.0, 2.0, 2.0, 2.0, 2.0]
+  7/7 Kyle Kuzma O1.5 3PT — team=MIL id=3134907 cush=0.5 L=[2.0, 3.0, 3.0, 2.0, 2.0, 2.0, 3.0]
+  7/7 Aday Mara O9.5 PA — team=OKC id=5174983 cush=0.5 L=[24.0, 18.0, 19.0, 10.0, 13.0, 12.0, 21.0]
+
+=== CLEAN KEEP (from grade scrub) ===
+  7/7 Maxime Raynaud O4.5 REB — SAC @ PHX — id=4898371 cush=2.5 (~32 mpg)
+  7/7 Aday Mara O8.5 PTS — OKC vs BKN — id=5174983 cush=1.5 (~25 mpg)
+  7/7 Moussa Diabate O11.5 RA — CHA @ BOS — id=4433249 cush=1.5
+
+=== RISK-KEEP CLEAR (top) ===
+  6/7 Scottie Barnes O24.5 PTS — team=TOR id=4433134 miss=[20.0]
+  6/7 Zion Williamson O21.5 PTS — team=NO id=4395628 miss=[16.0]
+  6/7 Naz Reid O14.5 PTS — team=CHA id=4396971 miss=[12.0]
+  6/7 Neemias Queta O8.5 PTS — team=BOS id=4397424 miss=[6.0]
+  6/7 Maxime Raynaud O7.5 PTS — team=SAC id=4898371 miss=[6.0]
+  6/7 Moussa Diabaté O6.5 PTS — team=CHA id=4433249 miss=[5.0]
+  6/7 Moussa Diabaté O9.5 REB — team=CHA id=4433249 miss=[7.0]
+  6/7 Zion Williamson O5.5 REB — team=NO id=4395628 miss=[4.0]
+  6/7 Kenrich Williams O3.5 REB — team=OKC id=3133626 miss=[2.0]
+  6/7 Brandon Miller O2.5 AST — team=CHA id=4433287 miss=[1.0]
+  6/7 Grayson Allen O2.5 AST — team=CHA id=3135045 miss=[2.0]
+  6/7 Bennett Stirtz O1.5 AST — team=OKC id=5241364 miss=[0.0]
+  6/7 Aday Mara O1.5 AST — team=OKC id=5174983 miss=[0.0]
+  6/7 Nickeil Alexander-Walker O19.5 PR — team=ATL id=4278039 miss=[19.0]
+  6/7 Moussa Diabaté O15.5 PR — team=CHA id=4433249 miss=[14.0]
+  6/7 Aday Mara O14.5 PR — team=OKC id=5174983 miss=[13.0]
+  6/7 Naz Reid O17.5 PA — team=CHA id=4396971 miss=[15.0]
+  6/7 Neemias Queta O11.5 PA — team=BOS id=4397424 miss=[10.0]
+  6/7 Jayson Tatum O13.5 RA — team=BOS id=4065648 miss=[11.0]
+  6/7 Aday Mara O7.5 RA — team=OKC id=5174983 miss=[3.0]
+  6/7 Anthony Black O6.5 RA — team=ORL id=4712849 miss=[6.0]
+  6/7 Kenrich Williams O5.5 RA — team=OKC id=3133626 miss=[5.0]
+  6/7 Egor Dëmin O4.5 RA — team=BKN id=5175643 miss=[2.0]
+
+=== NHL SOFT SOG O1.5 ===
+  10/10 Kyle Connor O1.5 SOG — team=WPG id=3899952 miss=[] L=[4, 3, 9, 2, 2, 2, 2, 8, 4, 4]
+  9/10 Dylan Larkin O1.5 SOG — team=MTL id=3114755 miss=[1.0] L=[2, 2, 4, 3, 4, 6, 2, 6, 1, 2]
+  9/10 Vincent Trocheck O1.5 SOG — team=UTA id=2563036 miss=[1.0] L=[2, 4, 2, 2, 3, 1, 3, 4, 4, 2]
+RULE: BAN O2.5 climbs · BAN goalie
+
+=== NBA L10 SOFT FLOORS (top) ===
+  10/10 Shai Gilgeous-Alexander 26+ PTS (O25.5) — team=OKC id=4278073
+  10/10 Luka Doncic 25+ PTS (O24.5) — team=LAL id=3945274
+  10/10 Jayson Tatum 20+ PTS (O19.5) — team=BOS id=4065648
+  10/10 Jalen Brunson 19+ PTS (O18.5) — team=NY id=3934672
+  10/10 Austin Reaves 18+ PTS (O17.5) — team=LAL id=4066457
+  10/10 Julius Randle 17+ PTS (O16.5) — team=BKN id=3064514
+  10/10 Nikola Jokic 17+ PTS (O16.5) — team=DEN id=3112335
+  10/10 Scottie Barnes 17+ PTS (O16.5) — team=TOR id=4433134
+  10/10 Franz Wagner 16+ PTS (O15.5) — team=ORL id=4566434
+  10/10 Nickeil Alexander-Walker 16+ PTS (O15.5) — team=ATL id=4278039
+  10/10 Zion Williamson 16+ PTS (O15.5) — team=NO id=4395628
+  10/10 Cedric Coward 14+ PTS (O13.5) — team=MEM id=4903027
+  10/10 Jamal Murray 14+ PTS (O13.5) — team=DEN id=3936299
+  10/10 Tyrese Maxey 14+ PTS (O13.5) — team=PHI id=4431678
+  10/10 Devin Booker 13+ PTS (O12.5) — team=PHX id=3136193
+  10/10 Cooper Flagg 12+ PTS (O11.5) — team=DAL id=5041939
+  10/10 Darius Acuff Jr. 12+ PTS (O11.5) — team=SAC id=5142620
+  10/10 Jalen Johnson 12+ PTS (O11.5) — team=ATL id=4701230
+  10/10 Karl-Anthony Towns 12+ PTS (O11.5) — team=NY id=3136195
+  10/10 Naz Reid 12+ PTS (O11.5) — team=CHA id=4396971
+  10/10 Victor Wembanyama 12+ PTS (O11.5) — team=SA id=5104157
+  10/10 Zach LaVine 12+ PTS (O11.5) — team=SAC id=3064440
+  10/10 Immanuel Quickley 11+ PTS (O10.5) — team=TOR id=4395724
+  10/10 Pascal Siakam 11+ PTS (O10.5) — team=IND id=3149673
+  10/10 Ty Jerome 11+ PTS (O10.5) — team=MEM id=4065733
+
+=== LIST 1 DIFFICULT ===
+  · Kuzma O1.5 3PT — hook but threes variance · not SAFE
+  · Big NBA spreads (BOS/SA/OKC/PHX -10+) — ML not cover
+  · ORL @ DAL -1.5 coin-flip
+  · NHL O2.5+ SOG climbs
+  · WPG @ UTA total 6.5 — no soft Over spine without process
+
+=== LIST 2 BETTER ===
+  · Connor O1.5 SOG 10/10 — WPG @ UTA
+  · Larkin O1.5 SOG 9/10 — MTL vs TB
+  · Raynaud O4.5 REB 7/7 — SAC @ PHX
+  · Mara O8.5 PTS 7/7 — OKC vs BKN
+  · Diabate O11.5 RA 7/7 — CHA @ BOS
+  · Edgecombe O4.5 AST 7/7 hook — PHI vs DEN
+  · OKC ML · NY ML · LAL ML
+
+=== SAFE ===
+1. Kyle Connor O1.5 SOG — WPG @ UTA — id=3899952 — 10/10
+2. Dylan Larkin O1.5 SOG — MTL vs TB — id=3114755 — 9/10
+3. OKC ML — vs BKN (−11.5 → ML)
+4. Maxime Raynaud O4.5 REB — SAC @ PHX — id=4898371 — 7/7
+
+=== PRIMARY ===
+VJ Edgecombe O4.5 AST · Aday Mara O8.5 PTS · Diabate O11.5 RA · Kuzma O1.5 3PT (max)
+
+=== BANGERS ===
+Edgecombe AST · Mara PTS · Diabate RA · Connor SOG · OKC -11.5 cover RISK · NY -8.5 RISK · Trocheck O1.5 SOG
+
+=== CLEAN SLIPS ===
+SAFE3: Connor O1.5 · Larkin O1.5 · OKC ML
+MIX5: SAFE3 + Raynaud O4.5 REB + Edgecombe O4.5 AST
+PRIMARY3: Edgecombe O4.5 AST · Mara O8.5 PTS · Diabate O11.5 RA
+UPSIDE3: Kuzma O1.5 3PT · OKC ML · Trocheck O1.5 SOG
+
+DONE CHECK
+- require_gate: PASS date=20261202 sheets_ok=2722/2722
+- GATE_TODAY.json date=20261202 status=PASS
+- sheets_path=/cursor/stores/self/betting/GATE_SHEETS_20261202.json
+- BANGERS section: yes · athlete_ids: yes · thorough: yes
+- game_conditions: PASS pass_hostile=none
