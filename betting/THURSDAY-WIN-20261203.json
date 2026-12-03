@@ -1,0 +1,3365 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T23:39:55.332015+00:00",
+  "method": "post-NEB win board: NBA+NHL+EPL+NCAAM CASH3",
+  "nba": [
+    {
+      "sport": "NBA",
+      "game": "WSH @ MIA",
+      "names": "Washington Wizards @ Miami Heat",
+      "start": "2026-12-04T00:30Z",
+      "tip": "7:30 PM ET",
+      "details": "MIA -10.5",
+      "ou": 232.5,
+      "ml": {
+        "away": "+348",
+        "home": "-449"
+      },
+      "model": {
+        "home": 76.3,
+        "away": 23.7,
+        "fav": "MIA",
+        "pct": 76.3
+      },
+      "form": {
+        "fav_w": 9,
+        "dog_w": 3,
+        "fav_cover": "3/10",
+        "dog_cover": "4/10",
+        "away_l5": [
+          4,
+          20,
+          -15,
+          -25,
+          -12
+        ],
+        "home_l5": [
+          10,
+          -7,
+          3,
+          5,
+          5
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 6,
+        "n": 10,
+        "pace": 232.10000000000002
+      },
+      "plays": [
+        {
+          "pick": "WSH +15.5",
+          "tag": "RISK-KEEP",
+          "kind": "dog_alt",
+          "why": "posted MIA -10.5; L10 dog would cover +15.5 in 7/10; fav blew +15.5 only 2/10"
+        },
+        {
+          "pick": "MIA ML",
+          "tag": "LEAN",
+          "kind": "chalk_ml",
+          "why": "model 76% \u2014 ML over \u221210.5"
+        }
+      ],
+      "props": [
+        {
+          "player": "AJ Dybantsa",
+          "team": "WSH",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "7/7",
+          "l": [
+            6.0,
+            6.0,
+            11.0,
+            8.0,
+            10.0,
+            12.0,
+            5.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "AJ Dybantsa",
+          "team": "WSH",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "l": [
+            17.0,
+            16.0,
+            20.0,
+            16.0,
+            20.0,
+            23.0,
+            21.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Anthony Davis",
+          "team": "WSH",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "l": [
+            20.0,
+            33.0,
+            22.0,
+            36.0,
+            25.0,
+            23.0,
+            14.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Davion Mitchell",
+          "team": "MIA",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "l": [
+            9.0,
+            9.0,
+            9.0,
+            10.0,
+            3.0,
+            6.0,
+            10.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Davion Mitchell",
+          "team": "MIA",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "l": [
+            16.0,
+            14.0,
+            12.0,
+            20.0,
+            14.0,
+            24.0,
+            16.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Giannis Antetokounmpo",
+          "team": "MIA",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "l": [
+            5.0,
+            4.0,
+            3.0,
+            4.0,
+            9.0,
+            6.0,
+            8.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Giannis Antetokounmpo",
+          "team": "MIA",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "7/7",
+          "l": [
+            9.0,
+            9.0,
+            23.0,
+            14.0,
+            14.0,
+            13.0,
+            14.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Giannis Antetokounmpo",
+          "team": "MIA",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "l": [
+            27.0,
+            36.0,
+            22.0,
+            32.0,
+            27.0,
+            20.0,
+            34.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Kyshawn George",
+          "team": "WSH",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "l": [
+            13.0,
+            13.0,
+            24.0,
+            24.0,
+            11.0,
+            20.0,
+            18.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Trae Young",
+          "team": "WSH",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "l": [
+            7.0,
+            7.0,
+            12.0,
+            11.0,
+            5.0,
+            8.0,
+            12.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Trae Young",
+          "team": "WSH",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "l": [
+            26.0,
+            19.0,
+            17.0,
+            11.0,
+            16.0,
+            11.0,
+            13.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "AJ Dybantsa",
+          "team": "WSH",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "6/7",
+          "l": [
+            4.0,
+            3.0,
+            7.0,
+            6.0,
+            6.0,
+            2.0,
+            3.0
+          ],
+          "miss": [
+            2.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NBA",
+      "game": "CLE @ CHI",
+      "names": "Cleveland Cavaliers @ Chicago Bulls",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "CLE -4.5",
+      "ou": 235.5,
+      "ml": {
+        "away": "-179",
+        "home": "+150"
+      },
+      "model": {
+        "home": 38.9,
+        "away": 61.1,
+        "fav": "CLE",
+        "pct": 61.1
+      },
+      "form": {
+        "fav_w": 4,
+        "dog_w": 7,
+        "fav_cover": "4/10",
+        "dog_cover": "8/10",
+        "away_l5": [
+          9,
+          -14,
+          -19,
+          -5,
+          -17
+        ],
+        "home_l5": [
+          -6,
+          14,
+          2,
+          1,
+          6
+        ]
+      },
+      "total_stats": {
+        "O": 5,
+        "U": 5,
+        "n": 10,
+        "pace": 236.7
+      },
+      "plays": [
+        {
+          "pick": "CLE ML",
+          "tag": "LEAN",
+          "kind": "small_ml",
+          "why": "model 61% on 4.5 board \u2014 ML not spread"
+        }
+      ],
+      "props": [
+        {
+          "player": "Caleb Wilson",
+          "team": "CHI",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "7/7",
+          "l": [
+            5.0,
+            5.0,
+            5.0,
+            7.0,
+            5.0,
+            6.0,
+            5.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Donovan Mitchell",
+          "team": "CLE",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "l": [
+            3.0,
+            9.0,
+            4.0,
+            5.0,
+            3.0,
+            3.0,
+            4.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Donovan Mitchell",
+          "team": "CLE",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "l": [
+            27.0,
+            27.0,
+            30.0,
+            28.0,
+            20.0,
+            34.0,
+            39.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Evan Mobley",
+          "team": "CLE",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "l": [
+            3.0,
+            3.0,
+            5.0,
+            4.0,
+            3.0,
+            4.0,
+            3.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "James Harden",
+          "team": "CLE",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "l": [
+            9.0,
+            5.0,
+            5.0,
+            6.0,
+            9.0,
+            10.0,
+            8.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Josh Giddey",
+          "team": "CHI",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "l": [
+            12.0,
+            7.0,
+            11.0,
+            22.0,
+            7.0,
+            9.0,
+            8.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Matas Buzelis",
+          "team": "CHI",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "7/7",
+          "l": [
+            5.0,
+            7.0,
+            5.0,
+            6.0,
+            5.0,
+            5.0,
+            5.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Norman Powell",
+          "team": "CHI",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "l": [
+            16.0,
+            17.0,
+            27.0,
+            24.0,
+            33.0,
+            12.0,
+            18.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Tre Jones",
+          "team": "CHI",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "l": [
+            7.0,
+            8.0,
+            8.0,
+            9.0,
+            4.0,
+            7.0,
+            6.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Caleb Wilson",
+          "team": "CHI",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "6/7",
+          "l": [
+            15.0,
+            18.0,
+            5.0,
+            24.0,
+            23.0,
+            20.0,
+            17.0
+          ],
+          "miss": [
+            5.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Evan Mobley",
+          "team": "CLE",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "6/7",
+          "l": [
+            5.0,
+            2.0,
+            9.0,
+            6.0,
+            10.0,
+            7.0,
+            5.0
+          ],
+          "miss": [
+            2.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Evan Mobley",
+          "team": "CLE",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "6/7",
+          "l": [
+            10.0,
+            9.0,
+            12.0,
+            22.0,
+            16.0,
+            16.0,
+            27.0
+          ],
+          "miss": [
+            9.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NBA",
+      "game": "UTAH @ POR",
+      "names": "Utah Jazz @ Portland Trail Blazers",
+      "start": "2026-12-04T03:00Z",
+      "tip": "10:00 PM ET",
+      "details": "POR -10.5",
+      "ou": 226.5,
+      "ml": {
+        "away": "+342",
+        "home": "-440"
+      },
+      "model": {
+        "home": 81.4,
+        "away": 18.6,
+        "fav": "POR",
+        "pct": 81.4
+      },
+      "form": {
+        "fav_w": 6,
+        "dog_w": 4,
+        "fav_cover": "3/10",
+        "dog_cover": "8/10",
+        "away_l5": [
+          -2,
+          -15,
+          -13,
+          7,
+          4
+        ],
+        "home_l5": [
+          17,
+          5,
+          22,
+          3,
+          -9
+        ]
+      },
+      "total_stats": {
+        "O": 4,
+        "U": 6,
+        "n": 10,
+        "pace": 222.2
+      },
+      "plays": [
+        {
+          "pick": "UTAH +15.5",
+          "tag": "RISK-KEEP",
+          "kind": "dog_alt",
+          "why": "posted POR -10.5; L10 dog would cover +15.5 in 10/10; fav blew +15.5 only 2/10"
+        },
+        {
+          "pick": "POR ML",
+          "tag": "LEAN",
+          "kind": "chalk_ml",
+          "why": "model 81% \u2014 ML over \u221210.5"
+        }
+      ],
+      "props": [
+        {
+          "player": "Donovan Clingan",
+          "team": "POR",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "7/7",
+          "l": [
+            13.0,
+            13.0,
+            12.0,
+            8.0,
+            18.0,
+            13.0,
+            13.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Ja Morant",
+          "team": "POR",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "6/6",
+          "l": [
+            3.0,
+            10.0,
+            3.0,
+            4.0,
+            7.0,
+            8.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Ja Morant",
+          "team": "POR",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "6/6",
+          "l": [
+            12.0,
+            24.0,
+            14.0,
+            23.0,
+            12.0,
+            14.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Jrue Holiday",
+          "team": "POR",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "l": [
+            10.0,
+            20.0,
+            12.0,
+            11.0,
+            18.0,
+            13.0,
+            22.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Keyonte George",
+          "team": "UTAH",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "l": [
+            18.0,
+            32.0,
+            25.0,
+            14.0,
+            15.0,
+            14.0,
+            30.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Ace Bailey",
+          "team": "UTAH",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "6/7",
+          "l": [
+            6.0,
+            6.0,
+            3.0,
+            5.0,
+            5.0,
+            7.0,
+            8.0
+          ],
+          "miss": [
+            3.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Damian Lillard",
+          "team": "POR",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "6/7",
+          "l": [
+            7.0,
+            5.0,
+            3.0,
+            0.0,
+            5.0,
+            4.0,
+            6.0
+          ],
+          "miss": [
+            0.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Damian Lillard",
+          "team": "POR",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "6/7",
+          "l": [
+            29.0,
+            18.0,
+            15.0,
+            33.0,
+            25.0,
+            9.0,
+            29.0
+          ],
+          "miss": [
+            9.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Darryn Peterson",
+          "team": "UTAH",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "6/7",
+          "l": [
+            4.0,
+            2.0,
+            3.0,
+            5.0,
+            5.0,
+            8.0,
+            3.0
+          ],
+          "miss": [
+            2.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Darryn Peterson",
+          "team": "UTAH",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "6/7",
+          "l": [
+            19.0,
+            19.0,
+            20.0,
+            13.0,
+            6.0,
+            20.0,
+            11.0
+          ],
+          "miss": [
+            6.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Deni Avdija",
+          "team": "POR",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "6/7",
+          "l": [
+            7.0,
+            0.0,
+            7.0,
+            7.0,
+            7.0,
+            5.0,
+            4.0
+          ],
+          "miss": [
+            0.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Deni Avdija",
+          "team": "POR",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "6/7",
+          "l": [
+            15.0,
+            7.0,
+            7.0,
+            12.0,
+            3.0,
+            9.0,
+            8.0
+          ],
+          "miss": [
+            3.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    }
+  ],
+  "nhl": [
+    {
+      "sport": "NHL",
+      "game": "FLA @ TOR",
+      "names": "Florida Panthers @ Toronto Maple Leafs",
+      "start": "2026-12-04T00:00Z",
+      "tip": "7:00 PM ET",
+      "details": "FLA -155",
+      "ou": 6.5,
+      "ml": {
+        "away": "-155",
+        "home": "+130"
+      },
+      "form": {
+        "away_w": 7,
+        "home_w": 3,
+        "away_gd": 0.9,
+        "home_gd": -0.8,
+        "away_l5": [
+          1,
+          2,
+          1,
+          -1,
+          3
+        ],
+        "home_l5": [
+          -1,
+          2,
+          2,
+          -1,
+          1
+        ]
+      },
+      "plays": [
+        {
+          "pick": "FLA ML",
+          "tag": "RISK-KEEP",
+          "kind": "form_ml",
+          "why": "form edge away W7/10 home W3/10"
+        },
+        {
+          "pick": "TOR +1.5",
+          "tag": "LEAN",
+          "kind": "soft_pl",
+          "why": "near-pickem board dog TOR +1.5"
+        }
+      ],
+      "props": [
+        {
+          "player": "Matthew Tkachuk",
+          "team": "FLA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            0.0,
+            3.0,
+            2.0,
+            7.0,
+            4.0,
+            3.0
+          ],
+          "miss": [
+            0.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "NJ @ OTT",
+      "names": "New Jersey Devils @ Ottawa Senators",
+      "start": "2026-12-04T00:00Z",
+      "tip": "7:00 PM ET",
+      "details": "OTT -142",
+      "ou": 5.5,
+      "ml": {
+        "away": "+120",
+        "home": "-142"
+      },
+      "form": {
+        "away_w": 7,
+        "home_w": 7,
+        "away_gd": 0.8,
+        "home_gd": 0.9,
+        "away_l5": [
+          1,
+          1,
+          2,
+          1,
+          3
+        ],
+        "home_l5": [
+          1,
+          -2,
+          4,
+          -1,
+          1
+        ]
+      },
+      "plays": [
+        {
+          "pick": "NJ +1.5",
+          "tag": "LEAN",
+          "kind": "soft_pl",
+          "why": "near-pickem board dog NJ +1.5"
+        },
+        {
+          "pick": "OVER 5.5",
+          "tag": "LEAN",
+          "kind": "total",
+          "why": "proxy O 8/10 avg\u22486.65"
+        }
+      ],
+      "props": [
+        {
+          "player": "Timo Meier",
+          "team": "NJ",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "l": [
+            4.0,
+            3.0,
+            5.0,
+            2.0,
+            5.0,
+            3.0,
+            3.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Jack Hughes",
+          "team": "NJ",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            4.0,
+            7.0,
+            3.0,
+            5.0,
+            0.0,
+            2.0,
+            4.0
+          ],
+          "miss": [
+            0.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "COL @ DET",
+      "names": "Colorado Avalanche @ Detroit Red Wings",
+      "start": "2026-12-04T00:00Z",
+      "tip": "7:00 PM ET",
+      "details": "COL -142",
+      "ou": 5.5,
+      "ml": {
+        "away": "-142",
+        "home": "+120"
+      },
+      "form": {
+        "away_w": 8,
+        "home_w": 3,
+        "away_gd": 2.3,
+        "home_gd": -0.5,
+        "away_l5": [
+          4,
+          6,
+          1,
+          3,
+          3
+        ],
+        "home_l5": [
+          -1,
+          4,
+          2,
+          -1,
+          -2
+        ]
+      },
+      "plays": [
+        {
+          "pick": "COL ML",
+          "tag": "RISK-KEEP",
+          "kind": "form_ml",
+          "why": "form edge away W8/10 home W3/10"
+        },
+        {
+          "pick": "DET +1.5",
+          "tag": "LEAN",
+          "kind": "soft_pl",
+          "why": "near-pickem board dog DET +1.5"
+        }
+      ],
+      "props": [
+        {
+          "player": "Alex DeBrincat",
+          "team": "DET",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "l": [
+            5.0,
+            2.0,
+            2.0,
+            2.0,
+            6.0,
+            5.0,
+            3.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Artturi Lehkonen",
+          "team": "COL",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "l": [
+            3.0,
+            4.0,
+            5.0,
+            2.0,
+            2.0,
+            2.0,
+            3.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Martin Necas",
+          "team": "COL",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            5.0,
+            3.0,
+            2.0,
+            3.0,
+            1.0,
+            2.0,
+            2.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Brock Nelson",
+          "team": "COL",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            3.0,
+            4.0,
+            2.0,
+            5.0,
+            2.0,
+            1.0,
+            3.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "SJ @ NYR",
+      "names": "San Jose Sharks @ New York Rangers",
+      "start": "2026-12-04T00:00Z",
+      "tip": "7:00 PM ET",
+      "details": "NYR -175",
+      "ou": 6.5,
+      "ml": {
+        "away": "+145",
+        "home": "-175"
+      },
+      "form": {
+        "away_w": 4,
+        "home_w": 5,
+        "away_gd": -1.3,
+        "home_gd": -0.5,
+        "away_l5": [
+          -3,
+          -7,
+          3,
+          -3,
+          -3
+        ],
+        "home_l5": [
+          -3,
+          -4,
+          -1,
+          1,
+          -5
+        ]
+      },
+      "plays": [
+        {
+          "pick": "SJ +1.5",
+          "tag": "LEAN",
+          "kind": "soft_pl",
+          "why": "near-pickem board dog SJ +1.5"
+        }
+      ],
+      "props": [
+        {
+          "player": "Alexis Lafreniere",
+          "team": "NYR",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            3.0,
+            2.0,
+            4.0,
+            0.0,
+            3.0,
+            3.0,
+            2.0
+          ],
+          "miss": [
+            0.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Pavel Dorofeyev",
+          "team": "NYR",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            4.0,
+            3.0,
+            6.0,
+            3.0,
+            4.0,
+            1.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Macklin Celebrini",
+          "team": "SJ",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            5.0,
+            6.0,
+            4.0,
+            2.0,
+            1.0,
+            3.0,
+            5.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "CBJ @ CAR",
+      "names": "Columbus Blue Jackets @ Carolina Hurricanes",
+      "start": "2026-12-04T00:00Z",
+      "tip": "7:00 PM ET",
+      "details": "CAR -305",
+      "ou": 5.5,
+      "ml": {
+        "away": "+245",
+        "home": "-305"
+      },
+      "form": {
+        "away_w": 3,
+        "home_w": 9,
+        "away_gd": -0.9,
+        "home_gd": 2.9,
+        "away_l5": [
+          1,
+          -1,
+          -1,
+          -2,
+          2
+        ],
+        "home_l5": [
+          3,
+          3,
+          2,
+          1,
+          5
+        ]
+      },
+      "plays": [
+        {
+          "pick": "CBJ +1.5",
+          "tag": "LEAN",
+          "kind": "soft_pl",
+          "why": "mega chalk CAR -305 \u2014 prefer dog PL; chalk L10 9/10 dog 3/10"
+        }
+      ],
+      "props": [
+        {
+          "player": "Matthew Knies",
+          "team": "CBJ",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            0.0,
+            3.0,
+            2.0,
+            5.0,
+            4.0,
+            2.0
+          ],
+          "miss": [
+            0.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Seth Jarvis",
+          "team": "CAR",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            4.0,
+            5.0,
+            4.0,
+            3.0,
+            2.0,
+            1.0,
+            2.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "NYI @ PHI",
+      "names": "New York Islanders @ Philadelphia Flyers",
+      "start": "2026-12-04T00:30Z",
+      "tip": "7:30 PM ET",
+      "details": "NYI -112",
+      "ou": 5.5,
+      "ml": {
+        "away": "-112",
+        "home": "-108"
+      },
+      "form": {
+        "away_w": 6,
+        "home_w": 5,
+        "away_gd": 0.6,
+        "home_gd": -0.3,
+        "away_l5": [
+          -2,
+          1,
+          -2,
+          1,
+          -3
+        ],
+        "home_l5": [
+          1,
+          -4,
+          3,
+          -1,
+          -1
+        ]
+      },
+      "plays": [
+        {
+          "pick": "PHI +1.5",
+          "tag": "LEAN",
+          "kind": "soft_pl",
+          "why": "near-pickem board dog PHI +1.5"
+        },
+        {
+          "pick": "OVER 5.5",
+          "tag": "LEAN",
+          "kind": "total",
+          "why": "proxy O 8/10 avg\u22486.45"
+        }
+      ],
+      "props": [
+        {
+          "player": "Mathew Barzal",
+          "team": "NYI",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            3.0,
+            3.0,
+            2.0,
+            3.0,
+            2.0,
+            1.0,
+            4.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "CHI @ NSH",
+      "names": "Chicago Blackhawks @ Nashville Predators",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "NSH -198",
+      "ou": 5.5,
+      "ml": {
+        "away": "+164",
+        "home": "-198"
+      },
+      "form": {
+        "away_w": 8,
+        "home_w": 6,
+        "away_gd": 1.0,
+        "home_gd": 0.2,
+        "away_l5": [
+          3,
+          2,
+          1,
+          1,
+          1
+        ],
+        "home_l5": [
+          1,
+          2,
+          -1,
+          1,
+          -1
+        ]
+      },
+      "plays": [
+        {
+          "pick": "NSH ML",
+          "tag": "LEAN",
+          "kind": "priced_ml",
+          "why": "NSH -198 L10 6/10 \u2014 RISK only, not SAFE spine"
+        },
+        {
+          "pick": "CHI +1.5",
+          "tag": "RISK-KEEP",
+          "kind": "soft_pl",
+          "why": "dog PL vs -198; dog L10 8/10"
+        }
+      ],
+      "props": [
+        {
+          "player": "Connor Bedard",
+          "team": "CHI",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            3.0,
+            2.0,
+            1.0,
+            4.0,
+            4.0,
+            4.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Patrick Kane",
+          "team": "CHI",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            1.0,
+            3.0,
+            7.0,
+            2.0,
+            2.0,
+            3.0,
+            4.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Filip Forsberg",
+          "team": "NSH",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            1.0,
+            2.0,
+            3.0,
+            3.0,
+            3.0,
+            3.0,
+            7.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Roman Josi",
+          "team": "NSH",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            5.0,
+            2.0,
+            1.0,
+            3.0,
+            2.0,
+            3.0,
+            4.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "BUF @ CGY",
+      "names": "Buffalo Sabres @ Calgary Flames",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "BUF -155",
+      "ou": 6.5,
+      "ml": {
+        "away": "-155",
+        "home": "+130"
+      },
+      "form": {
+        "away_w": 3,
+        "home_w": 4,
+        "away_gd": -0.3,
+        "home_gd": -0.4,
+        "away_l5": [
+          -1,
+          4,
+          4,
+          -3,
+          -1
+        ],
+        "home_l5": [
+          -1,
+          3,
+          -2,
+          -1,
+          2
+        ]
+      },
+      "plays": [
+        {
+          "pick": "CGY +1.5",
+          "tag": "LEAN",
+          "kind": "soft_pl",
+          "why": "near-pickem board dog CGY +1.5"
+        }
+      ],
+      "props": [
+        {
+          "player": "Jack Quinn",
+          "team": "BUF",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "l": [
+            5.0,
+            4.0,
+            4.0,
+            3.0,
+            2.0,
+            3.0,
+            5.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Aydar Suniev",
+          "team": "CGY",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            1.0,
+            2.0,
+            2.0,
+            2.0,
+            3.0,
+            2.0,
+            2.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Matt Coronato",
+          "team": "CGY",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            4.0,
+            5.0,
+            2.0,
+            7.0,
+            4.0,
+            0.0
+          ],
+          "miss": [
+            0.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "WSH @ EDM",
+      "names": "Washington Capitals @ Edmonton Oilers",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "EDM -118",
+      "ou": 6.5,
+      "ml": {
+        "away": "-102",
+        "home": "-118"
+      },
+      "form": {
+        "away_w": 4,
+        "home_w": 5,
+        "away_gd": -0.4,
+        "home_gd": -0.1,
+        "away_l5": [
+          -2,
+          4,
+          -1,
+          3,
+          3
+        ],
+        "home_l5": [
+          -1,
+          -2,
+          -2,
+          1,
+          1
+        ]
+      },
+      "plays": [
+        {
+          "pick": "WSH +1.5",
+          "tag": "LEAN",
+          "kind": "soft_pl",
+          "why": "near-pickem board dog WSH +1.5"
+        }
+      ],
+      "props": [
+        {
+          "player": "Ryan Leonard",
+          "team": "WSH",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "l": [
+            2.0,
+            3.0,
+            3.0,
+            5.0,
+            2.0,
+            4.0,
+            3.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Boone Jenner",
+          "team": "WSH",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            3.0,
+            2.0,
+            4.0,
+            2.0,
+            3.0,
+            0.0
+          ],
+          "miss": [
+            0.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Aliaksei Protas",
+          "team": "WSH",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            2.0,
+            1.0,
+            5.0,
+            3.0,
+            2.0,
+            4.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Leon Draisaitl",
+          "team": "EDM",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            4.0,
+            2.0,
+            4.0,
+            1.0,
+            2.0,
+            4.0,
+            5.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Connor McDavid",
+          "team": "EDM",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            2.0,
+            2.0,
+            4.0,
+            2.0,
+            0.0,
+            2.0
+          ],
+          "miss": [
+            0.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "DAL @ SEA",
+      "names": "Dallas Stars @ Seattle Kraken",
+      "start": "2026-12-04T03:00Z",
+      "tip": "10:00 PM ET",
+      "details": "DAL -230",
+      "ou": 6.5,
+      "ml": {
+        "away": "-230",
+        "home": "+190"
+      },
+      "form": {
+        "away_w": 7,
+        "home_w": 3,
+        "away_gd": 0.2,
+        "home_gd": -0.7,
+        "away_l5": [
+          1,
+          -2,
+          -2,
+          3,
+          2
+        ],
+        "home_l5": [
+          1,
+          -2,
+          2,
+          -1,
+          -2
+        ]
+      },
+      "plays": [
+        {
+          "pick": "DAL ML",
+          "tag": "LEAN",
+          "kind": "priced_ml",
+          "why": "DAL -230 L10 7/10 \u2014 RISK only, not SAFE spine"
+        },
+        {
+          "pick": "SEA +1.5",
+          "tag": "LEAN",
+          "kind": "soft_pl",
+          "why": "dog PL vs -230; dog L10 3/10"
+        }
+      ],
+      "props": [
+        {
+          "player": "Wyatt Johnston",
+          "team": "DAL",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "l": [
+            6.0,
+            2.0,
+            3.0,
+            2.0,
+            3.0,
+            4.0,
+            2.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Matty Beniers",
+          "team": "SEA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            5.0,
+            2.0,
+            5.0,
+            6.0,
+            1.0,
+            3.0,
+            7.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Vince Dunn",
+          "team": "SEA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            0.0,
+            5.0,
+            2.0,
+            2.0,
+            3.0,
+            2.0
+          ],
+          "miss": [
+            0.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "UTA @ VGK",
+      "names": "Utah Mammoth @ Vegas Golden Knights",
+      "start": "2026-12-04T03:00Z",
+      "tip": "10:00 PM ET",
+      "details": "VGK -185",
+      "ou": 6.5,
+      "ml": {
+        "away": "+154",
+        "home": "-185"
+      },
+      "form": {
+        "away_w": 6,
+        "home_w": 4,
+        "away_gd": 0.1,
+        "home_gd": -0.1,
+        "away_l5": [
+          1,
+          1,
+          -3,
+          1,
+          1
+        ],
+        "home_l5": [
+          1,
+          2,
+          -3,
+          4,
+          -1
+        ]
+      },
+      "plays": [
+        {
+          "pick": "VGK ML",
+          "tag": "LEAN",
+          "kind": "priced_ml",
+          "why": "VGK -185 L10 4/10 \u2014 RISK only, not SAFE spine"
+        },
+        {
+          "pick": "UTA +1.5",
+          "tag": "RISK-KEEP",
+          "kind": "soft_pl",
+          "why": "dog PL vs -185; dog L10 6/10"
+        }
+      ],
+      "props": [
+        {
+          "player": "Vincent Trocheck",
+          "team": "UTA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            3.0,
+            2.0,
+            4.0,
+            2.0,
+            2.0,
+            3.0,
+            1.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Anders Lee",
+          "team": "UTA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            1.0,
+            5.0,
+            4.0,
+            5.0,
+            2.0,
+            3.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Jack Eichel",
+          "team": "VGK",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            4.0,
+            4.0,
+            3.0,
+            4.0,
+            4.0,
+            2.0,
+            1.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Tomas Hertl",
+          "team": "VGK",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            3.0,
+            2.0,
+            4.0,
+            1.0,
+            4.0,
+            2.0,
+            3.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "MIN @ LA",
+      "names": "Minnesota Wild @ Los Angeles Kings",
+      "start": "2026-12-04T03:00Z",
+      "tip": "10:00 PM ET",
+      "details": "MIN -148",
+      "ou": 5.5,
+      "ml": {
+        "away": "-148",
+        "home": "+124"
+      },
+      "form": {
+        "away_w": 6,
+        "home_w": 6,
+        "away_gd": 1.4,
+        "home_gd": 0.0,
+        "away_l5": [
+          3,
+          -1,
+          -1,
+          -1,
+          1
+        ],
+        "home_l5": [
+          -2,
+          1,
+          2,
+          1,
+          1
+        ]
+      },
+      "plays": [
+        {
+          "pick": "LA +1.5",
+          "tag": "LEAN",
+          "kind": "soft_pl",
+          "why": "near-pickem board dog LA +1.5"
+        }
+      ],
+      "props": [
+        {
+          "player": "Alex Laferriere",
+          "team": "LA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "l": [
+            7.0,
+            4.0,
+            3.0,
+            4.0,
+            2.0,
+            6.0,
+            2.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Joel Eriksson Ek",
+          "team": "MIN",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "l": [
+            3.0,
+            3.0,
+            5.0,
+            5.0,
+            4.0,
+            3.0,
+            2.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Blake Coleman",
+          "team": "MIN",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "l": [
+            3.0,
+            3.0,
+            4.0,
+            4.0,
+            2.0,
+            3.0,
+            2.0
+          ],
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Artemi Panarin",
+          "team": "LA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "l": [
+            2.0,
+            4.0,
+            2.0,
+            1.0,
+            5.0,
+            3.0,
+            3.0
+          ],
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    }
+  ],
+  "soccer": [
+    {
+      "sport": "EPL",
+      "game": "FUL @ TOT",
+      "names": "Fulham @ Tottenham Hotspur",
+      "start": "2026-12-03T20:00Z",
+      "tip": "3:00 PM ET",
+      "details": null,
+      "ou": null,
+      "state": "post",
+      "final": {
+        "away": 1,
+        "home": 1
+      },
+      "form": {
+        "away_gf": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          2,
+          0,
+          2
+        ],
+        "home_gf": [
+          0,
+          2,
+          2,
+          3,
+          1,
+          2,
+          0,
+          0,
+          0,
+          0
+        ],
+        "away_w": 2,
+        "home_w": 3
+      },
+      "plays": [
+        {
+          "pick": "FUL TT O0.5",
+          "tag": "GRADED-WIN",
+          "kind": "team_total",
+          "why": "FT 1-1"
+        },
+        {
+          "pick": "TOT TT O0.5",
+          "tag": "GRADED-WIN",
+          "kind": "team_total",
+          "why": "FT 1-1"
+        }
+      ]
+    }
+  ],
+  "ncaam": [
+    {
+      "sport": "NCAAM",
+      "game": "SDAK @ UNF",
+      "names": "South Dakota Coyotes @ North Florida Ospreys",
+      "start": "2026-12-04T00:00Z",
+      "tip": "7:00 PM ET",
+      "details": "SDAK -1.5",
+      "ou": 163.5,
+      "model": {
+        "home": 56.9,
+        "away": 43.1,
+        "fav": "UNF",
+        "pct": 56.9
+      },
+      "market": {
+        "fav": "SDAK",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": false
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "3/10",
+        "away_l5": [
+          -26,
+          1,
+          36,
+          52,
+          -12
+        ],
+        "home_l5": [
+          39,
+          12,
+          -14,
+          32,
+          4
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
+      "game": "JMU @ ELON",
+      "names": "James Madison Dukes @ Elon Phoenix",
+      "start": "2026-12-04T00:00Z",
+      "tip": "7:00 PM ET",
+      "details": "JMU -3.5",
+      "ou": 148.5,
+      "model": {
+        "home": 35.8,
+        "away": 64.2,
+        "fav": "JMU",
+        "pct": 64.2
+      },
+      "market": {
+        "fav": "JMU",
+        "line": -3.5,
+        "abs": 3.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "fav_cover": "6/8",
+        "away_l5": [
+          9,
+          18,
+          91,
+          24,
+          4
+        ],
+        "home_l5": [
+          -7,
+          -8,
+          23,
+          -22,
+          -24
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
+      "game": "COPP @ VCU",
+      "names": "Coppin State Eagles @ VCU Rams",
+      "start": "2026-12-04T00:00Z",
+      "tip": "7:00 PM ET",
+      "details": "VCU -30.5",
+      "ou": 139.5,
+      "model": {
+        "home": 98.5,
+        "away": 1.5,
+        "fav": "VCU",
+        "pct": 98.5
+      },
+      "market": {
+        "fav": "VCU",
+        "line": -30.5,
+        "abs": 30.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "fav_cover": "1/7",
+        "away_l5": [
+          -10,
+          -27,
+          -24,
+          -18,
+          79
+        ],
+        "home_l5": [
+          38,
+          6,
+          -6,
+          3,
+          2
+        ]
+      },
+      "plays": [
+        {
+          "pick": "VCU ML",
+          "tag": "LEAN",
+          "kind": "monster_ml",
+          "why": "model 98% \u2014 ML only, no \u226520.5 spine"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "BING @ LEM",
+      "names": "Binghamton Bearcats @ Le Moyne Dolphins",
+      "start": "2026-12-04T00:00Z",
+      "tip": "7:00 PM ET",
+      "details": "LEM -2.5",
+      "ou": 147.5,
+      "model": {
+        "home": 59.6,
+        "away": 40.4,
+        "fav": "LEM",
+        "pct": 59.6
+      },
+      "market": {
+        "fav": "LEM",
+        "line": -2.5,
+        "abs": 2.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "4/10",
+        "away_l5": [
+          -13,
+          -15,
+          21,
+          7,
+          -6
+        ],
+        "home_l5": [
+          -27,
+          10,
+          -4,
+          8,
+          -11
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
+      "game": "NIU @ GB",
+      "names": "Northern Illinois Huskies @ Green Bay Phoenix",
+      "start": "2026-12-04T00:30Z",
+      "tip": "7:30 PM ET",
+      "details": "GB -1.5",
+      "ou": 141.5,
+      "model": {
+        "home": 52.0,
+        "away": 47.9,
+        "fav": "GB",
+        "pct": 52.0
+      },
+      "market": {
+        "fav": "GB",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "4/9",
+        "away_l5": [
+          8,
+          -14,
+          18,
+          3,
+          4
+        ],
+        "home_l5": [
+          20,
+          -18,
+          -24,
+          5,
+          -8
+        ]
+      },
+      "plays": [
+        {
+          "pick": "PASS",
+          "tag": "PASS",
+          "kind": "coin",
+          "why": "coin GB -1.5 model 52% \u2014 NEB-night: no coins"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "MOST @ ARST",
+      "names": "Missouri State Bears @ Arkansas State Red Wolves",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "ARST -10.5",
+      "ou": 158.5,
+      "model": {
+        "home": 83.1,
+        "away": 16.9,
+        "fav": "ARST",
+        "pct": 83.1
+      },
+      "market": {
+        "fav": "ARST",
+        "line": -10.5,
+        "abs": 10.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 7,
+        "fav_cover": "3/9",
+        "away_l5": [
+          27,
+          9,
+          2,
+          -6,
+          -23
+        ],
+        "home_l5": [
+          31,
+          2,
+          25,
+          4,
+          3
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
+      "game": "GRAM @ HOW",
+      "names": "Grambling Tigers @ Howard Bison",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "HOW -8.5",
+      "ou": 144.5,
+      "model": {
+        "home": 73.9,
+        "away": 26.1,
+        "fav": "HOW",
+        "pct": 73.9
+      },
+      "market": {
+        "fav": "HOW",
+        "line": -8.5,
+        "abs": 8.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "3/8",
+        "away_l5": [
+          -29,
+          -3,
+          81,
+          1,
+          11
+        ],
+        "home_l5": [
+          13,
+          6,
+          -6,
+          28,
+          -8
+        ]
+      },
+      "plays": [
+        {
+          "pick": "HOW ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 74% \u2014 ML not spread spine"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "RGV @ NICH",
+      "names": "UT Rio Grande Valley Vaqueros @ Nicholls Colonels",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "RGV -2.5",
+      "ou": 140.5,
+      "model": {
+        "home": 53.8,
+        "away": 46.2,
+        "fav": "NICH",
+        "pct": 53.8
+      },
+      "market": {
+        "fav": "RGV",
+        "line": -2.5,
+        "abs": 2.5,
+        "agree": false
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "4/7",
+        "away_l5": [
+          -7,
+          -8,
+          58,
+          6,
+          -23
+        ],
+        "home_l5": [
+          3,
+          -35,
+          -11,
+          -1,
+          -21
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
+      "game": "WSU @ SIU",
+      "names": "Washington State Cougars @ Southern Illinois Salukis",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "WSU -1.5",
+      "ou": 153.5,
+      "model": {
+        "home": 53.4,
+        "away": 46.6,
+        "fav": "SIU",
+        "pct": 53.4
+      },
+      "market": {
+        "fav": "WSU",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": false
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "4/9",
+        "away_l5": [
+          16,
+          -4,
+          7,
+          8,
+          -4
+        ],
+        "home_l5": [
+          -9,
+          -3,
+          16,
+          -1,
+          -5
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
+      "game": "WRST @ MILW",
+      "names": "Wright State Raiders @ Milwaukee Panthers",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "WRST -3.5",
+      "ou": 147.5,
+      "model": {
+        "home": 37.0,
+        "away": 63.0,
+        "fav": "WRST",
+        "pct": 63.0
+      },
+      "market": {
+        "fav": "WRST",
+        "line": -3.5,
+        "abs": 3.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 6,
+        "fav_cover": "5/8",
+        "away_l5": [
+          24,
+          17,
+          2,
+          -2,
+          -2
+        ],
+        "home_l5": [
+          9,
+          -12,
+          -28,
+          -9,
+          -9
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
+      "game": "MONT @ NAU",
+      "names": "Montana Grizzlies @ Northern Arizona Lumberjacks",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "NAU -1.5",
+      "ou": 137.5,
+      "model": {
+        "home": 51.1,
+        "away": 48.9,
+        "fav": "NAU",
+        "pct": 51.1
+      },
+      "market": {
+        "fav": "NAU",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 2,
+        "fav_cover": "2/7",
+        "away_l5": [
+          -5,
+          9,
+          -41,
+          28,
+          -15
+        ],
+        "home_l5": [
+          -31,
+          -1,
+          13,
+          -1,
+          6
+        ]
+      },
+      "plays": [
+        {
+          "pick": "PASS",
+          "tag": "PASS",
+          "kind": "coin",
+          "why": "coin NAU -1.5 model 51% \u2014 NEB-night: no coins"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "IDHO @ UNCO",
+      "names": "Idaho Vandals @ Northern Colorado Bears",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "UNCO -1.5",
+      "ou": 149.5,
+      "model": {
+        "home": 58.6,
+        "away": 41.4,
+        "fav": "UNCO",
+        "pct": 58.6
+      },
+      "market": {
+        "fav": "UNCO",
+        "line": -1.5,
+        "abs": 1.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "4/9",
+        "away_l5": [
+          -9,
+          -17,
+          3,
+          41,
+          -8
+        ],
+        "home_l5": [
+          -44,
+          23,
+          -10,
+          10,
+          -12
+        ]
+      },
+      "plays": [
+        {
+          "pick": "PASS",
+          "tag": "PASS",
+          "kind": "coin",
+          "why": "coin UNCO -1.5 model 59% \u2014 NEB-night: no coins"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "UCD @ NDSU",
+      "names": "UC Davis Aggies @ North Dakota State Bison",
+      "start": "2026-12-04T01:00Z",
+      "tip": "8:00 PM ET",
+      "details": "NDSU -4.5",
+      "ou": 143.5,
+      "model": {
+        "home": 65.3,
+        "away": 34.7,
+        "fav": "NDSU",
+        "pct": 65.3
+      },
+      "market": {
+        "fav": "NDSU",
+        "line": -4.5,
+        "abs": 4.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 2,
+        "fav_cover": "1/10",
+        "away_l5": [
+          -7,
+          2,
+          5,
+          -17,
+          -6
+        ],
+        "home_l5": [
+          -7,
+          35,
+          -2,
+          -12,
+          -24
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
+      "game": "IDST @ SUU",
+      "names": "Idaho State Bengals @ Southern Utah Thunderbirds",
+      "start": "2026-12-04T01:30Z",
+      "tip": "8:30 PM ET",
+      "details": "SUU -2.5",
+      "ou": 149.5,
+      "model": {
+        "home": 73.0,
+        "away": 27.1,
+        "fav": "SUU",
+        "pct": 73.0
+      },
+      "market": {
+        "fav": "SUU",
+        "line": -2.5,
+        "abs": 2.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 3,
+        "fav_cover": "3/9",
+        "away_l5": [
+          -7,
+          -7,
+          15,
+          -17,
+          43
+        ],
+        "home_l5": [
+          -38,
+          -24,
+          -2,
+          -15,
+          -1
+        ]
+      },
+      "plays": [
+        {
+          "pick": "SUU ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 73% \u2014 ML not spread spine"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "WEB @ UTU",
+      "names": "Weber State Wildcats @ Utah Tech Trailblazers",
+      "start": "2026-12-04T02:00Z",
+      "tip": "9:00 PM ET",
+      "details": "UTU -6.5",
+      "ou": 158.5,
+      "model": {
+        "home": 82.5,
+        "away": 17.5,
+        "fav": "UTU",
+        "pct": 82.5
+      },
+      "market": {
+        "fav": "UTU",
+        "line": -6.5,
+        "abs": 6.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 2,
+        "fav_cover": "2/8",
+        "away_l5": [
+          23,
+          -30,
+          2,
+          -22,
+          -10
+        ],
+        "home_l5": [
+          -6,
+          -13,
+          -1,
+          70,
+          -27
+        ]
+      },
+      "plays": [
+        {
+          "pick": "UTU ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 82% \u2014 ML not spread spine"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "UCSB @ CSUB",
+      "names": "UC Santa Barbara Gauchos @ Cal State Bakersfield Roadrunners",
+      "start": "2026-12-04T02:30Z",
+      "tip": "9:30 PM ET",
+      "details": "UCSB -9.5",
+      "ou": 148.5,
+      "model": {
+        "home": 17.6,
+        "away": 82.4,
+        "fav": "UCSB",
+        "pct": 82.4
+      },
+      "market": {
+        "fav": "UCSB",
+        "line": -9.5,
+        "abs": 9.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 7,
+        "fav_cover": "6/7",
+        "away_l5": [
+          13,
+          50,
+          8,
+          20,
+          32
+        ],
+        "home_l5": [
+          8,
+          4,
+          -3,
+          -2,
+          -6
+        ]
+      },
+      "plays": [
+        {
+          "pick": "UCSB ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 82% \u2014 ML not spread spine"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "CP @ CSUN",
+      "names": "Cal Poly Mustangs @ Cal State Northridge Matadors",
+      "start": "2026-12-04T03:00Z",
+      "tip": "10:00 PM ET",
+      "details": "CSUN -3.5",
+      "ou": 174.5,
+      "model": {
+        "home": 69.6,
+        "away": 30.4,
+        "fav": "CSUN",
+        "pct": 69.6
+      },
+      "market": {
+        "fav": "CSUN",
+        "line": -3.5,
+        "abs": 3.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 2,
+        "fav_cover": "2/6",
+        "away_l5": [
+          -20,
+          -28,
+          9,
+          -25,
+          1
+        ],
+        "home_l5": [
+          -17,
+          39,
+          -10,
+          -5,
+          22
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
+      "game": "UCR @ UCI",
+      "names": "UC Riverside Highlanders @ UC Irvine Anteaters",
+      "start": "2026-12-04T03:00Z",
+      "tip": "10:00 PM ET",
+      "details": "UCI -8.5",
+      "ou": 142.5,
+      "model": {
+        "home": 81.5,
+        "away": 18.5,
+        "fav": "UCI",
+        "pct": 81.5
+      },
+      "market": {
+        "fav": "UCI",
+        "line": -8.5,
+        "abs": 8.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "3/7",
+        "away_l5": [
+          5,
+          -9,
+          -9,
+          -7,
+          50
+        ],
+        "home_l5": [
+          50,
+          -4,
+          -3,
+          -4,
+          3
+        ]
+      },
+      "plays": [
+        {
+          "pick": "UCI ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 82% \u2014 ML not spread spine"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "UVU @ LBSU",
+      "names": "Utah Valley Wolverines @ Long Beach State Beach",
+      "start": "2026-12-04T03:00Z",
+      "tip": "10:00 PM ET",
+      "details": "UVU -6.5",
+      "ou": 145.5,
+      "model": {
+        "home": 38.6,
+        "away": 61.4,
+        "fav": "UVU",
+        "pct": 61.4
+      },
+      "market": {
+        "fav": "UVU",
+        "line": -6.5,
+        "abs": 6.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "fav_cover": "3/7",
+        "away_l5": [
+          2,
+          11,
+          2,
+          -5,
+          -15
+        ],
+        "home_l5": [
+          3,
+          -39,
+          -4,
+          -25,
+          1
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
+      "game": "SAC @ CSUF",
+      "names": "Sacramento State Hornets @ Cal State Fullerton Titans",
+      "start": "2026-12-04T03:00Z",
+      "tip": "10:00 PM ET",
+      "details": "CSUF -6.5",
+      "ou": 166.5,
+      "model": {
+        "home": 70.9,
+        "away": 29.1,
+        "fav": "CSUF",
+        "pct": 70.9
+      },
+      "market": {
+        "fav": "CSUF",
+        "line": -6.5,
+        "abs": 6.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "3/6",
+        "away_l5": [
+          16,
+          -6,
+          -19,
+          -13,
+          -2
+        ],
+        "home_l5": [
+          2,
+          30,
+          -4,
+          17,
+          10
+        ]
+      },
+      "plays": [
+        {
+          "pick": "CSUF ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 71% \u2014 ML not spread spine"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "EWU @ PRST",
+      "names": "Eastern Washington Eagles @ Portland State Vikings",
+      "start": "2026-12-04T03:00Z",
+      "tip": "10:00 PM ET",
+      "details": "PRST -5.5",
+      "ou": 154.5,
+      "model": {
+        "home": 71.1,
+        "away": 28.9,
+        "fav": "PRST",
+        "pct": 71.1
+      },
+      "market": {
+        "fav": "PRST",
+        "line": -5.5,
+        "abs": 5.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 5,
+        "fav_cover": "4/9",
+        "away_l5": [
+          34,
+          4,
+          -21,
+          -9,
+          -43
+        ],
+        "home_l5": [
+          -16,
+          91,
+          -17,
+          7,
+          5
+        ]
+      },
+      "plays": [
+        {
+          "pick": "PRST ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 71% \u2014 ML not spread spine"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "CBU @ UCSD",
+      "names": "California Baptist Lancers @ UC San Diego Tritons",
+      "start": "2026-12-04T03:30Z",
+      "tip": "10:30 PM ET",
+      "details": "UCSD -12.5",
+      "ou": 146.5,
+      "model": {
+        "home": 86.7,
+        "away": 13.3,
+        "fav": "UCSD",
+        "pct": 86.7
+      },
+      "market": {
+        "fav": "UCSD",
+        "line": -12.5,
+        "abs": 12.5,
+        "agree": true
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "2/7",
+        "away_l5": [
+          -19,
+          14,
+          -29,
+          -7,
+          8
+        ],
+        "home_l5": [
+          -38,
+          5,
+          -26,
+          -9,
+          7
+        ]
+      },
+      "plays": [
+        {
+          "pick": "UCSD ML",
+          "tag": "LEAN",
+          "kind": "teen_ml",
+          "why": "model 87% \u2014 ML not \u221212.5"
+        }
+      ]
+    }
+  ],
+  "tickets": {
+    "SOCCER_CASH": [],
+    "SOCCER_GRADED": [
+      {
+        "sport": "EPL",
+        "game": "FUL @ TOT",
+        "tip": "3:00 PM ET",
+        "names": "Fulham @ Tottenham Hotspur",
+        "pick": "FUL TT O0.5",
+        "tag": "GRADED-WIN",
+        "why": "FT 1-1"
+      },
+      {
+        "sport": "EPL",
+        "game": "FUL @ TOT",
+        "tip": "3:00 PM ET",
+        "names": "Fulham @ Tottenham Hotspur",
+        "pick": "TOT TT O0.5",
+        "tag": "GRADED-WIN",
+        "why": "FT 1-1"
+      }
+    ],
+    "NBA_SIDES": [
+      {
+        "sport": "NBA",
+        "game": "WSH @ MIA",
+        "tip": "7:30 PM ET",
+        "names": "Washington Wizards @ Miami Heat",
+        "pick": "WSH +15.5",
+        "tag": "RISK-KEEP",
+        "why": "posted MIA -10.5; L10 dog would cover +15.5 in 7/10; fav blew +15.5 only 2/10"
+      },
+      {
+        "sport": "NBA",
+        "game": "UTAH @ POR",
+        "tip": "10:00 PM ET",
+        "names": "Utah Jazz @ Portland Trail Blazers",
+        "pick": "UTAH +15.5",
+        "tag": "RISK-KEEP",
+        "why": "posted POR -10.5; L10 dog would cover +15.5 in 10/10; fav blew +15.5 only 2/10"
+      }
+    ],
+    "NBA_PROPS": [
+      {
+        "sport": "NBA",
+        "game": "WSH @ MIA",
+        "tip": "7:30 PM ET",
+        "names": "Washington Wizards @ Miami Heat",
+        "pick": "AJ Dybantsa O4.5 REB",
+        "tag": "KEEP",
+        "why": "7/7"
+      },
+      {
+        "sport": "NBA",
+        "game": "WSH @ MIA",
+        "tip": "7:30 PM ET",
+        "names": "Washington Wizards @ Miami Heat",
+        "pick": "AJ Dybantsa O9.5 PTS",
+        "tag": "KEEP",
+        "why": "7/7"
+      },
+      {
+        "sport": "NBA",
+        "game": "WSH @ MIA",
+        "tip": "7:30 PM ET",
+        "names": "Washington Wizards @ Miami Heat",
+        "pick": "Anthony Davis O9.5 PTS",
+        "tag": "KEEP",
+        "why": "7/7"
+      },
+      {
+        "sport": "NBA",
+        "game": "WSH @ MIA",
+        "tip": "7:30 PM ET",
+        "names": "Washington Wizards @ Miami Heat",
+        "pick": "Davion Mitchell O2.5 AST",
+        "tag": "KEEP",
+        "why": "7/7"
+      },
+      {
+        "sport": "NBA",
+        "game": "WSH @ MIA",
+        "tip": "7:30 PM ET",
+        "names": "Washington Wizards @ Miami Heat",
+        "pick": "Davion Mitchell O9.5 PTS",
+        "tag": "KEEP",
+        "why": "7/7"
+      },
+      {
+        "sport": "NBA",
+        "game": "WSH @ MIA",
+        "tip": "7:30 PM ET",
+        "names": "Washington Wizards @ Miami Heat",
+        "pick": "Giannis Antetokounmpo O2.5 AST",
+        "tag": "KEEP",
+        "why": "7/7"
+      }
+    ],
+    "NHL_SIDES": [
+      {
+        "sport": "NHL",
+        "game": "FLA @ TOR",
+        "tip": "7:00 PM ET",
+        "names": "Florida Panthers @ Toronto Maple Leafs",
+        "pick": "FLA ML",
+        "tag": "RISK-KEEP",
+        "why": "form edge away W7/10 home W3/10"
+      },
+      {
+        "sport": "NHL",
+        "game": "COL @ DET",
+        "tip": "7:00 PM ET",
+        "names": "Colorado Avalanche @ Detroit Red Wings",
+        "pick": "COL ML",
+        "tag": "RISK-KEEP",
+        "why": "form edge away W8/10 home W3/10"
+      },
+      {
+        "sport": "NHL",
+        "game": "CHI @ NSH",
+        "tip": "8:00 PM ET",
+        "names": "Chicago Blackhawks @ Nashville Predators",
+        "pick": "CHI +1.5",
+        "tag": "RISK-KEEP",
+        "why": "dog PL vs -198; dog L10 8/10"
+      },
+      {
+        "sport": "NHL",
+        "game": "UTA @ VGK",
+        "tip": "10:00 PM ET",
+        "names": "Utah Mammoth @ Vegas Golden Knights",
+        "pick": "UTA +1.5",
+        "tag": "RISK-KEEP",
+        "why": "dog PL vs -185; dog L10 6/10"
+      }
+    ],
+    "NHL_SOG": [
+      {
+        "sport": "NHL",
+        "game": "NJ @ OTT",
+        "tip": "7:00 PM ET",
+        "names": "New Jersey Devils @ Ottawa Senators",
+        "pick": "Timo Meier O1.5 SOG",
+        "tag": "KEEP",
+        "why": "7/7"
+      },
+      {
+        "sport": "NHL",
+        "game": "COL @ DET",
+        "tip": "7:00 PM ET",
+        "names": "Colorado Avalanche @ Detroit Red Wings",
+        "pick": "Alex DeBrincat O1.5 SOG",
+        "tag": "KEEP",
+        "why": "7/7"
+      }
+    ],
+    "NCAAM_CASH3": [],
+    "NBA_BEST_ALT": [
+      {
+        "sport": "NBA",
+        "game": "UTAH @ POR",
+        "tip": "10:00 PM ET",
+        "names": "Utah Jazz @ Portland Trail Blazers",
+        "pick": "UTAH +15.5",
+        "tag": "RISK-KEEP",
+        "why": "posted POR -10.5; L10 dog would cover +15.5 in 10/10; fav blew +15.5 only 2/10"
+      },
+      {
+        "sport": "NBA",
+        "game": "WSH @ MIA",
+        "tip": "7:30 PM ET",
+        "names": "Washington Wizards @ Miami Heat",
+        "pick": "WSH +15.5",
+        "tag": "RISK-KEEP",
+        "why": "posted MIA -10.5; L10 dog would cover +15.5 in 7/10; fav blew +15.5 only 2/10"
+      }
+    ],
+    "NHL_BEST": [
+      {
+        "sport": "NHL",
+        "game": "COL @ DET",
+        "tip": "7:00 PM ET",
+        "names": "Colorado Avalanche @ Detroit Red Wings",
+        "pick": "COL ML",
+        "tag": "RISK-KEEP",
+        "why": "form edge away W8/10 home W3/10"
+      },
+      {
+        "sport": "NHL",
+        "game": "FLA @ TOR",
+        "tip": "7:00 PM ET",
+        "names": "Florida Panthers @ Toronto Maple Leafs",
+        "pick": "FLA ML",
+        "tag": "RISK-KEEP",
+        "why": "form edge away W7/10 home W3/10"
+      },
+      {
+        "sport": "NHL",
+        "game": "CHI @ NSH",
+        "tip": "8:00 PM ET",
+        "names": "Chicago Blackhawks @ Nashville Predators",
+        "pick": "CHI +1.5",
+        "tag": "RISK-KEEP",
+        "why": "dog PL vs -198; dog L10 8/10"
+      }
+    ],
+    "ULTIMATE": [
+      {
+        "sport": "NBA",
+        "game": "UTAH @ POR",
+        "tip": "10:00 PM ET",
+        "names": "Utah Jazz @ Portland Trail Blazers",
+        "pick": "UTAH +15.5",
+        "tag": "RISK-KEEP",
+        "why": "posted POR -10.5; L10 dog would cover +15.5 in 10/10; fav blew +15.5 only 2/10"
+      },
+      {
+        "sport": "NHL",
+        "game": "COL @ DET",
+        "tip": "7:00 PM ET",
+        "names": "Colorado Avalanche @ Detroit Red Wings",
+        "pick": "COL ML",
+        "tag": "RISK-KEEP",
+        "why": "form edge away W8/10 home W3/10"
+      }
+    ]
+  }
+}
