@@ -409,4 +409,6 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 2. **Primary soccer 3 = cleanest ticket, not “headline” clubs.** Rank published CASH3 by blank-risk first (S1/S4 style). Do not lead the day with a soft EPL TT that has recent zeros just because it’s “the card.”
 3. **Split after a TT miss cluster:** if two+ soft TT blanks land same window, **stop chasing TT** that day — rebuild remaining card on sides/PL/props (night adjustment).
 4. **Form ML ≠ auto mix spine:** FLA W7/10 still lost outright. Cap **one** form-ML on a blessed mix unless second is mega-chalk dog PL (TOR +1.5 class). Prefer dog PL on −250+ chalk over a second mid-price ML.
-5. **What hit stays the template:** diversified KEEP TT across leagues/matches with clean GF (no correlated same-team TT+DC) beats a “star” TT with holey L5.
+5. **Same-day form-ML miss → ban from PRIMARY:** after FLA ML died AM, **COL form ML must not be NIGHT1**. Rebuild primary on dog PLs / injury structural only. Form ML = LEAN single at most that night.
+6. **Published primary ≠ loudest card:** X3/S2 missed while S1/S3/S4 hit — lead with the cleanest ticket shape, not the “headline” mix.
+7. **What hit stays the template:** diversified KEEP TT across leagues/matches with clean GF (no correlated same-team TT+DC) beats a “star” TT with holey L5.

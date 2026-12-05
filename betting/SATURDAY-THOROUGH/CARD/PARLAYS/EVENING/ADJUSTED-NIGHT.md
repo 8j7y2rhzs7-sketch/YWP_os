@@ -1,18 +1,12 @@
-# ADJUSTED NIGHT — after AM grade (2026-12-05)
+# ADJUSTED NIGHT — CORRECTED (2026-12-05 5:28 PM ET)
 
-**Lock:** BOU/BHA blank + FLA ML killed primary; S1/S3/S4 hit.  
-**User:** “Make adjustments according to this don’t fuck me up.”  
-**Full card:** `betting/SATURDAY-ADJUSTED-NIGHT-20261205.txt`  
-**Rules:** `HARD_RULES.md` → Locked 2026-12-05
-
-## Play
+**User callout:** prior NIGHT1 still had COL form ML after FLA form ML already burned primary — same fuckup.
 
 | Ticket | Legs | Note |
 |--------|------|------|
-| **NIGHT1** | COL ML · TOR +1.5 · BOS ML | **PRIMARY** |
-| NIGHT2 | TOR +1.5 · PHI +1.5 · VAN +1.5 | dog PL pack |
-| NIGHT3 | BOS ML · Tatum O16.5 · Tatum O5.5 REB | NBA floor |
-| ALL-IN6 | COL · TOR+1.5 · PHI+1.5 · VAN+1.5 · BOS · Tatum O16.5 | shortened |
+| **NIGHT1** | TOR +1.5 · PHI +1.5 · VAN +1.5 | **PRIMARY — no form ML** |
+| NIGHT2 | BOS ML · Tatum O16.5 · Tatum O5.5 REB | Cade+Duren+Prince OUT |
+| NIGHT3 | TOR +1.5 · PHI +1.5 · BOS ML | mix, still no COL |
+| ALL-IN5 | TOR+1.5 · PHI+1.5 · VAN+1.5 · BOS · Tatum O16.5 | short |
 
-## Cut
-No soft TT makeup · no second form ML · no HOU/−23.5 · no POR spine · no CAR/DAL/MIN ML
+**COL ML = LEAN single only. Off every blessed ticket.**
