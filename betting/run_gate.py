@@ -433,14 +433,15 @@ def main() -> int:
             }
         except Exception as e:
             err = str(e)
-            # 404 on obscure roster entries = skip
-            if "404" in err:
+            # 404 / transient 5xx on obscure roster entries = skip, not slate FAIL
+            if "404" in err or "500" in err or "502" in err or "503" in err:
+                skip = "http_404" if "404" in err else "http_5xx_transient"
                 return name, {
                     "sport": "nba",
                     "athlete_id": aid,
                     "team": team,
                     "ok": True,
-                    "skip": "http_404",
+                    "skip": skip,
                     "error": err,
                     "missing_cats": [],
                     "n_rs": 0,
@@ -484,13 +485,14 @@ def main() -> int:
             }
         except Exception as e:
             err = str(e)
-            if "404" in err:
+            if "404" in err or "500" in err or "502" in err or "503" in err:
+                skip = "http_404" if "404" in err else "http_5xx_transient"
                 return name, {
                     "sport": "nhl",
                     "athlete_id": aid,
                     "team": team,
                     "ok": True,
-                    "skip": "http_404",
+                    "skip": skip,
                     "error": err,
                     "missing_cats": [],
                     "n_rs": 0,
@@ -534,13 +536,15 @@ def main() -> int:
             }
         except Exception as e:
             err = str(e)
-            if "404" in err:
+            # 404 / transient 5xx on obscure roster entries = skip, not slate FAIL
+            if "404" in err or "500" in err or "502" in err or "503" in err:
+                skip = "http_404" if "404" in err else "http_5xx_transient"
                 return name, {
                     "sport": "ncaam",
                     "athlete_id": aid,
                     "team": team,
                     "ok": True,
-                    "skip": "http_404",
+                    "skip": skip,
                     "error": err,
                     "missing_cats": [],
                     "n_rs": 0,
