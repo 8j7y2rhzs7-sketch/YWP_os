@@ -1,0 +1,32 @@
+CADE OUT = THE HIT — BOS @ DET 7:30 PM ET (2026-12-05)
+Also OUT: Jalen Duren · Taurean Prince
+Board: BOS -5.5 · BOS ML -205 · O/U 205.5
+
+Cade leaves ~8.6 AST / ~25 PTS on the table. Duren leaves glass.
+
+========== PLAY THESE (Cade-out causal) ==========
+
+1) BOS ML                         KEEP     structural — DET no Cade
+2) Ausar Thompson O2.5 AST        KEEP     #1 handle heir · L7 7/7 [6,6,7,4,7,5,3]
+3) Jayson Tatum O5.5 REB          KEEP     DET soft glass + no Duren · L7 7/7
+4) Jayson Tatum O16.5 PTS         RISK-KEEP  no Cade POA · L7 7/7 (DET D still stingy overall)
+
+ADD / climb if posted:
+5) Ausar O3.5 AST                 RISK-KEEP  L7 6/7 miss 3 — Cade-out makes 3.5 live
+6) Paul Reed O4.5 REB             RISK-KEEP  Duren out · L7 6/7 miss 4
+7) Kevin Huerter O2.5 AST         RISK-KEEP  secondary creator · L7 6/7 miss 1
+
+========== CASH3 (Cade-out ticket) ==========
+  BOS ML · Ausar O2.5 AST · Tatum O5.5 REB
+
+ALT CASH3:
+  BOS ML · Ausar O2.5 AST · Tatum O16.5 PTS
+
+BANG / juice:
+  Ausar O3.5 AST · Reed O4.5 REB · Tatum O16.5
+
+========== NOT the Cade-out hit ==========
+  DET ML / DET +5.5 as spine
+  Cade props (OUT)
+  Duren props (OUT)
+  Soft DET side stacks that need Cade creation
