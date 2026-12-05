@@ -1,0 +1,336 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-05T02:18:56.835550+00:00",
+  "now_et": "2026-12-04T21:18:56.835566-05:00",
+  "method": "Friday late \u2014 only remaining pregame (SA@DAL, SEA@ANA, HAW@LMU)",
+  "board": [
+    {
+      "sport": "NBA",
+      "game": "SA @ DAL",
+      "names": "San Antonio Spurs @ Dallas Mavericks",
+      "tip": "9:30 PM ET",
+      "details": "SA -8.5",
+      "ou": 224.5,
+      "model": {
+        "fav": "SA",
+        "pct": 76.3,
+        "home": 23.7,
+        "away": 76.3
+      },
+      "form": {
+        "fav_cover": "5/10",
+        "dog_cover": "6/10",
+        "away_l5": [
+          -5,
+          3,
+          21,
+          -7,
+          11
+        ],
+        "home_l5": [
+          2,
+          19,
+          4,
+          -24,
+          -8
+        ]
+      },
+      "injuries": [
+        "DAL: Marcus Sasser \u2014 Out",
+        "DAL: Caleb Martin \u2014 Out",
+        "DAL: Tarik Biberovic \u2014 Out",
+        "DAL: Dereck Lively II \u2014 Out",
+        "DAL: Sergio de Larrea \u2014 Out",
+        "SA: Tobias Harris \u2014 Out",
+        "SA: Jayden Quaintance \u2014 Out"
+      ],
+      "plays": [
+        {
+          "pick": "DAL +15.5",
+          "tag": "RISK-KEEP",
+          "kind": "dog_alt",
+          "why": "posted SA -8.5; dog cover +15.5 7/10; fav blow 3/10"
+        },
+        {
+          "pick": "SA ML",
+          "tag": "LEAN",
+          "kind": "chalk_ml",
+          "why": "model 76% \u2014 ML over \u22128.5"
+        }
+      ],
+      "props": [
+        {
+          "player": "Caleb Martin",
+          "team": "DAL",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Kyrie Irving",
+          "team": "DAL",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Kyrie Irving",
+          "team": "DAL",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Stephon Castle",
+          "team": "SA",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Stephon Castle",
+          "team": "SA",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Tobias Harris",
+          "team": "SA",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Victor Wembanyama",
+          "team": "SA",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Victor Wembanyama",
+          "team": "SA",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Cooper Flagg",
+          "team": "DAL",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "6/7",
+          "miss": [
+            3.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Dylan Harper",
+          "team": "SA",
+          "stat": "AST",
+          "line": 2.5,
+          "hits": "6/7",
+          "miss": [
+            2.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "Dylan Harper",
+          "team": "SA",
+          "stat": "PTS",
+          "line": 9.5,
+          "hits": "6/7",
+          "miss": [
+            9.0
+          ],
+          "tag": "RISK-KEEP"
+        },
+        {
+          "player": "P.J. Washington",
+          "team": "DAL",
+          "stat": "REB",
+          "line": 4.5,
+          "hits": "6/7",
+          "miss": [
+            3.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NHL",
+      "game": "SEA @ ANA",
+      "names": "Seattle Kraken @ Anaheim Ducks",
+      "tip": "10:00 PM ET",
+      "details": "ANA -218",
+      "ou": 6.5,
+      "ml": {
+        "away": "+180",
+        "home": "-218"
+      },
+      "form": {
+        "away_w": 4,
+        "home_w": 2,
+        "away_l5": [
+          -2,
+          2,
+          -1,
+          -2,
+          1
+        ],
+        "home_l5": [
+          -1,
+          7,
+          -2,
+          -1,
+          -1
+        ]
+      },
+      "plays": [
+        {
+          "pick": "SEA +1.5",
+          "tag": "RISK-KEEP",
+          "kind": "soft_pl",
+          "why": "mega home chalk ANA -218"
+        }
+      ],
+      "props": [
+        {
+          "player": "Joey Daccord",
+          "team": "SEA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Philipp Grubauer",
+          "team": "SEA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Ian Moore",
+          "team": "ANA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Ville Husso",
+          "team": "ANA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Lukas Dostal",
+          "team": "ANA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "7/7",
+          "miss": [],
+          "tag": "KEEP"
+        },
+        {
+          "player": "Cutter Gauthier",
+          "team": "ANA",
+          "stat": "SOG",
+          "line": 1.5,
+          "hits": "6/7",
+          "miss": [
+            1.0
+          ],
+          "tag": "RISK-KEEP"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "HAW @ LMU",
+      "names": "Hawai'i Rainbow Warriors @ Loyola Marymount Lions",
+      "tip": "10:00 PM ET",
+      "details": "LMU -3.5",
+      "ou": 144.5,
+      "model": {
+        "fav": "LMU",
+        "pct": 72.7,
+        "home": 72.7,
+        "away": 27.3
+      },
+      "form": {
+        "fav_w": 5,
+        "fav_cover": "5/9",
+        "away_l5": [
+          9,
+          -7,
+          -16,
+          2,
+          -1
+        ],
+        "home_l5": [
+          37,
+          7,
+          4,
+          9,
+          -7
+        ]
+      },
+      "plays": [
+        {
+          "pick": "LMU ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 73% cover 5/9 \u2014 no spread spine"
+        }
+      ]
+    }
+  ],
+  "live_notes": []
+}
