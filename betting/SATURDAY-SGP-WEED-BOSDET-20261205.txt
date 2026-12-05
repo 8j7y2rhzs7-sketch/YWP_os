@@ -15,3 +15,13 @@ Blowout FLAG: BOS ML + 4 DET props — if Celtics cruise, DET minutes/usage can 
 CLEANED CASH3: Celtics ML · Tatum O16.5 · Tatum O5.5 REB
 CADE-OUT 4:    Celtics ML · Tatum O5.5 REB · Ausar O3.5 AST · Isaiah Joe O9.5
 DROP: Duncan · Jenkins · (Reed optional 5th only)
+
+=== RECHECK (user: Cade out = more openings) ===
+Agreed path: Ausar AST · Joe PTS · Reed REB (Duren) · Tatum · BOS ML
+Duncan O8.5 upgraded LEAN→RISK-KEEP on catch-and-shoot openings (still miss=6)
+Jenkins O9.5 STILL CUT (miss 4 and 9) — if anything drop to O8.5 LEAN
+O199.5 RISK-KEEP alt — openings help scorers, Cade out still pulls total down
+
+MAX trust 5: BOS ML · Tatum O16.5 · Tatum O5.5 · Ausar O3.5 · Joe O9.5
+Add-ons: Reed O4.5 · Duncan O8.5 · O199.5
+DROP: Jenkins O9.5
