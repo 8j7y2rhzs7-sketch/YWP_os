@@ -1,13 +1,13 @@
 {
   "date": "2026-12-05",
-  "generated_at": "2026-12-05T09:29:37.373502+00:00",
+  "generated_at": "2026-12-05T21:54:59.375611+00:00",
   "method": "Saturday thorough: soccer+NBA+NHL+NCAAF+NCAAM CASH3",
   "counts": {
     "soccer": 20,
     "nba": 2,
     "nhl": 12,
     "ncaaf": 5,
-    "ncaam": 113
+    "ncaam": 43
   },
   "soccer": [
     {
@@ -17,9 +17,9 @@
       "names": "Liverpool @ Chelsea",
       "start": "2026-12-05T12:30Z",
       "tip": "7:30 AM ET",
-      "state": "pre",
-      "details": "LIV +105",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           3,
@@ -57,9 +57,9 @@
       "names": "Hull City @ AFC Bournemouth",
       "start": "2026-12-05T15:00Z",
       "tip": "10:00 AM ET",
-      "state": "pre",
-      "details": "BOU -275",
-      "ou": 2.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           0,
@@ -94,12 +94,6 @@
           "tag": "KEEP",
           "kind": "team_total",
           "why": "TT0.5 9/10 GF=[0, 2, 2, 1, 1]"
-        },
-        {
-          "pick": "SKIP BOU ML juice",
-          "tag": "PASS",
-          "kind": "mega_ml",
-          "why": "BOU -275 \u2014 prefer TT/AH"
         }
       ]
     },
@@ -110,9 +104,9 @@
       "names": "Crystal Palace @ Aston Villa",
       "start": "2026-12-05T15:00Z",
       "tip": "10:00 AM ET",
-      "state": "pre",
-      "details": "AVL -145",
-      "ou": 2.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           1,
@@ -150,9 +144,9 @@
       "names": "Ipswich Town @ Leeds United",
       "start": "2026-12-05T15:00Z",
       "tip": "10:00 AM ET",
-      "state": "pre",
-      "details": "LEE -235",
-      "ou": 2.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           1,
@@ -195,11 +189,11 @@
       "sport": "SOCCER",
       "game": "COV @ MAN",
       "names": "Coventry City @ Manchester United",
-      "start": "2026-12-05T15:00Z",
-      "tip": "10:00 AM ET",
-      "state": "pre",
-      "details": "MAN -175",
-      "ou": 3.5,
+      "start": "2026-12-05T16:35Z",
+      "tip": "11:35 AM ET",
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           1,
@@ -237,9 +231,9 @@
       "names": "Brighton & Hove Albion @ Nottingham Forest",
       "start": "2026-12-05T17:30Z",
       "tip": "12:30 PM ET",
-      "state": "pre",
-      "details": "BHA +130",
-      "ou": 2.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           2,
@@ -296,8 +290,8 @@
       "names": "Manchester City @ Brentford",
       "start": "2026-12-05T20:00Z",
       "tip": "3:00 PM ET",
-      "state": "pre",
-      "details": "MNC +105",
+      "state": "in",
+      "details": "MNC +100",
       "ou": 3.5,
       "form": {
         "away_gf": [
@@ -355,9 +349,9 @@
       "names": "Deportivo @ Racing Santander",
       "start": "2026-12-05T13:00Z",
       "tip": "8:00 AM ET",
-      "state": "pre",
-      "details": "RAC +130",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           0,
@@ -402,9 +396,9 @@
       "names": "Levante @ Rayo Vallecano",
       "start": "2026-12-05T15:15Z",
       "tip": "10:15 AM ET",
-      "state": "pre",
-      "details": "RAY -125",
-      "ou": 2.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           1,
@@ -449,9 +443,9 @@
       "names": "Real Sociedad @ Villarreal",
       "start": "2026-12-05T17:30Z",
       "tip": "12:30 PM ET",
-      "state": "pre",
-      "details": "VIL +105",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           2,
@@ -496,8 +490,8 @@
       "names": "Celta Vigo @ Barcelona",
       "start": "2026-12-05T20:00Z",
       "tip": "3:00 PM ET",
-      "state": "pre",
-      "details": "BAR -550",
+      "state": "in",
+      "details": "BAR -575",
       "ou": 3.5,
       "form": {
         "away_gf": [
@@ -550,7 +544,7 @@
           "pick": "SKIP BAR ML juice",
           "tag": "PASS",
           "kind": "mega_ml",
-          "why": "BAR -550 \u2014 prefer TT/AH"
+          "why": "BAR -575 \u2014 prefer TT/AH"
         }
       ]
     },
@@ -561,9 +555,9 @@
       "names": "Como @ Monza",
       "start": "2026-12-05T14:00Z",
       "tip": "9:00 AM ET",
-      "state": "pre",
-      "details": "COMO -235",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           1,
@@ -620,9 +614,9 @@
       "names": "Internazionale @ Frosinone",
       "start": "2026-12-05T17:00Z",
       "tip": "12:00 PM ET",
-      "state": "pre",
-      "details": "INT -225",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           1,
@@ -691,9 +685,9 @@
       "names": "Lecce @ Napoli",
       "start": "2026-12-05T19:45Z",
       "tip": "2:45 PM ET",
-      "state": "pre",
-      "details": "NAP -310",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           1,
@@ -728,12 +722,6 @@
           "tag": "RISK-KEEP",
           "kind": "team_total",
           "why": "TT0.5 8/10 GF=[1, 1, 2, 1, 2]"
-        },
-        {
-          "pick": "SKIP NAP ML juice",
-          "tag": "PASS",
-          "kind": "mega_ml",
-          "why": "NAP -310 \u2014 prefer TT/AH"
         }
       ]
     },
@@ -744,9 +732,9 @@
       "names": "Hamburg SV @ 1. FC Union Berlin",
       "start": "2026-12-05T14:30Z",
       "tip": "9:30 AM ET",
-      "state": "pre",
-      "details": "FCU +140",
-      "ou": 2.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           0,
@@ -784,9 +772,9 @@
       "names": "Borussia M\u00f6nchengladbach @ Bayer Leverkusen",
       "start": "2026-12-05T14:30Z",
       "tip": "9:30 AM ET",
-      "state": "pre",
-      "details": "B04 -330",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           0,
@@ -833,12 +821,6 @@
           "tag": "RISK-KEEP",
           "kind": "dc",
           "why": "home L10 W6 TT0.5 9/10"
-        },
-        {
-          "pick": "SKIP B04 ML juice",
-          "tag": "PASS",
-          "kind": "mega_ml",
-          "why": "B04 -330 \u2014 prefer TT/AH"
         }
       ]
     },
@@ -849,9 +831,9 @@
       "names": "FC Cologne @ FC Augsburg",
       "start": "2026-12-05T14:30Z",
       "tip": "9:30 AM ET",
-      "state": "pre",
-      "details": "FCA -110",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           1,
@@ -908,9 +890,9 @@
       "names": "Mainz @ RB Leipzig",
       "start": "2026-12-05T14:30Z",
       "tip": "9:30 AM ET",
-      "state": "pre",
-      "details": "RBL -190",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           1,
@@ -967,9 +949,9 @@
       "names": "TSG Hoffenheim @ SC Freiburg",
       "start": "2026-12-05T14:30Z",
       "tip": "9:30 AM ET",
-      "state": "pre",
-      "details": "SCF -130",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           0,
@@ -1026,9 +1008,9 @@
       "names": "Werder Bremen @ Eintracht Frankfurt",
       "start": "2026-12-05T17:30Z",
       "tip": "12:30 PM ET",
-      "state": "pre",
-      "details": "SGE +100",
-      "ou": 3.5,
+      "state": "post",
+      "details": "",
+      "ou": null,
       "form": {
         "away_gf": [
           4,
@@ -1079,7 +1061,7 @@
       "game": "BOS @ DET",
       "names": "Boston Celtics @ Detroit Pistons",
       "tip": "7:30 PM ET",
-      "details": "BOS -4.5",
+      "details": "BOS -5.5",
       "ou": 206.5,
       "model": {
         "fav": "BOS",
@@ -1105,7 +1087,6 @@
         ]
       },
       "injuries": [
-        "DET: Ebuka Okorie \u2014 Out",
         "DET: Cade Cunningham \u2014 Out",
         "DET: Jalen Duren \u2014 Out",
         "DET: Taurean Prince \u2014 Out"
@@ -1406,7 +1387,7 @@
       "names": "Memphis Grizzlies @ Portland Trail Blazers",
       "tip": "10:00 PM ET",
       "details": "POR -3.5",
-      "ou": 224.5,
+      "ou": 223.5,
       "model": {
         "fav": "POR",
         "pct": 60.7,
@@ -1431,11 +1412,11 @@
         ]
       },
       "injuries": [
+        "POR: Jrue Holiday \u2014 Out",
         "POR: Yang Hansen \u2014 Out",
-        "POR: Robert Williams III \u2014 Out",
-        "POR: Jrue Holiday \u2014 Day-To-Day",
         "POR: Damian Lillard \u2014 Out",
         "POR: Vit Krejci \u2014 Out",
+        "POR: Shaedon Sharpe \u2014 Out",
         "MEM: Scotty Pippen Jr. \u2014 Out",
         "MEM: Cameron Boozer \u2014 Out",
         "MEM: Jerami Grant \u2014 Out",
@@ -1545,25 +1526,6 @@
           "miss": [],
           "tag": "KEEP",
           "aid": "4279888"
-        },
-        {
-          "player": "Jrue Holiday",
-          "team": "POR",
-          "stat": "PTS",
-          "line": 9.5,
-          "hits": "7/7",
-          "l": [
-            12.0,
-            10.0,
-            20.0,
-            12.0,
-            11.0,
-            18.0,
-            13.0
-          ],
-          "miss": [],
-          "tag": "KEEP",
-          "aid": "3995"
         },
         {
           "player": "Ty Jerome",
@@ -1688,27 +1650,6 @@
           "aid": "5105565"
         },
         {
-          "player": "Jrue Holiday",
-          "team": "POR",
-          "stat": "AST",
-          "line": 2.5,
-          "hits": "6/7",
-          "l": [
-            3.0,
-            8.0,
-            0.0,
-            6.0,
-            7.0,
-            5.0,
-            7.0
-          ],
-          "miss": [
-            0.0
-          ],
-          "tag": "RISK-KEEP",
-          "aid": "3995"
-        },
-        {
           "player": "Scoot Henderson",
           "team": "POR",
           "stat": "PTS",
@@ -1738,49 +1679,32 @@
       "game": "DET @ BOS",
       "names": "Detroit Red Wings @ Boston Bruins",
       "tip": "1:00 PM ET",
-      "details": "BOS -166",
-      "ou": 5.5,
+      "details": null,
+      "ou": null,
       "ml": {
-        "away": "+140",
-        "home": "-166"
+        "away": null,
+        "home": null
       },
       "form": {
         "away_w": 3,
         "home_w": 4,
         "away_l5": [
-          4,
           2,
           -1,
           -2,
-          -4
+          -4,
+          -3
         ],
         "home_l5": [
-          2,
           -2,
           -2,
           1,
-          -3
+          -3,
+          3
         ]
       },
-      "plays": [
-        {
-          "pick": "DET +1.5",
-          "tag": "LEAN",
-          "kind": "soft_pl",
-          "why": "near-pickem dog DET +1.5"
-        }
-      ],
+      "plays": [],
       "props": [
-        {
-          "player": "Alex DeBrincat",
-          "team": "DET",
-          "stat": "SOG",
-          "line": 1.5,
-          "hits": "7/7",
-          "miss": [],
-          "tag": "KEEP",
-          "aid": "4063433"
-        },
         {
           "player": "Morgan Geekie",
           "team": "BOS",
@@ -1806,8 +1730,8 @@
           "aid": "3120307"
         },
         {
-          "player": "Tanner Jeannot",
-          "team": "BOS",
+          "player": "Alex DeBrincat",
+          "team": "DET",
           "stat": "SOG",
           "line": 1.5,
           "hits": "6/7",
@@ -1815,7 +1739,7 @@
             1.0
           ],
           "tag": "RISK-KEEP",
-          "aid": "4064780"
+          "aid": "4063433"
         }
       ]
     },
@@ -1824,44 +1748,31 @@
       "game": "FLA @ MTL",
       "names": "Florida Panthers @ Montreal Canadiens",
       "tip": "1:00 PM ET",
-      "details": "MTL -112",
-      "ou": 5.5,
+      "details": null,
+      "ou": null,
       "ml": {
-        "away": "-108",
-        "home": "-112"
+        "away": null,
+        "home": null
       },
       "form": {
-        "away_w": 7,
-        "home_w": 2,
+        "away_w": 6,
+        "home_w": 3,
         "away_l5": [
-          2,
           1,
           -1,
           3,
-          1
+          1,
+          -2
         ],
         "home_l5": [
-          -1,
           -6,
           -4,
           -1,
-          -1
+          -1,
+          2
         ]
       },
-      "plays": [
-        {
-          "pick": "FLA ML",
-          "tag": "RISK-KEEP",
-          "kind": "form_ml",
-          "why": "form edge away W7/10 home W2/10"
-        },
-        {
-          "pick": "FLA +1.5",
-          "tag": "LEAN",
-          "kind": "soft_pl",
-          "why": "near-pickem dog FLA +1.5"
-        }
-      ],
+      "plays": [],
       "props": [
         {
           "player": "Dylan Larkin",
@@ -1906,50 +1817,43 @@
       "game": "CBJ @ NSH",
       "names": "Columbus Blue Jackets @ Nashville Predators",
       "tip": "2:00 PM ET",
-      "details": "NSH -130",
-      "ou": 6.5,
+      "details": null,
+      "ou": null,
       "ml": {
-        "away": "+110",
-        "home": "-130"
+        "away": null,
+        "home": null
       },
       "form": {
-        "away_w": 4,
-        "home_w": 6,
+        "away_w": 5,
+        "home_w": 5,
         "away_l5": [
-          -1,
           -1,
           -2,
           2,
+          1,
           1
         ],
         "home_l5": [
-          2,
           -1,
           1,
           -1,
-          6
+          6,
+          -1
         ]
       },
-      "plays": [
-        {
-          "pick": "CBJ +1.5",
-          "tag": "LEAN",
-          "kind": "soft_pl",
-          "why": "near-pickem dog CBJ +1.5"
-        }
-      ],
+      "plays": [],
       "props": [
         {
-          "player": "Matthew Knies",
+          "player": "Kent Johnson",
           "team": "CBJ",
           "stat": "SOG",
           "line": 1.5,
           "hits": "6/7",
           "miss": [
-            0.0
+            1.0
           ],
           "tag": "RISK-KEEP",
-          "aid": "4874919"
+          "aid": "4781553"
         },
         {
           "player": "Filip Forsberg",
@@ -1970,11 +1874,11 @@
       "game": "NJ @ PIT",
       "names": "New Jersey Devils @ Pittsburgh Penguins",
       "tip": "3:00 PM ET",
-      "details": "NJ -148",
-      "ou": 6.5,
+      "details": null,
+      "ou": null,
       "ml": {
-        "away": "-148",
-        "home": "+124"
+        "away": null,
+        "home": null
       },
       "form": {
         "away_w": 8,
@@ -1994,20 +1898,7 @@
           1
         ]
       },
-      "plays": [
-        {
-          "pick": "NJ ML",
-          "tag": "RISK-KEEP",
-          "kind": "form_ml",
-          "why": "form edge away W8/10 home W4/10"
-        },
-        {
-          "pick": "PIT +1.5",
-          "tag": "LEAN",
-          "kind": "soft_pl",
-          "why": "near-pickem dog PIT +1.5"
-        }
-      ],
+      "plays": [],
       "props": [
         {
           "player": "Nico Hischier",
@@ -2064,11 +1955,11 @@
       "game": "WSH @ CGY",
       "names": "Washington Capitals @ Calgary Flames",
       "tip": "3:30 PM ET",
-      "details": "WSH -162",
-      "ou": 6.5,
+      "details": null,
+      "ou": null,
       "ml": {
-        "away": "-162",
-        "home": "+136"
+        "away": null,
+        "home": null
       },
       "form": {
         "away_w": 3,
@@ -2088,14 +1979,7 @@
           -4
         ]
       },
-      "plays": [
-        {
-          "pick": "CGY +1.5",
-          "tag": "LEAN",
-          "kind": "soft_pl",
-          "why": "near-pickem dog CGY +1.5"
-        }
-      ],
+      "plays": [],
       "props": [
         {
           "player": "Boone Jenner",
@@ -2158,11 +2042,11 @@
       "game": "TB @ OTT",
       "names": "Tampa Bay Lightning @ Ottawa Senators",
       "tip": "7:00 PM ET",
-      "details": "OTT -130",
+      "details": "OTT -155",
       "ou": 5.5,
       "ml": {
-        "away": "+110",
-        "home": "-130"
+        "away": "+130",
+        "home": "-155"
       },
       "form": {
         "away_w": 6,
@@ -2338,11 +2222,11 @@
       "game": "TOR @ CAR",
       "names": "Toronto Maple Leafs @ Carolina Hurricanes",
       "tip": "7:00 PM ET",
-      "details": "CAR -298",
+      "details": "CAR -270",
       "ou": 6.5,
       "ml": {
-        "away": "+240",
-        "home": "-298"
+        "away": "+220",
+        "home": "-270"
       },
       "form": {
         "away_w": 3,
@@ -2367,7 +2251,7 @@
           "pick": "TOR +1.5",
           "tag": "RISK-KEEP",
           "kind": "soft_pl",
-          "why": "mega chalk CAR -298; chalk L10 8/10 dog 3/10"
+          "why": "mega chalk CAR -270; chalk L10 8/10 dog 3/10"
         }
       ],
       "props": [
@@ -2462,11 +2346,11 @@
       "game": "PHI @ MIN",
       "names": "Philadelphia Flyers @ Minnesota Wild",
       "tip": "8:00 PM ET",
-      "details": "MIN -230",
-      "ou": 6.5,
+      "details": "MIN -198",
+      "ou": 5.5,
       "ml": {
-        "away": "+190",
-        "home": "-230"
+        "away": "+164",
+        "home": "-198"
       },
       "form": {
         "away_w": 5,
@@ -2491,13 +2375,13 @@
           "pick": "PHI +1.5",
           "tag": "RISK-KEEP",
           "kind": "soft_pl",
-          "why": "juice chalk MIN -230 \u2014 dog PL"
+          "why": "juice chalk MIN -198 \u2014 dog PL"
         },
         {
           "pick": "MIN ML",
           "tag": "LEAN",
           "kind": "priced_ml",
-          "why": "-230 L10 6/10 \u2014 not SAFE spine"
+          "why": "-198 L10 6/10 \u2014 not SAFE spine"
         }
       ],
       "props": [
@@ -2628,11 +2512,11 @@
       "game": "DAL @ VAN",
       "names": "Dallas Stars @ Vancouver Canucks",
       "tip": "10:00 PM ET",
-      "details": "DAL -340",
+      "details": "DAL -360",
       "ou": 6.5,
       "ml": {
-        "away": "-340",
-        "home": "+270"
+        "away": "-360",
+        "home": "+285"
       },
       "form": {
         "away_w": 7,
@@ -2657,7 +2541,7 @@
           "pick": "VAN +1.5",
           "tag": "RISK-KEEP",
           "kind": "soft_pl",
-          "why": "mega chalk DAL -340; chalk L10 7/10 dog 3/10"
+          "why": "mega chalk DAL -360; chalk L10 7/10 dog 3/10"
         }
       ],
       "props": [
@@ -2689,100 +2573,20 @@
   "ncaaf": [
     {
       "sport": "NCAAF",
-      "game": "WAKE @ MIA",
-      "names": "Wake Forest Demon Deacons @ Miami Hurricanes",
-      "tip": "12:00 PM ET",
-      "details": "MIA -3",
-      "ou": 58.5,
-      "model": {
-        "fav": "MIA",
-        "pct": 58.4,
-        "home": 58.4,
-        "away": 41.6
-      },
-      "form": {
-        "fav_w": 9,
-        "fav_cover": "8/10",
-        "away_l5": [
-          44,
-          77,
-          42,
-          21,
-          24
-        ],
-        "home_l5": [
-          3,
-          -7,
-          11,
-          8,
-          34
-        ]
-      },
-      "plays": [
-        {
-          "pick": "MIA ML",
-          "tag": "LEAN",
-          "kind": "cfb_ml",
-          "why": "model 58% \u2014 win first"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAF",
-      "game": "TOL @ BUFF",
-      "names": "Toledo Rockets @ Buffalo Bulls",
-      "tip": "12:00 PM ET",
-      "details": "TOL -7.5",
-      "ou": 49.5,
-      "model": {
-        "fav": "TOL",
-        "pct": 71.9,
-        "home": 28.1,
-        "away": 71.9
-      },
-      "form": {
-        "fav_w": 9,
-        "fav_cover": "5/10",
-        "away_l5": [
-          7,
-          3,
-          24,
-          19,
-          3
-        ],
-        "home_l5": [
-          7,
-          3,
-          21,
-          19,
-          8
-        ]
-      },
-      "plays": [
-        {
-          "pick": "TOL -7.5",
-          "tag": "LEAN",
-          "kind": "cfb_spread",
-          "why": "model 72% cover 5/10 W9/10"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAF",
       "game": "TEX @ UGA",
       "names": "Texas Longhorns @ Georgia Bulldogs",
       "tip": "4:00 PM ET",
-      "details": "UGA -8.5",
-      "ou": 43.5,
+      "details": null,
+      "ou": null,
       "model": {
         "fav": "UGA",
-        "pct": 66.6,
-        "home": 66.6,
-        "away": 33.4
+        "pct": 0.0,
+        "home": 0.0,
+        "away": 0.0
       },
       "form": {
         "fav_w": 9,
-        "fav_cover": "8/10",
+        "fav_cover": "0/10",
         "away_l5": [
           28,
           14,
@@ -2798,14 +2602,73 @@
           63
         ]
       },
-      "plays": [
-        {
-          "pick": "UGA ML",
-          "tag": "LEAN",
-          "kind": "cfb_ml",
-          "why": "model 67% \u2014 win first"
-        }
-      ]
+      "plays": []
+    },
+    {
+      "sport": "NCAAF",
+      "game": "WAKE @ MIA",
+      "names": "Wake Forest Demon Deacons @ Miami Hurricanes",
+      "tip": "12:00 PM ET",
+      "details": null,
+      "ou": null,
+      "model": {
+        "fav": "MIA",
+        "pct": 0.0,
+        "home": 0.0,
+        "away": 0.0
+      },
+      "form": {
+        "fav_w": 8,
+        "fav_cover": "0/10",
+        "away_l5": [
+          77,
+          42,
+          21,
+          24,
+          3
+        ],
+        "home_l5": [
+          -7,
+          11,
+          8,
+          34,
+          -3
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAF",
+      "game": "TOL @ BUFF",
+      "names": "Toledo Rockets @ Buffalo Bulls",
+      "tip": "12:00 PM ET",
+      "details": null,
+      "ou": null,
+      "model": {
+        "fav": "BUFF",
+        "pct": 0.0,
+        "home": 0.0,
+        "away": 0.0
+      },
+      "form": {
+        "fav_w": 8,
+        "fav_cover": "0/10",
+        "away_l5": [
+          3,
+          24,
+          19,
+          3,
+          1
+        ],
+        "home_l5": [
+          3,
+          21,
+          19,
+          8,
+          -1
+        ]
+      },
+      "plays": []
     },
     {
       "sport": "NCAAF",
@@ -2813,7 +2676,7 @@
       "names": "UCLA Bruins @ Indiana Hoosiers",
       "tip": "8:00 PM ET",
       "details": "IU -14",
-      "ou": 38.5,
+      "ou": 40.5,
       "model": {
         "fav": "IU",
         "pct": 83.3,
@@ -2859,7 +2722,7 @@
       "names": "North Texas Mean Green @ UTSA Roadrunners",
       "tip": "8:00 PM ET",
       "details": "UTSA -4.5",
-      "ou": 57.5,
+      "ou": 58.5,
       "model": {
         "fav": "UNT",
         "pct": 51.9,
@@ -2900,7 +2763,7 @@
       "game": "UCSD @ UCI",
       "names": "UC San Diego Tritons @ UC Irvine Anteaters",
       "tip": "10:00 PM ET",
-      "details": "UCI -7.5",
+      "details": "UCI -6.5",
       "ou": 152.5,
       "model": {
         "fav": "UCI",
@@ -2911,7 +2774,7 @@
       "market": {
         "fav": "UCI",
         "agree": true,
-        "abs": 7.5
+        "abs": 6.5
       },
       "form": {
         "fav_w": 5,
@@ -2945,8 +2808,8 @@
       "game": "CSU @ COLO",
       "names": "Colorado State Rams @ Colorado Buffaloes",
       "tip": "10:00 PM ET",
-      "details": "COLO -4.5",
-      "ou": 149.5,
+      "details": "COLO -3.5",
+      "ou": 150.5,
       "model": {
         "fav": "COLO",
         "pct": 67.5,
@@ -2956,7 +2819,7 @@
       "market": {
         "fav": "COLO",
         "agree": true,
-        "abs": 4.5
+        "abs": 3.5
       },
       "form": {
         "fav_w": 4,
@@ -3025,2958 +2888,46 @@
     },
     {
       "sport": "NCAAM",
-      "game": "DAY @ FSU",
-      "names": "Dayton Flyers @ Florida State Seminoles",
-      "tip": "12:00 PM ET",
-      "details": "FSU -9.5",
-      "ou": 153.5,
-      "model": {
-        "fav": "FSU",
-        "pct": 78.7,
-        "home": 78.7,
-        "away": 21.3
-      },
-      "market": {
-        "fav": "FSU",
-        "agree": true,
-        "abs": 9.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "7/9",
-        "away_l5": [
-          25,
-          17,
-          -24,
-          8,
-          44
-        ],
-        "home_l5": [
-          14,
-          24,
-          36,
-          21,
-          -12
-        ]
-      },
-      "plays": [
-        {
-          "pick": "FSU ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 79% cover 7/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "MEM @ BAY",
-      "names": "Memphis Tigers @ Baylor Bears",
-      "tip": "12:00 PM ET",
-      "details": "BAY -10.5",
-      "ou": 158.5,
-      "model": {
-        "fav": "BAY",
-        "pct": 79.6,
-        "home": 79.6,
-        "away": 20.4
-      },
-      "market": {
-        "fav": "BAY",
-        "agree": true,
-        "abs": 10.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "4/8",
-        "away_l5": [
-          20,
-          13,
-          3,
-          -8,
-          26
-        ],
-        "home_l5": [
-          -3,
-          49,
-          5,
-          -8,
-          -19
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "PROV @ URI",
-      "names": "Providence Friars @ Rhode Island Rams",
-      "tip": "12:00 PM ET",
-      "details": "PROV -5.5",
-      "ou": 140.5,
-      "model": {
-        "fav": "PROV",
-        "pct": 69.1,
-        "home": 30.9,
-        "away": 69.1
-      },
-      "market": {
-        "fav": "PROV",
-        "agree": true,
-        "abs": 5.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "6/9",
-        "away_l5": [
-          19,
-          6,
-          -18,
-          -3,
-          9
-        ],
-        "home_l5": [
-          7,
-          -3,
-          15,
-          9,
-          15
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "ARIZ @ SJU",
-      "names": "Arizona Wildcats @ St. John's Red Storm",
-      "tip": "12:00 PM ET",
-      "details": "SJU -3.5",
-      "ou": 167.5,
-      "model": {
-        "fav": "SJU",
-        "pct": 56.7,
-        "home": 56.7,
-        "away": 43.3
-      },
-      "market": {
-        "fav": "SJU",
-        "agree": true,
-        "abs": 3.5
-      },
-      "form": {
-        "fav_w": 8,
-        "fav_cover": "8/9",
-        "away_l5": [
-          6,
-          13,
-          18,
-          11,
-          34
-        ],
-        "home_l5": [
-          47,
-          11,
-          -3,
-          5,
-          35
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "ASU @ OU",
-      "names": "Arizona State Sun Devils @ Oklahoma Sooners",
-      "tip": "12:00 PM ET",
-      "details": "ASU -1.5",
+      "game": "HCU @ MCN",
+      "names": "Houston Christian Huskies @ McNeese Cowboys",
+      "tip": "5:00 PM ET",
+      "details": "MCN -9.5",
       "ou": 141.5,
       "model": {
-        "fav": "OU",
-        "pct": 55.0,
-        "home": 55.0,
-        "away": 45.0
+        "fav": "MCN",
+        "pct": 81.2,
+        "home": 81.2,
+        "away": 18.8
       },
       "market": {
-        "fav": "ASU",
-        "agree": false,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "6/8",
-        "away_l5": [
-          30,
-          3,
-          -2,
-          -7,
-          15
-        ],
-        "home_l5": [
-          16,
-          9,
-          -11,
-          7,
-          -4
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "LOU @ MICH",
-      "names": "Louisville Cardinals @ Michigan Wolverines",
-      "tip": "12:00 PM ET",
-      "details": "LOU -5.5",
-      "ou": 164.5,
-      "model": {
-        "fav": "LOU",
-        "pct": 69.2,
-        "home": 30.8,
-        "away": 69.2
-      },
-      "market": {
-        "fav": "LOU",
-        "agree": true,
-        "abs": 5.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "6/9",
-        "away_l5": [
-          8,
-          3,
-          20,
-          27,
-          -13
-        ],
-        "home_l5": [
-          -6,
-          -26,
-          -27,
-          29,
-          23
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "FAU @ SBU",
-      "names": "Florida Atlantic Owls @ St. Bonaventure Bonnies",
-      "tip": "12:30 PM ET",
-      "details": "SBU -6.5",
-      "ou": 150.5,
-      "model": {
-        "fav": "SBU",
-        "pct": 72.3,
-        "home": 72.3,
-        "away": 27.7
-      },
-      "market": {
-        "fav": "SBU",
-        "agree": true,
-        "abs": 6.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "4/8",
-        "away_l5": [
-          15,
-          10,
-          11,
-          -6,
-          14
-        ],
-        "home_l5": [
-          23,
-          9,
-          6,
-          2,
-          3
-        ]
-      },
-      "plays": [
-        {
-          "pick": "SBU ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 72% cover 4/8"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "APP @ UK",
-      "names": "App State Mountaineers @ Kentucky Wildcats",
-      "tip": "1:00 PM ET",
-      "details": "UK -17.5",
-      "ou": 143.5,
-      "model": {
-        "fav": "UK",
-        "pct": 90.6,
-        "home": 90.6,
-        "away": 9.4
-      },
-      "market": {
-        "fav": "UK",
-        "agree": true,
-        "abs": 17.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "2/8",
-        "away_l5": [
-          -6,
-          -7,
-          10,
-          1,
-          51
-        ],
-        "home_l5": [
-          1,
-          29,
-          -14,
-          -2,
-          3
-        ]
-      },
-      "plays": [
-        {
-          "pick": "UK ML",
-          "tag": "RISK-KEEP",
-          "kind": "teen_ml",
-          "why": "model 91% \u2014 ML not \u221217.5"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "HC @ STO",
-      "names": "Holy Cross Crusaders @ Stonehill Skyhawks",
-      "tip": "1:00 PM ET",
-      "details": "STO -7.5",
-      "ou": 142.5,
-      "model": {
-        "fav": "STO",
-        "pct": 75.3,
-        "home": 75.3,
-        "away": 24.7
-      },
-      "market": {
-        "fav": "STO",
-        "agree": true,
-        "abs": 7.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "3/9",
-        "away_l5": [
-          -11,
-          -12,
-          2,
-          -6,
-          -35
-        ],
-        "home_l5": [
-          -20,
-          13,
-          48,
-          -19,
-          -9
-        ]
-      },
-      "plays": [
-        {
-          "pick": "STO ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 75% cover 3/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "YSU @ RMU",
-      "names": "Youngstown State Penguins @ Robert Morris Colonials",
-      "tip": "1:00 PM ET",
-      "details": "RMU -1.5",
-      "ou": 141.5,
-      "model": {
-        "fav": "RMU",
-        "pct": 66.3,
-        "home": 66.3,
-        "away": 33.7
-      },
-      "market": {
-        "fav": "RMU",
-        "agree": true,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 2,
-        "fav_cover": "2/9",
-        "away_l5": [
-          -37,
-          -12,
-          4,
-          30,
-          10
-        ],
-        "home_l5": [
-          -7,
-          5,
-          -25,
-          -11,
-          -3
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin RMU -1.5 model 66%"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "STBK @ ME",
-      "names": "Stony Brook Seawolves @ Maine Black Bears",
-      "tip": "1:00 PM ET",
-      "details": "STBK -5.5",
-      "ou": 135.5,
-      "model": {
-        "fav": "STBK",
-        "pct": 64.6,
-        "home": 35.4,
-        "away": 64.6
-      },
-      "market": {
-        "fav": "STBK",
-        "agree": true,
-        "abs": 5.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "5/8",
-        "away_l5": [
-          57,
-          15,
-          6,
-          5,
-          15
-        ],
-        "home_l5": [
-          -32,
-          4,
-          9,
-          -9,
-          37
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "NEB @ CREI",
-      "names": "Nebraska Cornhuskers @ Creighton Bluejays",
-      "tip": "1:00 PM ET",
-      "details": "CREI -1.5",
-      "ou": 155.5,
-      "model": {
-        "fav": "CREI",
-        "pct": 51.1,
-        "home": 51.1,
-        "away": 48.9
-      },
-      "market": {
-        "fav": "CREI",
-        "agree": true,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "6/9",
-        "away_l5": [
-          27,
-          26,
-          2,
-          29,
-          -10
-        ],
-        "home_l5": [
-          23,
-          26,
-          8,
-          8,
-          -27
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin CREI -1.5 model 51%"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "QUC @ GWEB",
-      "names": "Queens University Royals @ Gardner-Webb Runnin' Bulldogs",
-      "tip": "1:00 PM ET",
-      "details": "QUC -9.5",
-      "ou": 159.5,
-      "model": {
-        "fav": "QUC",
-        "pct": 72.2,
-        "home": 27.8,
-        "away": 72.2
-      },
-      "market": {
-        "fav": "QUC",
+        "fav": "MCN",
         "agree": true,
         "abs": 9.5
       },
       "form": {
         "fav_w": 4,
-        "fav_cover": "1/9",
+        "fav_cover": "3/6",
         "away_l5": [
-          5,
-          -31,
-          -9,
-          -35,
-          24
-        ],
-        "home_l5": [
-          -6,
-          -3,
-          -26,
-          13,
-          32
-        ]
-      },
-      "plays": [
-        {
-          "pick": "QUC ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 72% cover 1/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "NKU @ DETM",
-      "names": "Northern Kentucky Norse @ Detroit Mercy Titans",
-      "tip": "1:00 PM ET",
-      "details": "NKU -4.5",
-      "ou": 152.5,
-      "model": {
-        "fav": "NKU",
-        "pct": 57.1,
-        "home": 42.9,
-        "away": 57.1
-      },
-      "market": {
-        "fav": "NKU",
-        "agree": true,
-        "abs": 4.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "4/9",
-        "away_l5": [
-          -11,
-          52,
-          -5,
-          -14,
-          9
-        ],
-        "home_l5": [
-          -37,
-          -21,
-          -10,
-          -10,
-          7
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "ETSU @ VMI",
-      "names": "East Tennessee State Buccaneers @ VMI Keydets",
-      "tip": "1:00 PM ET",
-      "details": "ETSU -3.5",
-      "ou": 143.5,
-      "model": {
-        "fav": "ETSU",
-        "pct": 64.0,
-        "home": 36.0,
-        "away": 64.0
-      },
-      "market": {
-        "fav": "ETSU",
-        "agree": true,
-        "abs": 3.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "5/9",
-        "away_l5": [
-          6,
-          52,
-          -9,
-          4,
-          42
-        ],
-        "home_l5": [
-          -6,
-          3,
-          4,
-          -2,
-          3
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "EMU @ BALL",
-      "names": "Eastern Michigan Eagles @ Ball State Cardinals",
-      "tip": "1:00 PM ET",
-      "details": "EMU -3.5",
-      "ou": 127.5,
-      "model": {
-        "fav": "BALL",
-        "pct": 53.0,
-        "home": 53.0,
-        "away": 47.0
-      },
-      "market": {
-        "fav": "EMU",
-        "agree": false,
-        "abs": 3.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "4/8",
-        "away_l5": [
-          37,
-          2,
-          4,
-          -18,
-          4
-        ],
-        "home_l5": [
-          -25,
-          -14,
-          58,
-          2,
-          -18
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "CIT @ WCU",
-      "names": "The Citadel Bulldogs @ Western Carolina Catamounts",
-      "tip": "1:00 PM ET",
-      "details": "WCU -9.5",
-      "ou": 148.5,
-      "model": {
-        "fav": "WCU",
-        "pct": 81.8,
-        "home": 81.8,
-        "away": 18.2
-      },
-      "market": {
-        "fav": "WCU",
-        "agree": true,
-        "abs": 9.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "3/9",
-        "away_l5": [
-          -36,
-          16,
-          18,
-          -6,
-          -8
-        ],
-        "home_l5": [
-          -25,
-          -27,
-          58,
-          -7,
-          68
-        ]
-      },
-      "plays": [
-        {
-          "pick": "WCU ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 82% cover 3/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "OMA @ LIN",
-      "names": "Omaha Mavericks @ Lindenwood Lions",
-      "tip": "2:00 PM ET",
-      "details": "LIN -1.5",
-      "ou": 149.5,
-      "model": {
-        "fav": "LIN",
-        "pct": 79.3,
-        "home": 79.3,
-        "away": 20.7
-      },
-      "market": {
-        "fav": "LIN",
-        "agree": true,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "3/9",
-        "away_l5": [
-          -30,
-          -2,
-          -9,
-          9,
-          37
-        ],
-        "home_l5": [
-          -11,
-          -7,
-          -3,
-          -6,
-          23
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin LIN -1.5 model 79%"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "WKU @ EVAN",
-      "names": "Western Kentucky Hilltoppers @ Evansville Purple Aces",
-      "tip": "2:00 PM ET",
-      "details": "WKU -9.5",
-      "ou": 150.5,
-      "model": {
-        "fav": "WKU",
-        "pct": 76.3,
-        "home": 23.7,
-        "away": 76.3
-      },
-      "market": {
-        "fav": "WKU",
-        "agree": true,
-        "abs": 9.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "5/9",
-        "away_l5": [
-          -3,
-          14,
-          8,
-          -40,
-          12
-        ],
-        "home_l5": [
-          -8,
-          14,
-          -20,
-          -11,
-          4
-        ]
-      },
-      "plays": [
-        {
-          "pick": "WKU ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 76% cover 5/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "HOF @ LSU",
-      "names": "Hofstra Pride @ LSU Tigers",
-      "tip": "2:00 PM ET",
-      "details": "LSU -25.5",
-      "ou": 143.5,
-      "model": {
-        "fav": "LSU",
-        "pct": 94.1,
-        "home": 94.1,
-        "away": 5.9
-      },
-      "market": {
-        "fav": "LSU",
-        "agree": true,
-        "abs": 25.5
-      },
-      "form": {
-        "fav_w": 9,
-        "fav_cover": "4/9",
-        "away_l5": [
-          -16,
-          -26,
-          -11,
-          18,
-          -10
-        ],
-        "home_l5": [
-          12,
-          31,
-          2,
-          9,
-          4
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "MONM @ LEH",
-      "names": "Monmouth Hawks @ Lehigh Mountain Hawks",
-      "tip": "2:00 PM ET",
-      "details": "LEH -1.5",
-      "ou": 142.5,
-      "model": {
-        "fav": "LEH",
-        "pct": 59.8,
-        "home": 59.8,
-        "away": 40.2
-      },
-      "market": {
-        "fav": "LEH",
-        "agree": true,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "5/10",
-        "away_l5": [
-          -5,
-          -11,
-          -40,
-          -11,
-          -22
-        ],
-        "home_l5": [
-          41,
-          -7,
-          -32,
-          -6,
-          77
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin LEH -1.5 model 60%"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "LAS @ DREX",
-      "names": "La Salle Explorers @ Drexel Dragons",
-      "tip": "2:00 PM ET",
-      "details": "LAS -1.5",
-      "ou": 141.5,
-      "model": {
-        "fav": "DREX",
-        "pct": 66.5,
-        "home": 66.5,
-        "away": 33.5
-      },
-      "market": {
-        "fav": "LAS",
-        "agree": false,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "5/9",
-        "away_l5": [
-          27,
-          -10,
-          48,
-          3,
-          7
-        ],
-        "home_l5": [
-          2,
-          11,
-          -15,
-          10,
-          -10
-        ]
-      },
-      "plays": [
-        {
-          "pick": "DREX +1.5",
-          "tag": "LEAN",
-          "kind": "model_dog",
-          "why": "model 66% \u2260 market LAS -1.5 \u2014 thin / not spine"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "UPST @ NCCU",
-      "names": "South Carolina Upstate Spartans @ North Carolina Central Eagles",
-      "tip": "2:00 PM ET",
-      "details": "NCCU -1.5",
-      "ou": 142.5,
-      "model": {
-        "fav": "NCCU",
-        "pct": 75.3,
-        "home": 75.3,
-        "away": 24.7
-      },
-      "market": {
-        "fav": "NCCU",
-        "agree": true,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "3/9",
-        "away_l5": [
-          -19,
-          -18,
-          9,
-          10,
-          7
-        ],
-        "home_l5": [
-          46,
-          -23,
-          59,
-          -13,
-          46
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin NCCU -1.5 model 75%"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "NCAT @ UMES",
-      "names": "North Carolina A&T Aggies @ Maryland Eastern Shore Hawks",
-      "tip": "2:00 PM ET",
-      "details": "NCAT -5.5",
-      "ou": 133.5,
-      "model": {
-        "fav": "NCAT",
-        "pct": 63.7,
-        "home": 36.3,
-        "away": 63.7
-      },
-      "market": {
-        "fav": "NCAT",
-        "agree": true,
-        "abs": 5.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "5/8",
-        "away_l5": [
-          28,
-          12,
-          2,
-          11,
-          23
-        ],
-        "home_l5": [
-          10,
-          -20,
-          -4,
-          -18,
-          -15
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "EIU @ BELL",
-      "names": "Eastern Illinois Panthers @ Bellarmine Knights",
-      "tip": "2:00 PM ET",
-      "details": "BELL -10.5",
-      "ou": 132.5,
-      "model": {
-        "fav": "BELL",
-        "pct": 84.4,
-        "home": 84.4,
-        "away": 15.6
-      },
-      "market": {
-        "fav": "BELL",
-        "agree": true,
-        "abs": 10.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "3/10",
-        "away_l5": [
-          -46,
-          -62,
-          17,
-          -4,
-          -17
-        ],
-        "home_l5": [
-          3,
-          15,
-          14,
-          -36,
-          7
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "UMBC @ DSU",
-      "names": "UMBC Retrievers @ Delaware State Hornets",
-      "tip": "2:00 PM ET",
-      "details": "UMBC -3.5",
-      "ou": 142.5,
-      "model": {
-        "fav": "UMBC",
-        "pct": 51.6,
-        "home": 48.4,
-        "away": 51.6
-      },
-      "market": {
-        "fav": "UMBC",
-        "agree": true,
-        "abs": 3.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "5/10",
-        "away_l5": [
-          -39,
-          34,
-          -39,
-          -40,
-          14
-        ],
-        "home_l5": [
-          20,
-          -2,
-          -13,
-          -11,
-          4
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "PRES @ MORE",
-      "names": "Presbyterian Blue Hose @ Morehead State Eagles",
-      "tip": "2:00 PM ET",
-      "details": "PRES -3.5",
-      "ou": 145.5,
-      "model": {
-        "fav": "PRES",
-        "pct": 60.5,
-        "home": 39.5,
-        "away": 60.5
-      },
-      "market": {
-        "fav": "PRES",
-        "agree": true,
-        "abs": 3.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "2/8",
-        "away_l5": [
-          4,
-          -28,
-          77,
-          2,
-          -4
-        ],
-        "home_l5": [
-          -14,
-          -23,
-          -2,
-          -4,
-          -7
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "COR @ COLG",
-      "names": "Cornell Big Red @ Colgate Raiders",
-      "tip": "2:00 PM ET",
-      "details": "COLG -4.5",
-      "ou": 156.5,
-      "model": {
-        "fav": "COLG",
-        "pct": 72.5,
-        "home": 72.5,
-        "away": 27.5
-      },
-      "market": {
-        "fav": "COLG",
-        "agree": true,
-        "abs": 4.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "5/9",
-        "away_l5": [
-          -9,
-          21,
-          21,
-          33,
-          11
-        ],
-        "home_l5": [
-          59,
-          32,
-          26,
-          5,
-          7
-        ]
-      },
-      "plays": [
-        {
-          "pick": "COLG ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 72% cover 5/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "NORF @ CAM",
-      "names": "Norfolk State Spartans @ Campbell Fighting Camels",
-      "tip": "2:00 PM ET",
-      "details": "CAM -11.5",
-      "ou": 142.5,
-      "model": {
-        "fav": "CAM",
-        "pct": 88.1,
-        "home": 88.1,
-        "away": 11.8
-      },
-      "market": {
-        "fav": "CAM",
-        "agree": true,
-        "abs": 11.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "1/8",
-        "away_l5": [
-          -9,
-          -31,
-          -9,
-          -51,
-          11
-        ],
-        "home_l5": [
-          16,
-          -9,
-          10,
-          4,
-          -3
-        ]
-      },
-      "plays": [
-        {
-          "pick": "CAM ML",
-          "tag": "RISK-KEEP",
-          "kind": "teen_ml",
-          "why": "model 88% \u2014 ML not \u221211.5"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "UIW @ SELA",
-      "names": "Incarnate Word Cardinals @ SE Louisiana Lions",
-      "tip": "2:00 PM ET",
-      "details": "SELA -6.5",
-      "ou": 139.5,
-      "model": {
-        "fav": "SELA",
-        "pct": 69.1,
-        "home": 69.1,
-        "away": 30.9
-      },
-      "market": {
-        "fav": "SELA",
-        "agree": true,
-        "abs": 6.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "1/8",
-        "away_l5": [
-          -12,
-          -33,
-          49,
-          -2,
-          -20
-        ],
-        "home_l5": [
-          -32,
-          -37,
-          10,
-          1,
-          -17
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "YALE @ DEL",
-      "names": "Yale Bulldogs @ Delaware Blue Hens",
-      "tip": "2:00 PM ET",
-      "details": "YALE -1.5",
-      "ou": 136.5,
-      "model": {
-        "fav": "DEL",
-        "pct": 52.2,
-        "home": 52.2,
-        "away": 47.8
-      },
-      "market": {
-        "fav": "YALE",
-        "agree": false,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "6/10",
-        "away_l5": [
-          2,
-          -8,
-          7,
-          2,
-          7
-        ],
-        "home_l5": [
-          46,
-          5,
-          -37,
-          -5,
-          25
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "LIU @ GW",
-      "names": "Long Island University Sharks @ George Washington Revolutionaries",
-      "tip": "2:00 PM ET",
-      "details": "GW -20.5",
-      "ou": 149.5,
-      "model": {
-        "fav": "GW",
-        "pct": 95.1,
-        "home": 95.1,
-        "away": 4.9
-      },
-      "market": {
-        "fav": "GW",
-        "agree": true,
-        "abs": 20.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "4/9",
-        "away_l5": [
-          -22,
-          -9,
-          1,
-          -3,
-          -11
-        ],
-        "home_l5": [
-          37,
-          -5,
-          -8,
-          40,
-          17
-        ]
-      },
-      "plays": [
-        {
-          "pick": "GW ML",
-          "tag": "LEAN",
-          "kind": "monster_ml",
-          "why": "model 95% \u2014 no \u226520.5 spine"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "MERC @ MORG",
-      "names": "Mercyhurst Lakers @ Morgan State Bears",
-      "tip": "2:00 PM ET",
-      "details": "MERC -3.5",
-      "ou": 140.5,
-      "model": {
-        "fav": "MERC",
-        "pct": 55.2,
-        "home": 44.8,
-        "away": 55.2
-      },
-      "market": {
-        "fav": "MERC",
-        "agree": true,
-        "abs": 3.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "2/10",
-        "away_l5": [
-          -7,
-          3,
-          3,
-          39,
-          -41
-        ],
-        "home_l5": [
-          2,
-          -12,
-          -21,
-          -1,
-          -26
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "ILST @ CHST",
-      "names": "Illinois State Redbirds @ Chicago State Cougars",
-      "tip": "2:00 PM ET",
-      "details": "ILST -14.5",
-      "ou": 137.5,
-      "model": {
-        "fav": "ILST",
-        "pct": 91.6,
-        "home": 8.4,
-        "away": 91.6
-      },
-      "market": {
-        "fav": "ILST",
-        "agree": true,
-        "abs": 14.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "4/9",
-        "away_l5": [
-          17,
-          75,
-          -3,
-          12,
-          17
-        ],
-        "home_l5": [
-          -8,
-          -44,
-          8,
-          -4,
-          -36
-        ]
-      },
-      "plays": [
-        {
-          "pick": "ILST ML",
-          "tag": "RISK-KEEP",
-          "kind": "teen_ml",
-          "why": "model 92% \u2014 ML not \u221214.5"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "STMN @ BUCK",
-      "names": "St. Thomas Tommies @ Bucknell Bison",
-      "tip": "2:00 PM ET",
-      "details": "STMN -9.5",
-      "ou": 145.5,
-      "model": {
-        "fav": "STMN",
-        "pct": 85.5,
-        "home": 14.5,
-        "away": 85.5
-      },
-      "market": {
-        "fav": "STMN",
-        "agree": true,
-        "abs": 9.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "4/10",
-        "away_l5": [
-          28,
-          -9,
-          -9,
-          -1,
-          62
-        ],
-        "home_l5": [
-          -6,
-          -21,
-          -3,
-          -15,
-          -25
-        ]
-      },
-      "plays": [
-        {
-          "pick": "STMN ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 86% cover 4/10"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "WRST @ GB",
-      "names": "Wright State Raiders @ Green Bay Phoenix",
-      "tip": "2:00 PM ET",
-      "details": "WRST -5.5",
-      "ou": 145.5,
-      "model": {
-        "fav": "WRST",
-        "pct": 76.2,
-        "home": 23.8,
-        "away": 76.2
-      },
-      "market": {
-        "fav": "WRST",
-        "agree": true,
-        "abs": 5.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "6/9",
-        "away_l5": [
-          17,
-          2,
-          -2,
-          -2,
-          19
-        ],
-        "home_l5": [
-          -18,
-          -24,
-          5,
-          -8,
-          -3
-        ]
-      },
-      "plays": [
-        {
-          "pick": "WRST ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 76% cover 6/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "FUR @ UNCG",
-      "names": "Furman Paladins @ UNC Greensboro Spartans",
-      "tip": "2:00 PM ET",
-      "details": "FUR -7.5",
-      "ou": 151.5,
-      "model": {
-        "fav": "FUR",
-        "pct": 68.1,
-        "home": 31.9,
-        "away": 68.1
-      },
-      "market": {
-        "fav": "FUR",
-        "agree": true,
-        "abs": 7.5
-      },
-      "form": {
-        "fav_w": 8,
-        "fav_cover": "6/10",
-        "away_l5": [
-          7,
-          39,
-          22,
-          4,
-          -6
-        ],
-        "home_l5": [
-          6,
-          19,
-          -27,
-          -20,
-          -3
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "WMU @ BGSU",
-      "names": "Western Michigan Broncos @ Bowling Green Falcons",
-      "tip": "2:00 PM ET",
-      "details": "BGSU -1.5",
-      "ou": 144.5,
-      "model": {
-        "fav": "WMU",
-        "pct": 61.7,
-        "home": 38.3,
-        "away": 61.7
-      },
-      "market": {
-        "fav": "BGSU",
-        "agree": false,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "4/8",
-        "away_l5": [
-          22,
-          21,
-          6,
-          52,
-          11
-        ],
-        "home_l5": [
-          -4,
-          -18,
-          26,
-          -36,
-          -8
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "OAK @ IUIN",
-      "names": "Oakland Golden Grizzlies @ IU Indianapolis Jaguars",
-      "tip": "2:00 PM ET",
-      "details": "OAK -1.5",
-      "ou": 154.5,
-      "model": {
-        "fav": "IUIN",
-        "pct": 57.5,
-        "home": 57.5,
-        "away": 42.5
-      },
-      "market": {
-        "fav": "OAK",
-        "agree": false,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 1,
-        "fav_cover": "1/10",
-        "away_l5": [
-          4,
-          -3,
-          -46,
-          -31,
-          -9
-        ],
-        "home_l5": [
-          -7,
-          20,
-          -5,
-          -31,
-          3
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "TCU @ ND",
-      "names": "TCU Horned Frogs @ Notre Dame Fighting Irish",
-      "tip": "2:00 PM ET",
-      "details": "ND -1.5",
-      "ou": 152.5,
-      "model": {
-        "fav": "TCU",
-        "pct": 56.0,
-        "home": 44.0,
-        "away": 56.0
-      },
-      "market": {
-        "fav": "ND",
-        "agree": false,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 8,
-        "fav_cover": "8/10",
-        "away_l5": [
-          12,
-          -5,
-          13,
-          -8,
-          19
-        ],
-        "home_l5": [
-          10,
-          5,
-          18,
-          19,
-          -15
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "GAST @ ULM",
-      "names": "Georgia State Panthers @ UL Monroe Warhawks",
-      "tip": "2:00 PM ET",
-      "details": "GAST -6.5",
-      "ou": 153.5,
-      "model": {
-        "fav": "GAST",
-        "pct": 72.1,
-        "home": 27.9,
-        "away": 72.1
-      },
-      "market": {
-        "fav": "GAST",
-        "agree": true,
-        "abs": 6.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "3/9",
-        "away_l5": [
-          25,
-          -5,
-          10,
-          -5,
-          -1
-        ],
-        "home_l5": [
-          37,
-          -12,
-          -26,
-          -20,
-          -17
-        ]
-      },
-      "plays": [
-        {
-          "pick": "GAST ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 72% cover 3/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "RAD @ ECU",
-      "names": "Radford Highlanders @ East Carolina Pirates",
-      "tip": "2:00 PM ET",
-      "details": "ECU -2.5",
-      "ou": 145.5,
-      "model": {
-        "fav": "RAD",
-        "pct": 51.2,
-        "home": 48.8,
-        "away": 51.2
-      },
-      "market": {
-        "fav": "ECU",
-        "agree": false,
-        "abs": 2.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "4/9",
-        "away_l5": [
-          8,
-          -2,
-          20,
-          7,
-          88
-        ],
-        "home_l5": [
-          -11,
-          -16,
-          -1,
-          49,
-          -8
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "RICH @ ODU",
-      "names": "Richmond Spiders @ Old Dominion Monarchs",
-      "tip": "2:00 PM ET",
-      "details": "ODU -1.5",
-      "ou": 140.5,
-      "model": {
-        "fav": "RICH",
-        "pct": 50.7,
-        "home": 49.3,
-        "away": 50.7
-      },
-      "market": {
-        "fav": "ODU",
-        "agree": false,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "7/9",
-        "away_l5": [
-          -14,
-          4,
-          7,
-          2,
-          8
-        ],
-        "home_l5": [
-          6,
-          -20,
-          12,
-          -9,
-          10
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "WIS @ MARQ",
-      "names": "Wisconsin Badgers @ Marquette Golden Eagles",
-      "tip": "2:00 PM ET",
-      "details": "MARQ -6.5",
-      "ou": 143.5,
-      "model": {
-        "fav": "MARQ",
-        "pct": 78.2,
-        "home": 78.2,
-        "away": 21.8
-      },
-      "market": {
-        "fav": "MARQ",
-        "agree": true,
-        "abs": 6.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "5/9",
-        "away_l5": [
-          8,
-          -5,
-          -17,
-          37,
-          9
-        ],
-        "home_l5": [
-          14,
-          44,
-          -6,
-          -2,
-          26
-        ]
-      },
-      "plays": [
-        {
-          "pick": "MARQ ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 78% cover 5/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "CLE @ PFW",
-      "names": "Cleveland State Vikings @ Purdue Fort Wayne Mastodons",
-      "tip": "2:00 PM ET",
-      "details": "PFW -5.5",
-      "ou": 147.5,
-      "model": {
-        "fav": "PFW",
-        "pct": 80.8,
-        "home": 80.8,
-        "away": 19.2
-      },
-      "market": {
-        "fav": "PFW",
-        "agree": true,
-        "abs": 5.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "3/9",
-        "away_l5": [
-          1,
-          -8,
-          -7,
-          30,
-          -10
-        ],
-        "home_l5": [
-          5,
-          46,
-          5,
-          5,
-          -7
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PFW ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 81% cover 3/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "NMSU @ UNM",
-      "names": "New Mexico State Aggies @ New Mexico Lobos",
-      "tip": "2:15 PM ET",
-      "details": "UNM -18.5",
-      "ou": 149.5,
-      "model": {
-        "fav": "UNM",
-        "pct": 94.1,
-        "home": 94.1,
-        "away": 5.9
-      },
-      "market": {
-        "fav": "UNM",
-        "agree": true,
-        "abs": 18.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "4/7",
-        "away_l5": [
-          -12,
-          -15,
-          -5,
-          -1,
-          11
-        ],
-        "home_l5": [
-          25,
-          -5,
-          -25,
-          23,
-          6
-        ]
-      },
-      "plays": [
-        {
-          "pick": "UNM ML",
-          "tag": "RISK-KEEP",
-          "kind": "teen_ml",
-          "why": "model 94% \u2014 ML not \u221218.5"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "DRKE @ MSU",
-      "names": "Drake Bulldogs @ Michigan State Spartans",
-      "tip": "2:30 PM ET",
-      "details": "MSU -23.5",
-      "ou": 142.5,
-      "model": {
-        "fav": "MSU",
-        "pct": 96.8,
-        "home": 96.8,
-        "away": 3.2
-      },
-      "market": {
-        "fav": "MSU",
-        "agree": true,
-        "abs": 23.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "3/8",
-        "away_l5": [
-          16,
-          -2,
-          -17,
-          12,
-          -15
-        ],
-        "home_l5": [
-          34,
-          -15,
-          21,
-          3,
-          14
-        ]
-      },
-      "plays": [
-        {
-          "pick": "MSU ML",
-          "tag": "LEAN",
-          "kind": "monster_ml",
-          "why": "model 97% \u2014 no \u226520.5 spine"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "SOU @ FRES",
-      "names": "Southern Jaguars @ Fresno State Bulldogs",
-      "tip": "2:30 PM ET",
-      "details": "FRES -11.5",
-      "ou": 156.5,
-      "model": {
-        "fav": "FRES",
-        "pct": 78.0,
-        "home": 78.0,
-        "away": 22.0
-      },
-      "market": {
-        "fav": "FRES",
-        "agree": true,
-        "abs": 11.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "2/9",
-        "away_l5": [
-          -30,
-          42,
-          -29,
-          -55,
-          52
-        ],
-        "home_l5": [
-          -6,
-          12,
-          20,
-          2,
-          -25
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "UTSA @ USA",
-      "names": "UTSA Roadrunners @ South Alabama Jaguars",
-      "tip": "3:00 PM ET",
-      "details": "USA -5.5",
-      "ou": 143.5,
-      "model": {
-        "fav": "USA",
-        "pct": 68.8,
-        "home": 68.8,
-        "away": 31.2
-      },
-      "market": {
-        "fav": "USA",
-        "agree": true,
-        "abs": 5.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "5/10",
-        "away_l5": [
-          -20,
-          20,
-          22,
-          -18,
-          -16
-        ],
-        "home_l5": [
-          -46,
-          13,
-          25,
-          -20,
-          10
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "WASH @ UTAH",
-      "names": "Washington Huskies @ Utah Utes",
-      "tip": "3:00 PM ET",
-      "details": "UTAH -1.5",
-      "ou": 142.5,
-      "model": {
-        "fav": "WASH",
-        "pct": 57.0,
-        "home": 43.0,
-        "away": 57.0
-      },
-      "market": {
-        "fav": "UTAH",
-        "agree": false,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "3/7",
-        "away_l5": [
-          -6,
-          1,
-          -2,
-          9,
-          -5
-        ],
-        "home_l5": [
-          21,
-          -4,
-          -17,
-          -15,
-          -4
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "WIN @ CCU",
-      "names": "Winthrop Eagles @ Coastal Carolina Chanticleers",
-      "tip": "3:00 PM ET",
-      "details": "CCU -3.5",
-      "ou": 156.5,
-      "model": {
-        "fav": "CCU",
-        "pct": 59.9,
-        "home": 59.9,
-        "away": 40.2
-      },
-      "market": {
-        "fav": "CCU",
-        "agree": true,
-        "abs": 3.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "2/9",
-        "away_l5": [
-          -11,
-          -5,
-          -50,
-          39,
-          1
-        ],
-        "home_l5": [
-          -8,
-          -27,
-          -4,
-          3,
-          -24
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "TAR @ PITT",
-      "names": "Tarleton State Texans @ Pittsburgh Panthers",
-      "tip": "3:00 PM ET",
-      "details": "PITT -22.5",
-      "ou": 147.5,
-      "model": {
-        "fav": "PITT",
-        "pct": 97.0,
-        "home": 97.0,
-        "away": 3.0
-      },
-      "market": {
-        "fav": "PITT",
-        "agree": true,
-        "abs": 22.5
-      },
-      "form": {
-        "fav_w": 9,
-        "fav_cover": "1/9",
-        "away_l5": [
-          4,
-          -45,
-          -2,
-          21,
-          44
-        ],
-        "home_l5": [
-          20,
-          22,
-          11,
-          7,
-          13
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PITT ML",
-          "tag": "LEAN",
-          "kind": "monster_ml",
-          "why": "model 97% \u2014 no \u226520.5 spine"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "MILW @ NIU",
-      "names": "Milwaukee Panthers @ Northern Illinois Huskies",
-      "tip": "3:00 PM ET",
-      "details": "NIU -4.5",
-      "ou": 144.5,
-      "model": {
-        "fav": "NIU",
-        "pct": 68.2,
-        "home": 68.2,
-        "away": 31.8
-      },
-      "market": {
-        "fav": "NIU",
-        "agree": true,
-        "abs": 4.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "4/10",
-        "away_l5": [
-          -12,
-          -28,
-          -9,
-          -9,
-          -19
-        ],
-        "home_l5": [
-          -14,
-          18,
-          3,
-          4,
-          3
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "FIU @ JAX",
-      "names": "Florida International Panthers @ Jacksonville Dolphins",
-      "tip": "3:00 PM ET",
-      "details": "FIU -3.5",
-      "ou": 157.5,
-      "model": {
-        "fav": "FIU",
-        "pct": 53.9,
-        "home": 46.1,
-        "away": 53.9
-      },
-      "market": {
-        "fav": "FIU",
-        "agree": true,
-        "abs": 3.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "5/8",
-        "away_l5": [
-          -12,
-          4,
-          15,
-          -4,
-          -14
-        ],
-        "home_l5": [
-          -6,
-          -15,
-          -18,
-          36,
-          -25
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "OHIO @ CMU",
-      "names": "Ohio Bobcats @ Central Michigan Chippewas",
-      "tip": "3:00 PM ET",
-      "details": "OHIO -1.5",
-      "ou": 160.5,
-      "model": {
-        "fav": "OHIO",
-        "pct": 51.1,
-        "home": 48.9,
-        "away": 51.1
-      },
-      "market": {
-        "fav": "OHIO",
-        "agree": true,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "3/7",
-        "away_l5": [
-          -18,
-          14,
-          1,
-          -8,
-          -3
-        ],
-        "home_l5": [
-          11,
-          -25,
-          -22,
-          -18,
-          -10
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin OHIO -1.5 model 51%"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "SMC @ OKST",
-      "names": "Saint Mary's Gaels @ Oklahoma State Cowboys",
-      "tip": "3:15 PM ET",
-      "details": "OKST -6.5",
-      "ou": 159.5,
-      "model": {
-        "fav": "OKST",
-        "pct": 76.2,
-        "home": 76.2,
-        "away": 23.8
-      },
-      "market": {
-        "fav": "OKST",
-        "agree": true,
-        "abs": 6.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "7/9",
-        "away_l5": [
-          17,
-          16,
-          15,
-          -3,
-          10
-        ],
-        "home_l5": [
-          -15,
-          26,
           35,
-          14,
-          19
-        ]
-      },
-      "plays": [
-        {
-          "pick": "OKST ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 76% cover 7/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "NU @ BYU",
-      "names": "Northwestern Wildcats @ BYU Cougars",
-      "tip": "4:00 PM ET",
-      "details": "BYU -14.5",
-      "ou": 149.5,
-      "model": {
-        "fav": "BYU",
-        "pct": 87.2,
-        "home": 87.2,
-        "away": 12.8
-      },
-      "market": {
-        "fav": "BYU",
-        "agree": true,
-        "abs": 14.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "4/8",
-        "away_l5": [
-          -22,
-          -17,
-          24,
-          4,
-          -9
-        ],
-        "home_l5": [
-          15,
-          44,
-          6,
-          -10,
-          3
-        ]
-      },
-      "plays": [
-        {
-          "pick": "BYU ML",
-          "tag": "LEAN",
-          "kind": "teen_ml",
-          "why": "model 87% \u2014 ML not \u221214.5"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "USC @ ORE",
-      "names": "USC Trojans @ Oregon Ducks",
-      "tip": "4:00 PM ET",
-      "details": "USC -4.5",
-      "ou": 153.5,
-      "model": {
-        "fav": "USC",
-        "pct": 57.9,
-        "home": 42.1,
-        "away": 57.9
-      },
-      "market": {
-        "fav": "USC",
-        "agree": true,
-        "abs": 4.5
-      },
-      "form": {
-        "fav_w": 8,
-        "fav_cover": "7/9",
-        "away_l5": [
-          45,
+          -7,
           26,
-          2,
-          -4,
+          15,
           5
         ],
         "home_l5": [
-          -11,
-          -11,
-          -3,
-          15,
-          -15
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "DEN @ SIUE",
-      "names": "Denver Pioneers @ SIU Edwardsville Cougars",
-      "tip": "4:00 PM ET",
-      "details": "SIUE -1.5",
-      "ou": 135.5,
-      "model": {
-        "fav": "DEN",
-        "pct": 52.0,
-        "home": 47.9,
-        "away": 52.0
-      },
-      "market": {
-        "fav": "SIUE",
-        "agree": false,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "4/10",
-        "away_l5": [
-          38,
-          -2,
-          -17,
-          -11,
-          12
-        ],
-        "home_l5": [
-          -5,
-          19,
-          -3,
-          16,
-          -14
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "ORU @ ARK",
-      "names": "Oral Roberts Golden Eagles @ Arkansas Razorbacks",
-      "tip": "4:00 PM ET",
-      "details": "ARK -23.5",
-      "ou": 151.5,
-      "model": {
-        "fav": "ARK",
-        "pct": 94.5,
-        "home": 94.5,
-        "away": 5.5
-      },
-      "market": {
-        "fav": "ARK",
-        "agree": true,
-        "abs": 23.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "2/8",
-        "away_l5": [
-          43,
-          -4,
-          4,
-          4,
-          6
-        ],
-        "home_l5": [
-          13,
-          -5,
-          44,
-          -3,
-          1
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "SAC @ UVU",
-      "names": "Sacramento State Hornets @ Utah Valley Wolverines",
-      "tip": "4:00 PM ET",
-      "details": "UVU -7.5",
-      "ou": 154.5,
-      "model": {
-        "fav": "UVU",
-        "pct": 77.7,
-        "home": 77.7,
-        "away": 22.3
-      },
-      "market": {
-        "fav": "UVU",
-        "agree": true,
-        "abs": 7.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "3/8",
-        "away_l5": [
-          -6,
-          -19,
-          -13,
-          -2,
-          -10
-        ],
-        "home_l5": [
-          11,
-          2,
-          -5,
-          -15,
-          -12
-        ]
-      },
-      "plays": [
-        {
-          "pick": "UVU ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 78% cover 3/8"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "WOF @ MER",
-      "names": "Wofford Terriers @ Mercer Bears",
-      "tip": "4:00 PM ET",
-      "details": "MER -4.5",
-      "ou": 165.5,
-      "model": {
-        "fav": "MER",
-        "pct": 69.7,
-        "home": 69.7,
-        "away": 30.3
-      },
-      "market": {
-        "fav": "MER",
-        "agree": true,
-        "abs": 4.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "4/10",
-        "away_l5": [
-          2,
-          5,
-          9,
-          -5,
-          -7
-        ],
-        "home_l5": [
-          -4,
-          5,
-          -11,
-          39,
-          1
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "EWU @ UNCO",
-      "names": "Eastern Washington Eagles @ Northern Colorado Bears",
-      "tip": "4:00 PM ET",
-      "details": "EWU -1.5",
-      "ou": 152.5,
-      "model": {
-        "fav": "EWU",
-        "pct": 50.5,
-        "home": 49.5,
-        "away": 50.5
-      },
-      "market": {
-        "fav": "EWU",
-        "agree": true,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 2,
-        "fav_cover": "2/9",
-        "away_l5": [
-          4,
-          -21,
-          -9,
-          -43,
-          -15
-        ],
-        "home_l5": [
-          23,
           -10,
-          10,
-          -12,
-          2
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin EWU -1.5 model 50%"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "UND @ UTEP",
-      "names": "North Dakota Fighting Hawks @ UTEP Miners",
-      "tip": "4:00 PM ET",
-      "details": "UTEP -12.5",
-      "ou": 144.5,
-      "model": {
-        "fav": "UTEP",
-        "pct": 86.0,
-        "home": 86.0,
-        "away": 14.0
-      },
-      "market": {
-        "fav": "UTEP",
-        "agree": true,
-        "abs": 12.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "4/8",
-        "away_l5": [
-          25,
-          10,
-          -1,
-          8,
-          33
-        ],
-        "home_l5": [
-          33,
-          15,
-          11,
-          18,
-          -32
-        ]
-      },
-      "plays": [
-        {
-          "pick": "UTEP ML",
-          "tag": "LEAN",
-          "kind": "teen_ml",
-          "why": "model 86% \u2014 ML not \u221212.5"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "AMCC @ NICH",
-      "names": "Texas A&M-Corpus Christi Islanders @ Nicholls Colonels",
-      "tip": "4:00 PM ET",
-      "details": "AMCC -1.5",
-      "ou": 138.5,
-      "model": {
-        "fav": "AMCC",
-        "pct": 59.9,
-        "home": 40.1,
-        "away": 59.9
-      },
-      "market": {
-        "fav": "AMCC",
-        "agree": true,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "3/8",
-        "away_l5": [
-          -24,
-          -7,
-          -4,
-          -18,
-          43
-        ],
-        "home_l5": [
-          -35,
-          -11,
-          -1,
-          -21,
-          -5
-        ]
-      },
-      "plays": [
-        {
-          "pick": "PASS",
-          "tag": "PASS",
-          "kind": "coin",
-          "why": "coin AMCC -1.5 model 60%"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "USD @ WYO",
-      "names": "San Diego Toreros @ Wyoming Cowboys",
-      "tip": "4:00 PM ET",
-      "details": "WYO -9.5",
-      "ou": 143.5,
-      "model": {
-        "fav": "WYO",
-        "pct": 87.5,
-        "home": 87.5,
-        "away": 12.6
-      },
-      "market": {
-        "fav": "WYO",
-        "agree": true,
-        "abs": 9.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "6/9",
-        "away_l5": [
-          9,
-          3,
-          22,
-          12,
-          1
-        ],
-        "home_l5": [
-          2,
-          18,
-          -3,
-          43,
-          26
-        ]
-      },
-      "plays": [
-        {
-          "pick": "WYO ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 88% cover 6/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "UNLV @ SDSU",
-      "names": "UNLV Rebels @ San Diego State Aztecs",
-      "tip": "4:30 PM ET",
-      "details": "SDSU -8.5",
-      "ou": 155.5,
-      "model": {
-        "fav": "SDSU",
-        "pct": 75.9,
-        "home": 75.9,
-        "away": 24.1
-      },
-      "market": {
-        "fav": "SDSU",
-        "agree": true,
-        "abs": 8.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "5/8",
-        "away_l5": [
-          -15,
-          -19,
-          21,
-          23,
-          17
-        ],
-        "home_l5": [
-          12,
-          46,
-          -13,
-          4,
-          -3
-        ]
-      },
-      "plays": [
-        {
-          "pick": "SDSU ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 76% cover 5/8"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "UNH @ BU",
-      "names": "New Hampshire Wildcats @ Boston University Terriers",
-      "tip": "4:30 PM ET",
-      "details": "BU -8.5",
-      "ou": 135.5,
-      "model": {
-        "fav": "BU",
-        "pct": 72.3,
-        "home": 72.3,
-        "away": 27.7
-      },
-      "market": {
-        "fav": "BU",
-        "agree": true,
-        "abs": 8.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "3/9",
-        "away_l5": [
-          20,
-          -3,
-          -46,
-          6,
-          7
-        ],
-        "home_l5": [
-          15,
-          5,
-          -9,
-          9,
-          -10
-        ]
-      },
-      "plays": [
-        {
-          "pick": "BU ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 72% cover 3/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "VT @ WVU",
-      "names": "Virginia Tech Hokies @ West Virginia Mountaineers",
-      "tip": "4:30 PM ET",
-      "details": "WVU -7.5",
-      "ou": 146.5,
-      "model": {
-        "fav": "WVU",
-        "pct": 79.8,
-        "home": 79.8,
-        "away": 20.2
-      },
-      "market": {
-        "fav": "WVU",
-        "agree": true,
-        "abs": 7.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "5/8",
-        "away_l5": [
-          17,
-          17,
+          48,
           -26,
-          9,
-          -6
-        ],
-        "home_l5": [
-          6,
-          -4,
-          -13,
-          13,
-          41
+          5,
+          22
         ]
       },
       "plays": [
         {
-          "pick": "WVU ML",
+          "pick": "MCN ML",
           "tag": "LEAN",
           "kind": "win_first",
-          "why": "model 80% cover 5/8"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "TEM @ PENN",
-      "names": "Temple Owls @ Pennsylvania Quakers",
-      "tip": "4:45 PM ET",
-      "details": "TEM -2.5",
-      "ou": 152.5,
-      "model": {
-        "fav": "PENN",
-        "pct": 50.0,
-        "home": 50.0,
-        "away": 50.0
-      },
-      "market": {
-        "fav": "TEM",
-        "agree": false,
-        "abs": 2.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "3/8",
-        "away_l5": [
-          13,
-          9,
-          -2,
-          -9,
-          -6
-        ],
-        "home_l5": [
-          10,
-          15,
-          -11,
-          15,
-          40
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "STET @ MIA",
-      "names": "Stetson Hatters @ Miami Hurricanes",
-      "tip": "5:00 PM ET",
-      "details": "MIA -36.5",
-      "ou": 152.5,
-      "model": {
-        "fav": "MIA",
-        "pct": 99.3,
-        "home": 99.3,
-        "away": 0.7
-      },
-      "market": {
-        "fav": "MIA",
-        "agree": true,
-        "abs": 36.5
-      },
-      "form": {
-        "fav_w": 8,
-        "fav_cover": "4/10",
-        "away_l5": [
-          35,
-          -14,
-          -33,
-          46,
-          52
-        ],
-        "home_l5": [
-          52,
-          -13,
-          27,
-          6,
-          33
-        ]
-      },
-      "plays": [
-        {
-          "pick": "MIA ML",
-          "tag": "LEAN",
-          "kind": "monster_ml",
-          "why": "model 99% \u2014 no \u226520.5 spine"
+          "why": "model 81% cover 3/6"
         }
       ]
     },
@@ -5986,7 +2937,7 @@
       "names": "Samford Bulldogs @ Tennessee Tech Golden Eagles",
       "tip": "5:00 PM ET",
       "details": "TNTC -8.5",
-      "ou": 171.5,
+      "ou": 170.5,
       "model": {
         "fav": "TNTC",
         "pct": 73.7,
@@ -6024,6 +2975,89 @@
           "why": "model 74% cover 6/10"
         }
       ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "STET @ MIA",
+      "names": "Stetson Hatters @ Miami Hurricanes",
+      "tip": "5:00 PM ET",
+      "details": "MIA -35.5",
+      "ou": 153.5,
+      "model": {
+        "fav": "MIA",
+        "pct": 99.3,
+        "home": 99.3,
+        "away": 0.7
+      },
+      "market": {
+        "fav": "MIA",
+        "agree": true,
+        "abs": 35.5
+      },
+      "form": {
+        "fav_w": 8,
+        "fav_cover": "4/10",
+        "away_l5": [
+          35,
+          -14,
+          -33,
+          46,
+          52
+        ],
+        "home_l5": [
+          52,
+          -13,
+          27,
+          6,
+          33
+        ]
+      },
+      "plays": [
+        {
+          "pick": "MIA ML",
+          "tag": "LEAN",
+          "kind": "monster_ml",
+          "why": "model 99% \u2014 no \u226520.5 spine"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "CSUN @ CSUB",
+      "names": "Cal State Northridge Matadors @ Cal State Bakersfield Roadrunners",
+      "tip": "5:00 PM ET",
+      "details": "CSUN -1.5",
+      "ou": 161.5,
+      "model": {
+        "fav": "CSUB",
+        "pct": 53.2,
+        "home": 53.2,
+        "away": 46.8
+      },
+      "market": {
+        "fav": "CSUN",
+        "agree": false,
+        "abs": 1.5
+      },
+      "form": {
+        "fav_w": 3,
+        "fav_cover": "3/7",
+        "away_l5": [
+          39,
+          -10,
+          -5,
+          22,
+          4
+        ],
+        "home_l5": [
+          4,
+          -3,
+          -2,
+          -6,
+          5
+        ]
+      },
+      "plays": []
     },
     {
       "sport": "NCAAM",
@@ -6065,48 +3099,10 @@
     },
     {
       "sport": "NCAAM",
-      "game": "HCU @ MCN",
-      "names": "Houston Christian Huskies @ McNeese Cowboys",
-      "tip": "5:00 PM ET",
-      "details": "MCN -10.5",
-      "ou": 142.5,
-      "model": {
-        "fav": "MCN",
-        "pct": 81.2,
-        "home": 81.2,
-        "away": 18.8
-      },
-      "market": {
-        "fav": "MCN",
-        "agree": true,
-        "abs": 10.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "3/6",
-        "away_l5": [
-          35,
-          -7,
-          26,
-          15,
-          5
-        ],
-        "home_l5": [
-          -10,
-          48,
-          -26,
-          5,
-          22
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
       "game": "IDHO @ PRST",
       "names": "Idaho Vandals @ Portland State Vikings",
       "tip": "5:00 PM ET",
-      "details": "PRST -6.5",
+      "details": "PRST -7.5",
       "ou": 149.5,
       "model": {
         "fav": "PRST",
@@ -6117,11 +3113,11 @@
       "market": {
         "fav": "PRST",
         "agree": true,
-        "abs": 6.5
+        "abs": 7.5
       },
       "form": {
         "fav_w": 6,
-        "fav_cover": "5/10",
+        "fav_cover": "4/10",
         "away_l5": [
           -17,
           3,
@@ -6142,47 +3138,9 @@
           "pick": "PRST ML",
           "tag": "LEAN",
           "kind": "win_first",
-          "why": "model 80% cover 5/10"
+          "why": "model 80% cover 4/10"
         }
       ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "CSUN @ CSUB",
-      "names": "Cal State Northridge Matadors @ Cal State Bakersfield Roadrunners",
-      "tip": "5:00 PM ET",
-      "details": "CSUB -1.5",
-      "ou": 162.5,
-      "model": {
-        "fav": "CSUB",
-        "pct": 53.2,
-        "home": 53.2,
-        "away": 46.8
-      },
-      "market": {
-        "fav": "CSUN",
-        "agree": false,
-        "abs": 1.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "3/7",
-        "away_l5": [
-          39,
-          -10,
-          -5,
-          22,
-          4
-        ],
-        "home_l5": [
-          4,
-          -3,
-          -2,
-          -6,
-          5
-        ]
-      },
-      "plays": []
     },
     {
       "sport": "NCAAM",
@@ -6227,8 +3185,8 @@
       "game": "TXST @ HOU",
       "names": "Texas State Bobcats @ Houston Cougars",
       "tip": "5:30 PM ET",
-      "details": "HOU -22.5",
-      "ou": 135.5,
+      "details": "HOU -23.5",
+      "ou": 136.5,
       "model": {
         "fav": "HOU",
         "pct": 95.4,
@@ -6238,7 +3196,7 @@
       "market": {
         "fav": "HOU",
         "agree": true,
-        "abs": 22.5
+        "abs": 23.5
       },
       "form": {
         "fav_w": 9,
@@ -6266,7 +3224,7 @@
           "why": "model 95% \u2014 no \u226520.5 spine"
         },
         {
-          "pick": "OVER 135.5",
+          "pick": "OVER 136.5",
           "tag": "RISK-KEEP",
           "kind": "total",
           "why": "O 9/9 pace\u2248176.8"
@@ -6279,7 +3237,7 @@
       "names": "SMU Mustangs @ DePaul Blue Demons",
       "tip": "5:30 PM ET",
       "details": "DEP -7.5",
-      "ou": 146.5,
+      "ou": 143.5,
       "model": {
         "fav": "DEP",
         "pct": 74.4,
@@ -6358,44 +3316,6 @@
     },
     {
       "sport": "NCAAM",
-      "game": "KENT @ TOL",
-      "names": "Kent State Golden Flashes @ Toledo Rockets",
-      "tip": "6:00 PM ET",
-      "details": "TOL -2.5",
-      "ou": 152.5,
-      "model": {
-        "fav": "TOL",
-        "pct": 67.3,
-        "home": 67.3,
-        "away": 32.6
-      },
-      "market": {
-        "fav": "TOL",
-        "agree": true,
-        "abs": 2.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "4/8",
-        "away_l5": [
-          -16,
-          7,
-          3,
-          42,
-          8
-        ],
-        "home_l5": [
-          -8,
-          13,
-          7,
-          -10,
-          3
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
       "game": "RGV @ NOLA",
       "names": "UT Rio Grande Valley Vaqueros @ LSU New Orleans Privateers",
       "tip": "6:00 PM ET",
@@ -6438,7 +3358,7 @@
       "names": "Tennessee State Tigers @ Florida A&M Rattlers",
       "tip": "6:00 PM ET",
       "details": "TNST -18.5",
-      "ou": 151.5,
+      "ou": 149.5,
       "model": {
         "fav": "TNST",
         "pct": 92.8,
@@ -6479,11 +3399,56 @@
     },
     {
       "sport": "NCAAM",
+      "game": "KENT @ TOL",
+      "names": "Kent State Golden Flashes @ Toledo Rockets",
+      "tip": "6:00 PM ET",
+      "details": "TOL -1.5",
+      "ou": 153.5,
+      "model": {
+        "fav": "TOL",
+        "pct": 67.3,
+        "home": 67.3,
+        "away": 32.6
+      },
+      "market": {
+        "fav": "TOL",
+        "agree": true,
+        "abs": 1.5
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "4/8",
+        "away_l5": [
+          -16,
+          7,
+          3,
+          42,
+          8
+        ],
+        "home_l5": [
+          -8,
+          13,
+          7,
+          -10,
+          3
+        ]
+      },
+      "plays": [
+        {
+          "pick": "PASS",
+          "tag": "PASS",
+          "kind": "coin",
+          "why": "coin TOL -1.5 model 67%"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
       "game": "MONT @ USU",
       "names": "Montana Grizzlies @ Utah State Aggies",
       "tip": "6:30 PM ET",
-      "details": "USU -25.5",
-      "ou": 152.5,
+      "details": "USU -24.5",
+      "ou": 151.5,
       "model": {
         "fav": "USU",
         "pct": 96.4,
@@ -6493,7 +3458,7 @@
       "market": {
         "fav": "USU",
         "agree": true,
-        "abs": 25.5
+        "abs": 24.5
       },
       "form": {
         "fav_w": 7,
@@ -6524,49 +3489,11 @@
     },
     {
       "sport": "NCAAM",
-      "game": "VAL @ UNCW",
-      "names": "Valparaiso Beacons @ UNC Wilmington Seahawks",
-      "tip": "7:00 PM ET",
-      "details": "UNCW -5.5",
-      "ou": 154.5,
-      "model": {
-        "fav": "UNCW",
-        "pct": 67.5,
-        "home": 67.5,
-        "away": 32.5
-      },
-      "market": {
-        "fav": "UNCW",
-        "agree": true,
-        "abs": 5.5
-      },
-      "form": {
-        "fav_w": 9,
-        "fav_cover": "6/10",
-        "away_l5": [
-          71,
-          5,
-          -10,
-          10,
-          -9
-        ],
-        "home_l5": [
-          9,
-          9,
-          2,
-          3,
-          11
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
       "game": "KC @ DUQ",
       "names": "Kansas City Roos @ Duquesne Dukes",
       "tip": "7:00 PM ET",
-      "details": "DUQ -10.5",
-      "ou": 140.5,
+      "details": "DUQ -9.5",
+      "ou": 139.5,
       "model": {
         "fav": "DUQ",
         "pct": 70.7,
@@ -6576,11 +3503,11 @@
       "market": {
         "fav": "DUQ",
         "agree": true,
-        "abs": 10.5
+        "abs": 9.5
       },
       "form": {
         "fav_w": 6,
-        "fav_cover": "2/8",
+        "fav_cover": "3/8",
         "away_l5": [
           4,
           -1,
@@ -6596,88 +3523,12 @@
           26
         ]
       },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "NWST @ LAM",
-      "names": "Northwestern State Demons @ Lamar Cardinals",
-      "tip": "7:00 PM ET",
-      "details": "LAM -13.5",
-      "ou": 152.5,
-      "model": {
-        "fav": "LAM",
-        "pct": 84.3,
-        "home": 84.3,
-        "away": 15.7
-      },
-      "market": {
-        "fav": "LAM",
-        "agree": true,
-        "abs": 13.5
-      },
-      "form": {
-        "fav_w": 5,
-        "fav_cover": "5/7",
-        "away_l5": [
-          28,
-          -1,
-          -7,
-          14,
-          72
-        ],
-        "home_l5": [
-          65,
-          30,
-          -4,
-          25,
-          17
-        ]
-      },
-      "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "BCU @ MRSH",
-      "names": "Bethune-Cookman Wildcats @ Marshall Thundering Herd",
-      "tip": "7:00 PM ET",
-      "details": "MRSH -6.5",
-      "ou": 153.5,
-      "model": {
-        "fav": "MRSH",
-        "pct": 71.7,
-        "home": 71.7,
-        "away": 28.3
-      },
-      "market": {
-        "fav": "MRSH",
-        "agree": true,
-        "abs": 6.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "3/9",
-        "away_l5": [
-          -13,
-          24,
-          -23,
-          -7,
-          -1
-        ],
-        "home_l5": [
-          12,
-          -16,
-          6,
-          29,
-          -11
-        ]
-      },
       "plays": [
         {
-          "pick": "MRSH ML",
+          "pick": "DUQ ML",
           "tag": "LEAN",
           "kind": "win_first",
-          "why": "model 72% cover 3/9"
+          "why": "model 71% cover 3/8"
         }
       ]
     },
@@ -6687,7 +3538,7 @@
       "names": "South Dakota Coyotes @ San Francisco Dons",
       "tip": "7:00 PM ET",
       "details": "SF -8.5",
-      "ou": 143.5,
+      "ou": 142.5,
       "model": {
         "fav": "SF",
         "pct": 78.4,
@@ -6728,11 +3579,49 @@
     },
     {
       "sport": "NCAAM",
+      "game": "VAL @ UNCW",
+      "names": "Valparaiso Beacons @ UNC Wilmington Seahawks",
+      "tip": "7:00 PM ET",
+      "details": "UNCW -6.5",
+      "ou": 154.5,
+      "model": {
+        "fav": "UNCW",
+        "pct": 67.5,
+        "home": 67.5,
+        "away": 32.5
+      },
+      "market": {
+        "fav": "UNCW",
+        "agree": true,
+        "abs": 6.5
+      },
+      "form": {
+        "fav_w": 9,
+        "fav_cover": "6/10",
+        "away_l5": [
+          71,
+          5,
+          -10,
+          10,
+          -9
+        ],
+        "home_l5": [
+          9,
+          9,
+          2,
+          3,
+          11
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
       "game": "SDST @ ACU",
       "names": "South Dakota State Jackrabbits @ Abilene Christian Wildcats",
       "tip": "7:00 PM ET",
       "details": "ACU -2.5",
-      "ou": 146.5,
+      "ou": 147.5,
       "model": {
         "fav": "ACU",
         "pct": 55.0,
@@ -6769,8 +3658,8 @@
       "game": "BOIS @ WICH",
       "names": "Boise State Broncos @ Wichita State Shockers",
       "tip": "7:00 PM ET",
-      "details": "WICH -5.5",
-      "ou": 159.5,
+      "details": "WICH -4.5",
+      "ou": 161.5,
       "model": {
         "fav": "WICH",
         "pct": 69.8,
@@ -6780,7 +3669,7 @@
       "market": {
         "fav": "WICH",
         "agree": true,
-        "abs": 5.5
+        "abs": 4.5
       },
       "form": {
         "fav_w": 8,
@@ -6804,11 +3693,49 @@
     },
     {
       "sport": "NCAAM",
+      "game": "NWST @ LAM",
+      "names": "Northwestern State Demons @ Lamar Cardinals",
+      "tip": "7:00 PM ET",
+      "details": "LAM -13.5",
+      "ou": 150.5,
+      "model": {
+        "fav": "LAM",
+        "pct": 84.3,
+        "home": 84.3,
+        "away": 15.7
+      },
+      "market": {
+        "fav": "LAM",
+        "agree": true,
+        "abs": 13.5
+      },
+      "form": {
+        "fav_w": 5,
+        "fav_cover": "5/7",
+        "away_l5": [
+          28,
+          -1,
+          -7,
+          14,
+          72
+        ],
+        "home_l5": [
+          65,
+          30,
+          -4,
+          25,
+          17
+        ]
+      },
+      "plays": []
+    },
+    {
+      "sport": "NCAAM",
       "game": "LBSU @ CSUF",
       "names": "Long Beach State Beach @ Cal State Fullerton Titans",
       "tip": "7:00 PM ET",
       "details": "CSUF -8.5",
-      "ou": 158.5,
+      "ou": 156.5,
       "model": {
         "fav": "CSUF",
         "pct": 72.8,
@@ -6849,11 +3776,101 @@
     },
     {
       "sport": "NCAAM",
+      "game": "UML @ BC",
+      "names": "UMass Lowell River Hawks @ Boston College Eagles",
+      "tip": "7:00 PM ET",
+      "details": "BC -16.5",
+      "ou": 136.5,
+      "model": {
+        "fav": "BC",
+        "pct": 85.9,
+        "home": 85.9,
+        "away": 14.1
+      },
+      "market": {
+        "fav": "BC",
+        "agree": true,
+        "abs": 16.5
+      },
+      "form": {
+        "fav_w": 7,
+        "fav_cover": "3/9",
+        "away_l5": [
+          -10,
+          17,
+          3,
+          -7,
+          -11
+        ],
+        "home_l5": [
+          5,
+          20,
+          2,
+          -11,
+          -7
+        ]
+      },
+      "plays": [
+        {
+          "pick": "BC ML",
+          "tag": "LEAN",
+          "kind": "teen_ml",
+          "why": "model 86% \u2014 ML not \u221216.5"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "BCU @ MRSH",
+      "names": "Bethune-Cookman Wildcats @ Marshall Thundering Herd",
+      "tip": "7:00 PM ET",
+      "details": "MRSH -6.5",
+      "ou": 152.5,
+      "model": {
+        "fav": "MRSH",
+        "pct": 71.7,
+        "home": 71.7,
+        "away": 28.3
+      },
+      "market": {
+        "fav": "MRSH",
+        "agree": true,
+        "abs": 6.5
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "3/9",
+        "away_l5": [
+          -13,
+          24,
+          -23,
+          -7,
+          -1
+        ],
+        "home_l5": [
+          12,
+          -16,
+          6,
+          29,
+          -11
+        ]
+      },
+      "plays": [
+        {
+          "pick": "MRSH ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 72% cover 3/9"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
       "game": "ARMY @ UALB",
       "names": "Army Black Knights @ UAlbany Great Danes",
       "tip": "7:00 PM ET",
       "details": "UALB -2.5",
-      "ou": 140.5,
+      "ou": 141.5,
       "model": {
         "fav": "UALB",
         "pct": 50.3,
@@ -6884,51 +3901,6 @@
         ]
       },
       "plays": []
-    },
-    {
-      "sport": "NCAAM",
-      "game": "UML @ BC",
-      "names": "UMass Lowell River Hawks @ Boston College Eagles",
-      "tip": "7:00 PM ET",
-      "details": "BC -17.5",
-      "ou": 133.5,
-      "model": {
-        "fav": "BC",
-        "pct": 85.9,
-        "home": 85.9,
-        "away": 14.1
-      },
-      "market": {
-        "fav": "BC",
-        "agree": true,
-        "abs": 17.5
-      },
-      "form": {
-        "fav_w": 7,
-        "fav_cover": "3/9",
-        "away_l5": [
-          -10,
-          17,
-          3,
-          -7,
-          -11
-        ],
-        "home_l5": [
-          5,
-          20,
-          2,
-          -11,
-          -7
-        ]
-      },
-      "plays": [
-        {
-          "pick": "BC ML",
-          "tag": "LEAN",
-          "kind": "teen_ml",
-          "why": "model 86% \u2014 ML not \u221217.5"
-        }
-      ]
     },
     {
       "sport": "NCAAM",
@@ -6977,46 +3949,91 @@
     },
     {
       "sport": "NCAAM",
-      "game": "JOES @ VILL",
-      "names": "Saint Joseph's Hawks @ Villanova Wildcats",
+      "game": "VILL @ JOES",
+      "names": "Villanova Wildcats @ Saint Joseph's Hawks",
       "tip": "7:30 PM ET",
-      "details": "VILL -10.5",
-      "ou": 144.5,
+      "details": "VILL -9.5",
+      "ou": 146.5,
       "model": {
         "fav": "VILL",
         "pct": 87.5,
-        "home": 87.5,
-        "away": 12.6
+        "home": 12.6,
+        "away": 87.5
       },
       "market": {
         "fav": "VILL",
         "agree": true,
-        "abs": 10.5
+        "abs": 9.5
       },
       "form": {
         "fav_w": 6,
         "fav_cover": "4/9",
         "away_l5": [
-          6,
-          19,
-          -11,
-          56,
-          11
-        ],
-        "home_l5": [
           -20,
           6,
           18,
           -15,
           6
+        ],
+        "home_l5": [
+          6,
+          19,
+          -11,
+          56,
+          11
         ]
       },
       "plays": [
         {
           "pick": "VILL ML",
           "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 88% cover 4/9"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "ETAM @ SFA",
+      "names": "East Texas A&M Lions @ Stephen F. Austin Lumberjacks",
+      "tip": "8:00 PM ET",
+      "details": "SFA -12.5",
+      "ou": 142.5,
+      "model": {
+        "fav": "SFA",
+        "pct": 91.5,
+        "home": 91.5,
+        "away": 8.5
+      },
+      "market": {
+        "fav": "SFA",
+        "agree": true,
+        "abs": 12.5
+      },
+      "form": {
+        "fav_w": 6,
+        "fav_cover": "2/8",
+        "away_l5": [
+          6,
+          -38,
+          -32,
+          28,
+          -29
+        ],
+        "home_l5": [
+          -3,
+          10,
+          2,
+          5,
+          -6
+        ]
+      },
+      "plays": [
+        {
+          "pick": "SFA ML",
+          "tag": "RISK-KEEP",
           "kind": "teen_ml",
-          "why": "model 88% \u2014 ML not \u221210.5"
+          "why": "model 92% \u2014 ML not \u221212.5"
         }
       ]
     },
@@ -7025,8 +4042,8 @@
       "game": "MTSU @ BEL",
       "names": "Middle Tennessee Blue Raiders @ Belmont Bruins",
       "tip": "8:00 PM ET",
-      "details": "BEL -6.5",
-      "ou": 142.5,
+      "details": "BEL -5.5",
+      "ou": 141.5,
       "model": {
         "fav": "BEL",
         "pct": 71.0,
@@ -7036,7 +4053,7 @@
       "market": {
         "fav": "BEL",
         "agree": true,
-        "abs": 6.5
+        "abs": 5.5
       },
       "form": {
         "fav_w": 5,
@@ -7062,96 +4079,6 @@
           "tag": "LEAN",
           "kind": "win_first",
           "why": "model 71% cover 5/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "ETAM @ SFA",
-      "names": "East Texas A&M Lions @ Stephen F. Austin Lumberjacks",
-      "tip": "8:00 PM ET",
-      "details": "SFA -11.5",
-      "ou": 142.5,
-      "model": {
-        "fav": "SFA",
-        "pct": 91.5,
-        "home": 91.5,
-        "away": 8.5
-      },
-      "market": {
-        "fav": "SFA",
-        "agree": true,
-        "abs": 11.5
-      },
-      "form": {
-        "fav_w": 6,
-        "fav_cover": "2/8",
-        "away_l5": [
-          6,
-          -38,
-          -32,
-          28,
-          -29
-        ],
-        "home_l5": [
-          -3,
-          10,
-          2,
-          5,
-          -6
-        ]
-      },
-      "plays": [
-        {
-          "pick": "SFA ML",
-          "tag": "RISK-KEEP",
-          "kind": "teen_ml",
-          "why": "model 92% \u2014 ML not \u221211.5"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
-      "game": "MTST @ NAU",
-      "names": "Montana State Bobcats @ Northern Arizona Lumberjacks",
-      "tip": "8:00 PM ET",
-      "details": "MTST -7.5",
-      "ou": 141.5,
-      "model": {
-        "fav": "MTST",
-        "pct": 84.1,
-        "home": 15.9,
-        "away": 84.1
-      },
-      "market": {
-        "fav": "MTST",
-        "agree": true,
-        "abs": 7.5
-      },
-      "form": {
-        "fav_w": 4,
-        "fav_cover": "4/8",
-        "away_l5": [
-          25,
-          -12,
-          -11,
-          67,
-          12
-        ],
-        "home_l5": [
-          -1,
-          13,
-          -1,
-          6,
-          -18
-        ]
-      },
-      "plays": [
-        {
-          "pick": "MTST ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 84% cover 4/8"
         }
       ]
     },
@@ -7247,56 +4174,11 @@
     },
     {
       "sport": "NCAAM",
-      "game": "XAV @ CIN",
-      "names": "Xavier Musketeers @ Cincinnati Bearcats",
-      "tip": "8:00 PM ET",
-      "details": "CIN -4.5",
-      "ou": 152.5,
-      "model": {
-        "fav": "CIN",
-        "pct": 77.5,
-        "home": 77.5,
-        "away": 22.5
-      },
-      "market": {
-        "fav": "CIN",
-        "agree": true,
-        "abs": 4.5
-      },
-      "form": {
-        "fav_w": 8,
-        "fav_cover": "7/9",
-        "away_l5": [
-          8,
-          -18,
-          5,
-          -12,
-          28
-        ],
-        "home_l5": [
-          37,
-          10,
-          2,
-          11,
-          22
-        ]
-      },
-      "plays": [
-        {
-          "pick": "CIN ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 78% cover 7/9"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
       "game": "FGCU @ PEPP",
       "names": "Florida Gulf Coast Eagles @ Pepperdine Waves",
       "tip": "8:00 PM ET",
-      "details": "PEPP -8.5",
-      "ou": 149.5,
+      "details": "PEPP -9.5",
+      "ou": 148.5,
       "model": {
         "fav": "PEPP",
         "pct": 76.8,
@@ -7306,7 +4188,7 @@
       "market": {
         "fav": "PEPP",
         "agree": true,
-        "abs": 8.5
+        "abs": 9.5
       },
       "form": {
         "fav_w": 6,
@@ -7337,11 +4219,101 @@
     },
     {
       "sport": "NCAAM",
+      "game": "MTST @ NAU",
+      "names": "Montana State Bobcats @ Northern Arizona Lumberjacks",
+      "tip": "8:00 PM ET",
+      "details": "MTST -6.5",
+      "ou": 139.5,
+      "model": {
+        "fav": "MTST",
+        "pct": 84.1,
+        "home": 15.9,
+        "away": 84.1
+      },
+      "market": {
+        "fav": "MTST",
+        "agree": true,
+        "abs": 6.5
+      },
+      "form": {
+        "fav_w": 4,
+        "fav_cover": "4/8",
+        "away_l5": [
+          25,
+          -12,
+          -11,
+          67,
+          12
+        ],
+        "home_l5": [
+          -1,
+          13,
+          -1,
+          6,
+          -18
+        ]
+      },
+      "plays": [
+        {
+          "pick": "MTST ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 84% cover 4/8"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "XAV @ CIN",
+      "names": "Xavier Musketeers @ Cincinnati Bearcats",
+      "tip": "8:00 PM ET",
+      "details": "CIN -3.5",
+      "ou": 153.5,
+      "model": {
+        "fav": "CIN",
+        "pct": 77.5,
+        "home": 77.5,
+        "away": 22.5
+      },
+      "market": {
+        "fav": "CIN",
+        "agree": true,
+        "abs": 3.5
+      },
+      "form": {
+        "fav_w": 8,
+        "fav_cover": "7/9",
+        "away_l5": [
+          8,
+          -18,
+          5,
+          -12,
+          28
+        ],
+        "home_l5": [
+          37,
+          10,
+          2,
+          11,
+          22
+        ]
+      },
+      "plays": [
+        {
+          "pick": "CIN ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 78% cover 7/9"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
       "game": "HAMP @ HOW",
       "names": "Hampton Pirates @ Howard Bison",
       "tip": "8:30 PM ET",
       "details": "HOW -7.5",
-      "ou": 134.5,
+      "ou": 136.5,
       "model": {
         "fav": "HOW",
         "pct": 79.3,
@@ -7382,56 +4354,11 @@
     },
     {
       "sport": "NCAAM",
-      "game": "WEB @ SUU",
-      "names": "Weber State Wildcats @ Southern Utah Thunderbirds",
-      "tip": "8:30 PM ET",
-      "details": "SUU -3.5",
-      "ou": 161.5,
-      "model": {
-        "fav": "SUU",
-        "pct": 79.7,
-        "home": 79.7,
-        "away": 20.3
-      },
-      "market": {
-        "fav": "SUU",
-        "agree": true,
-        "abs": 3.5
-      },
-      "form": {
-        "fav_w": 3,
-        "fav_cover": "3/10",
-        "away_l5": [
-          -30,
-          2,
-          -22,
-          -10,
-          -5
-        ],
-        "home_l5": [
-          -24,
-          -2,
-          -15,
-          -1,
-          -16
-        ]
-      },
-      "plays": [
-        {
-          "pick": "SUU ML",
-          "tag": "LEAN",
-          "kind": "win_first",
-          "why": "model 80% cover 3/10"
-        }
-      ]
-    },
-    {
-      "sport": "NCAAM",
       "game": "USM @ ORST",
       "names": "Southern Miss Golden Eagles @ Oregon State Beavers",
       "tip": "8:30 PM ET",
       "details": "ORST -17.5",
-      "ou": 158.5,
+      "ou": 157.5,
       "model": {
         "fav": "ORST",
         "pct": 92.8,
@@ -7467,6 +4394,51 @@
           "tag": "RISK-KEEP",
           "kind": "teen_ml",
           "why": "model 93% \u2014 ML not \u221217.5"
+        }
+      ]
+    },
+    {
+      "sport": "NCAAM",
+      "game": "WEB @ SUU",
+      "names": "Weber State Wildcats @ Southern Utah Thunderbirds",
+      "tip": "8:30 PM ET",
+      "details": "SUU -3.5",
+      "ou": 160.5,
+      "model": {
+        "fav": "SUU",
+        "pct": 79.7,
+        "home": 79.7,
+        "away": 20.3
+      },
+      "market": {
+        "fav": "SUU",
+        "agree": true,
+        "abs": 3.5
+      },
+      "form": {
+        "fav_w": 3,
+        "fav_cover": "3/10",
+        "away_l5": [
+          -30,
+          2,
+          -22,
+          -10,
+          -5
+        ],
+        "home_l5": [
+          -24,
+          -2,
+          -15,
+          -1,
+          -16
+        ]
+      },
+      "plays": [
+        {
+          "pick": "SUU ML",
+          "tag": "LEAN",
+          "kind": "win_first",
+          "why": "model 80% cover 3/10"
         }
       ]
     },
@@ -7520,8 +4492,8 @@
       "game": "CP @ UCSB",
       "names": "Cal Poly Mustangs @ UC Santa Barbara Gauchos",
       "tip": "9:00 PM ET",
-      "details": "UCSB -12.5",
-      "ou": 158.5,
+      "details": "UCSB -11.5",
+      "ou": 159.5,
       "model": {
         "fav": "UCSB",
         "pct": 90.2,
@@ -7531,7 +4503,7 @@
       "market": {
         "fav": "UCSB",
         "agree": true,
-        "abs": 12.5
+        "abs": 11.5
       },
       "form": {
         "fav_w": 7,
@@ -7556,7 +4528,7 @@
           "pick": "UCSB ML",
           "tag": "RISK-KEEP",
           "kind": "teen_ml",
-          "why": "model 90% \u2014 ML not \u221212.5"
+          "why": "model 90% \u2014 ML not \u221211.5"
         }
       ]
     },
@@ -7565,8 +4537,8 @@
       "game": "IDST @ UTU",
       "names": "Idaho State Bengals @ Utah Tech Trailblazers",
       "tip": "9:00 PM ET",
-      "details": "UTU -2.5",
-      "ou": 153.5,
+      "details": "UTU -3.5",
+      "ou": 152.5,
       "model": {
         "fav": "UTU",
         "pct": 66.0,
@@ -7576,7 +4548,7 @@
       "market": {
         "fav": "UTU",
         "agree": true,
-        "abs": 2.5
+        "abs": 3.5
       },
       "form": {
         "fav_w": 3,
@@ -7800,30 +4772,12 @@
         "game": "MEM @ POR",
         "tip": "10:00 PM ET",
         "names": "Memphis Grizzlies @ Portland Trail Blazers",
-        "pick": "Jrue Holiday O9.5 PTS",
+        "pick": "Ty Jerome O9.5 PTS",
         "tag": "KEEP",
         "why": "7/7"
       }
     ],
     "NHL_SIDES": [
-      {
-        "sport": "NHL",
-        "game": "FLA @ MTL",
-        "tip": "1:00 PM ET",
-        "names": "Florida Panthers @ Montreal Canadiens",
-        "pick": "FLA ML",
-        "tag": "RISK-KEEP",
-        "why": "form edge away W7/10 home W2/10"
-      },
-      {
-        "sport": "NHL",
-        "game": "NJ @ PIT",
-        "tip": "3:00 PM ET",
-        "names": "New Jersey Devils @ Pittsburgh Penguins",
-        "pick": "NJ ML",
-        "tag": "RISK-KEEP",
-        "why": "form edge away W8/10 home W4/10"
-      },
       {
         "sport": "NHL",
         "game": "COL @ NYR",
@@ -7840,7 +4794,7 @@
         "names": "Toronto Maple Leafs @ Carolina Hurricanes",
         "pick": "TOR +1.5",
         "tag": "RISK-KEEP",
-        "why": "mega chalk CAR -298; chalk L10 8/10 dog 3/10"
+        "why": "mega chalk CAR -270; chalk L10 8/10 dog 3/10"
       },
       {
         "sport": "NHL",
@@ -7849,7 +4803,7 @@
         "names": "Philadelphia Flyers @ Minnesota Wild",
         "pick": "PHI +1.5",
         "tag": "RISK-KEEP",
-        "why": "juice chalk MIN -230 \u2014 dog PL"
+        "why": "juice chalk MIN -198 \u2014 dog PL"
       },
       {
         "sport": "NHL",
@@ -7858,16 +4812,16 @@
         "names": "Dallas Stars @ Vancouver Canucks",
         "pick": "VAN +1.5",
         "tag": "RISK-KEEP",
-        "why": "mega chalk DAL -340; chalk L10 7/10 dog 3/10"
+        "why": "mega chalk DAL -360; chalk L10 7/10 dog 3/10"
       }
     ],
     "NHL_SOG": [
       {
         "sport": "NHL",
-        "game": "DET @ BOS",
-        "tip": "1:00 PM ET",
-        "names": "Detroit Red Wings @ Boston Bruins",
-        "pick": "Alex DeBrincat O1.5 SOG",
+        "game": "WSH @ CGY",
+        "tip": "3:30 PM ET",
+        "names": "Washington Capitals @ Calgary Flames",
+        "pick": "Boone Jenner O1.5 SOG",
         "tag": "KEEP",
         "why": "7/7"
       },
@@ -7876,7 +4830,7 @@
         "game": "WSH @ CGY",
         "tip": "3:30 PM ET",
         "names": "Washington Capitals @ Calgary Flames",
-        "pick": "Boone Jenner O1.5 SOG",
+        "pick": "Ryan Leonard O1.5 SOG",
         "tag": "KEEP",
         "why": "7/7"
       }
@@ -7888,18 +4842,9 @@
         "game": "TXST @ HOU",
         "tip": "5:30 PM ET",
         "names": "Texas State Bobcats @ Houston Cougars",
-        "pick": "OVER 135.5",
+        "pick": "OVER 136.5",
         "tag": "RISK-KEEP",
         "why": "O 9/9 pace\u2248176.8"
-      },
-      {
-        "sport": "NCAAM",
-        "game": "NMSU @ UNM",
-        "tip": "2:15 PM ET",
-        "names": "New Mexico State Aggies @ New Mexico Lobos",
-        "pick": "UNM ML",
-        "tag": "RISK-KEEP",
-        "why": "model 94% \u2014 ML not \u221218.5"
       },
       {
         "sport": "NCAAM",
@@ -7909,6 +4854,15 @@
         "pick": "TNST ML",
         "tag": "RISK-KEEP",
         "why": "model 93% \u2014 ML not \u221218.5"
+      },
+      {
+        "sport": "NCAAM",
+        "game": "USM @ ORST",
+        "tip": "8:30 PM ET",
+        "names": "Southern Miss Golden Eagles @ Oregon State Beavers",
+        "pick": "ORST ML",
+        "tag": "RISK-KEEP",
+        "why": "model 93% \u2014 ML not \u221217.5"
       }
     ],
     "ULTIMATE": [
@@ -7928,14 +4882,14 @@
         "names": "Toronto Maple Leafs @ Carolina Hurricanes",
         "pick": "TOR +1.5",
         "tag": "RISK-KEEP",
-        "why": "mega chalk CAR -298; chalk L10 8/10 dog 3/10"
+        "why": "mega chalk CAR -270; chalk L10 8/10 dog 3/10"
       },
       {
         "sport": "NCAAM",
         "game": "TXST @ HOU",
         "tip": "5:30 PM ET",
         "names": "Texas State Bobcats @ Houston Cougars",
-        "pick": "OVER 135.5",
+        "pick": "OVER 136.5",
         "tag": "RISK-KEEP",
         "why": "O 9/9 pace\u2248176.8"
       }

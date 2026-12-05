@@ -1,68 +1,31 @@
-SATURDAY WIN CARD — 2026-12-05
-Gate PASS 651/651 · thorough all-sports · generated 4:30 AM ET
-Post-NEB · soccer TT first · no mega ML spines · NCAAM CASH3 · SOG≤2
+SATURDAY WIN CARD — 20261205
+Generated 04:54 PM ET
 
-========== THE MIX (play this) ==========
-1. Bournemouth TT O0.5
-   10:00 AM ET | Hull @ Bournemouth | BOU −275 · O/U 2.5
-   KEEP — scored in 9/10 · prefer TT over juice ML
+THE MIX (play):
+  1. BOU TT O0.5 | 10:00 AM ET Hull City @ AFC Bournemouth [KEEP]
+  2. TOR +1.5 | 7:00 PM ET Toronto Maple Leafs @ Carolina Hurricanes [RISK-KEEP]
+  3. OVER 136.5 | 5:30 PM ET Texas State Bobcats @ Houston Cougars [RISK-KEEP]
 
-2. Barcelona TT O0.5
-   3:00 PM ET | Celta @ Barcelona | BAR −550 · O/U 3.5
-   KEEP — 10/10 TT0.5 · SKIP BAR ML juice
+SOCCER floors:
+  · BOU TT O0.5 | 10:00 AM ET Hull City @ AFC Bournemouth
+  · BHA TT O0.5 | 12:30 PM ET Brighton & Hove Albion @ Nottingham Forest
+  · MNC TT O0.5 | 3:00 PM ET Manchester City @ Brentford
+  · BRE TT O0.5 | 3:00 PM ET Manchester City @ Brentford
+  · RAY TT O0.5 | 10:15 AM ET Levante @ Rayo Vallecano
 
-3. Florida ML
-   1:00 PM ET | Panthers @ Canadiens | MTL −112
-   RISK-KEEP — form W7/10 vs MTL W2/10
+NCAAM CASH3:
+  · OVER 136.5 | 5:30 PM ET Texas State Bobcats @ Houston Cougars
+  · TNST ML | 6:00 PM ET Tennessee State Tigers @ Florida A&M Rattlers
+  · ORST ML | 8:30 PM ET Southern Miss Golden Eagles @ Oregon State Beavers
 
-4. Toronto +1.5
-   7:00 PM ET | Maple Leafs @ Hurricanes | CAR −298
-   RISK-KEEP — mega chalk dog PL (not CAR ML)
+NBA props (confirm HR):
+  · Ausar Thompson O2.5 AST | Boston Celtics @ Detroit Pistons
+  · Jayson Tatum O16.5 PTS | Boston Celtics @ Detroit Pistons
+  · Jayson Tatum O5.5 REB | Boston Celtics @ Detroit Pistons
+  · Jayson Tatum O2.5 AST | Boston Celtics @ Detroit Pistons
+  · Cam Spencer O3.5 AST | Memphis Grizzlies @ Portland Trail Blazers
+  · Cedric Coward O9.5 PTS | Memphis Grizzlies @ Portland Trail Blazers
 
-Optional WIN5: Boston ML — 7:30 PM ET · Celtics @ Pistons (BOS −4.5)
-  DET OUT: Cade Cunningham · Jalen Duren · Taurean Prince — take ML not a long number
-
-========== SOCCER FLOORS (morning first) ==========
-KEEP TT O0.5
-  · BOU 10:00 AM · BHA 12:30 PM · MNC + BRE 3:00 PM
-  · RAY 10:15 AM · BAR 3:00 PM
-  · MON 9:00 AM · INT 12:00 PM
-  · B04 / FCA / M05 / RBL / SCF 9:30 AM · SVW 12:30 PM
-RISK TT O1.5: B04 TT O1.5
-DC: B04 DC · SCF DC · RBL DC · FRO DC (INT away) — never stack TT + −1.5
-PASS: BAR/B04/NAP/AVL-class juice ML as spines
-
-========== NBA ==========
-BOS @ DET — 7:30 PM ET · BOS −4.5 · O/U 206.5
-  Model 58% but DET gutted (Cade/Duren OUT) → BOS ML RISK-KEEP
-  PROPS (confirm HR): Tatum O16.5 PTS · O5.5 REB · O2.5 AST · Ausar O2.5 AST
-  CUT: any OUT props
-
-MEM @ POR — 10:00 PM ET · POR −3.5 · O/U 224.5
-  LEAN POR ML only (coin-ish 61%)
-  PROPS: Clingan O7.5 REB · Morant O9.5 PTS / O2.5 AST · Cam Spencer O3.5 AST
-  CUT: Jrue Holiday (DTD) · Lillard OUT · Grant OUT
-
-========== NHL ==========
-RISK-KEEP: FLA ML · NJ ML · COL ML · TOR +1.5 · PHI +1.5 · VAN +1.5
-SOG2 (max): DeBrincat O1.5 · Boone Jenner O1.5 (or Leonard / Coronato / Eichel / Connor / Lehkonen)
-PASS: CAR −298 / DAL −340 / MIN −230 as ML spines
-
-========== NCAAF ==========
-LEAN only (no SAFE): MIA ML (vs WAKE −3) · TOL −7.5 · UGA ML · IU ML (not −14) · skip UNT/UTSA coin
-Best CFB lean: IU ML (model 83%) as single — not a 4-leg spine
-
-========== NCAAM (CASH3 MAX) ==========
-No mid-number KEEP cleared post-NEB bar today.
-Teen ML pack (RISK, separate): UNM ML · TNST ML · ILST ML · UK ML · ORST ML · UCSB ML · SFA ML · CAM ML
-Totals: HOU/TXST OVER 135.5 (O9/9) — RISK single only (HOU −22.5 side BAN)
-PASS: all ≤2.5 coins · ≥20.5 spreads (MIA −36.5 / HOU −22.5 / MSU −23.5 as spreads)
-
-========== READY PARLAYS ==========
-SOCCER CASH3: BOU TT O0.5 · BAR TT O0.5 · INT TT O0.5
-SOCCER CASH4: + Leverkusen TT O0.5
-NHL CASH3: FLA ML · NJ ML · TOR +1.5
-NIGHT MIX: BAR TT O0.5 · FLA ML · TOR +1.5 · BOS ML
-PROP: Tatum O16.5 PTS · Tatum O5.5 REB · Clingan O7.5 REB
-
-No shortcuts. Full board: betting/SATURDAY-THOROUGH-20261205.txt
+NHL SOG2:
+  · Boone Jenner O1.5 SOG | Washington Capitals @ Calgary Flames
+  · Ryan Leonard O1.5 SOG | Washington Capitals @ Calgary Flames
