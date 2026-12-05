@@ -193,12 +193,19 @@ def soccer_league(league_id: str, label: str):
             tt05 = sum(1 for g in gfs if g >= 1)
             tt15 = sum(1 for g in gfs if g >= 2)
             if tt05 >= 8:
+                l5 = gfs[-5:]
+                zeros_l5 = sum(1 for g in l5 if g == 0)
+                zeros_l10 = sum(1 for g in gfs if g == 0)
+                # Locked 2026-12-05: ≥2 zeros in L5 (or ≥3 in L10) = not KEEP spine (BOU/BHA)
+                tag = "KEEP" if tt05 >= 9 else "RISK-KEEP"
+                if zeros_l5 >= 2 or zeros_l10 >= 3:
+                    tag = "LEAN"
                 plays.append(
                     {
                         "pick": f"{abbr} TT O0.5",
-                        "tag": "KEEP" if tt05 >= 9 else "RISK-KEEP",
+                        "tag": tag,
                         "kind": "team_total",
-                        "why": f"TT0.5 {tt05}/{n} GF={gfs[-5:]}",
+                        "why": f"TT0.5 {tt05}/{n} GF={l5} zerosL5={zeros_l5}",
                     }
                 )
             if tt15 >= 8:

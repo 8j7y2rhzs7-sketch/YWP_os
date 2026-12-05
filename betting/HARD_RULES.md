@@ -400,3 +400,13 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 2. **3/4 ≠ process pass:** when three legs crush and one chalk loses outright, shrink NCAAM ticket length (prefer **CASH3** of the hottest mid-numbers) over forcing a 4th “almost as good” home chalk.
 3. **Split soccer:** soccer almost-hit nights stay on their own unit — do not rebuild confidence by stacking more NCAAM length the same night.
 4. **Next NCAAM cash spine bar:** mid-number fav needs **model ≥82% AND cover ≥7/8 AND opponent not a P4 with recent double-digit wins** — else drop to 3 legs or ML-only pack separate.
+
+## Locked 2026-12-05 — BOU/BHA blank killed primary (S1/S3/S4 hit)
+**User:** morning grade — then “Make adjustments according to this don’t fuck me up.”
+**Receipts:** TT board ~19–5 but **published primary X3 / S2 MISS** (BOU 0 GF, BHA 0–0, FLA ML 2–4). **S1 / S3 / S4 HIT** (MON·B04·FCA / MNC·BRE·INT / RAY·SCF·SVW).
+### Rules
+1. **TT spine hygiene:** a TT O0.5 is **KEEP for volume**, but **not PRIMARY/X3 spine** if L5 GF has **≥2 zeros** OR L10 has **≥3 zeros** (BOU/BHA-class). Prefer teams with L5 all ≥1 or at most one blank.
+2. **Primary soccer 3 = cleanest ticket, not “headline” clubs.** Rank published CASH3 by blank-risk first (S1/S4 style). Do not lead the day with a soft EPL TT that has recent zeros just because it’s “the card.”
+3. **Split after a TT miss cluster:** if two+ soft TT blanks land same window, **stop chasing TT** that day — rebuild remaining card on sides/PL/props (night adjustment).
+4. **Form ML ≠ auto mix spine:** FLA W7/10 still lost outright. Cap **one** form-ML on a blessed mix unless second is mega-chalk dog PL (TOR +1.5 class). Prefer dog PL on −250+ chalk over a second mid-price ML.
+5. **What hit stays the template:** diversified KEEP TT across leagues/matches with clean GF (no correlated same-team TT+DC) beats a “star” TT with holey L5.
