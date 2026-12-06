@@ -68,3 +68,11 @@ If **two PRIMARY-family misses** land in the same window → **stop chasing that
 - **Win** = PRIMARY cashes **or** STRUCTURAL cashes (bankroll protected).  
 - HUNT/BANG are upside. A green day with HUNT dead still counts.  
 - Chasing a dead PRIMARY with a 7-leg mix = process loss even if it hits once.
+
+## 7. Data autopsy (2026-12-06) — what we actually need
+
+Full write-up: `WHAT-WE-NEED-20261206.md`.
+
+**Hole is construction, not picks.** Soft floors / clean TT / dog PL / OUT heirs cash. Climbs, blank X3, star SOG stacks, form ML, Reed-class bolt-ons, and 8–10 leg bankroll slips die by 1.
+
+**Enforce:** PRIMARY never climbs · publish cleanest not loudest · two wallets (bank vs hunt) · grade buckets nightly · tip ACTIVE/OUT check · clap = three clean 3-leg tickets.
