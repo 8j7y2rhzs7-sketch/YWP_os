@@ -28,7 +28,10 @@ RISK TT (1 blank L5 ok):
 66. [KEEP] VAN TT O0.5 · 6:30 PM ET · SJ @ VAN · TT0.5 9/10 GF L5=[0.0, 6.0, 4.0, 3.0, 1.0] zerosL5=1
 91. [RISK-KEEP] TOR TT O0.5 · 6:30 AM ET · TOR @ GEN · TT0.5 8/10 GF L5=[1.0, 0.0, 2.0, 1.0, 1.0] zerosL5=1
 102. [RISK-KEEP] ATA TT O0.5 · 9:00 AM ET · ATA @ LAZ · TT0.5 8/10 GF L5=[0.0, 1.0, 1.0, 1.0, 2.0] zerosL5=1
-LEAN/CUT blank risk (zerosL5>=2): FUL · CIN · CLT
+[KEEP] BRE TT O0.5 — Ligue1 BRE @ REN · 9/10 L5 one blank — volume not X3
+[KEEP] REN TT O0.5 — Ligue1 BRE @ REN · 9/10 L5 one blank — volume not X3
+[CUT] OLM TT O0.5 — Ligue1 NICE @ OLM · zerosL5=2 BOU hygiene
+LEAN/CUT blank risk (zerosL5>=2): FUL · CIN · CLT · OLM
 
 ========== NFL ==========
 BAN: DEN -16.5 cover (dog MIA +16.5 lean only)
@@ -119,8 +122,16 @@ BAN: DEN -16.5 cover (dog MIA +16.5 lean only)
 · [KEEP] Keyonte George (UTAH) O12.5 PTS · 5:00 PM ET · MIL @ UTAH · L7 7/7 [19.0, 18.0, 32.0, 25.0, 14.0, 15.0, 14.0] · season 12/12 (100%) · MIN 36.0
 
 ========== NHL ==========
-Dog PLs / one form ML max · skater SOG only (no goalie SF)
-81. [LEAN] BUF ML · 4:25 PM ET · BUF @ NE · mid/teen chalk — ML over cover · ATS 5/10 vs 8.5
+Dog PLs / one form ML max · skater SOG only (NO goalie SF)
+[RISK-KEEP] CHI +1.5 · 7:00 PM ET · EDM @ CHI · EDM -205 chalk — dog PL
+SOG2 card (≤2 legs, separate from sides):
+[RISK-KEEP] Macklin Celebrini O1.5 SOG · SJ @ PIT · avg3.3
+[RISK-KEEP] Leon Draisaitl O1.5 SOG · EDM @ CHI · avg3.1
+[RISK-KEEP] Connor Bedard O1.5 SOG · EDM @ CHI · avg2.9
+[RISK-KEEP] Kyle Connor O1.5 SOG · WPG @ ANA · avg3.4
+[RISK-KEEP] Cutter Gauthier O1.5 SOG · WPG @ ANA · avg3.7
+[RISK-KEEP] Filip Forsberg O1.5 SOG · NSH @ STL · avg2.7
+CUT: Andersen/Dostal goalie SF · soft Fantilli · 3rd SOG on blessed parlay
 
 ========== NCAAM CASH MLs (no ≥20.5) ==========
 [RISK-KEEP] OSU ML — model~90% short — ML
@@ -160,14 +171,22 @@ BEARS MIX: CHI ML · Odunze O2.5 REC · Caleb O199.5 PASS YDS
 SLATE HUNTS (not missing): Gibbs O69.5 rush / ARSB O3.5 REC · Bijan O59.5 · Diggs O2.5 · Olave O2.5 · Nabers O3.5 · McBride O4.5 · Cook volume · St. Brown/Jamo floors — full board SUNDAY-NFL-PROP-HUNT-20261206.txt
 CUT: Loveland · BTJ spine · Reed-class · DEN -16.5 cover
 
+========== MULTI-SPORT TIGHT (NBA/NHL/soccer hunt) ==========
+Full board: SUNDAY-MULTISPORT-HUNT-20261206.txt
+SOCCER X3: LAZ · DOR · BET · MIL (zerosL5=0) · Ligue1 BRE/REN volume only
+NBA HUNT: Mitchell climb O20.5 RISK · Brunson O18.5 RISK · Booker O18.5 RISK · Amen O16.5 RISK · Franz AST O5.5 · Luka O24.5/O5.5
+NBA OUT scripts: Paolo→Franz · Ant→Gobert · Chet/JDub→Luka/Reaves · Markkanen→Keyonte
+NHL: CHI +1.5 · SOG2 Celebrini/Draisaitl/Bedard/Connor (no goalie)
+
 ========== TICKETS ==========
-SOCCER CASH3: LAZ TT O0.5 · DOR TT O0.5 · BET TT O0.5
+SOCCER CASH3: LAZ TT O0.5 · DOR TT O0.5 · BET TT O0.5 (MIL TT add) · CUT FUL/CIN/CLT/OLM
 NFL CASH3: CHI ML · DET ML · CIN ML  (HOU ML SNF add)
 NFL PROP CASH3: Odunze O2.5 REC · Odunze O29.5 YDS · Burden O2.5 REC
 NFL PROP MIX: CHI ML · Odunze O2.5 · Caleb O199.5
 NBA CASH3: KAT O9.5 REB · Brunson O12.5 PTS · Mitchell O18.5 PTS
 NBA ALT: Durant O14.5 · Booker O12.5 · Gobert O4.5 REB
-NHL: EDM dog-side care — prefer +1.5 dogs on -200 chalk; SOG2 skaters only separate
+NBA HUNT: Franz O5.5 AST · Luka O24.5 · Herro O16.5 · Amen O14.5 (climb 16.5) · HOU/NY ML not cover
+NHL: CHI +1.5 vs EDM -205 · SOG2≤2 (Celebrini/Draisaitl/Bedard/Connor) separate · NO goalie
 NCAAM CASH3: OSU ML · IONA ML · PRIN ML
 
 CUT: DEN -16.5 · FLA/CLEM/AUB etc ≥20.5 · FUL TT · goalie SOG · random bench REB · 3rd SOG

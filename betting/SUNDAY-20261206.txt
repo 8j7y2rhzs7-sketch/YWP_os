@@ -622,3 +622,8 @@ NHL: max 1 form ML + dog PLs; SOG≤2 on separate ticket
 NCAAM: CASH3 MLs only — no ≥20.5
 
 CUT: DEN -16.5 cover · any ≥20.5 · Reed-class bench REB · 3rd SOG · BOU-class TT spine · second form ML
+
+
+========== MULTI-SPORT TIGHT ADD ==========
+See SUNDAY-MULTISPORT-HUNT-20261206.txt + CLEAN rebuild
+Ligue1 added · NHL CHI +1.5 · cut goalie SOG · OUT scripts Paolo/Ant/Chet

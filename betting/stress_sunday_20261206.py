@@ -86,6 +86,7 @@ def soccer_board():
         ("esp.1", "LaLiga"),
         ("ita.1", "SerieA"),
         ("ger.1", "Bundesliga"),
+        ("fra.1", "Ligue1"),
         ("usa.1", "MLS"),
     ]
     games = []
@@ -453,6 +454,9 @@ def nhl_board(sheets):
             if len(vals) < 5:
                 continue
             l7 = vals[:7]
+            # Goalie SF ban — saves look like huge SOG in sheets
+            if mean(l7) >= 12:
+                continue
             for line in (1.5, 2.5):
                 h = sum(v > line for v in l7)
                 if h >= 6 and (h == len(l7) or line == 1.5):
