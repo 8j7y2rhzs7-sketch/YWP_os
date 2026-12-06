@@ -18,7 +18,7 @@ Agent preference, “juice looks good,” or one hot night does **not** override
 1. **Hole is construction, not picks.** Ship PLACE buckets, not only KEEP lists.
 2. **PRIMARY = floors only** — soccer TT zerosL5=0 · NBA soft floors dual-window · dog PL on −200 chalk · OUT-script usage heirs. **No climbs on A.**
 3. **Publish cleanest, not loudest.** X3 / NIGHT1 = lowest blank-risk / cleanest thesis — not the headline club or juiciest climb.
-4. **Max 3 legs** on A PRIMARY · B STRUCTURAL · C HUNT. BANG max 5 at lottery size. No 8–10 leg bankroll SGPMAX.
+4. **Max 3 legs per A/B/C slip** (BANG max 5). **Ticket count is free** when unit size is low — fire more separate 3-leg tickets across buckets. Never one fat 8–10 leg bankroll SGPMAX.
 5. **Split families:** soccer alone · NFL sides ≠ NFL props · NHL PL ≠ SOG2 · don’t let one miss nuke the day.
 6. **Buckets / stakes:** A 40% (1–1.5u) · B 25% (0.75–1u) · C 20% (0.5u) · D 10% (0.25–0.4u) · E 5% (0.25u).
 7. **Win the day = A or B cashes.** HUNT/BANG dead can still be green.

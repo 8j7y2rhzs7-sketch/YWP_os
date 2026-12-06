@@ -1,7 +1,8 @@
 SUNDAY 2026-12-06 — PLACE THESE (America/New_York)
 System: betting/PLACE-SYSTEM.md · Gate PASS · confirm HR posted lines
 
-If you only play THREE tickets all day → A1 + B1 + B2.
+Low unit size → place MORE tickets (each still ≤3 legs). Not capped at 3 slips.
+Minimum if rushed: A1 + B1 + B2. Full day = run the whole A/B/C menu as separate taps.
 
 ========== A — PRIMARY (40% · 1.0–1.5u each · 3 legs) ==========
 
@@ -83,11 +84,20 @@ D2 NBA CLIMB BANG
   5. C3 then C4 NHL (separate taps)
   6. D only with leftover · never revenge size
 
+========== FULL MENU (low units — tap all as separate tickets) ==========
+  A1 soccer X3
+  A2 NFL sides CASH3
+  B1 Bears props CASH3
+  B2 NBA OUT CASH3
+  B3 HOU ML and/or NY ML (singles or 2-leg)
+  C1 Bears mix
+  C2 NBA hunt3
+  C3 CHI +1.5 (single)
+  C4 SOG2 (≤2 legs, own slip)
+  D1/D2 only with leftover · E NCAAM one-at-a-time
+
 ========== IF YOU ONLY PLAY ONE ==========
   A1: LAZ TT · DOR TT · BET TT
-
-========== IF YOU PLAY THREE ==========
-  A1 soccer · B1 Bears props · B2 NBA OUT CASH3
 
 ========== OFF EVERY BLESSED SLIP ==========
   DEN −16.5 / −13.5 cover · FUL/CIN/CLT/OLM TT · Reed-class bench · goalie SOG ·

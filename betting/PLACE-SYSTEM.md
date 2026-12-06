@@ -18,6 +18,7 @@ Default every day unless user overrides or newer locked data supersedes.
 - One unit (1u) = what you’re willing to lose on a **single PRIMARY miss**.
 - PRIMARY stake = **1.0–1.5u**. STRUCTURAL = **0.75–1.0u**. HUNT = **0.5u**. BANG = **0.25–0.4u**. SINGLES = **0.25u**.
 - Never move BANG size onto PRIMARY because “it feels good.”
+- **Ticket count is not capped at 3.** If you’re on lower unit size, place **more tickets** across A/B/C — that diversifies risk. Cap is **legs per slip (≤3 on A/B/C)** and **bucket % of day risk**, not how many slips you fire.
 
 ## 2. Ticket shapes (blessed only)
 
