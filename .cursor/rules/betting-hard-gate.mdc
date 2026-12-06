@@ -1,10 +1,11 @@
 ---
-description: Hard bans for betting runs — gate, full chat detail, matchup weed, slip review
+description: Hard bans for betting runs — gate, daily construction law, full chat detail, matchup weed, slip review
 alwaysApply: true
 ---
 
 betting-hard-gate:
 
+- **DAILY CONSTRUCTION LAW (locked 2026-12-06):** Every place card / blessed slip follows `betting/DAILY-CONSTRUCTION.md` (autopsy `WHAT-WE-NEED-20261206.md` + `PLACE-SYSTEM.md`). PRIMARY = floors only · max 3 legs on A/B/C · split families · cleanest not loudest · user thesis > agent dart. This is the only construction method unless the user requests otherwise or a newer locked autopsy/data update supersedes it.
 - Before any place card, exhaustive board, or slip weed: run `python3 betting/require_gate.py`. If it exits non-zero, run `python3 betting/run_gate.py` then require again. Do not publish picks without `GATE_TODAY.json` status=PASS for today's ET date.
 - Full counting categories on every boarded NBA player: MIN, PTS, REB, AST, STL, BLK, TO (and 3P when relevant). Silent omit is forbidden — print `NOT FETCHED` if missing.
 - Every cited player must include `athlete_id` + source. No vibe numbers.

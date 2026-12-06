@@ -1,5 +1,9 @@
 # What we need to win — data autopsy (2026-12-06)
 
+> **LOCKED AS DAILY CONSTRUCTION LAW**  
+> Canonical ops file: `DAILY-CONSTRUCTION.md` · Place OS: `PLACE-SYSTEM.md`  
+> **This is the only way we construct/place unless the user requests otherwise or updated graded data / a newer locked autopsy supersedes it.**
+
 **Verdict:** Picking isn’t the hole. **Construction is.** Soft floors + clean scripts cash; climbs, blank TT, star SOG stacks, form ML, and bolt-on bench darts kill 7/8 and 8/9 tickets by one leg.
 
 Sources: `HARD_RULES.md` locks · `GRADE-AM-20261205` · postmortems 11/03–11/04 · cut autopsy 11/06 · `ACCURACY_RULES.md` · Cade-out / Reed 12/05 · place system 12/06.

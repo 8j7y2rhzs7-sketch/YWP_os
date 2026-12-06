@@ -2,6 +2,9 @@
 
 Picks are research. **This is the wagering OS.** Follow it every day so one dead leg can’t wipe the bankroll.
 
+**Law stack:** `DAILY-CONSTRUCTION.md` ← `WHAT-WE-NEED-20261206.md` ← this file.  
+Default every day unless user overrides or newer locked data supersedes.
+
 ## 1. Money buckets (every day)
 
 | Bucket | % of day’s risk | What goes here | Max legs |

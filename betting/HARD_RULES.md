@@ -10,12 +10,14 @@ If those files are missing, any claim that a gate exists is false.
 
 
 ## Daily run order
+0. **Construction law first:** follow `betting/DAILY-CONSTRUCTION.md` (autopsy `WHAT-WE-NEED-20261206.md` + `PLACE-SYSTEM.md`). Only override if user requests otherwise or a newer locked autopsy/data update supersedes it.
 1. Identify every sport with games today (NBA, NFL, NHL, MLB, WNBA, NCAAF, soccer if posted).
 2. For each sport, exhaustive boards with **sport-specific** grading.
 3. **Regular season only for L10/L5 — never mix preseason into hit rates.**
 4. Main-first + ladders; HR playable only (no PP soft ghosts).
 5. Role-aware stitch; when unsure → CUR_ONLY.
 6. Separated lists by sport first; then mix if asked.
+7. **Ship PLACE card** (A/B/C/D/E taps) every run — not KEEP lists alone.
 
 ## Locked — NFL ≠ NBA grading
 - NFL: MATCHUP → script → role → then L10. Never L10-first.
@@ -424,6 +426,16 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 5. **Stake ≠ vibes:** PRIMARY 1–1.5u · STRUCTURAL 0.75–1u · HUNT 0.5u · BANG 0.25–0.4u.
 6. **Win the day = A or B cashes.** HUNT/BANG dead can still be a green day.
 7. Every run ships a **PLACE card** (concrete tickets + order), not only KEEP lists.
+
+## Locked 2026-12-06 — WHAT-WE-NEED is daily construction law
+**User:** add `WHAT-WE-NEED-20261206.md` to daily construction — **only way we do things** unless user requests otherwise or updated data says change.
+**Canonical file:** `betting/DAILY-CONSTRUCTION.md` (wraps the autopsy + place OS).
+### Rules
+1. **Default every day:** construction + placement follow DAILY-CONSTRUCTION / WHAT-WE-NEED / PLACE-SYSTEM. No alternate “agent style.”
+2. **PRIMARY never climbs**; blank TT off X3; SOG2 separate ≤2; no Reed-class bolt-ons; form ML off PRIMARY; cleanest ≠ loudest.
+3. **Override only if:** (a) user explicitly asks for a different shape, or (b) a newer graded autopsy / HARD_RULES lock / ACCURACY_RULES refresh explicitly supersedes a rule.
+4. Agent vibes, one hot climb cash, or “just this once” 8-leg primary **do not** override.
+5. Always-on rule + AGENTS.md point here so new runs don’t “forget.”
 
 ## Locked 2026-12-05 — Paul Reed 1 REB killed 8/9 SGP (BOS 117–103 DET)
 **Receipts:** User 9-leg cashed 8 legs (Celtics ML · Tatum 27/6 · Ausar 10 AST · Joe 21 · Duncan 10 · Jenkins 22 · O199.5→220). **Only miss: Reed O3.5 REB → 1 REB in 12 MIN** (bench). Agent had upgraded Reed O3.5 to KEEP off Duren-out + L7 7/7 floor 4.
