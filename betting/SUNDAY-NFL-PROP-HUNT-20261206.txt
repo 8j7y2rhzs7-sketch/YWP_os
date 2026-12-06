@@ -1,0 +1,139 @@
+SUNDAY 2026-12-06 NFL PROP HUNT — soft floors · OUT players cut · identity volume only
+KEEP=clear all L6/L7 · RISK-KEEP=miss≤1 · LEAN=5/7 · confirm HR posted number
+User directive: hunt Bears props hard — not ML-only safety.
+
+========== JAX @ CHI 1:00 PM ET — BEARS PRIORITY ==========
+LINE: CHI -3 O/U 43.5
+OUTS: CHI: Colston Loveland, JAX: Wyatt Milum
+
+-- CHI KEEP / RISK-KEEP --
+[KEEP] Caleb Williams O0.5 PASS TD — L6 6/6 [1.0, 2.0, 1.0, 2.0, 2.0, 2.0]
+[KEEP] Rome Odunze O2.5 REC — L7 7/7 [3.0, 3.0, 4.0, 4.0, 4.0, 4.0, 6.0]
+[KEEP] Rome Odunze O29.5 REC YDS — L7 7/7 [40.0, 39.0, 69.0, 87.0, 60.0, 45.0, 87.0]
+[RISK-KEEP] Caleb Williams O199.5 PASS YDS — L6 5/6 [305.0, 308.0, 247.0, 279.0, 181.0, 345.0] (climb O224.5 same 5/6)
+[RISK-KEEP] D'Andre Swift O39.5 RUSH YDS — L7 6/7 [43.0, 44.0, 78.0, 69.0, 31.0, 51.0, 65.0]
+[RISK-KEEP] Luther Burden III O2.5 REC — L7 6/7 [4.0, 8.0, 4.0, 7.0, 7.0, 2.0, 3.0]
+[RISK-KEEP] Luther Burden III O39.5 REC YDS — L7 6/7 [47.0, 95.0, 130.0, 56.0, 97.0, 10.0, 44.0]
+
+-- JAX KEEP / RISK-KEEP --
+[KEEP] Bhayshul Tuten O9.5 RUSH ATT — L7 7/7 [17.0, 22.0, 12.0, 16.0, 12.0, 26.0, 10.0]
+[KEEP] Trevor Lawrence O199.5 PASS YDS — L7 7/7 [331.0, 306.0, 210.0, 242.0, 352.0, 301.0, 258.0]
+[RISK-KEEP] Jakobi Meyers O29.5 REC YDS — L7 6/7 [37.0, 83.0, 24.0, 65.0, 34.0, 85.0, 60.0]
+[RISK-KEEP] Trevor Lawrence O0.5 PASS TD — L7 6/7 [2.0, 4.0, 3.0, 1.0, 3.0, 1.0, 0.0]
+
+BEARS TICKETS:
+  CASH3: Rome Odunze O2.5 REC · Odunze O29.5+ YDS · Luther Burden III O2.5 REC
+  MIX: CHI ML · Odunze O2.5 REC · Caleb Williams O199.5 PASS YDS
+  HUNT/BANG: Burden O39.5 YDS · Caleb O0.5 PASS TD · Swift O39.5 RUSH · Tuten O9.5 ATT · Trev O199.5
+  CUT: Loveland (OUT) · Kmet/Raymond floors · BTJ spine · Hunter floors · Parker Washington boom/bust LEAN only
+
+========== REST OF SLATE (KEEP + RISK-KEEP only) ==========
+
+--- DET @ ATL · DET -6.5 O/U 53.5 ---
+OUTS: ATL: Billy Bowman Jr., DET: Ennis Rakestraw Jr.
+[KEEP] ATL · Bijan Robinson O59.5 RUSH YDS — 7/7 [86.0, 61.0, 63.0, 76.0, 100.0, 71.0, 151.0]
+[KEEP] DET · Amon-Ra St. Brown O3.5 REC — 7/7 [6.0, 9.0, 7.0, 8.0, 4.0, 5.0, 7.0]
+[KEEP] DET · Amon-Ra St. Brown O29.5 REC YDS — 7/7 [69.0, 153.0, 46.0, 86.0, 98.0, 37.0, 146.0]
+[KEEP] DET · Jahmyr Gibbs O17.5 RUSH ATT — 7/7 [25.0, 29.0, 23.0, 20.0, 22.0, 23.0, 21.0]
+[KEEP] DET · Jahmyr Gibbs O69.5 RUSH YDS — 7/7 [151.0, 116.0, 153.0, 74.0, 153.0, 98.0, 205.0]
+[KEEP] DET · Jameson Williams O29.5 REC YDS — 7/7 [47.0, 91.0, 70.0, 31.0, 50.0, 93.0, 68.0]
+[RISK-KEEP] ATL · Bijan Robinson O14.5 RUSH ATT — 6/7 [17.0, 9.0, 20.0, 19.0, 19.0, 16.0, 27.0]
+[RISK-KEEP] ATL · Drake London O3.5 REC — 6/7 [7.0, 4.0, 7.0, 1.0, 5.0, 6.0, 6.0]
+[RISK-KEEP] ATL · Drake London O59.5 REC YDS — 6/7 [118.0, 62.0, 66.0, 8.0, 68.0, 109.0, 108.0]
+[RISK-KEEP] ATL · Kyle Pitts Sr. O2.5 REC — 6/7 [5.0, 5.0, 5.0, 2.0, 3.0, 4.0, 3.0]
+[RISK-KEEP] DET · Jared Goff O0.5 PASS TD — 6/7 [3.0, 2.0, 1.0, 0.0, 3.0, 2.0, 1.0]
+
+--- CIN @ CLE · CIN -7 O/U 40.5 ---
+OUTS: CLE: Malachi Corley, CLE: Derek Barnett, CIN: Demetrius Knight Jr.
+[KEEP] CIN · Joe Burrow O0.5 PASS TD — 7/7 [4.0, 4.0, 5.0, 3.0, 4.0, 2.0, 1.0]
+[KEEP] CLE · Quinshon Judkins O9.5 RUSH ATT — 7/7 [17.0, 14.0, 17.0, 11.0, 15.0, 10.0, 12.0]
+[RISK-KEEP] CIN · Chase Brown O2.5 REC — 6/7 [3.0, 4.0, 8.0, 3.0, 8.0, 5.0, 1.0]
+[RISK-KEEP] CIN · Ja'Marr Chase O4.5 REC — 6/7 [6.0, 5.0, 11.0, 10.0, 11.0, 5.0, 1.0]
+[RISK-KEEP] CIN · Ja'Marr Chase O29.5 REC YDS — 6/7 [77.0, 62.0, 141.0, 155.0, 231.0, 31.0, 15.0]
+[RISK-KEEP] CIN · Tee Higgins O29.5 REC YDS — 6/7 [157.0, 22.0, 148.0, 155.0, 32.0, 66.0, 43.0]
+[RISK-KEEP] CLE · KC Concepcion O2.5 REC — 6/7 [1.0, 4.0, 8.0, 3.0, 4.0, 3.0, 5.0]
+
+--- WSH @ TEN · WSH -3.5 O/U 42.5 ---
+OUTS: TEN: Dan Moore Jr., TEN: Chandler Zavala, WSH: Luke McCaffrey, WSH: Amik Robertson, WSH: Antonio Williams
+[KEEP] TEN · Wan'Dale Robinson O2.5 REC — 6/6 [3.0, 6.0, 3.0, 4.0, 6.0, 3.0]
+[KEEP] WSH · Stefon Diggs O2.5 REC — 7/7 [5.0, 6.0, 3.0, 3.0, 6.0, 4.0, 7.0]
+[KEEP] WSH · Stefon Diggs O29.5 REC YDS — 7/7 [35.0, 44.0, 38.0, 51.0, 83.0, 45.0, 66.0]
+[RISK-KEEP] TEN · Carnell Tate O49.5 REC YDS — 5/6 [145.0, 6.0, 70.0, 69.0, 58.0, 141.0]
+[RISK-KEEP] TEN · Tony Pollard O11.5 RUSH ATT — 6/7 [14.0, 19.0, 25.0, 21.0, 9.0, 21.0, 20.0]
+[RISK-KEEP] TEN · Tony Pollard O49.5 RUSH YDS — 6/7 [52.0, 76.0, 129.0, 117.0, 33.0, 110.0, 75.0]
+[RISK-KEEP] WSH · Chig Okonkwo O3.5 REC — 6/7 [4.0, 7.0, 2.0, 6.0, 4.0, 4.0, 4.0]
+
+--- GB @ NO · GB -5.5 O/U 43.5 ---
+OUTS: NO: Tyler Shough
+[KEEP] GB · Christian Watson O2.5 REC — 7/7 [6.0, 3.0, 5.0, 8.0, 7.0, 3.0, 4.0]
+[KEEP] GB · Christian Watson O29.5 REC YDS — 7/7 [143.0, 64.0, 57.0, 113.0, 171.0, 37.0, 65.0]
+[KEEP] GB · Jordan Love O0.5 PASS TD — 7/7 [2.0, 1.0, 2.0, 3.0, 3.0, 1.0, 1.0]
+[KEEP] GB · Matthew Golden O29.5 REC YDS — 7/7 [123.0, 104.0, 39.0, 79.0, 164.0, 70.0, 39.0]
+[KEEP] NO · Chris Olave O2.5 REC — 7/7 [4.0, 4.0, 6.0, 7.0, 3.0, 9.0, 7.0]
+[KEEP] NO · Chris Olave O29.5 REC YDS — 7/7 [46.0, 43.0, 56.0, 98.0, 30.0, 102.0, 129.0]
+[RISK-KEEP] GB · Jordan Love O199.5 PASS YDS — 6/7 [367.0, 276.0, 274.0, 288.0, 372.0, 220.0, 198.0]
+[RISK-KEEP] GB · Matthew Golden O4.5 REC — 6/7 [6.0, 6.0, 6.0, 7.0, 10.0, 5.0, 1.0]
+
+--- SF @ NYG · SF -7.5 O/U 47.5 ---
+OUTS: NYG: Tavierre Thomas, SF: Deebo Samuel Sr.
+[KEEP] NYG · Cam Skattebo O11.5 RUSH ATT — 6/6 [18.0, 13.0, 17.0, 18.0, 14.0, 13.0]
+[KEEP] NYG · Malik Nabers O3.5 REC — 7/7 [11.0, 12.0, 7.0, 5.0, 5.0, 7.0, 4.0]
+[KEEP] NYG · Malik Nabers O39.5 REC YDS — 7/7 [121.0, 165.0, 111.0, 43.0, 44.0, 55.0, 77.0]
+[KEEP] SF · Brock Purdy O0.5 PASS TD — 7/7 [2.0, 2.0, 1.0, 1.0, 2.0, 3.0, 3.0]
+[RISK-KEEP] NYG · Cam Skattebo O49.5 RUSH YDS — 5/6 [58.0, 59.0, 124.0, 78.0, 34.0, 53.0]
+[RISK-KEEP] NYG · Isaiah Likely O29.5 REC YDS — 6/7 [94.0, 99.0, 12.0, 53.0, 127.0, 35.0, 30.0]
+[RISK-KEEP] SF · Brock Purdy O199.5 PASS YDS — 6/7 [218.0, 189.0, 264.0, 288.0, 232.0, 389.0, 255.0]
+[RISK-KEEP] SF · Christian McCaffrey O9.5 RUSH ATT — 6/7 [11.0, 16.0, 7.0, 18.0, 13.0, 12.0, 13.0]
+[RISK-KEEP] SF · Christian McCaffrey O39.5 RUSH YDS — 6/7 [68.0, 64.0, 39.0, 68.0, 62.0, 49.0, 55.0]
+[RISK-KEEP] SF · George Kittle O2.5 REC — 6/7 [5.0, 5.0, 8.0, 4.0, 6.0, 3.0, 2.0]
+[RISK-KEEP] SF · George Kittle O29.5 REC YDS — 6/7 [24.0, 69.0, 88.0, 58.0, 74.0, 34.0, 55.0]
+
+--- LAC @ TB · TB -6 O/U 41.5 ---
+OUTS: TB: Antoine Winfield Jr., LAC: Logan Taylor, LAC: Daiyan Henley, LAC: Derius Davis
+[KEEP] TB · Bucky Irving O14.5 RUSH ATT — 7/7 [21.0, 19.0, 24.0, 27.0, 20.0, 18.0, 15.0]
+[KEEP] TB · Bucky Irving O39.5 RUSH YDS — 7/7 [165.0, 46.0, 106.0, 170.0, 97.0, 68.0, 144.0]
+
+--- MIA @ DEN · DEN -16.5 O/U 36.5 ---
+OUTS: MIA: Bradley Pinion, MIA: Austin Jackson
+[KEEP] MIA · Caleb Douglas O29.5 REC YDS — 6/6 [70.0, 43.0, 70.0, 71.0, 30.0, 49.0]
+[KEEP] MIA · Ollie Gordon II O9.5 RUSH ATT — 7/7 [18.0, 25.0, 19.0, 16.0, 20.0, 11.0, 16.0]
+[KEEP] MIA · Ollie Gordon II O49.5 RUSH YDS — 7/7 [88.0, 103.0, 69.0, 55.0, 76.0, 69.0, 65.0]
+
+--- PHI @ ARI · PHI -3.5 O/U 37.5 ---
+OUTS: ARI: Bam Knight, ARI: Carson Beck, PHI: Jonathan Jones, PHI: Marcus Epps, PHI: Dallas Goedert
+[KEEP] ARI · Trey McBride O4.5 REC — 7/7 [7.0, 10.0, 7.0, 7.0, 5.0, 9.0, 6.0]
+[KEEP] ARI · Trey McBride O29.5 REC YDS — 7/7 [53.0, 111.0, 72.0, 54.0, 37.0, 54.0, 67.0]
+[RISK-KEEP] PHI · Makai Lemon O2.5 REC — 6/7 [5.0, 3.0, 7.0, 6.0, 6.0, 1.0, 5.0]
+
+--- CAR @ MIN · MIN -7 O/U 44.5 ---
+OUTS: MIN: Isaiah Rodgers, MIN: Blake Cashman
+[KEEP] CAR · Tetairoa McMillan O2.5 REC — 7/7 [6.0, 4.0, 6.0, 4.0, 3.0, 6.0, 6.0]
+[KEEP] CAR · Tetairoa McMillan O29.5 REC YDS — 7/7 [86.0, 40.0, 58.0, 56.0, 35.0, 71.0, 77.0]
+[KEEP] MIN · Justin Jefferson O2.5 REC — 7/7 [6.0, 4.0, 5.0, 3.0, 9.0, 7.0, 8.0]
+[KEEP] MIN · Justin Jefferson O29.5 REC YDS — 7/7 [79.0, 44.0, 33.0, 58.0, 74.0, 86.0, 74.0]
+[RISK-KEEP] CAR · Bryce Young O0.5 PASS TD — 6/7 [2.0, 1.0, 1.0, 3.0, 0.0, 2.0, 2.0]
+[RISK-KEEP] CAR · Bryce Young O199.5 PASS YDS — 6/7 [281.0, 163.0, 209.0, 276.0, 200.0, 254.0, 304.0]
+[RISK-KEEP] CAR · Chuba Hubbard O14.5 RUSH ATT — 6/7 [28.0, 7.0, 22.0, 16.0, 27.0, 27.0, 25.0]
+[RISK-KEEP] CAR · Chuba Hubbard O69.5 RUSH YDS — 6/7 [120.0, 33.0, 81.0, 79.0, 92.0, 120.0, 198.0]
+[RISK-KEEP] MIN · T.J. Hockenson O3.5 REC — 6/7 [13.0, 1.0, 4.0, 4.0, 4.0, 6.0, 5.0]
+[RISK-KEEP] MIN · T.J. Hockenson O29.5 REC YDS — 6/7 [119.0, 7.0, 35.0, 58.0, 33.0, 55.0, 73.0]
+
+--- BUF @ NE · BUF -8.5 O/U 44.5 ---
+OUTS: NE: Christian Barmore, NE: Carlton Davis III, BUF: Dorian Strong
+[KEEP] BUF · James Cook III O17.5 RUSH ATT — 7/7 [25.0, 22.0, 21.0, 31.0, 18.0, 22.0, 32.0]
+[KEEP] BUF · James Cook III O69.5 RUSH YDS — 7/7 [111.0, 95.0, 80.0, 107.0, 157.0, 89.0, 117.0]
+[RISK-KEEP] BUF · Josh Allen O0.5 PASS TD — 6/7 [1.0, 2.0, 2.0, 1.0, 1.0, 1.0, 0.0]
+[RISK-KEEP] BUF · Khalil Shakir O2.5 REC — 6/7 [3.0, 4.0, 5.0, 4.0, 2.0, 5.0, 3.0]
+[RISK-KEEP] BUF · Khalil Shakir O29.5 REC YDS — 6/7 [80.0, 34.0, 64.0, 58.0, 26.0, 101.0, 33.0]
+[RISK-KEEP] NE · Drake Maye O1.5 PASS TD — 6/7 [3.0, 4.0, 3.0, 2.0, 2.0, 3.0, 0.0]
+
+--- HOU @ PIT · HOU -1.5 O/U 36.5 ---
+OUTS: PIT: Jack Sawyer, PIT: Brandin Echols, HOU: Jake Hansen, HOU: Nikko Remigio, HOU: Danielle Hunter
+[KEEP] HOU · C.J. Stroud O0.5 PASS TD — 7/7 [1.0, 3.0, 2.0, 5.0, 3.0, 3.0, 2.0]
+[RISK-KEEP] HOU · Nico Collins O2.5 REC — 6/7 [5.0, 3.0, 2.0, 4.0, 9.0, 3.0, 6.0]
+[RISK-KEEP] HOU · Nico Collins O49.5 REC YDS — 6/7 [56.0, 74.0, 6.0, 55.0, 94.0, 58.0, 102.0]
+[RISK-KEEP] PIT · Aaron Rodgers O0.5 PASS TD — 6/7 [3.0, 3.0, 2.0, 1.0, 0.0, 2.0, 1.0]
+
+========== SLATE HUNT TICKETS (non-Bears KEEP spines) ==========
+Top KEEP identities: Trey McBride O4.5 REC (ARI), · Bijan Robinson O59.5 RUSH YDS (ATL), · James Cook III O17.5 RUSH ATT (BUF), · Tetairoa McMillan O2.5 REC (CAR), · Joe Burrow O0.5 PASS TD (CIN), · Quinshon Judkins O9.5 RUSH ATT (CLE), · Amon-Ra St. Brown O3.5 REC (DET), · Jahmyr Gibbs O17.5 RUSH ATT (DET), · Jameson Williams O29.5 REC YDS (DET), · Christian Watson O2.5 REC (GB), · Jordan Love O0.5 PASS TD (GB), · Matthew Golden O29.5 REC YDS (GB), · C.J. Stroud O0.5 PASS TD (HOU), · Caleb Douglas O29.5 REC YDS (MIA), · Ollie Gordon II O9.5 RUSH ATT (MIA), · Justin Jefferson O2.5 REC (MIN), · Chris Olave O2.5 REC (NO), · Cam Skattebo O11.5 RUSH ATT (NYG)
+BAN still: DEN -16.5 cover · Reed-class bench darts · soft floors without volume filter
