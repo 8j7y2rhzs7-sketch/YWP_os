@@ -1,0 +1,94 @@
+SUNDAY 2026-12-06 — PLACE THESE (America/New_York)
+System: betting/PLACE-SYSTEM.md · Gate PASS · confirm HR posted lines
+
+If you only play THREE tickets all day → A1 + B1 + B2.
+
+========== A — PRIMARY (40% · 1.0–1.5u each · 3 legs) ==========
+
+A1 SOCCER X3 (AM — place first)
+  1. LAZ TT O0.5     9:00 AM  ATA @ LAZ
+  2. DOR TT O0.5     9:30 AM  DOR @ S04
+  3. BET TT O0.5     3:00 PM  BET @ ATM
+  ALT 4th only if stretching: MIL TT O0.5  2:45 PM PAR @ MIL
+  OFF: FUL · CIN · CLT · OLM · any TT with ≥2 zeros L5
+
+A2 NFL SIDES CASH3 (1:00 PM window)
+  1. CHI ML          JAX @ CHI
+  2. DET ML          DET @ ATL
+  3. CIN ML          CIN @ CLE
+  SNF add (separate 0.5u single or tiny 4th): HOU ML
+
+========== B — STRUCTURAL (25% · 0.75–1.0u · OUT scripts) ==========
+
+B1 BEARS PROP CASH3 (1:00 PM · Loveland OUT thesis)
+  1. Odunze O2.5 REC
+  2. Odunze O29.5 REC YDS
+  3. Burden O2.5 REC
+  Do NOT bolt Kmet / Raymond / BTJ
+
+B2 NBA OUT CASH3 (evening · confirm outs still posted)
+  1. Franz Wagner O5.5 AST     ORL @ CLE (Paolo OUT)
+  2. Donovan Mitchell O18.5 PTS  ORL @ CLE
+  3. Karl-Anthony Towns O9.5 REB  WSH @ NY
+  ALT swap: Brunson O12.5 PTS instead of Mitchell if you want NY-heavy
+
+B3 NBA SIDE ML (separate singles or tiny 2-leg — not cover)
+  · HOU ML (not −9.5) · NY ML (not −10.5)
+  · DEN = ML only or SAC +13.5 — BAN −13.5 cover
+
+========== C — HUNT (20% · 0.5u · RISK-KEEP) ==========
+
+C1 BEARS MIX
+  1. CHI ML
+  2. Odunze O2.5 REC
+  3. Caleb O199.5 PASS YDS
+
+C2 NBA HUNT3
+  1. Luka O24.5 PTS          LAL @ OKC (Chet/JDub OUT)
+  2. Amen O14.5 PTS          PHX @ HOU
+  3. Herro O16.5 PTS         MIL @ UTAH (Markkanen OUT)
+
+C3 NHL PL (own ticket)
+  1. CHI +1.5                EDM @ CHI (−205 chalk)
+  Optional 2-leg only: CHI +1.5 · (one) skater O1.5 SOG — never 3 SOG
+
+C4 NHL SOG2 (SEPARATE from C3 · ≤2 legs)
+  Pick TWO max:
+  · Celebrini O1.5 SOG (SJ @ PIT)
+  · Draisaitl O1.5 SOG (EDM @ CHI)
+  · Bedard O1.5 SOG (EDM @ CHI)
+  · Kyle Connor O1.5 SOG (WPG @ ANA)
+  OFF: Andersen / Dostal / any goalie · 3rd SOG
+
+========== D — BANG (10% · 0.25–0.4u · max 5) ==========
+
+D1 BEARS BANG (optional)
+  Burden O39.5 YDS · Caleb O0.5 PASS TD · Swift O39.5 RUSH · Tuten O9.5 ATT · Trev O199.5
+  → trim to 3–4 before place; 5 = lottery
+
+D2 NBA CLIMB BANG
+  Mitchell O20.5 · Brunson O18.5 · Booker O18.5 · Franz O5.5 AST
+  (all RISK climbs — small)
+
+========== E — SINGLES (5% · 0.25u) ==========
+  · NCAAM: OSU ML or IONA ML or PRIN ML (one at a time, not a forced 3 if juice ugly)
+  · DEN ML lean only
+  · Form ML: max ONE NHL form ML all day if any — not on A/B
+
+========== PLACE ORDER ==========
+  1. A1 soccer as soon as lines up (AM)
+  2. A2 + B1 at 1pm NFL open
+  3. C1 if you want Bears upside (after B1, not instead)
+  4. B2 / B3 / C2 at NBA windows
+  5. C3 then C4 NHL (separate taps)
+  6. D only with leftover · never revenge size
+
+========== IF YOU ONLY PLAY ONE ==========
+  A1: LAZ TT · DOR TT · BET TT
+
+========== IF YOU PLAY THREE ==========
+  A1 soccer · B1 Bears props · B2 NBA OUT CASH3
+
+========== OFF EVERY BLESSED SLIP ==========
+  DEN −16.5 / −13.5 cover · FUL/CIN/CLT/OLM TT · Reed-class bench · goalie SOG ·
+  3rd SOG · 8+ leg SGPMAX · random TE2/WR4 · soft Fantilli SOG

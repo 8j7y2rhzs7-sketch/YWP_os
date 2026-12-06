@@ -413,6 +413,18 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 6. **Published primary ≠ loudest card:** X3/S2 missed while S1/S3/S4 hit — lead with the cleanest ticket shape, not the “headline” mix.
 7. **What hit stays the template:** diversified KEEP TT across leagues/matches with clean GF (no correlated same-team TT+DC) beats a “star” TT with holey L5.
 
+## Locked 2026-12-06 — PLACE SYSTEM (how we bet, not only what we pick)
+**User:** picks are down — need the system to place so we clap.
+**Source of truth:** `betting/PLACE-SYSTEM.md` + daily `*-PLACE-*.txt`.
+### Rules
+1. **Buckets every day:** A PRIMARY 40% · B STRUCTURAL 25% · C HUNT 20% · D BANG 10% · E SINGLES 5%.
+2. **PRIMARY/STRUCTURAL/HUNT = max 3 legs.** BANG max 5. No 8–10 leg bankroll SGPMAX.
+3. **Split families:** soccer PRIMARY alone · NFL sides ≠ NFL props · NHL PL ≠ SOG2 · don’t let one McDavid/Reed miss nuke the day.
+4. **Place by clock:** AM soccer → 1pm NFL → NBA OUT scripts → NHL PL → SOG last. Two misses in one market family → stop chasing that family.
+5. **Stake ≠ vibes:** PRIMARY 1–1.5u · STRUCTURAL 0.75–1u · HUNT 0.5u · BANG 0.25–0.4u.
+6. **Win the day = A or B cashes.** HUNT/BANG dead can still be a green day.
+7. Every run ships a **PLACE card** (concrete tickets + order), not only KEEP lists.
+
 ## Locked 2026-12-05 — Paul Reed 1 REB killed 8/9 SGP (BOS 117–103 DET)
 **Receipts:** User 9-leg cashed 8 legs (Celtics ML · Tatum 27/6 · Ausar 10 AST · Joe 21 · Duncan 10 · Jenkins 22 · O199.5→220). **Only miss: Reed O3.5 REB → 1 REB in 12 MIN** (bench). Agent had upgraded Reed O3.5 to KEEP off Duren-out + L7 7/7 floor 4.
 ### Rules

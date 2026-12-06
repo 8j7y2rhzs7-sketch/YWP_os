@@ -178,15 +178,10 @@ NBA HUNT: Mitchell climb O20.5 RISK · Brunson O18.5 RISK · Booker O18.5 RISK �
 NBA OUT scripts: Paolo→Franz · Ant→Gobert · Chet/JDub→Luka/Reaves · Markkanen→Keyonte
 NHL: CHI +1.5 · SOG2 Celebrini/Draisaitl/Bedard/Connor (no goalie)
 
-========== TICKETS ==========
-SOCCER CASH3: LAZ TT O0.5 · DOR TT O0.5 · BET TT O0.5 (MIL TT add) · CUT FUL/CIN/CLT/OLM
-NFL CASH3: CHI ML · DET ML · CIN ML  (HOU ML SNF add)
-NFL PROP CASH3: Odunze O2.5 REC · Odunze O29.5 YDS · Burden O2.5 REC
-NFL PROP MIX: CHI ML · Odunze O2.5 · Caleb O199.5
-NBA CASH3: KAT O9.5 REB · Brunson O12.5 PTS · Mitchell O18.5 PTS
-NBA ALT: Durant O14.5 · Booker O12.5 · Gobert O4.5 REB
-NBA HUNT: Franz O5.5 AST · Luka O24.5 · Herro O16.5 · Amen O14.5 (climb 16.5) · HOU/NY ML not cover
-NHL: CHI +1.5 vs EDM -205 · SOG2≤2 (Celebrini/Draisaitl/Bedard/Connor) separate · NO goalie
-NCAAM CASH3: OSU ML · IONA ML · PRIN ML
-
-CUT: DEN -16.5 · FLA/CLEM/AUB etc ≥20.5 · FUL TT · goalie SOG · random bench REB · 3rd SOG
+========== PLACE (see PLACE-SYSTEM.md + SUNDAY-PLACE-20261206.txt) ==========
+A PRIMARY 40%: A1 soccer LAZ·DOR·BET · A2 NFL CHI·DET·CIN ML
+B STRUCTURAL 25%: B1 Odunze O2.5·Odunze O29.5·Burden O2.5 · B2 Franz AST·Mitchell·KAT REB
+C HUNT 20%: C1 CHI ML·Odunze·Caleb O199.5 · C2 Luka·Amen·Herro · C3 CHI +1.5 · C4 SOG2≤2 separate
+D BANG 10% optional · E singles 5% NCAAM one-at-a-time
+IF ONLY ONE: A1 · IF ONLY THREE: A1 + B1 + B2
+CUT: DEN -16.5/-13.5 cover · FUL/CIN/CLT/OLM · goalie SOG · Reed-class · 3rd SOG · 8+ leg bankroll
