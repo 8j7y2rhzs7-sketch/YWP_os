@@ -1,0 +1,25 @@
+SUNDAY NFL HUNT — JAX @ CHI 1:00 PM ET
+User: if the Bears are playing you hunt props — not just safe MLs
+LINE: CHI -3 O/U 43.5
+OUTS: CHI: Colston Loveland, JAX: Wyatt Milum
+
+CHI KEEPS
+[KEEP] Caleb Williams O0.5 PASS TD — 6/6 [1.0, 2.0, 1.0, 2.0, 2.0, 2.0]
+[KEEP] Rome Odunze O2.5 REC — 7/7 [3.0, 3.0, 4.0, 4.0, 4.0, 4.0, 6.0]
+[KEEP] Rome Odunze O29.5 REC YDS — 7/7 [40.0, 39.0, 69.0, 87.0, 60.0, 45.0, 87.0]
+CHI RISK-KEEP (hunt)
+[RISK-KEEP] Caleb Williams O199.5 PASS YDS (climb 224.5 same clear) — 5/6 [305.0, 308.0, 247.0, 279.0, 181.0, 345.0]
+[RISK-KEEP] D'Andre Swift O39.5 RUSH YDS — 6/7 [43.0, 44.0, 78.0, 69.0, 31.0, 51.0, 65.0]
+[RISK-KEEP] Luther Burden III O2.5 REC — 6/7 [4.0, 8.0, 4.0, 7.0, 7.0, 2.0, 3.0]
+[RISK-KEEP] Luther Burden III O39.5 REC YDS — 6/7 [47.0, 95.0, 130.0, 56.0, 97.0, 10.0, 44.0]
+JAX KEEPS / RISK
+[KEEP] Bhayshul Tuten O9.5 RUSH ATT — 7/7 [17.0, 22.0, 12.0, 16.0, 12.0, 26.0, 10.0]
+[KEEP] Trevor Lawrence O199.5 PASS YDS — 7/7 [331.0, 306.0, 210.0, 242.0, 352.0, 301.0, 258.0]
+[RISK-KEEP] Jakobi Meyers O29.5 REC YDS — 6/7 [37.0, 83.0, 24.0, 65.0, 34.0, 85.0, 60.0]
+[RISK-KEEP] Trevor Lawrence O0.5 PASS TD — 6/7 [2.0, 4.0, 3.0, 1.0, 3.0, 1.0, 0.0]
+
+TICKETS
+CASH3: Odunze O2.5 REC · Odunze O29.5 YDS · Burden O2.5 REC
+MIX: CHI ML · Odunze O2.5 REC · Caleb O199.5 PASS YDS
+BANG: Burden O39.5 YDS · Caleb pass TD O0.5 · Swift O39.5 · Tuten O9.5 · Trev O199.5
+CUT: Loveland OUT · TE2/WR4 · BTJ

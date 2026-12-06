@@ -70,6 +70,11 @@ NFL
   [RISK-KEEP] DET ML — short number · ATS 5/10 · prefer ML
 
 1:00 PM ET Jacksonville Jaguars @ Chicago Bears · CHI -3 O/U 43.5
+  PROP HUNT CHI (user: hunt wins not just ML):
+    [KEEP] Odunze O2.5 REC · Odunze O29.5 YDS · Caleb O0.5 PASS TD
+    [RISK-KEEP] Caleb O199.5 PASS YDS · Burden O2.5 REC / O39.5 YDS · Swift O39.5 RUSH
+    [KEEP] Trev O199.5 PASS YDS · Tuten O9.5 ATT | [RISK-KEEP] Meyers O29.5 YDS
+    CASH3: Odunze O2.5 · Odunze O29.5 · Burden O2.5 | CUT Loveland OUT
   form L5 margins A[35, 23, 17, -5, 17] H[6, 17, 3, 8, 4]
   OUTS: CHI: Colston Loveland; JAX: Wyatt Milum
   [RISK-KEEP] CHI ML — short number · ATS 7/10 · prefer ML

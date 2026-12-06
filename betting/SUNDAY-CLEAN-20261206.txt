@@ -146,9 +146,25 @@ Dog PLs / one form ML max · skater SOG only (no goalie SF)
 [RISK-KEEP] TENN ML — model~90% short — ML
 [RISK-KEEP] TLSA ML — model~90% mid/teen — ML not cover (NCAAM bar)
 
+========== NFL PROP HUNT (Bears priority) ==========
+JAX @ CHI · CHI -3 O/U 43.5 · OUT: Loveland (CHI), Milum (JAX)
+[KEEP] Rome Odunze O2.5 REC · O29.5 REC YDS
+[KEEP] Caleb Williams O0.5 PASS TD
+[RISK-KEEP] Caleb Williams O199.5 PASS YDS (5/6 — hunt, not soft-floor fake KEEP)
+[RISK-KEEP] Luther Burden III O2.5 REC · O39.5 YDS (Loveland OUT volume)
+[RISK-KEEP] D'Andre Swift O39.5 RUSH YDS
+[KEEP] Trevor Lawrence O199.5 PASS YDS · Bhayshul Tuten O9.5 RUSH ATT
+[RISK-KEEP] Jakobi Meyers O29.5 REC YDS
+BEARS CASH3: Odunze O2.5 REC · Odunze O29.5 YDS · Burden O2.5 REC
+BEARS MIX: CHI ML · Odunze O2.5 REC · Caleb O199.5 PASS YDS
+SLATE HUNTS (not missing): Gibbs O69.5 rush / ARSB O3.5 REC · Bijan O59.5 · Diggs O2.5 · Olave O2.5 · Nabers O3.5 · McBride O4.5 · Cook volume · St. Brown/Jamo floors — full board SUNDAY-NFL-PROP-HUNT-20261206.txt
+CUT: Loveland · BTJ spine · Reed-class · DEN -16.5 cover
+
 ========== TICKETS ==========
 SOCCER CASH3: LAZ TT O0.5 · DOR TT O0.5 · BET TT O0.5
 NFL CASH3: CHI ML · DET ML · CIN ML  (HOU ML SNF add)
+NFL PROP CASH3: Odunze O2.5 REC · Odunze O29.5 YDS · Burden O2.5 REC
+NFL PROP MIX: CHI ML · Odunze O2.5 · Caleb O199.5
 NBA CASH3: KAT O9.5 REB · Brunson O12.5 PTS · Mitchell O18.5 PTS
 NBA ALT: Durant O14.5 · Booker O12.5 · Gobert O4.5 REB
 NHL: EDM dog-side care — prefer +1.5 dogs on -200 chalk; SOG2 skaters only separate
