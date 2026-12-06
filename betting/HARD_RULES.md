@@ -420,3 +420,5 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 2. **Soft REB floor (O3.5) still dies on 12 minutes.** Clear rate on 22–28 mpg samples does not transfer to a 12-minute night.
 3. **Never upgrade a RISK-KEEP bench big to KEEP** just because the starter is OUT — verify who eats the minutes first (Collins/Stewart/Ausar glass).
 4. **8/9 autopsy:** the cut that would have cashed was Reed — Ausar/Joe/Jenkins/O199.5 were correct Cade-out path.
+5. **User thesis > agent dart:** when the user already has the correct script (Cade-out → Ausar/Joe/Jenkins/O199.5/BOS ML/Tatum), **do not add a random bench/role big** to “diversify.” That person is the screw-up leg. Stick to the named usage heirs of the thesis.
+6. **No KEEP on guys the slip doesn’t need:** if removing the player doesn’t hurt the story, they don’t belong on the ticket.
