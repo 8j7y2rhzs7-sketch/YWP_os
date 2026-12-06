@@ -412,3 +412,11 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 5. **Same-day form-ML miss → ban from PRIMARY:** after FLA ML died AM, **COL form ML must not be NIGHT1**. Rebuild primary on dog PLs / injury structural only. Form ML = LEAN single at most that night.
 6. **Published primary ≠ loudest card:** X3/S2 missed while S1/S3/S4 hit — lead with the cleanest ticket shape, not the “headline” mix.
 7. **What hit stays the template:** diversified KEEP TT across leagues/matches with clean GF (no correlated same-team TT+DC) beats a “star” TT with holey L5.
+
+## Locked 2026-12-05 — Paul Reed 1 REB killed 8/9 SGP (BOS 117–103 DET)
+**Receipts:** User 9-leg cashed 8 legs (Celtics ML · Tatum 27/6 · Ausar 10 AST · Joe 21 · Duncan 10 · Jenkins 22 · O199.5→220). **Only miss: Reed O3.5 REB → 1 REB in 12 MIN** (bench). Agent had upgraded Reed O3.5 to KEEP off Duren-out + L7 7/7 floor 4.
+### Rules
+1. **Duren-out ≠ Reed auto-glass.** If **John Collins (or another big) starts**, Reed is a bench dart — **minutes cliff**. Do not KEEP Reed REB unless he’s projected/confirmed starter or 24+ mpg locked.
+2. **Soft REB floor (O3.5) still dies on 12 minutes.** Clear rate on 22–28 mpg samples does not transfer to a 12-minute night.
+3. **Never upgrade a RISK-KEEP bench big to KEEP** just because the starter is OUT — verify who eats the minutes first (Collins/Stewart/Ausar glass).
+4. **8/9 autopsy:** the cut that would have cashed was Reed — Ausar/Joe/Jenkins/O199.5 were correct Cade-out path.
