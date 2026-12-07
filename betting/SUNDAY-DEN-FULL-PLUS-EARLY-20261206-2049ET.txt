@@ -1,0 +1,59 @@
+SUNDAY 2026-12-06 8:49 PM ET — DEN FULL + Q1/Q2 LIVE
+Gate PASS · DAILY-CONSTRUCTION · confirm HR posted
+
+========== 1) SAC @ DEN 9:00 PM PRE — FULL PICKS ==========
+Line: DEN -14.5 O/U 230.5
+OUT: SAC LaVine · Simmons · DEN Spencer Jones
+Thesis: DEN wrecks SAC — ML not -14.5 cover
+
+--- DEN KEEP (floors) ---
+[KEEP] Nikola Jokic (id 3112335) O16.5 PTS — L7 7/7 [26,37,18,17,24,28,18] min37.6
+[KEEP] Nikola Jokic (id 3112335) O6.5 REB — L7 7/7 [7,18,11,9,8,18,13] min37.6
+[KEEP] Nikola Jokic (id 3112335) O3.5 AST — L7 7/7 [11,11,5,15,4,5,11] min37.6
+[KEEP] Jamal Murray (id 3936299) O12.5 PTS — L6 6/6 [14,45,20,36,18,39] min37.0
+[KEEP] Cameron Johnson (id 3138196) O9.5 PTS — L7 7/7 [19,16,17,14,10,18,11] min31.6
+
+--- DEN RISK-KEEP / thesis climbs ---
+[RISK-KEEP] Jamal Murray O17.5 PTS — L6 5/6 (miss 14) — user blowout scorer
+[RISK-KEEP] Christian Braun O9.5 PTS — L6 5/6
+[RISK-KEEP] Cam Johnson O1.5 3PT — L7 6/7
+[RISK-KEEP] Braun O3.5 REB / O2.5 AST — volume add not spine
+
+--- SAC KEEP (thin roster heirs — LaVine/Simmons OUT) ---
+[KEEP] Darius Acuff Jr. (id 5142620) O9.5 PTS — L7 7/7 [18,21,12,22,31,32,23] min36.9
+[KEEP] Darius Acuff Jr. O3.5 AST — L7 7/7
+[KEEP] Domantas Sabonis (id 3155942) O6.5 REB — L7 7/7 [16,17,12,10,19,7,11]
+[RISK-KEEP] Sabonis O9.5 PTS — L7 6/7
+[LEAN] Keegan Murray O9.5 PTS — L7 5/7 — not spine
+
+--- DEN TICKETS ---
+A/B CASH3: DEN ML · Jokic O6.5 REB · Murray O12.5 PTS
+B THESIS: DEN ML · Jokic O6.5 REB · Murray O17.5 PTS
+C HUNT: Jokic O16.5 PTS · Cam Johnson O9.5 · Acuff O9.5 PTS (SAC volume)
+BAN: DEN -14.5 cover · every-quarter · Acuff O18.5 climb · Gordon dart if thin min
+
+========== 2) Q1/Q2 LIVE (early only) ==========
+
+HOU @ PIT — 1st Q ~4:19 · 0-0
+  [RISK-KEEP] HOU ML — still primary (prefer ML over -2.5 live)
+  Props: only if HR still offers pre-tip floors; don’t invent
+
+BUF @ SEA — End 1st · SEA 2-0
+  Live lean: SEA ML / BUF +1.5 if number soft — SEA script early
+  SOG remaining: Quinn/Kulich only if market still open (RISK live)
+
+WPG @ ANA — End 1st · WPG 2-1
+  Live lean: WPG ML if still plus/short · Connor O1.5 SOG if remaining
+
+EDM @ CHI — End 2nd · EDM 3-2
+  Live: EDM ML / CHI +1.5 if still offered — late 2nd = higher variance
+
+OTT @ MTL — End 2nd · MTL 1-0
+  Live: MTL ML / under lean only if still up — low-event script
+
+SKIP (3Q+): LAC@MIN · LAL@OKC
+
+========== PLACE ORDER NOW ==========
+1. DEN CASH3 / thesis first (tip ~9:00)
+2. HOU ML if SNF still 1Q
+3. Live NHL only tiny C/D — scores already on board
