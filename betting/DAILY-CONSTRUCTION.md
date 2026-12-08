@@ -58,3 +58,5 @@ Agent preference, “juice looks good,” or one hot night does **not** override
 | Graded season scan (`ACCURACY_RULES` refresh) with explicit update | Soft floors invented when HR doesn’t post |
 
 When updated data forces a change: write `WHAT-WE-NEED-YYYYMMDD.md` (or amend), bump the lock date here, and note the superseding receipt in HARD_RULES.
+
+12. **User scoring override (LOCKED 2026-12-08).** When the user calls a game OVER/UNDER from tape (due-win, opponent pays, jazz), that overrides agent-neutral PF+PF. Still **show** the L10 sum first, then board their call as the A spine. Yday: CHA@TOR they called over → 228. Today: both BOS@ATL and SA@MEM OVER.

@@ -20,7 +20,7 @@ NBA 7:00 PM ET Boston Celtics @ Atlanta Hawks
     BOS usually scores 105.8 L10 [105, 101, 96, 87, 131, 86, 105, 125, 105, 117]
     ATL usually scores 111.0 L10 [117, 113, 117, 111, 107, 87, 132, 100, 119, 107]
     SUM 216.8 vs 217.5 → edge -0.7 · blend-with-allows 213.3
-    → TOTAL NOT OBVIOUS — no spine
+    → USER OVERRIDE → BOARD OVER 217.5 (BOS due-win above usual 105 + ATL pays a good game)
   SIDE: mid BOS -5.5 — no forced side
   PROP OBVIOUS TEST (L7 clear + minutes + role):
   OBVIOUS PROPS:
@@ -47,7 +47,7 @@ NBA 9:30 PM ET San Antonio Spurs @ Memphis Grizzlies
     SA usually scores 116.4 L10 [93, 124, 114, 123, 111, 99, 126, 125, 120, 129]
     MEM usually scores 107.4 L10 [124, 126, 95, 117, 115, 114, 95, 97, 89, 102]
     SUM 223.8 vs 219.5 → edge +4.3 · blend-with-allows 218.2
-    → CLEAR OVER lean 219.5
+    → USER+MATH → BOARD OVER 219.5 (usual +4.3 · you see over)
   SIDE: mid SA -8.5 — no forced side
   PROP OBVIOUS TEST (L7 clear + minutes + role):
   OBVIOUS PROPS:
@@ -103,6 +103,8 @@ NCAAM — OBVIOUS = short ML only · BAN ≥20.5 cover
 ########################################################################
 OBVIOUS BOARD (paste)
 ########################################################################
+1. OVER 217.5 BOS@ATL — YOUR call · BOS due-win >105 · ATL pays
+2. OVER 219.5 SA@MEM — YOUR call + usual 223.8 vs 219.5
 1. OBVIOUS Jayson Tatum (id 4065648) O16.5 PTS — BOS — 7/7 L7=[27.0, 17.0, 22.0, 23.0, 20.0, 41.0, 27.0] avg25.3 cush+8.8 min36
 2. OBVIOUS Jalen Johnson (id 4701230) O9.5 PTS — ATL — 7/7 L7=[23.0, 26.0, 29.0, 26.0, 24.0, 12.0, 26.0] avg23.7 cush+14.2 min34
 3. OBVIOUS Dyson Daniels (id 4869342) O5.5 REB — ATL — 7/7 glass L7=[10.0, 7.0, 9.0, 9.0, 6.0, 14.0, 8.0] avg9.0 cush+3.5
