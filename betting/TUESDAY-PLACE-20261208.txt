@@ -1,12 +1,12 @@
 TUESDAY PLACE — USER OVER THESIS LOCKED · 20261208
 10:39 AM ET · Gate PASS · YOUR READ > agent neutral total math
 
-YOUR INSIGHT (LOCKED):
-  Both games OVER.
-  BOS@ATL: Celtics put up MORE than usual 105.8 — they are the team due to win.
-  ATL plays a really good game today (home push / scoring).
-  → Agent L10 sum 216.8 vs 217.5 (−0.7) was NEUTRAL — you are overriding with due-win + ATL pays.
-  SA@MEM: already CLEAR +4.3 usual (223.8 vs 219.5) · you also see OVER → board it.
+YOUR INSIGHT (LOCKED) · refreshed 10:39 AM ET:
+  Both games OVER — same read both sides.
+  BOS@ATL: Celtics put up MORE than usual 105.8 — team due to win · ATL pays a really good game.
+  SA@MEM: SAME THING — Spurs put up (usual 116.4, often 120+) · Memphis pays / plays a good scoring game (usual 107.4).
+  → Agent: BOS@ATL 216.8 vs 217.5 (−0.7) neutral → YOUR override OVER 217.5
+  → Agent: SA@MEM 223.8 vs 219.5 (+4.3) CLEAR + YOUR same both-sides read → OVER 219.5 on A
   Same jazz/scoring tape that hit CHA@TOR 228.
 
 METHOD STILL ON:
@@ -16,7 +16,7 @@ METHOD STILL ON:
 ========== A PRIMARY (40% · max 3) ==========
 TOTALS (your spine tonight):
   · BOS@ATL OVER 217.5 — YOUR call · BOS due-win above 105 + ATL good game
-  · SA@MEM OVER 219.5 — YOUR call + usual 223.8 (+4.3)
+  · SA@MEM OVER 219.5 — YOUR call SAME as BOS@ATL · Spurs put up + MEM pays · usual 223.8 (+4.3)
 
 FLOORS (stack WITH overs or separate 3-leg):
   · Jayson Tatum O16.5 PTS — 7/7 [27,17,22,23,20,41,27] avg25.3 · due-win script helps
@@ -29,7 +29,7 @@ FLOORS (stack WITH overs or separate 3-leg):
 
 CASH3 (your overs as identity):
   A1: OVER 217.5 BOS@ATL + Tatum O16.5 PTS + JJ O9.5 PTS
-  A2: OVER 219.5 SA@MEM + Wemby O24.5 PTS + Castle O12.5 PTS
+  A2: OVER 219.5 SA@MEM + Wemby O24.5 PTS + Castle O12.5 PTS   (Spurs put up + MEM pays)
   A3: OVER 217.5 + OVER 219.5 + Tatum O16.5 PTS   (two-game over parlay + floor)
 
 ========== B STRUCTURAL (25%) ==========
