@@ -54,3 +54,11 @@ CUT: Man Utd ML (coin) · BAR ML (coin vs City) · Roma ML (L5 1-2-2 soft for -1
 RISK: PSG ML away toss-up · Bayern chalk OK but 2 draws L5
 FIXED if must ML (3 max): Bayern ML + PSG ML + (skip rest → use TT)
 BEST FIX: abandon all-ML · PSG TT O1.5 + BAR TT O1.5 + Bayern TT O0.5/O1.5 + Roma TT O0.5 + WOL TT O0.5
+
+5 MLs REQUESTED 12:41 PM ET (best available · not coins from bad slip)
+1. Bayern ML · Slavia @ Bayern
+2. Villarreal ML · Sabah @ Villarreal (chalk · form soft but opp weak)
+3. West Brom ML · Cardiff @ WBA
+4. Swansea ML · Bolton @ Swansea
+5. PSG ML · PSG @ Villa (best short-price · still away RISK)
+CUT vs prior slip: Roma / BAR / Man Utd MLs
