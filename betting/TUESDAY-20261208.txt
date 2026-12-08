@@ -13,6 +13,8 @@ INSIGHTS LOCKED FROM YOUR TAPE:
   8) USER: BOTH games OVER — same both-sides scoring read
      BOS@ATL: BOS > usual 105 (due to win) · ATL pays → OVER 217.5 (override neutral −0.7)
      SA@MEM: SAME THING — Spurs put up · Memphis pays → OVER 219.5 (usual +4.3 + your tape)
+  9) USER SCRIPT: BOS@ATL = DOG FIGHT (no blowout side) · SA@MEM = MEM leads 1H then Spurs BLOWOUT
+     → SA full-game ML/−8.5 · MEM 1H only as small single · overs + lead scorers / SA takeover props
 
 
 ########################################################################
