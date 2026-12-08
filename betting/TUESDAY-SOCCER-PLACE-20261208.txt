@@ -47,3 +47,10 @@ WOL CHECK 11:14 AM ET · WOL@QPR 2:45 PM ET · O/U 2.5 · WOL +120
 SLIP WEED soccer 5x TT O1.5 · BAR+MCI+PSG+Bayern+WOL · +938
   All clear HUNT (Bayern 4/5 weakest) · BAR+MCI same-game correlated
   Greenlight as HUNT · A safer = O0.5 floors or cut one of BAR/MCI
+
+ALL-ML SLIP WEED 12:40 PM ET · $50 → $662 +1225
+Posted: PSG -110 · Roma -185 · BAR -105 · Man Utd +100 · Bayern -650
+CUT: Man Utd ML (coin) · BAR ML (coin vs City) · Roma ML (L5 1-2-2 soft for -185)
+RISK: PSG ML away toss-up · Bayern chalk OK but 2 draws L5
+FIXED if must ML (3 max): Bayern ML + PSG ML + (skip rest → use TT)
+BEST FIX: abandon all-ML · PSG TT O1.5 + BAR TT O1.5 + Bayern TT O0.5/O1.5 + Roma TT O0.5 + WOL TT O0.5
