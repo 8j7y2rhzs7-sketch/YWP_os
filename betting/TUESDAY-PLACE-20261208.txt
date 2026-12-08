@@ -9,6 +9,10 @@ YOUR INSIGHT (LOCKED) · refreshed 10:40 AM ET:
     → OVER 219.5 (both halves can score) · SA full-game side/ML over early MEM look
     → 1H lean MEM / MEM 1H +spread or MEM 1H ML RISK · full game SA −8.5/ML once script hits
     → Wemby/Castle still A floors (Spurs takeover) · don't spine MEM full-game scorers as only path
+  ATL REBOUNDS (YOU 10:41 AM ET): ATL does great on glass tonight — check props.
+    OBVIOUS: Daniels O5.5 REB 7/7 [10,7,9,9,6,14,8] avg9.0 cush+3.5
+    OBVIOUS: JJ O5.5 REB 7/7 [9,8,9,12,12,11,6] avg9.6 cush+4.1 · climb O7.5 6/7
+    RISK only: Okongwu O5.5 REB 5/7 (3,4 in L7) — not A spine
   Same jazz/scoring tape that hit CHA@TOR 228.
 
 METHOD STILL ON:
@@ -20,19 +24,21 @@ TOTALS (your spine tonight):
   · BOS@ATL OVER 217.5 — DOG FIGHT · both score · your call
   · SA@MEM OVER 219.5 — MEM 1H lead then SA blowout · still both score · your call
 
-FLOORS (dog fight + SA takeover):
+FLOORS (dog fight + ATL glass + SA takeover):
+  · Dyson Daniels O5.5 REB — YOUR ATL glass · 7/7 [10,7,9,9,6,14,8] avg9.0 cush+3.5
+  · Jalen Johnson O5.5 REB — YOUR ATL glass · 7/7 [9,8,9,12,12,11,6] avg9.6 cush+4.1
   · Jayson Tatum O16.5 PTS — dog fight = full minutes · 7/7 avg25.3
   · Jalen Johnson O9.5 PTS — dog fight ATL pays · 7/7 avg23.7
-  · Jalen Johnson O5.5 REB — 7/7 avg9.6
-  · Dyson Daniels O5.5 REB — 7/7 avg9.0
   · Victor Wembanyama O24.5 PTS — Spurs blowout script · 7/7 avg37.9
   · Victor Wembanyama O5.5 REB — 7/7 avg12.6
   · Stephon Castle O12.5 PTS — Spurs takeover · 7/7 avg21.6
+  CUT A: Okongwu REB — L7 has 3+4 · only 5/7 O5.5 · not your spine
 
 CASH3:
-  A1: OVER 217.5 BOS@ATL + Tatum O16.5 PTS + JJ O9.5 PTS     (dog-fight over + scorers)
-  A2: OVER 219.5 SA@MEM + Wemby O24.5 PTS + Castle O12.5 PTS (script over + SA takeover)
-  A3: OVER 217.5 + OVER 219.5 + Tatum O16.5 PTS
+  A1: OVER 217.5 + Daniels O5.5 REB + JJ O5.5 REB     (dog-fight over + YOUR ATL glass)
+  A2: OVER 217.5 + Tatum O16.5 PTS + JJ O5.5 REB      (over + scorer + glass)
+  A3: OVER 219.5 + Wemby O24.5 PTS + Castle O12.5 PTS (SA script)
+  A4: Daniels O5.5 REB + JJ O5.5 REB + Tatum O16.5 PTS (glass stack + dog-fight scorer)
 
 ========== B STRUCTURAL (25%) ==========
   · SA ML or SA −8.5 — YOUR blowout script (full game) · prefer ML if juice on cover scary
@@ -44,8 +50,11 @@ CASH3:
 
 ========== C HUNT (20%) ==========
   · JJ O20.5 / O22.5 PTS — dog fight + ATL pays · 6/7
+  · JJ O6.5 / O7.5 REB — ATL glass climb · 6/7 on O7.5 [9,8,9,12,12,11,6]
+  · Daniels O6.5 REB — 6/7 · raise off O5.5 floor
   · Tatum O18.5 / O22.5 PTS — dog fight scorer climb
   · Wemby O30.5 PTS · Castle O16.5 PTS — blowout unlocks minutes/usage late
+  · Okongwu O5.5 REB — RISK only 5/7 · not with A glass
   · SA 2H / SA team total climb — live once MEM 1H lead prints (script confirm)
   · SOG2 ≤2: Gauthier / Jarvis / Connor / McDavid O1.5 separate
 
