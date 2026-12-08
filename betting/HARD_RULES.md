@@ -446,3 +446,11 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 4. **8/9 autopsy:** the cut that would have cashed was Reed — Ausar/Joe/Jenkins/O199.5 were correct Cade-out path.
 5. **User thesis > agent dart:** when the user already has the correct script (Cade-out → Ausar/Joe/Jenkins/O199.5/BOS ML/Tatum), **do not add a random bench/role big** to “diversify.” That person is the screw-up leg. Stick to the named usage heirs of the thesis.
 6. **No KEEP on guys the slip doesn’t need:** if removing the player doesn’t hurt the story, they don’t belong on the ticket.
+
+## OBVIOUS-FROM-DATA (LOCKED 2026-12-08)
+**User lock:** Picks must be obvious from the stats — totals AND player props. Looking at sheets without stating the math = failed analysis.
+
+1. **Totals first every game:** Team A L10 PF + Team B L10 PF vs posted O/U. Edge ≥+8 = OBVIOUS OVER (CHA usual 106 + TOR usual 110 = 216 vs 207.5). State the number; do not bury under props.
+2. **Props:** L7 clear rate + average + cushion + minutes + OUTs. 7/7 with real cushion and role → board **OBVIOUS**. Scorer climbs the data clears → HUNT (Mon: Scottie/Curry/Randle/Zion climbs HIT).
+3. **Hooks are not obvious spines:** AST O≤3.5 / 3PT O1.5 / soft catch O5.5 — even at 7/7 — are add-ons (Fears/IQ/CeeDee/Podz by-1).
+4. Soft posted floors (JJ O9.5 when he averages 23) stay A; the **obvious juice** is the climb the L7 still clears (JJ O20.5 6/7) on HUNT.

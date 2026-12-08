@@ -1,0 +1,48 @@
+TUESDAY PLACE — OBVIOUS-FROM-DATA LOCK · 20261208
+User standard locked: if usual scoring / L7 clears / role make it OBVIOUS → board it OBVIOUS. Totals AND props. No waffle.
+
+METHOD (every game):
+  TOTAL = A L10 PF + B L10 PF vs O/U · ≥+8 OBVIOUS OVER (CHA+TOR yday) · ≥+4 CLEAR · else skip
+  PROP  = L7 + cushion + minutes + OUTs · 7/7 real cush = OBVIOUS · scorer climb data-clears = HUNT
+  BAN   = AST O≤3.5 / 3PT O1.5 spines · skinny +1.5 pushed dogs · ≥20.5 covers · OUT/DTD ghosts
+
+========== A PRIMARY · OBVIOUS FLOORS (max 3 / ticket · 40%) ==========
+BOS@ATL · 7:00 PM ET · BOS -5.5 · O/U 217.5
+  TOTAL: BOS 105.8 + ATL 111.0 = 216.8 vs 217.5 (−0.7) → NOT OBVIOUS · no total spine
+  · Jayson Tatum O16.5 PTS — 7/7 [27,17,22,23,20,41,27] avg25.3 cush+8.8 min36 · highest true 7/7
+  · Jalen Johnson O9.5 PTS — 7/7 [23,26,29,26,24,12,26] avg23.7 cush+14.2 · soft floor (real juice = HUNT O20.5)
+  · Jalen Johnson O5.5 REB — 7/7 [9,8,9,12,12,11,6] avg9.6 cush+4.1
+  · Dyson Daniels O5.5 REB — 7/7 [10,7,9,9,6,14,8] avg9.0 cush+3.5
+  · Jayson Tatum O5.5 REB — 7/7 [6,11,7,7,9,6,10] avg8.0 cush+2.5
+  · Tatum O4.5 AST — 7/7 avg7.0 · SECONDARY only (not CASH3 spine · hook lesson)
+
+SA@MEM · 9:30 PM ET · SA -8.5 · O/U 219.5
+  TOTAL: SA 116.4 + MEM 107.4 = 223.8 vs 219.5 (+4.3) → CLEAR OVER lean · C not A
+  · Victor Wembanyama O24.5 PTS — 7/7 [40,34,40,25,44,50,32] avg37.9 cush+13.4 · OBVIOUS
+  · Victor Wembanyama O5.5 REB — 7/7 [6,11,10,16,16,18,11] avg12.6 cush+7.1
+  · Stephon Castle O12.5 PTS — 7/7 [14,27,17,26,20,28,19] avg21.6 cush+9.1
+  BAN Castle O3.5 AST as spine (hook · Mon Fears)
+
+CASH3 (no hook AST):
+  A1: Tatum O16.5 PTS + JJ O9.5 PTS + Wemby O24.5 PTS
+  A2: Tatum O16.5 PTS + Daniels O5.5 REB + Castle O12.5 PTS
+  A3: JJ O5.5 REB + Wemby O5.5 REB + Castle O12.5 PTS
+
+========== B STRUCTURAL (25%) ==========
+  · NYR +1.5 vs CAR −340 · close within1 6/10 · CLEAR RISK (VAN lesson = not auto-lock)
+  · CHI +1.5 vs PIT −218 · close within1 6/10 · CLEAR RISK
+  · Prefer chalk ML over −1.5 cover when close-rate <6/10
+  · No NBA forced side (mids only)
+
+========== C HUNT · SCORER CLIMBS THE DATA CLEARS (20%) ==========
+  · Jalen Johnson O20.5 / O22.5 PTS — 6/7 clears · only 12 outlier · THIS is the obvious juice (your Mon climb rule)
+  · Jayson Tatum O18.5 / O22.5 PTS — 6/7 then climb
+  · Wemby O30.5 PTS — 6/7 · avg37.9
+  · Castle O16.5 PTS — 6/7
+  · SA@MEM OVER 219.5 — CLEAR +4.3 usual · not +8 CHA/TOR class
+  · SOG2 ≤2 separate: Gauthier / Jarvis / Connor / McDavid O1.5
+
+========== E NCAAM shorts (5%) ==========
+  · KC / BALL / LAS / BING / BRAD / IDHO / WIS MLs (spread ≤3.5) · BAN ≥20.5 cover
+
+TIP-CHECK: Ty Jerome DTD MEM — do NOT board until confirmed IN · OUT ghosts stay cut

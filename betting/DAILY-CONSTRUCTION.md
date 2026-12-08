@@ -25,6 +25,12 @@ Agent preference, “juice looks good,” or one hot night does **not** override
 8. **User thesis > agent dart.** No Reed-class bolt-ons on a working script.
 9. **Kill list stays cut:** climb/cover-by-1 as spine · blank TT on X3 · star SOG stacks as identity · form ML on PRIMARY · goalie SF · 3rd SOG · DEN-class cover spine · soft Fantilli SOG.
 10. **Cash template stays boarded:** clean TT · soft floors · dog PL · OUT heirs · ML over cover · split tickets.
+11. **OBVIOUS-FROM-DATA (LOCKED 2026-12-08 — user).** Before every total AND every prop: show the math that makes it clear or say it is not clear.  
+    - **Totals:** Team A usual PF (L10) + Team B usual PF (L10) vs posted total. Edge ≥+8 = OBVIOUS OVER (CHA 106+TOR 110=216 vs 207.5). Do not bury this under prop lists.  
+    - **Props:** L7 clear rate + average + cushion + minutes + OUTs. If 7/7 with real cushion and role, board **OBVIOUS** — do not waffle.  
+    - **Scorer climbs** that data clears belong on HUNT (Mon autopsy: Scottie/Curry/Randle/Zion climbs HIT).  
+    - **Hook add-ons** (AST O3.5 / 3PT O1.5 / catch O5.5 on a stack) are not “safe” spines even at 7/7 (Fears/IQ/CeeDee/Podz by-1).  
+    Looking at a sheet without stating the obvious math = failed analysis.
 
 ---
 
