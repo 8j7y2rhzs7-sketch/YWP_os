@@ -43,3 +43,7 @@ WOL CHECK 11:14 AM ET · WOL@QPR 2:45 PM ET · O/U 2.5 · WOL +120
   QPR TT BAN — L5 z2 · do not pair
   OVER 2.5 lean (sum L5 avg ~4.0) · BTTS soft (QPR blanks)
   Side: WOL +120 priced dog — TT > ML for PRIMARY
+
+SLIP WEED soccer 5x TT O1.5 · BAR+MCI+PSG+Bayern+WOL · +938
+  All clear HUNT (Bayern 4/5 weakest) · BAR+MCI same-game correlated
+  Greenlight as HUNT · A safer = O0.5 floors or cut one of BAR/MCI
