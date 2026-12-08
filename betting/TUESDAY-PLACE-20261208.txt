@@ -73,3 +73,39 @@ CASH3:
 
 BAN: AST O≤3.5 / 3PT O1.5 spines · skinny VAN-class +1.5 · OUT/DTD ghosts · Ty Jerome DTD — no board until IN confirmed
   · BOS −5.5 as spine (dog fight ≠ cover) · MEM full-game ML as spine (they lose the blowout)
+
+========== SOCCER PLACE · UCL + Championship · 10:55 AM ET ==========
+Slate: UCL (9) + Championship (8) · soccer ALONE · TT floors first
+Rule: PRIMARY TT O0.5 = zerosL5=0 and L5 all ≥1 · cleanest ≠ loudest · BAN TT+−1.5 stack · BAN blank on X3
+
+A PRIMARY TT (zerosL5=0):
+  · PSG TT O0.5 · PSG@AVL 3:00 · L5 [2,6,4,4,6] O1.5 5/5 avg4.4
+  · BAR TT O0.5 · MCI@BAR 3:00 · L5 [4,3,2,4,5] O1.5 5/5 avg3.6
+  · MCI TT O0.5 · MCI@BAR 3:00 · L5 [2,3,5,2,2] O1.5 5/5 avg2.8 (same game as BAR — don't X3 both as only ticket)
+  · Bayern TT O0.5 · SLA@BAY 3:00 · L5 [1,2,2,3,5] O1.5 4/5 avg2.6
+  · ROMA TT O0.5 · SCP@ROMA 3:00 · L5 [2,2,4,3,1] O1.5 4/5 avg2.4
+  · SCP TT O0.5 · SCP@ROMA 3:00 · L5 [2,1,2,2,3] O1.5 4/5 avg2.0
+  · WOL TT O0.5 · WOL@QPR 2:45 · L5 [2,2,4,3,2] O1.5 5/5 · venue A has a blank → not first X3
+  · WHU TT O0.5 · MID@WHU 3:00 · L5 [3,4,1,1,2]
+  · GAL TT O0.5 · GAL@AEK 3:00 · L5 [1,2,4,1,1]
+  · MID TT O0.5 · MID@WHU · RBL TT O0.5 · RBL@MU · WBA TT O0.5 · CAR@WBA
+
+CASH3 SOCCER (separate matches · cleanest):
+  S1: PSG TT O0.5 + BAR TT O0.5 + Bayern TT O0.5
+  S2: PSG TT O0.5 + ROMA TT O0.5 + WHU TT O0.5
+  S3: BAR TT O0.5 + SCP TT O0.5 + WOL TT O0.5
+
+C HUNT:
+  · PSG / BAR / MCI / WOL TT O1.5 (all 5/5 O1.5 among clean)
+  · OVER 3.5 MCI@BAR (L5 sum ~6.4 · edge +2.9) · BTTS Y MCI@BAR
+  · OVER 3.5 SCP@ROMA · BTTS Y · OVER 2.5 MID@WHU
+  · BTTS Y: SAB@VIL · GAL@AEK · RBL@MU · BRU@NAP (adds not X3)
+
+BAN / SKIP:
+  · FEY TT (z3) · AVL TT (z2) · Slavia TT (z2) · early FEY@Viking 12:45 soft
+  · NOR/SHU/QPR/BOL/SWA/WAT blanks · Villarreal −550 cover chase
+  · Do not stack TT + −1.5 as "clean"
+
+B STRUCTURAL soccer:
+  · Priced ML only if you want side — prefer TT floors for unit size today
+  · Bayern ML (heavy chalk) over −1.5 cover · VIL ML same (if taking side)

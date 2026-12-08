@@ -377,3 +377,8 @@ LIST 1 — DIFFICULT / HOOK / PUSHED (64)
 BANGERS (HUNT — star PTS climbs OK per your insight)
 ########################################################################
 1. [KEEP] Victor Wembanyama (id 5104157) O24.5 PTS — SA vs MEM — L7 7/7 [40.0, 34.0, 40.0, 25.0, 44.0, 50.0, 32.0] miss=[] · season 11/12 (92%) · MIN33.9 PTS37.9 REB12.6 AST2.7
+
+########################################################################
+SOCCER RUN LOCKED · see TUESDAY-SOCCER-20261208.txt + PLACE soccer section
+CASH3: PSG TT O0.5 + BAR TT O0.5 + Bayern TT O0.5
+########################################################################

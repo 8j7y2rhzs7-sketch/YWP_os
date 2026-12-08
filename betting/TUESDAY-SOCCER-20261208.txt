@@ -1,0 +1,231 @@
+SOCCER RUN · 20261208 · 10:55 AM ET
+Method: TT O0.5 PRIMARY only if zerosL5=0 · cleanest not loudest · soccer alone
+Cats: TT → DC/priced ML → BTTS → O/U · BAN TT+−1.5 stack · BAN blank TT on X3
+
+========================================================================
+UCL
+
+12:45 PM ET Feyenoord Rotterdam @ Viking FK (FEY@VFK) · Scheduled
+  odds: VFK +110 · O/U 3.5 · ML FEY None / VFK None
+  FEY TT L5 GF [0.0, 0.0, 0.0, 3.0, 1.0] z3 avg0.8 · L10 z3 O0.5 2/5 O1.5 1/5 → BAN-blank
+  VFK TT L5 GF [0.0, 4.0, 1.0, 3.0, 1.0] z1 avg1.8 · L10 z1 O0.5 4/5 O1.5 2/5 → SOFT
+  GOAL ENV: sum L5 avg GF 2.6 · BTTS signal False (A scored 2/5 conc 5/5 · H scored 4/5 conc 5/5)
+  O/U 3.5: L5-sum edge -0.9 (rough · not spine alone)
+
+12:45 PM ET Sabah FK @ Villarreal (SAB@VIL) · Scheduled
+  odds: VIL -550 · O/U 3.5 · ML SAB None / VIL None
+  SAB TT L5 GF [1.0, 1.0, 1.0, 2.0, 0.0] z1 avg1.0 · L10 z1 O0.5 4/5 O1.5 1/5 → SOFT
+  VIL TT L5 GF [1.0, 0.0, 3.0, 3.0, 2.0] z1 avg1.8 · L10 z1 O0.5 4/5 O1.5 3/5 → SOFT
+  GOAL ENV: sum L5 avg GF 2.8 · BTTS signal True (A scored 4/5 conc 4/5 · H scored 4/5 conc 4/5)
+  O/U 3.5: L5-sum edge -0.7 (rough · not spine alone)
+
+3:00 PM ET Galatasaray @ AEK Athens (GAL@AEK) · Scheduled
+  odds: AEK +145 · O/U 2.5 · ML GAL None / AEK None
+  GAL TT L5 GF [1.0, 2.0, 4.0, 1.0, 1.0] z0 avg1.8 · L10 z0 O0.5 5/5 O1.5 2/5 → PRIMARY
+  AEK TT L5 GF [0.0, 2.0, 1.0, 1.0, 1.0] z1 avg1.0 · L10 z1 O0.5 4/5 O1.5 1/5 → SOFT
+  GOAL ENV: sum L5 avg GF 2.8 · BTTS signal True (A scored 5/5 conc 3/5 · H scored 4/5 conc 4/5)
+  O/U 2.5: L5-sum edge +0.3 (rough · not spine alone)
+
+3:00 PM ET Sporting CP @ AS Roma (SCP@ROMA) · Scheduled
+  odds: ROMA -180 · O/U 3.5 · ML SCP None / ROMA None
+  SCP TT L5 GF [2.0, 1.0, 2.0, 2.0, 3.0] z0 avg2.0 · L10 z0 O0.5 5/5 O1.5 4/5 → PRIMARY
+  ROMA TT L5 GF [2.0, 2.0, 4.0, 3.0, 1.0] z0 avg2.4 · L10 z0 O0.5 5/5 O1.5 4/5 → PRIMARY
+  GOAL ENV: sum L5 avg GF 4.4 · BTTS signal True (A scored 5/5 conc 3/5 · H scored 5/5 conc 4/5)
+  O/U 3.5: L5-sum edge +0.9 (rough · not spine alone)
+
+3:00 PM ET Paris Saint-Germain @ Aston Villa (PSG@AVL) · Scheduled
+  odds: PSG -105 · O/U 3.5 · ML PSG None / AVL None
+  PSG TT L5 GF [2.0, 6.0, 4.0, 4.0, 6.0] z0 avg4.4 · L10 z0 O0.5 5/5 O1.5 5/5 → PRIMARY
+  AVL TT L5 GF [0.0, 0.0, 3.0, 6.0, 3.0] z2 avg2.4 · L10 z2 O0.5 3/5 O1.5 3/5 → BAN-blank
+  GOAL ENV: sum L5 avg GF 6.8 · BTTS signal False (A scored 5/5 conc 4/5 · H scored 3/5 conc 4/5)
+  O/U 3.5: L5-sum edge +3.3 (rough · not spine alone)
+
+3:00 PM ET Manchester City @ Barcelona (MNC@BAR) · Scheduled
+  odds: BAR +100 · O/U 3.5 · ML MNC None / BAR None
+  MNC TT L5 GF [2.0, 3.0, 5.0, 2.0, 2.0] z0 avg2.8 · L10 z0 O0.5 5/5 O1.5 5/5 → PRIMARY
+  BAR TT L5 GF [4.0, 3.0, 2.0, 4.0, 5.0] z0 avg3.6 · L10 z0 O0.5 5/5 O1.5 5/5 → PRIMARY
+  GOAL ENV: sum L5 avg GF 6.4 · BTTS signal True (A scored 5/5 conc 4/5 · H scored 5/5 conc 4/5)
+  O/U 3.5: L5-sum edge +2.9 (rough · not spine alone)
+
+3:00 PM ET Slavia Prague @ Bayern Munich (SLP@MUN) · Scheduled
+  odds: MUN -525 · O/U 3.5 · ML SLP None / MUN None
+  SLP TT L5 GF [0.0, 1.0, 2.0, 0.0, 2.0] z2 avg1.0 · L10 z2 O0.5 3/5 O1.5 2/5 → BAN-blank
+  MUN TT L5 GF [1.0, 2.0, 2.0, 3.0, 5.0] z0 avg2.6 · L10 z0 O0.5 5/5 O1.5 4/5 → PRIMARY
+  GOAL ENV: sum L5 avg GF 3.6 · BTTS signal False (A scored 3/5 conc 5/5 · H scored 5/5 conc 3/5)
+  O/U 3.5: L5-sum edge +0.1 (rough · not spine alone)
+
+3:00 PM ET RB Leipzig @ Manchester United (RBL@MAN) · Scheduled
+  odds: MAN +100 · O/U 3.5 · ML RBL None / MAN None
+  RBL TT L5 GF [3.0, 2.0, 1.0, 1.0, 1.0] z0 avg1.6 · L10 z0 O0.5 5/5 O1.5 2/5 → PRIMARY
+  MAN TT L5 GF [2.0, 3.0, 1.0, 0.0, 4.0] z1 avg2.0 · L10 z1 O0.5 4/5 O1.5 3/5 → SOFT
+  GOAL ENV: sum L5 avg GF 3.6 · BTTS signal True (A scored 5/5 conc 4/5 · H scored 4/5 conc 4/5)
+  O/U 3.5: L5-sum edge +0.1 (rough · not spine alone)
+
+3:00 PM ET Club Brugge @ Napoli (BRU@NAP) · Scheduled
+  odds: NAP -120 · O/U 3.5 · ML BRU None / NAP None
+  BRU TT L5 GF [0.0, 2.0, 3.0, 4.0, 2.0] z1 avg2.2 · L10 z1 O0.5 4/5 O1.5 4/5 → SOFT
+  NAP TT L5 GF [2.0, 1.0, 4.0, 1.0, 0.0] z1 avg1.6 · L10 z1 O0.5 4/5 O1.5 2/5 → SOFT
+  GOAL ENV: sum L5 avg GF 3.8 · BTTS signal True (A scored 4/5 conc 4/5 · H scored 4/5 conc 5/5)
+  O/U 3.5: L5-sum edge +0.3 (rough · not spine alone)
+========================================================================
+Championship
+
+2:45 PM ET Norwich City @ Blackburn Rovers (NOR@BLK) · Scheduled
+  odds: NOR +110 · O/U 2.5 · ML NOR None / BLK None
+  NOR TT L5 GF [3.0, 0.0, 4.0, 0.0, 1.0] z2 avg1.6 · L10 z3 O0.5 3/5 O1.5 2/5 → BAN-blank
+    venue(A) L5 GF [1.0, 3.0, 3.0, 0.0, 0.0] z2
+  BLK TT L5 GF [1.0, 0.0, 1.0, 2.0, 2.0] z1 avg1.2 · L10 z1 O0.5 4/5 O1.5 2/5 → SOFT
+    venue(H) L5 GF [2.0, 3.0, 1.0, 1.0, 2.0] z0
+  GOAL ENV: sum L5 avg GF 2.8 · BTTS signal False (A scored 3/5 conc 5/5 · H scored 4/5 conc 4/5)
+  O/U 2.5: L5-sum edge +0.3 (rough · not spine alone)
+
+2:45 PM ET Sheffield United @ Millwall (SHU@MIL) · Scheduled
+  odds: MIL +150 · O/U 2.5 · ML SHU None / MIL None
+  SHU TT L5 GF [1.0, 3.0, 2.0, 0.0, 0.0] z2 avg1.2 · L10 z3 O0.5 3/5 O1.5 2/5 → BAN-blank
+    venue(A) L5 GF [2.0, 1.0, 2.0, 2.0, 0.0] z1
+  MIL TT L5 GF [4.0, 0.0, 1.0, 3.0, 2.0] z1 avg2.0 · L10 z2 O0.5 4/5 O1.5 3/5 → SOFT
+    venue(H) L5 GF [0.0, 2.0, 4.0, 0.0, 3.0] z2
+  GOAL ENV: sum L5 avg GF 3.2 · BTTS signal False (A scored 3/5 conc 3/5 · H scored 4/5 conc 2/5)
+  O/U 2.5: L5-sum edge +0.7 (rough · not spine alone)
+
+2:45 PM ET Wolverhampton Wanderers @ Queens Park Rangers (WOL@QPR) · Scheduled
+  odds: WOL +120 · O/U 2.5 · ML WOL None / QPR None
+  WOL TT L5 GF [2.0, 2.0, 4.0, 3.0, 2.0] z0 avg2.6 · L10 z1 O0.5 5/5 O1.5 5/5 → PRIMARY
+    venue(A) L5 GF [0.0, 1.0, 2.0, 2.0, 3.0] z1
+  QPR TT L5 GF [0.0, 2.0, 2.0, 0.0, 3.0] z2 avg1.4 · L10 z3 O0.5 3/5 O1.5 3/5 → BAN-blank
+    venue(H) L5 GF [4.0, 2.0, 0.0, 2.0, 0.0] z2
+  GOAL ENV: sum L5 avg GF 4.0 · BTTS signal False (A scored 5/5 conc 5/5 · H scored 3/5 conc 4/5)
+  O/U 2.5: L5-sum edge +1.5 (rough · not spine alone)
+
+2:45 PM ET Bolton Wanderers @ Swansea City (BOL@SWA) · Scheduled
+  odds: SWA -165 · O/U 2.5 · ML BOL None / SWA None
+  BOL TT L5 GF [0.0, 2.0, 0.0, 0.0, 2.0] z3 avg0.8 · L10 z3 O0.5 2/5 O1.5 2/5 → BAN-blank
+    venue(A) L5 GF [3.0, 4.0, 0.0, 2.0, 0.0] z2
+  SWA TT L5 GF [0.0, 2.0, 3.0, 0.0, 2.0] z2 avg1.4 · L10 z2 O0.5 3/5 O1.5 3/5 → BAN-blank
+    venue(H) L5 GF [2.0, 3.0, 0.0, 2.0, 0.0] z2
+  GOAL ENV: sum L5 avg GF 2.2 · BTTS signal False (A scored 2/5 conc 4/5 · H scored 3/5 conc 1/5)
+  O/U 2.5: L5-sum edge -0.3 (rough · not spine alone)
+
+2:45 PM ET Cardiff City @ West Bromwich Albion (CAR@WBA) · Scheduled
+  odds: WBA -170 · O/U 3.5 · ML CAR None / WBA None
+  CAR TT L5 GF [0.0, 1.0, 2.0, 2.0, 1.0] z1 avg1.2 · L10 z2 O0.5 4/5 O1.5 2/5 → SOFT
+    venue(A) L5 GF [1.0, 0.0, 0.0, 1.0, 2.0] z2
+  WBA TT L5 GF [1.0, 1.0, 1.0, 3.0, 2.0] z0 avg1.6 · L10 z2 O0.5 5/5 O1.5 2/5 → PRIMARY
+    venue(H) L5 GF [0.0, 1.0, 1.0, 1.0, 3.0] z1
+  GOAL ENV: sum L5 avg GF 2.8 · BTTS signal True (A scored 4/5 conc 5/5 · H scored 5/5 conc 4/5)
+  O/U 3.5: L5-sum edge -0.7 (rough · not spine alone)
+
+2:45 PM ET Charlton Athletic @ Wrexham (CHA@WXM) · Scheduled
+  odds: WXM -125 · O/U 2.5 · ML CHA None / WXM None
+  CHA TT L5 GF [0.0, 1.0, 1.0, 2.0, 2.0] z1 avg1.2 · L10 z3 O0.5 4/5 O1.5 2/5 → SOFT
+    venue(A) L5 GF [2.0, 1.0, 0.0, 1.0, 2.0] z1
+  WXM TT L5 GF [0.0, 3.0, 1.0, 1.0, 1.0] z1 avg1.2 · L10 z2 O0.5 4/5 O1.5 1/5 → SOFT
+    venue(H) L5 GF [1.0, 2.0, 1.0, 1.0, 1.0] z0
+  GOAL ENV: sum L5 avg GF 2.4 · BTTS signal True (A scored 4/5 conc 4/5 · H scored 4/5 conc 3/5)
+  O/U 2.5: L5-sum edge -0.1 (rough · not spine alone)
+
+3:00 PM ET Watford @ Birmingham City (WAT@BIR) · Scheduled
+  odds: BIR -240 · O/U 2.5 · ML WAT None / BIR None
+  WAT TT L5 GF [0.0, 0.0, 1.0, 1.0, 2.0] z2 avg0.8 · L10 z4 O0.5 3/5 O1.5 1/5 → BAN-blank
+    venue(A) L5 GF [1.0, 0.0, 0.0, 0.0, 1.0] z3
+  BIR TT L5 GF [2.0, 1.0, 2.0, 2.0, 0.0] z1 avg1.4 · L10 z1 O0.5 4/5 O1.5 3/5 → SOFT
+    venue(H) L5 GF [4.0, 2.0, 2.0, 1.0, 2.0] z0
+  GOAL ENV: sum L5 avg GF 2.2 · BTTS signal False (A scored 3/5 conc 5/5 · H scored 4/5 conc 4/5)
+  O/U 2.5: L5-sum edge -0.3 (rough · not spine alone)
+
+3:00 PM ET Middlesbrough @ West Ham United (MID@WHU) · Scheduled
+  odds: WHU +125 · O/U 2.5 · ML MID None / WHU None
+  MID TT L5 GF [1.0, 1.0, 3.0, 1.0, 2.0] z0 avg1.6 · L10 z0 O0.5 5/5 O1.5 2/5 → PRIMARY
+    venue(A) L5 GF [3.0, 2.0, 1.0, 1.0, 1.0] z0
+  WHU TT L5 GF [3.0, 4.0, 1.0, 1.0, 2.0] z0 avg2.2 · L10 z0 O0.5 5/5 O1.5 3/5 → PRIMARY
+    venue(H) L5 GF [1.0, 6.0, 3.0, 4.0, 1.0] z0
+  GOAL ENV: sum L5 avg GF 3.8 · BTTS signal True (A scored 5/5 conc 4/5 · H scored 5/5 conc 4/5)
+  O/U 2.5: L5-sum edge +1.3 (rough · not spine alone)
+
+########################################################################
+SOCCER PLACE A — TT PRIMARY (zerosL5=0 · L5 all ≥1)
+########################################################################
+  1. PSG TT O0.5 · PSG@AVL · UCL · 3:00 PM ET
+     L5 [2.0, 6.0, 4.0, 4.0, 6.0] · O1.5 5/5 · avg4.4
+  2. BAR TT O0.5 · MNC@BAR · UCL · 3:00 PM ET
+     L5 [4.0, 3.0, 2.0, 4.0, 5.0] · O1.5 5/5 · avg3.6
+  3. MNC TT O0.5 · MNC@BAR · UCL · 3:00 PM ET
+     L5 [2.0, 3.0, 5.0, 2.0, 2.0] · O1.5 5/5 · avg2.8
+  4. WOL TT O0.5 · WOL@QPR · Championship · 2:45 PM ET
+     L5 [2.0, 2.0, 4.0, 3.0, 2.0] · O1.5 5/5 · avg2.6
+  5. MUN TT O0.5 · SLP@MUN · UCL · 3:00 PM ET
+     L5 [1.0, 2.0, 2.0, 3.0, 5.0] · O1.5 4/5 · avg2.6
+  6. ROMA TT O0.5 · SCP@ROMA · UCL · 3:00 PM ET
+     L5 [2.0, 2.0, 4.0, 3.0, 1.0] · O1.5 4/5 · avg2.4
+  7. SCP TT O0.5 · SCP@ROMA · UCL · 3:00 PM ET
+     L5 [2.0, 1.0, 2.0, 2.0, 3.0] · O1.5 4/5 · avg2.0
+  8. WHU TT O0.5 · MID@WHU · Championship · 3:00 PM ET
+     L5 [3.0, 4.0, 1.0, 1.0, 2.0] · O1.5 3/5 · avg2.2
+  9. GAL TT O0.5 · GAL@AEK · UCL · 3:00 PM ET
+     L5 [1.0, 2.0, 4.0, 1.0, 1.0] · O1.5 2/5 · avg1.8
+  10. MID TT O0.5 · MID@WHU · Championship · 3:00 PM ET
+     L5 [1.0, 1.0, 3.0, 1.0, 2.0] · O1.5 2/5 · avg1.6
+  11. RBL TT O0.5 · RBL@MAN · UCL · 3:00 PM ET
+     L5 [3.0, 2.0, 1.0, 1.0, 1.0] · O1.5 2/5 · avg1.6
+  12. WBA TT O0.5 · CAR@WBA · Championship · 2:45 PM ET
+     L5 [1.0, 1.0, 1.0, 3.0, 2.0] · O1.5 2/5 · avg1.6
+
+KEEP TT (zerosL5=0 but not all≥1 / thin) — volume not X3 spine
+
+SOFT/RISK TT (1 blank L5) — not PRIMARY
+  · VFK TT O0.5 · FEY@VFK L5 [0.0, 4.0, 1.0, 3.0, 1.0] z1
+  · SAB TT O0.5 · SAB@VIL L5 [1.0, 1.0, 1.0, 2.0, 0.0] z1
+  · VIL TT O0.5 · SAB@VIL L5 [1.0, 0.0, 3.0, 3.0, 2.0] z1
+  · AEK TT O0.5 · GAL@AEK L5 [0.0, 2.0, 1.0, 1.0, 1.0] z1
+  · MAN TT O0.5 · RBL@MAN L5 [2.0, 3.0, 1.0, 0.0, 4.0] z1
+  · BRU TT O0.5 · BRU@NAP L5 [0.0, 2.0, 3.0, 4.0, 2.0] z1
+  · NAP TT O0.5 · BRU@NAP L5 [2.0, 1.0, 4.0, 1.0, 0.0] z1
+  · BLK TT O0.5 · NOR@BLK L5 [1.0, 0.0, 1.0, 2.0, 2.0] z1
+  · MIL TT O0.5 · SHU@MIL L5 [4.0, 0.0, 1.0, 3.0, 2.0] z1
+  · CAR TT O0.5 · CAR@WBA L5 [0.0, 1.0, 2.0, 2.0, 1.0] z1
+
+BAN blanks (≥2 zeros L5)
+  · FEY · FEY@VFK L5 [0.0, 0.0, 0.0, 3.0, 1.0] z3
+  · AVL · PSG@AVL L5 [0.0, 0.0, 3.0, 6.0, 3.0] z2
+  · SLP · SLP@MUN L5 [0.0, 1.0, 2.0, 0.0, 2.0] z2
+  · NOR · NOR@BLK L5 [3.0, 0.0, 4.0, 0.0, 1.0] z2
+  · SHU · SHU@MIL L5 [1.0, 3.0, 2.0, 0.0, 0.0] z2
+  · QPR · WOL@QPR L5 [0.0, 2.0, 2.0, 0.0, 3.0] z2
+  · BOL · BOL@SWA L5 [0.0, 2.0, 0.0, 0.0, 2.0] z3
+  · SWA · BOL@SWA L5 [0.0, 2.0, 3.0, 0.0, 2.0] z2
+  · WAT · WAT@BIR L5 [0.0, 0.0, 1.0, 1.0, 2.0] z2
+
+########################################################################
+ML / DC
+
+BTTS
+  · BTTS Y SAB@VIL
+  · BTTS Y GAL@AEK
+  · BTTS Y SCP@ROMA
+  · BTTS Y MNC@BAR
+  · BTTS Y RBL@MAN
+  · BTTS Y BRU@NAP
+  · BTTS Y CAR@WBA
+  · BTTS Y CHA@WXM
+  · BTTS Y MID@WHU
+
+O/U leans
+  · UNDER 3.5 FEY@VFK edge-0.9
+  · OVER 3.5 SCP@ROMA edge+0.9
+  · OVER 3.5 MNC@BAR edge+2.9
+  · OVER 2.5 MID@WHU edge+1.3
+
+########################################################################
+CASH3 SOCCER (cleanest · separate matches · soccer alone)
+  1. PSG TT O0.5 · PSG@AVL · UCL · L5 [2.0, 6.0, 4.0, 4.0, 6.0]
+  2. BAR TT O0.5 · MNC@BAR · UCL · L5 [4.0, 3.0, 2.0, 4.0, 5.0]
+  3. WOL TT O0.5 · WOL@QPR · Championship · L5 [2.0, 2.0, 4.0, 3.0, 2.0]
+
+TT O1.5 HUNT (among clean TT · ≥4/5 O1.5)
+  · PSG TT O1.5 · PSG@AVL · 5/5 L5 [2.0, 6.0, 4.0, 4.0, 6.0]
+  · BAR TT O1.5 · MNC@BAR · 5/5 L5 [4.0, 3.0, 2.0, 4.0, 5.0]
+  · MNC TT O1.5 · MNC@BAR · 5/5 L5 [2.0, 3.0, 5.0, 2.0, 2.0]
+  · WOL TT O1.5 · WOL@QPR · 5/5 L5 [2.0, 2.0, 4.0, 3.0, 2.0]
+  · MUN TT O1.5 · SLP@MUN · 4/5 L5 [1.0, 2.0, 2.0, 3.0, 5.0]
+  · ROMA TT O1.5 · SCP@ROMA · 4/5 L5 [2.0, 2.0, 4.0, 3.0, 1.0]
+  · SCP TT O1.5 · SCP@ROMA · 4/5 L5 [2.0, 1.0, 2.0, 2.0, 3.0]
