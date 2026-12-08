@@ -35,3 +35,11 @@ BAN / SKIP:
 B STRUCTURAL soccer:
   · Priced ML only if you want side — prefer TT floors for unit size today
   · Bayern ML (heavy chalk) over −1.5 cover · VIL ML same (if taking side)
+
+WOL CHECK 11:14 AM ET · WOL@QPR 2:45 PM ET · O/U 2.5 · WOL +120
+  WOL TT O0.5 PRIMARY — L5 [2,2,4,3,2] zeros0 · O1.5 5/5 avg2.6
+  WOL TT O1.5 HUNT — 5/5 (raise if wanting juice)
+  Away note: venue L5 has one blank [0,1,2,2,3] — O0.5 still fine
+  QPR TT BAN — L5 z2 · do not pair
+  OVER 2.5 lean (sum L5 avg ~4.0) · BTTS soft (QPR blanks)
+  Side: WOL +120 priced dog — TT > ML for PRIMARY
