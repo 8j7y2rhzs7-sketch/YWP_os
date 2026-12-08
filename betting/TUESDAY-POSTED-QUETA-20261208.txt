@@ -1,0 +1,20 @@
+POSTED-LINE METHOD LOCK · 6:57 PM ET
+User: pull real lines online · match stats to POSTED · closest Queta shape wins
+Source: Betravon posted mains → betting/posted-mains-20261208.json (16-book consensus)
+ODDS_API_KEY missing · HR prop mirror thin · mains are the board
+
+QUETA REFERENCE (posted): Neemias Queta O9.5 PTS · L7 6/7 cush+2.5 · L5 5/5 · BEST HIDE
+
+TOP HIDES vs POSTED (not invented floors):
+  · Neemias Queta O9.5 PTS (BOS) · 6/7 cush+2.5 · PAY-ZONE · books=16
+  · Kris Murray O0.5 STL (MEM) · 6/7 cush+1.5 · PAY-ZONE · books=1
+  · Julian Champagnie O3.5 REB (SA) · 6/7 cush+1.8 · PAY-ZONE · books=15
+  · Taylor Hendricks O0.5 3PT (MEM) · 6/7 cush+1.1 · TIGHT · books=14
+  · Baylor Scheierman O2.5 REB (BOS) · 6/7 cush+1.4 · TIGHT · books=6
+  · Corey Kispert O1.5 REB (ATL) · 5/7 cush+2.1 · RISK5 · books=2
+  · Kris Murray O6.5 PTS (MEM) · 5/7 cush+1.6 · RISK5 · books=15
+  · Dylan Harper O18.5 PTS (SA) · 5/7 cush+3.9 · RISK5 · books=15
+
+NOTE: Spencer/Harper/Wiggins smash floors we invented earlier are NOT the posted mains
+  Posted: Spencer O16.5 · Harper O18.5 · Wiggins O14.5 · White O12.5 — those grade TIGHT/CUT vs L7
+METHOD GOING FORWARD: always pull_posted_mains.py (or pull_hr_odds.py) BEFORE Queta hunt
