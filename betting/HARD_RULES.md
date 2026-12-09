@@ -454,3 +454,15 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 2. **Props:** L7 clear rate + average + cushion + minutes + OUTs. 7/7 with real cushion and role → board **OBVIOUS**. Scorer climbs the data clears → HUNT (Mon: Scottie/Curry/Randle/Zion climbs HIT).
 3. **Hooks are not obvious spines:** AST O≤3.5 / 3PT O1.5 / soft catch O5.5 — even at 7/7 — are add-ons (Fears/IQ/CeeDee/Podz by-1).
 4. Soft posted floors (JJ O9.5 when he averages 23) stay A; the **obvious juice** is the climb the L7 still clears (JJ O20.5 6/7) on HUNT.
+
+## Locked 2026-12-09 — QUANT SCORE PORTFOLIO (after $115 wipe)
+**Receipts:** Tue overs dead (208/200) · Queta/Castle A+R/Wells by-1 · fat 7–14 tickets · soccer O1.5 raises.
+**Code:** `betting/quant_score.py` + daily `stress_*` → PLACE. Formula:
+`score = 100*clear7 + 12*cush − 35*by1 − 20*cliff − 25*hook + 18*queta − 30*smash + 2*edge`
+### Rules
+1. Every card runs **quant_score → PLACE**. Max **3 legs** on A/B/C. No 7–14 SGPMAX.
+2. **by-1 / Queta-shape / smash** demote off A (pay-zone cush +2–3.5 = C HUNT, not spine).
+3. **Soccer A = TT O0.5 zerosL5=0 only.** O1.5 / O3.5 = HUNT.
+4. **Overs need PF+PF edge ≥+8 AND clear ≥5/7 for A**; else C 0.25–0.5u (user override sized).
+5. Castle-class **PTS > A+R**. Diversify families on CASH3 (soccer alone · NHL PL ≠ SOG2 · don’t stack 3 NCAAM overs).
+6. Win the day = separate 3-leg tickets across buckets, not one nuke.

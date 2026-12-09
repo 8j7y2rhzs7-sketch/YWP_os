@@ -59,6 +59,8 @@ Agent preference, “juice looks good,” or one hot night does **not** override
 
 When updated data forces a change: write `WHAT-WE-NEED-YYYYMMDD.md` (or amend), bump the lock date here, and note the superseding receipt in HARD_RULES.
 
-12. **User scoring override (LOCKED 2026-12-08).** When the user calls a game OVER/UNDER from tape (due-win, opponent pays, jazz), that overrides agent-neutral PF+PF. Still **show** the L10 sum first, then board their call as the A spine. Yday: CHA@TOR they called over → 228. Today: both BOS@ATL and SA@MEM OVER.
+12. **User scoring override (LOCKED 2026-12-08 · sized 2026-12-09).** When the user calls OVER/UNDER from tape, **show** L10 PF+PF first. If edge ≥+8, A-spine OK. If edge <+8 (neutral/lean), board as **C HUNT 0.25–0.5u only** — not A identity. Autopsy 12/08: CHA/TOR override hit; BOS@ATL (−0.7) + SA@MEM (+4.3) overrides as A spines wiped the night (208 / 200).
 
 13. **Posted-line Queta hunt (LOCKED 2026-12-08 — user).** Do not invent soft floors. Pull real mains (`pull_posted_mains.py` / `pull_hr_web.py` / `pull_hr_odds.py`), then rank props whose L7 clear+cushion best match the Queta shape vs that **posted** line (target ~6/7, cush ~+2–3.5). Smash floors with huge cushion = dead juice — skip.
+
+14. **Quant portfolio lock (LOCKED 2026-12-09 — autopsy $115 wipe).** Every card runs `quant_score` → PLACE. Hard caps: **max 3 legs / ticket**, **by-1 risk score** demotes Queta-shape/hooks from A, **soccer A = TT O0.5 only**, Castle-class **PTS > A+R**, never 7–14 leg SGPMAX. Win the day = separate 3-leg tickets, not one nuke.
