@@ -196,3 +196,10 @@ UDX 9-PICK WEED 7:04 PM ET · ~21.93x · ONE TICKET
 Legs: Champagnie 3+ REB · White O12.5 · Queta O9.5 · Wiggins O9.5 · NAW O14.5 · Scheierman O2.5 REB · Wells O7.5 · Murray O0.5 STL · Hendricks O0.5 3PT
 BAN construction 9 legs → max 3
 CORE: Queta O9.5 · Champagnie 3+ REB · best 3rd from Wiggins O9.5 / Wells O7.5 / NAW O14.5 after L7
+
+SA@MEM UDX 7-PICK 9:16 PM ET · tip 9:30 · ~4.84x
+SA ML · O212.5 · Wemby O24.5 · Castle O11.5 PTS · Castle O9.5 A+R · Champagnie O1.5 AST · Champagnie O2.5 REB
+KEEP: SA ML · O212.5 · Wemby O24.5 · Castle O11.5
+RISK: Castle O9.5 A+R · Champagnie O2.5 REB
+CUT: Champagnie O1.5 AST · trim to max 3
+BEST3: Spurs ML + OVER 212.5 + Wemby O24.5
