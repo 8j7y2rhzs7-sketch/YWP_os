@@ -1,100 +1,81 @@
-THURSDAY PLACE — 20261210 · 10:38 AM ET
+THURSDAY PLACE — 20261210 · NBA REBUILD 12:28 PM ET
 FROM SCRATCH · Gate PASS 780/780 · quant_score ON · max 3 A/B/C
-Slate: NBA 13 · NHL 11 · NCAAM 19 · MIN@NE TNF · UEL (AM open)
+Slate: NBA 13 · NHL 11 · NCAAM 19 · MIN@NE TNF · UEL
+
+NBA REBUILD (killed Harden spine):
+  Harden O18.5 L7=[12,19,20,28,21,51,14] → TWO unders + 51 outlier · BAN as A
+  Powell O16.5 also soft (16/12 unders) → demote off A2 spine
 
 OBVIOUS TOTALS (NBA PF+PF — none clear A ≥+8):
-  NY@CHA O208.5 · PF+PF 215.8 edge +7.3 · clr6/7 → C HUNT (closest)
-  HOU@LAC O220.5 · edge +6.5 · clr4/7 → C
-  OKC@PHX O220.5 · edge +5.8 · clr4/7 → C
-  DET@PHI O213.5 · edge +5.5 · clr4/7 → C
-  UNDER DEN@GS 231.5 · PF+PF 215.4 edge −16.1 → C (strong under lean · clear thin)
-  BAN as A: CHI@ORL / CLE@MIA / TOR@MIL / UTAH@LAL (edge <±3)
+  NY@CHA O208.5 · edge +7.3 · clr6/7 → C HUNT (closest)
+  HOU@LAC O220.5 · edge +6.5 → C
+  UNDER DEN@GS 231.5 · edge −16.1 → C lean
+  BAN as A: CHI@ORL / CLE@MIA / TOR@MIL / UTAH@LAL
 
 ========== A PRIMARY 40% (floors · 1–1.5u · max 3) ==========
 SOCCER TT O0.5 zeros0 (AM first · 12:45 window):
-  · JUV TT O0.5 · UEL JUV@HBE 12:45 · L5 clean · sc142
+  · JUV TT O0.5 · UEL JUV@HBE 12:45 · sc142
   · CRY TT O0.5 · UEL CRY@JAG 12:45 · sc132
   · Celtic TT O0.5 · UEL CEL@OMON 12:45 · sc125 (NOT Celta@Marseille)
-  · OMON TT O0.5 · same game as Celtic — don't X3 both
   · BOU TT O0.5 · UEL PLZ@BOU 3:00 · sc137
   · BES TT O0.5 · UEL BES@B04 3:00 · sc137
   · USG TT O0.5 · UEL USG@LYON 3:00 · sc135
-  · RSO TT O0.5 · UEL TOR@RSO 3:00 · sc130
 
 CASH3 SOCCER:
   S1 (AM): JUV TT O0.5 + CRY TT O0.5 + Celtic TT O0.5
   S2 (3pm): BOU TT O0.5 + BES TT O0.5 + USG TT O0.5
-  S3 MIX: JUV TT O0.5 + BOU TT O0.5 + BES TT O0.5
 
-NBA PROP A (posted · tip-check OUT/DTD):
-  · James Harden (CLE) O18.5 PTS [posted] · 5/7 cush+5.1 · CLE@MIA
-  · Zion Williamson (NO) O21.5 PTS [posted] · 6/7 cush+3.8 · NO@BKN
-  · Norman Powell (CHI) O16.5 PTS [posted] · 5/7 cush+4.5 · CHI@ORL · Paolo OUT unlocks ORL defense? tip
-  · Tristan da Silva (ORL) O11.5 PTS [posted] · 5/7 · Paolo OUT usage heir
-  · Anthony Davis (WSH) O7.5 REB [posted] · 6/7 cush+4.6 · IND@WSH
-  · Grayson Allen (CHA) O11.5 PTS [posted] · 5/7 · NY@CHA
-  · Coby White (CHA) O19.5 PTS [posted] · 5/7 · Knueppel OUT
-  · Karl-Anthony Towns (NY) O19.5 PTS [posted] · 5/7 · OG DTD tip
-  · Bam Adebayo (MIA) O7.5 REB [posted] · 5/7 · Giannis DTD — if Giannis OUT Bam glass up
-  · Tyrese Haliburton (IND) O15.5 PTS [posted] · 5/6 cush+6.5 — HIGH cush / thin n → prefer C size not full A
-CUT A smash floors: Giannis/AD/Franz/Mitchell O9.5 (dead juice)
+NBA PROP A — REBUILT (posted · no Harden):
+  · Zion Williamson (NO) O21.5 PTS [posted] · 6/7 cush+3.8 · L10 8/10 · NO@BKN · BEST PTS spine
+  · Anthony Davis (WSH) O7.5 REB [posted] · 6/7 cush+4.6 · L10 8/10 · IND@WSH · BEST glass
+  · Kelly Oubre Jr. (IND) O12.5 PTS [posted] · 6/7 cush+3.1 · L10 9/10 · Queta-band → OK in 3-leg not lone A
+  · Tristan da Silva (ORL) O11.5 PTS [posted] · 5/7 cush+3.9 · L10 8/10 · Paolo OUT usage
+  · Isaiah Joe (DET) O16.5 PTS [posted] · 6/7 cush+3.4 · L10 6/10 · Cade OUT · cliff30 → prefer C size
+  · Grayson Allen (CHA) O11.5 PTS [posted] · 5/7 · backup only
+CUT A: Harden O18.5 · Powell as spine · Hali O15.5 (cush+6.5 thin-n) · smash O9.5 stars · White O19.5 (two 11s)
 
-NBA FLOOR CASH3:
-  A2: Harden O18.5 + Zion O21.5 + Powell O16.5
-  A3: da Silva O11.5 + AD O7.5 REB + Allen O11.5
-  A4: White O19.5 + Towns O19.5 + Bam O7.5 REB (tip Giannis/OG)
+NBA FLOOR CASH3 (NEW):
+  A2: Zion O21.5 + AD O7.5 REB + Oubre O12.5   ← PRIMARY (3 games · L10 8/8/9)
+  A3: Zion O21.5 + AD O7.5 REB + da Silva O11.5 ← Paolo-out alt
+  A4: Oubre O12.5 + da Silva O11.5 + Allen O11.5 ← no-star small
 
 ========== B STRUCTURAL 25% (OUT scripts · 0.75–1u) ==========
-ORL — Paolo OUT · Isaac OUT:
-  · Franz Wagner usage PTS climb (HUNT if posted climb) · da Silva O11.5 KEEP · WCJ REB Queta
-TOR — Kawhi OUT · RJ OUT · Trayce OUT:
-  · Scottie / Quickley / Poeltl usage — confirm posted floors tip
-DET — Cade OUT · Duren OUT · Reed OUT:
-  · BAN DET scorer spines · PHI side/Embiid path only if IN
-CLE — Mobley OUT:
-  · Harden/Mitchell usage OK · tip
-MIA — Giannis DTD:
-  · If OUT → Bam REB/PTS up · if IN → Giannis posted floor only (not O9.5 smash)
-CHI@ORL: ORL −8.5 cover RISK — prefer ORL ML if taking side
-NHL dog PL:
-  · PIT +1.5 vs FLA (−185) · cover form OK · BEST NHL B
-  · SEA +1.5 vs WSH (−180) · OK
-  · CHI +1.5 vs WPG (−230) · WEAK (sc14) → C RISK only not B spine
-TNF MIN@NE (−4.5 / O39.5):
-  · Drake Maye OUT — BAN NE pass props · MIN −4.5 cover RISK · prefer MIN ML or unders/HUNT small
-  · sides ≠ props separate tickets
+ORL — Paolo OUT · Isaac OUT → Franz climb HUNT · da Silva KEEP · WCJ Queta
+TOR — Kawhi OUT · RJ OUT → Scottie/Quickley tip
+DET — Cade OUT · Duren OUT → Joe usage OK · BAN Cade props
+CLE — Mobley OUT · Harden PTS BAN A (form) · Mitchell tip
+MIA — Giannis DTD → if OUT Bam up; if IN Giannis floor only not smash
+TNF — Drake Maye OUT → BAN NE pass · MIN side small
+NHL dog PL: PIT +1.5 BEST · SEA +1.5 OK · CHI +1.5 WEAK → C only
 
 ========== C HUNT 20% (0.5u) ==========
-SOCCER O1.5 raises: JUV · BOU · BES (all 5/5 O1.5 among clean)
+SOCCER O1.5 raises: JUV · BOU · BES
 QUETA PAY-ZONE (never lone A):
   · Josh Hart O4.5 REB · 7/7 cush+3.2
-  · KAT O8.5 REB · 7/7 cush+3.2
-  · Wendell Carter Jr O5.5 REB · 7/7 cush+3.1
-  · AJ Dybantsa O5.5 REB · 7/7 cush+3.5
-  · Moussa Diabate O8.5 REB · 6/7 cush+3.2
-  · Harden O4.5 AST · 7/7 cush+2.4 (hookish — small)
-SOG2 SEPARATE ≤2 posted:
-  · Jack Eichel O2.5 SOG [posted] 6/7
-  · Tyler Bertuzzi O1.5 SOG [posted] 6/7
-  · Matty Beniers O1.5 · Malkin O1.5 · Suzuki O2.5
-NBA climbs: Towns O18.5 · Zion raise · Franz if Paolo-out posted · Mitchell climb
+  · KAT O8.5 / O7.5 REB climb · 7/7
+  · Wendell Carter Jr O5.5 REB · 7/7
+  · AJ Dybantsa O5.5 REB · 7/7
+  · Franz O4.5 REB · 6/7 (Paolo-out)
+  · Harden O4.5 AST only (not PTS) · Queta · small
+SOG2: Eichel O2.5 + Bertuzzi O1.5 [posted]
+NBA climbs: Towns O16.5 · Zion raise · Miles Bridges O12.5 (L10 9/10 PHX) · Clingan O11.5 REB
 NBA totals C: NY@CHA O208.5 · HOU@LAC O · UNDER GS 231.5
-NCAAM: short ML ≤3.5 only · BAN ≥20.5 (VT −34.5 etc)
+NCAAM: short ML ≤3.5 only · BAN ≥20.5
 
 ========== D BANG / E ==========
-  Embiid AST hooks · Naz Reid REB · late NBA alt climbs · NCAAM mid MLs
-  BAN: ≥20.5 cover · 3rd SOG · blank TT · 7–14 SGPMAX
+  Embiid AST hooks · late alt climbs · NCAAM mid MLs
+  BAN: ≥20.5 cover · 3rd SOG · blank TT · 7–14 SGPMAX · Harden PTS A
 
 ========== TAP ORDER (do these) ==========
 A1 AM SOCCER: JUV TT O0.5 + CRY TT O0.5 + Celtic TT O0.5
-A2 NBA: Harden O18.5 + Zion O21.5 + Powell O16.5
+A2 NBA (NEW): Zion O21.5 + AD O7.5 REB + Oubre O12.5
 B1 NHL: PIT +1.5 alone  |  C1 SOG2: Eichel O2.5 + Bertuzzi O1.5
-C2 Queta glass: Hart O4.5 REB + KAT O8.5 REB + WCJ O5.5 REB (separate 0.5u)
-C3: NY@CHA OVER 208.5 as single/HUNT (edge +7.3 not A)
-TNF: wait Maye-out script — MIN side/props separate · small
+C2 Queta glass: Hart O4.5 REB + KAT O8.5 REB + WCJ O5.5 REB
+C3: NY@CHA OVER 208.5 HUNT
+TNF: Maye-out script · small
 
 ========== BAN ==========
-  blank TT · TT O1.5 as A · form ML as A · goalie SOG · 3rd SOG
-  ≥20.5 NCAAM cover · fat 7–14 · Queta lone A · AST/3PT hooks as spine
-  overs edge <+8 as A · smash O9.5 star floors · Cade/Paolo/Kawhi/Maye props if OUT
+  Harden PTS as A · blank TT · TT O1.5 as A · form ML as A · goalie SOG
+  ≥20.5 NCAAM · fat 7–14 · Queta lone A · overs edge <+8 as A
+  smash O9.5 · Cade/Paolo/Kawhi/Maye OUT props
   Win day = separate 3-leg tickets. Do NOT pyramid after a miss.
