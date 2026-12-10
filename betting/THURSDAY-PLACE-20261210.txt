@@ -49,7 +49,10 @@ TOR — Kawhi OUT · RJ OUT → Scottie/Quickley tip
 DET — Cade OUT · Duren OUT → Joe usage OK · BAN Cade props
 CLE — Mobley OUT · Harden PTS BAN A (form) · Mitchell tip
 MIA — Giannis DTD → if OUT Bam up; if IN Giannis floor only not smash
-TNF — Drake Maye OUT → BAN NE pass · MIN side small
+TNF MIN@NE (−4.5 / O39.5) — Maye OUT · DeVito:
+  · B BEST: MIN ML (not −4.5 as A) · BAN NE pass props (DeVito L10 2/6)
+  · C: OVER 39.5 edge+5.3 HUNT only (not A) · Jones O35.5 RUSH small
+  · full card: THURSDAY-NFL-TNF-20261210.txt
 NHL dog PL: PIT +1.5 BEST · SEA +1.5 OK · CHI +1.5 WEAK → C only
 
 ========== C HUNT 20% (0.5u) ==========
@@ -77,7 +80,7 @@ A2b: LeBron O17.5 + Joe O14.5 + da Silva O11.5
 B1 NHL: PIT +1.5 alone  |  C1 SOG2: Eichel O2.5 + Bertuzzi O1.5
 C2 Queta glass: Hart O4.5 REB + KAT O8.5 REB + WCJ O5.5 REB
 C3: NY@CHA OVER 208.5 HUNT
-TNF: Maye-out script · small
+TNF B: MIN ML alone · C optional OVER 39.5 / Jones rush
 
 ========== BAN ==========
   Harden PTS as A · blank TT · TT O1.5 as A · form ML as A · goalie SOG
