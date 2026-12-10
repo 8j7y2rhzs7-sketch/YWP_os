@@ -64,3 +64,9 @@ When updated data forces a change: write `WHAT-WE-NEED-YYYYMMDD.md` (or amend), 
 13. **Posted-line Queta hunt (LOCKED 2026-12-08 — user).** Do not invent soft floors. Pull real mains (`pull_posted_mains.py` / `pull_hr_web.py` / `pull_hr_odds.py`), then rank props whose L7 clear+cushion best match the Queta shape vs that **posted** line (target ~6/7, cush ~+2–3.5). Smash floors with huge cushion = dead juice — skip.
 
 14. **Quant portfolio lock (LOCKED 2026-12-09 — autopsy $115 wipe).** Every card runs `quant_score` → PLACE. Hard caps: **max 3 legs / ticket**, **by-1 risk score** demotes Queta-shape/hooks from A, **soccer A = TT O0.5 only**, Castle-class **PTS > A+R**, never 7–14 leg SGPMAX. Win the day = separate 3-leg tickets, not one nuke.
+
+15. **Current-season dated L5/L10 (LOCKED 2026-12-10 — user catch).** Daily pull / gate / weed MUST use ESPN `?season=` for the **active** year (Dec 2026 → `season=2027` = 2026-27) and **date-sort** rows oldest→newest before taking last 5/7/10.  
+    - Never grade on the prior season’s April form.  
+    - Never `rows[:12]` from unsorted category walk.  
+    - Print L5 with dates when weeding a user slip.  
+    - Code: `betting/espn_season.py` + `run_gate.py` (`nba_gamelog` / `nhl_gamelog` / `ncaam_gamelog`).

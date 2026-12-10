@@ -20,6 +20,8 @@ from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
+from espn_season import dated_rs_rows, espn_season_year
+
 # Prefer durable agent store; also mirror into repo betting/out for PR/cloud visibility.
 STORE_CANDIDATES = [
     Path("/cursor/stores/self/betting"),
@@ -86,81 +88,93 @@ def search_player(name: str, league_hint: str | None = None) -> dict | None:
     return items[0]
 
 
-def nba_gamelog(aid: str) -> dict:
-    d = get(f"https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{aid}/gamelog")
+def _slate_cutoff(date_yyyymmdd: str) -> datetime:
+    """Forms must be games before slate tip window (noon ET that day)."""
+    y, m, d = int(date_yyyymmdd[:4]), int(date_yyyymmdd[4:6]), int(date_yyyymmdd[6:8])
+    return datetime(y, m, d, 12, 0, tzinfo=ET)
+
+
+def nba_gamelog(aid: str, *, season: int | None = None, before: datetime | None = None) -> dict:
+    """Current ESPN season RS only, dated oldest→newest, last 12.
+
+    LOCKED 2026-12-10: never default-gamelog prior season; never rows[:12] unsorted.
+    """
+    season = season or espn_season_year()
+    d = get(
+        f"https://site.web.api.espn.com/apis/common/v3/sports/basketball/nba/athletes/{aid}/gamelog?season={season}"
+    )
     names = d.get("names") or []
     missing = [c for c in NBA_CATS if c not in names]
-    idx = {c: names.index(c) for c in NBA_CATS if c in names}
-    rows = []
-    for st in d.get("seasonTypes", []):
-        label = st.get("displayName") or ""
-        if "pre" in label.lower():
-            continue
-        for cat in st.get("categories", []):
-            for ev in cat.get("events", []):
-                vals = ev.get("stats") or []
-                row = {"eventId": str(ev.get("eventId"))}
-                for c, i in idx.items():
-                    row[c] = vals[i] if i < len(vals) else "NOT_FETCHED"
-                rows.append(row)
-    return {"names": names, "missing_cats": missing, "rows": rows[:12], "n": len(rows)}
-
-
-def nhl_gamelog(aid: str) -> dict:
-    d = get(f"https://site.web.api.espn.com/apis/common/v3/sports/hockey/nhl/athletes/{aid}/gamelog")
-    names = [n.lower() for n in (d.get("names") or [])]
-    labels = [(n or "").lower() for n in (d.get("displayNames") or [])]
-    idx = None
-    if "shots" in names:
-        idx = names.index("shots")
-    else:
-        for i, lab in enumerate(labels):
-            if "shot" in lab:
-                idx = i
-                break
-    rows = []
-    for st in d.get("seasonTypes", []):
-        if "pre" in (st.get("displayName") or "").lower():
-            continue
-        for cat in st.get("categories", []):
-            for ev in cat.get("events", []):
-                vals = ev.get("stats") or []
-                if idx is not None and idx < len(vals):
-                    try:
-                        rows.append({"eventId": str(ev.get("eventId")), "shots": float(vals[idx])})
-                    except Exception:
-                        rows.append({"eventId": str(ev.get("eventId")), "shots": "NOT_FETCHED"})
+    rows, meta = dated_rs_rows(d, NBA_CATS, keep=12, before=before)
     return {
         "names": names,
-        "missing_cats": [] if idx is not None else ["shots"],
-        "rows": rows[:15],
-        "n": len(rows),
+        "missing_cats": missing,
+        "rows": rows,
+        "n": meta.get("n_unique", len(rows)),
+        "season": season,
+        "form_meta": meta,
     }
 
 
-def ncaam_gamelog(aid: str) -> dict:
-    """Current RS only (season=2027 => 2026-27). Empty early-season logs are OK."""
+def nhl_gamelog(aid: str, *, season: int | None = None, before: datetime | None = None) -> dict:
+    """Current ESPN season RS SOG rows, dated oldest→newest, last 15."""
+    season = season or espn_season_year()
     d = get(
-        f"https://site.web.api.espn.com/apis/common/v3/sports/basketball/mens-college-basketball/athletes/{aid}/gamelog?season=2027"
+        f"https://site.web.api.espn.com/apis/common/v3/sports/hockey/nhl/athletes/{aid}/gamelog?season={season}"
+    )
+    # Normalize shots into names[] for dated_rs_rows
+    d = dict(d)
+    names_raw = list(d.get("names") or [])
+    labels = list(d.get("displayNames") or [])
+    if "shots" not in names_raw:
+        src = names_raw or labels
+        norm = []
+        for lab in src:
+            if "shot" in (lab or "").lower() and "shot%" not in (lab or "").lower():
+                norm.append("shots")
+            else:
+                norm.append(lab)
+        d["names"] = norm
+    rows, meta = dated_rs_rows(d, ["shots"], keep=15, before=before)
+    has_shots = "shots" in (d.get("names") or []) or any(
+        r.get("shots") not in (None, "NOT_FETCHED") for r in rows
+    )
+    return {
+        "names": [n.lower() for n in (d.get("names") or [])],
+        "missing_cats": [] if has_shots else ["shots"],
+        "rows": rows,
+        "n": meta.get("n_unique", len(rows)),
+        "season": season,
+        "form_meta": meta,
+    }
+
+
+def ncaam_gamelog(aid: str, *, season: int | None = None, before: datetime | None = None) -> dict:
+    """Current RS only (dynamic ESPN season). Empty early-season logs are OK."""
+    season = season or espn_season_year()
+    d = get(
+        f"https://site.web.api.espn.com/apis/common/v3/sports/basketball/mens-college-basketball/athletes/{aid}/gamelog?season={season}"
     )
     names = d.get("names") or []
     if not names:
-        return {"names": [], "missing_cats": [], "rows": [], "n": 0, "skip": "empty_2026_27"}
+        return {
+            "names": [],
+            "missing_cats": [],
+            "rows": [],
+            "n": 0,
+            "season": season,
+            "skip": f"empty_{season}",
+        }
     missing = [c for c in NBA_CATS if c not in names]
-    idx = {c: names.index(c) for c in NBA_CATS if c in names}
-    rows = []
-    for st in d.get("seasonTypes", []):
-        label = st.get("displayName") or ""
-        if "pre" in label.lower():
-            continue
-        for cat in st.get("categories", []):
-            for ev in cat.get("events", []):
-                vals = ev.get("stats") or []
-                row = {"eventId": str(ev.get("eventId"))}
-                for c, i in idx.items():
-                    row[c] = vals[i] if i < len(vals) else "NOT_FETCHED"
-                rows.append(row)
-    return {"names": names, "missing_cats": missing, "rows": rows[:12], "n": len(rows)}
+    rows, meta = dated_rs_rows(d, NBA_CATS, keep=12, before=before)
+    return {
+        "names": names,
+        "missing_cats": missing,
+        "rows": rows,
+        "n": meta.get("n_unique", len(rows)),
+        "season": season,
+        "form_meta": meta,
+    }
 
 
 def parse_games(sb: dict, sport: str) -> list[dict]:
@@ -222,6 +236,9 @@ def main() -> int:
     args = ap.parse_args()
     date = args.date
     started = datetime.now(timezone.utc).isoformat()
+    season = espn_season_year(datetime.strptime(date, "%Y%m%d").replace(tzinfo=ET))
+    cutoff = _slate_cutoff(date)
+    print(f"GATE form season={season} cutoff={cutoff.isoformat()} (dated RS only)")
 
     failures: list[str] = []
     sports_present: dict[str, list] = {}
@@ -406,14 +423,15 @@ def main() -> int:
     def fetch_nba(item):
         name, aid, team = item
         try:
-            gl = nba_gamelog(aid)
+            gl = nba_gamelog(aid, season=season, before=cutoff)
             # No RS log yet / empty schema = deep bench skip, not slate FAIL
             if not gl.get("names"):
                 return name, {
                     "sport": "nba",
                     "athlete_id": aid,
                     "team": team,
-                    "source": f"espn:site.web.api/nba/athletes/{aid}/gamelog",
+                    "source": f"espn:site.web.api/nba/athletes/{aid}/gamelog?season={season}",
+                    "season": season,
                     "missing_cats": [],
                     "n_rs": 0,
                     "rows": [],
@@ -425,7 +443,9 @@ def main() -> int:
                 "sport": "nba",
                 "athlete_id": aid,
                 "team": team,
-                "source": f"espn:site.web.api/nba/athletes/{aid}/gamelog",
+                "source": f"espn:site.web.api/nba/athletes/{aid}/gamelog?season={season}",
+                "season": season,
+                "form_meta": gl.get("form_meta"),
                 "missing_cats": gl["missing_cats"],
                 "n_rs": gl["n"],
                 "rows": gl["rows"],
@@ -459,13 +479,13 @@ def main() -> int:
     def fetch_nhl(item):
         name, aid, team = item
         try:
-            gl = nhl_gamelog(aid)
+            gl = nhl_gamelog(aid, season=season, before=cutoff)
             if not gl.get("names") and gl.get("n", 0) == 0:
                 return name, {
                     "sport": "nhl",
                     "athlete_id": aid,
                     "team": team,
-                    "source": f"espn:site.web.api/nhl/athletes/{aid}/gamelog",
+                    "source": f"espn:site.web.api/nhl/athletes/{aid}/gamelog?season={season}",
                     "missing_cats": [],
                     "n_rs": 0,
                     "rows": [],
@@ -477,7 +497,9 @@ def main() -> int:
                 "sport": "nhl",
                 "athlete_id": aid,
                 "team": team,
-                "source": f"espn:site.web.api/nhl/athletes/{aid}/gamelog",
+                "source": f"espn:site.web.api/nhl/athletes/{aid}/gamelog?season={season}",
+                "season": season,
+                "form_meta": gl.get("form_meta"),
                 "missing_cats": gl["missing_cats"],
                 "n_rs": gl["n"],
                 "rows": gl["rows"],
@@ -510,13 +532,13 @@ def main() -> int:
     def fetch_ncaam(item):
         name, aid, team = item
         try:
-            gl = ncaam_gamelog(aid)
+            gl = ncaam_gamelog(aid, season=season, before=cutoff)
             if not gl.get("names") or gl.get("n", 0) == 0:
                 return name, {
                     "sport": "ncaam",
                     "athlete_id": aid,
                     "team": team,
-                    "source": f"espn:site.web.api/mbb/athletes/{aid}/gamelog?season=2027",
+                    "source": f"espn:site.web.api/mbb/athletes/{aid}/gamelog?season={season}",
                     "missing_cats": [],
                     "n_rs": 0,
                     "rows": [],
@@ -528,7 +550,9 @@ def main() -> int:
                 "sport": "ncaam",
                 "athlete_id": aid,
                 "team": team,
-                "source": f"espn:site.web.api/mbb/athletes/{aid}/gamelog?season=2027",
+                "source": f"espn:site.web.api/mbb/athletes/{aid}/gamelog?season={season}",
+                "season": season,
+                "form_meta": gl.get("form_meta"),
                 "missing_cats": gl["missing_cats"],
                 "n_rs": gl["n"],
                 "rows": gl["rows"],
@@ -609,6 +633,8 @@ def main() -> int:
     gate = {
         "status": status,
         "date": date,
+        "espn_season": season,
+        "form_cutoff_et": cutoff.isoformat(),
         "started_utc": started,
         "finished_utc": datetime.now(timezone.utc).isoformat(),
         "tz": "America/New_York",
@@ -634,7 +660,9 @@ def main() -> int:
             "No place card / weed / exhaustive without status=PASS",
             "Full NBA cats required: MIN/PTS/REB/AST/STL/BLK/TO/3P",
             "NCAAM gated: slate discovery + featured roster sheets (rank<=25 or |spread|<=12)",
-            "NCAAM early-season: empty 2026-27 logs OK; no prior-year as SAFE counting",
+            "NCAAM early-season: empty current-season logs OK; no prior-year as SAFE counting",
+            "L5/L10 = current ESPN season only, dated oldest→newest (LOCKED 2026-12-10)",
+            f"form_season={season} cutoff={cutoff.isoformat()}",
             "BANGERS board required in delivery after gate",
             "Weed cannot contradict from-scratch KEEP/PRIMARY",
             "Show athlete_id + source on every cited player",

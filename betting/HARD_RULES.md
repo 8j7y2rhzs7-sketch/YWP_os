@@ -466,3 +466,11 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 4. **Overs need PF+PF edge ≥+8 AND clear ≥5/7 for A**; else C 0.25–0.5u (user override sized).
 5. Castle-class **PTS > A+R**. Diversify families on CASH3 (soccer alone · NHL PL ≠ SOG2 · don’t stack 3 NCAAM overs).
 6. Win the day = separate 3-leg tickets across buckets, not one nuke.
+
+## Locked 2026-12-10 — CURRENT-SEASON DATED L5 (user catch on Sleeper 9-weed)
+**Incident:** Agent weeded Thu slip using **2025-26** / unsorted sheet tails. User L5 was right (LeBron/Joe/Zion clean). Wrong-season form is an accuracy failure equal to preseason mix.
+### Rules
+1. **Gate pull pins ESPN `?season=`** via `espn_season_year()` (Aug–Dec → year+1). Dec 2026 = **2027** (2026-27).
+2. **Rows are unique by eventId, sorted by `gameDate`, last N kept** (oldest→newest). Ban `rows[:12]` category-order slices.
+3. **Weed/PLACE L5 must print dates** (or be derived from dated sheets). If L5 contradicts user last-5 check, re-pull season before cutting.
+4. NCAAM already had season pin — NBA/NHL must match. Code: `betting/espn_season.py`, `betting/run_gate.py`.
