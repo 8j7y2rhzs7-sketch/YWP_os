@@ -1,36 +1,30 @@
-THURSDAY SLIP WEED — Sleeper 9-pick · 3:09 PM ET
-Fat ticket ~129x · MAX 3 lock · do NOT fire 9.
+THURSDAY SLIP WEED RECHECK — L5 dated 2026-27 · 3:11 PM ET
+User checked last 5 — CORRECT. Prior weed used wrong-season/stale order.
 
-SLIP (as shown):
-  1 LeBron O17.5 PTS
-  2 da Silva O11.5 PTS
-  3 Bane O19.5 PTS
-  4 Isaiah Joe O14.5 PTS
-  5 Coby White O19.5 PTS
-  6 Zion O21.5 PTS
-  7 MPJ O19.5 PTS
-  8 Scottie Barnes O27.5 PTS
-  9 Curry O24.5 PTS
+9-pick still BAN as fat (~130x). Max 3. But L5 grades flipped:
 
-GRADE (fresh sheets, not stale board L7):
-  KEEP  Zion O21.5 · L7 6/7 · L10 9/10 · last 22/29/25
-  KEEP  da Silva O11.5 · L7 6/7 · L10 8/10 · last 12/19/18 · Paolo OUT
-  CUT   LeBron O17.5 · L7 3/7 · last 8 + 13 · sale line is a trap
-  CUT   Joe O14.5 · L7 2/7 · last 2/12/8 · dead even below posted 16.5
-  CUT   White O19.5 · L7 3/7 · last 10/7
-  CUT   MPJ O19.5 · L7 2/7 · L10 4/10 · posted main 21.5 is 4/10
-  CUT   Bane O19.5 · L7 4/7 · last 15
-  CUT   Barnes O27.5 · high line · L7 ≤2/7 at 27.5 · usage ≠ 28 every night
-  CUT   Curry O24.5 · L7 ~2–3/7 · not A
+L5 (dated, newest last) vs slip lines:
+  Barnes O27.5   5/5 [31,34,41,39,54] cush+12.3 · HEATER / smash-band
+  LeBron O17.5   5/5 [23,25,21,20,28] cush+5.9  · sale floor · clean
+  Joe O14.5      5/5 [22,23,18,15,21] cush+5.3  · under posted 16.5 · Cade OUT
+  White O19.5    4/5 [11,37,32,25,20] cush+5.5  · one dud 11
+  da Silva O11.5 4/5 [16,22,9,23,14]  cush+5.3  · Paolo OUT
+  Zion O21.5     4/5 [25,25,34,18,29] cush+4.7  · cleanest non-smash cush
+  MPJ O19.5      4/5 [17,23,24,35,21] cush+4.5  · L10 only 5/10
+  Curry O24.5    4/5 [29,41,25,3,47]  cush+4.5  · 3-pt dud + gap · RISK
+  Bane O19.5     4/5 [21,7,27,22,20]  cush-0.1  · mean ≈ line · weakest KEEP
 
-TAP (max 3) — from THIS slip only 2 survive:
-  A2: Zion O21.5 + da Silva O11.5 + ??? 
+CUT from 3-leg spine (even if L5 ok):
+  Barnes O27.5 alone as A — smash heater, not floor
+  Curry — volatility / 3
+  Bane — flat cush
+  MPJ — thin L10
+  White — 11 cliff
 
-FILL 3rd from rebuild (not on slip):
-  BEST: Oubre O12.5 PTS (L10 9/10)  OR  AD O7.5 REB (L10 8/10)
+FINAL 3 (L5 recheck):
+  A2: LeBron O17.5 + Isaiah Joe O14.5 + Zion O21.5
+  A2b: LeBron O17.5 + Joe O14.5 + da Silva O11.5
+  A2c: Joe O14.5 + Zion O21.5 + da Silva O11.5  (no LeBron smash-sale)
 
-FINAL 3:
-  Zion O21.5 + da Silva O11.5 + Oubre O12.5
-  (alt glass): Zion O21.5 + da Silva O11.5 + AD O7.5 REB
-
-BAN: leave bonus on 9-leg 130x. Separate tickets only.
+Still: separate 3-leg only. Do NOT fire the 9.
+Oubre L5 only 3/5 — demote vs prior rebuild fill.

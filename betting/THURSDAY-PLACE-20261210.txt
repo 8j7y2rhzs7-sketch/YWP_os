@@ -2,8 +2,8 @@ THURSDAY PLACE — 20261210 · NBA REBUILD 12:28 PM ET
 FROM SCRATCH · Gate PASS 780/780 · quant_score ON · max 3 A/B/C
 Slate: NBA 13 · NHL 11 · NCAAM 19 · MIN@NE TNF · UEL
 
-SLIP WEED: user 9-pick ~130x → keep ONLY Zion + da Silva; cut LeBron/Joe/White/MPJ/Bane/Barnes/Curry.
-  3rd leg = Oubre O12.5 or AD O7.5 REB (not on that slip).
+SLIP WEED RECHECK (L5 2026-27 dated): prior cut was wrong-season. L5 keeps LeBron/Joe/Zion/da Silva/White;
+  still BAN 9-leg. Barnes=heater smash. Oubre L5 only 3/5 demoted.
 NBA REBUILD (killed Harden spine):
   Harden O18.5 L7=[12,19,20,28,21,51,14] → TWO unders + 51 outlier · BAN as A
   Powell O16.5 also soft (16/12 unders) → demote off A2 spine
@@ -37,8 +37,9 @@ NBA PROP A — REBUILT (posted · no Harden):
 CUT A: Harden O18.5 · Powell as spine · Hali O15.5 (cush+6.5 thin-n) · smash O9.5 stars · White O19.5 (two 11s)
 
 NBA FLOOR CASH3 (NEW):
-  A2: Zion O21.5 + da Silva O11.5 + Oubre O12.5 ← PRIMARY (slip survivors + best fill)
-  A2b: Zion O21.5 + AD O7.5 REB + Oubre O12.5   ← original rebuild (L10 8/8/9)
+  A2: LeBron O17.5 + Joe O14.5 + Zion O21.5     ← L5 RECHECK PRIMARY (5/5·5/5·4/5)
+  A2b: LeBron O17.5 + Joe O14.5 + da Silva O11.5
+  A2c: Joe O14.5 + Zion O21.5 + da Silva O11.5  ← no sale-smash LeBron
   A3: Zion O21.5 + AD O7.5 REB + da Silva O11.5 ← Paolo-out alt
   A4: Oubre O12.5 + da Silva O11.5 + Allen O11.5 ← no-star small
 
@@ -71,8 +72,8 @@ NCAAM: short ML ≤3.5 only · BAN ≥20.5
 
 ========== TAP ORDER (do these) ==========
 A1 AM SOCCER: JUV TT O0.5 + CRY TT O0.5 + Celtic TT O0.5
-A2 NBA: Zion O21.5 + da Silva O11.5 + Oubre O12.5
-A2b: Zion O21.5 + AD O7.5 REB + Oubre O12.5
+A2 NBA (L5 recheck): LeBron O17.5 + Joe O14.5 + Zion O21.5
+A2b: LeBron O17.5 + Joe O14.5 + da Silva O11.5
 B1 NHL: PIT +1.5 alone  |  C1 SOG2: Eichel O2.5 + Bertuzzi O1.5
 C2 Queta glass: Hart O4.5 REB + KAT O8.5 REB + WCJ O5.5 REB
 C3: NY@CHA OVER 208.5 HUNT
