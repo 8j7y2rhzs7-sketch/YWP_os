@@ -1,30 +1,17 @@
-THURSDAY SLIP WEED RECHECK — L5 dated 2026-27 · 3:11 PM ET
-User checked last 5 — CORRECT. Prior weed used wrong-season/stale order.
+THURSDAY SLIP REGRADE — Sleeper 9 · 3:13 PM ET
+GATE dated 2026-27 (season=2027) · max 3 · fat ~130x BAN
 
-9-pick still BAN as fat (~130x). Max 3. But L5 grades flipped:
+KEEP+ LeBron   O17.5 · L5 5/5 [23,25,21,20,28] cush+5.9 · smash-band sale
+KEEP+ Joe      O14.5 · L5 5/5 [22,23,18,15,21] cush+5.3 · under posted 16.5 · Cade OUT
+KEEP+ Barnes   O27.5 · L5 5/5 [31,34,41,39,54] cush+12.3 · HEATER — C/HUNT only not A
+KEEP  White    O19.5 · L5 4/5 [11,37,32,25,20] cush+5.5 · 11 cliff
+KEEP  da Silva O11.5 · L5 4/5 [16,22,9,23,14] cush+5.3 · Paolo OUT
+KEEP  Zion     O21.5 · L5 4/5 [25,25,34,18,29] cush+4.7 · cleanest non-smash
+KEEP  MPJ      O19.5 · L5 4/5 · L10 5/10 thin · posted 21.5
+KEEP  Curry    O24.5 · L5 4/5 · dud 3 spike
+LEAN  Bane     O19.5 · L5 4/5 cush-0.1 · dud 7 · weakest
 
-L5 (dated, newest last) vs slip lines:
-  Barnes O27.5   5/5 [31,34,41,39,54] cush+12.3 · HEATER / smash-band
-  LeBron O17.5   5/5 [23,25,21,20,28] cush+5.9  · sale floor · clean
-  Joe O14.5      5/5 [22,23,18,15,21] cush+5.3  · under posted 16.5 · Cade OUT
-  White O19.5    4/5 [11,37,32,25,20] cush+5.5  · one dud 11
-  da Silva O11.5 4/5 [16,22,9,23,14]  cush+5.3  · Paolo OUT
-  Zion O21.5     4/5 [25,25,34,18,29] cush+4.7  · cleanest non-smash cush
-  MPJ O19.5      4/5 [17,23,24,35,21] cush+4.5  · L10 only 5/10
-  Curry O24.5    4/5 [29,41,25,3,47]  cush+4.5  · 3-pt dud + gap · RISK
-  Bane O19.5     4/5 [21,7,27,22,20]  cush-0.1  · mean ≈ line · weakest KEEP
-
-CUT from 3-leg spine (even if L5 ok):
-  Barnes O27.5 alone as A — smash heater, not floor
-  Curry — volatility / 3
-  Bane — flat cush
-  MPJ — thin L10
-  White — 11 cliff
-
-FINAL 3 (L5 recheck):
-  A2: LeBron O17.5 + Isaiah Joe O14.5 + Zion O21.5
-  A2b: LeBron O17.5 + Joe O14.5 + da Silva O11.5
-  A2c: Joe O14.5 + Zion O21.5 + da Silva O11.5  (no LeBron smash-sale)
-
-Still: separate 3-leg only. Do NOT fire the 9.
-Oubre L5 only 3/5 — demote vs prior rebuild fill.
+FINAL 3: LeBron O17.5 + Joe O14.5 + Zion O21.5
+ALT:     LeBron O17.5 + Joe O14.5 + da Silva O11.5
+CUT off spine: Barnes heater · Curry · Bane · MPJ · White (11)
+BAN: fire the 9.

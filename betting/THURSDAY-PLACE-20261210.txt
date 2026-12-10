@@ -37,7 +37,7 @@ NBA PROP A — REBUILT (posted · no Harden):
 CUT A: Harden O18.5 · Powell as spine · Hali O15.5 (cush+6.5 thin-n) · smash O9.5 stars · White O19.5 (two 11s)
 
 NBA FLOOR CASH3 (NEW):
-  A2: LeBron O17.5 + Joe O14.5 + Zion O21.5     ← L5 RECHECK PRIMARY (5/5·5/5·4/5)
+  A2: LeBron O17.5 + Joe O14.5 + Zion O21.5     ← SLIP REGRADE PRIMARY
   A2b: LeBron O17.5 + Joe O14.5 + da Silva O11.5
   A2c: Joe O14.5 + Zion O21.5 + da Silva O11.5  ← no sale-smash LeBron
   A3: Zion O21.5 + AD O7.5 REB + da Silva O11.5 ← Paolo-out alt
@@ -72,7 +72,7 @@ NCAAM: short ML ≤3.5 only · BAN ≥20.5
 
 ========== TAP ORDER (do these) ==========
 A1 AM SOCCER: JUV TT O0.5 + CRY TT O0.5 + Celtic TT O0.5
-A2 NBA (L5 recheck): LeBron O17.5 + Joe O14.5 + Zion O21.5
+A2 NBA (slip regrade): LeBron O17.5 + Joe O14.5 + Zion O21.5
 A2b: LeBron O17.5 + Joe O14.5 + da Silva O11.5
 B1 NHL: PIT +1.5 alone  |  C1 SOG2: Eichel O2.5 + Bertuzzi O1.5
 C2 Queta glass: Hart O4.5 REB + KAT O8.5 REB + WCJ O5.5 REB
