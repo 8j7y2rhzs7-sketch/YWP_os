@@ -1,0 +1,51 @@
+FRIDAY PLACE — 20261211 · 12:26 PM ET
+FROM SCRATCH · Gate PASS 427/427 · quant_score ON · max 3
+Locks: dated L5 tail · no same-game PRIMARY pair · SOG=C · Wemby DTD tip
+Slate: NBA 1 (SA@BOS 8pm) · NHL 4 · NCAAM 17 · SEV/AUX soccer · no NFL
+
+========== OBVIOUS FROM DATA ==========
+SA@BOS O/U 214.5 · PF+PF 224.4 · edge +9.9 · clr6/7 → A TOTAL
+OUT/DTD: Kornet/Harris/Keldon OUT · Harper DTD · **Wemby DTD**
+Form fix: quant now uses vals[-7:] (was scoring stale heaters — PG O17.5 false A killed)
+
+========== A PRIMARY 40% ==========
+SOCCER TT O0.5 zeros0:
+  · SEV TT O0.5 · LaLiga SEV@ELC 3:00 · sc123
+  · AUX TT O0.5 · Ligue1 TOU@AUX 2:45 · sc123
+CASH2: SEV TT O0.5 + AUX TT O0.5
+
+NBA TOTALS A:
+  · OVER 214.5 SA@BOS alone (edge+9.9) — do NOT stack two SA@BOS props on same ticket
+
+NBA PROP A: none after dated L5 + DTD weed
+  BAN A: PG O17.5 (L5 1/5) · Vassell soft REB · Castle O19.5 (L5 3/5) · Harper DTD · Wemby until ACTIVE
+
+========== B STRUCTURAL 25% ==========
+  · NYI +1.5 vs CAR (−395) · BEST B
+  · TENN ML (−2.5) @ PUR · short · small
+  · WYO ML (−1.5) @ CSU · small
+  · SA ML only if Wemby ACTIVE tip
+  · CGY +1.5 vs PHI · weak → C RISK only
+BAN: ≥20.5 NCAAM covers (NCSU −23.5 etc)
+
+========== C HUNT 20% ==========
+QUETA zone (0.5u · not lone A):
+  · Queta O9.5 PTS [posted] · L5 4/5 · C Q
+  · Tatum O4.5/O5.5 REB · Queta-band
+SOG2 (separate ticket ≤2):
+  · Backlund O1.5 SOG [posted] · L5 4/5
+  · Barzal O1.5 SOG [posted] · L5 4/5
+  CUT Panarin O2.5 spine (L5 2/5)
+NCAAM: OVER 137.5 ARMY@COLU edge+11.1 HUNT small
+Wemby script: if OUT → Castle/Fox usage HUNT · if IN → posted floor C only
+
+========== TAP ORDER ==========
+A1: SEV TT O0.5 + AUX TT O0.5
+A2: OVER 214.5 SA@BOS alone
+B1: NYI +1.5 alone
+C1: Backlund O1.5 + Barzal O1.5
+C2: Queta O9.5 PTS small · tip Wemby before SA props
+
+========== BAN ==========
+  same-game dual PRIMARY · PG O17.5 A · fat tickets · 3rd SOG · blank TT
+  Wemby props until ACTIVE · ≥20.5 covers · pyramid after a miss

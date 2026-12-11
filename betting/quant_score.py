@@ -74,10 +74,15 @@ def quant_score(
     structural: bool = False,
     force_hunt: bool = False,
 ) -> QuantResult:
-    """Score one posted-line candidate. vals = most-recent-first L7+ window."""
+    """Score one posted-line candidate.
+
+    vals / minutes / season are **oldest→newest** (gate dated order, LOCKED 2026-12-11).
+    L7/L5 = the **tail** (most recent). Prior bug used vals[:7] and graded stale games
+    as live form (Paul George O17.5 false A on 12/11).
+    """
     vals = [float(v) for v in vals if v is not None]
     season = [float(v) for v in (season or vals) if v is not None]
-    l7 = vals[:7]
+    l7 = vals[-7:]
     n = len(l7)
     if n < 5:
         return QuantResult(
@@ -107,10 +112,12 @@ def quant_score(
     by1 = by1_n / n
 
     if minutes:
-        cliff = sum(1 for m in minutes[:10] if m is not None and m < 22) / max(1, len(minutes[:10]))
+        recent_m = [m for m in minutes[-10:] if m is not None]
+        cliff = sum(1 for m in recent_m if m < 22) / max(1, len(recent_m))
     else:
-        # NHL / soccer proxy: blank rate in season
-        cliff = sum(1 for v in season[:10] if v <= 0) / max(1, len(season[:10]))
+        # NHL / soccer proxy: blank rate in recent season window
+        recent_s = season[-10:]
+        cliff = sum(1 for v in recent_s if v <= 0) / max(1, len(recent_s))
 
     mkt_u = market.upper()
     hook = False

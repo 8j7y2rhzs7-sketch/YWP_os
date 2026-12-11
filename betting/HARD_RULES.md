@@ -482,3 +482,7 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 2. **L5 5/5 ≠ cash.** Sale floors / OUT-usage narratives still need blowout + matchup humility; size down or split.
 3. **SOG2 stays C** — blanks and by-1 are the product (Bertuzzi 0 / Eichel 2).
 4. When props are L5-heater/sale spikes, **prefer B structural** (MIN ML / Maye-out class) as the day-anchor.
+
+
+## Locked 2026-12-11 — QUANT TAIL = RECENT (form order bug)
+**Incident:** `quant_score` used `vals[:7]` while gate sheets are oldest→newest → Paul George O17.5 false A (stale heater). Fix: L7/L5 = `vals[-7:]` / dated tail only.

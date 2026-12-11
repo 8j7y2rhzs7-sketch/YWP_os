@@ -70,3 +70,5 @@ When updated data forces a change: write `WHAT-WE-NEED-YYYYMMDD.md` (or amend), 
     - Never `rows[:12]` from unsorted category walk.  
     - Print L5 with dates when weeding a user slip.  
     - Code: `betting/espn_season.py` + `run_gate.py` (`nba_gamelog` / `nhl_gamelog` / `ncaam_gamelog`).
+
+16. **Quant L7 = tail (LOCKED 2026-12-11).** `quant_score` reads `vals[-7:]` on oldest→newest sheets. Using `vals[:7]` graded stale heaters as live (Paul George O17.5 false A). Stress callers must not reverse form into most-recent-first.
