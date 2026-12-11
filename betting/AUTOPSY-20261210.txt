@@ -9,6 +9,14 @@ SOG2: Bertuzzi O1.5 → 0 MISS · Eichel O2.5 → 2 MISS (by-1)
 TNF: MIN ML → MIN 10–9 HIT · OVER 39.5 → 19 MISS · Jones O35.5 rush → 34 MISS by-1
 NHL B: PIT+1.5 → lost 0–2 MISS · SEA+1.5 → lost 3–6 MISS
 
+UNDER FLIPS (user catch 12/11 — several misses were the wrong side)
+  LeBron O17.5 → 12  ⇒  U17.5 would HIT
+  Joe O14.5 → 12      ⇒  U14.5 would HIT
+  Bertuzzi O1.5 → 0   ⇒  U1.5 would HIT
+  Eichel O2.5 → 2     ⇒  U2.5 would HIT
+  TNF OVER 39.5 → 19  ⇒  UNDER 39.5 would HIT
+  (sides/PL not O/U — PIT/SEA PL separate)
+
 WHY IT LOOKED HORRIBLE
 1. L5 OVERFIT. LeBron/Joe were KEEP+ 5/5 after the season-date fix — both printed 12.
    Recent form ≠ tonight. Sale line + Cade-out narrative felt obvious and failed.
@@ -16,9 +24,12 @@ WHY IT LOOKED HORRIBLE
 3. SOG BY-1 / BLANK. Eichel 2 (miss O2.5 by 1) · Bertuzzi 0. Why SOG≠A.
 4. CONFIDENCE UP after fixing wrong-season L5. Correct data, wrong sizing of certainty.
 5. TNF MIN ML was the structural hit (Maye-out). If the day was bet on NBA2/SOG2, that hit didn’t save it.
+6. OVERS-ONLY BIAS. Analysis defaulted to O on props/totals. When form/script leans cold
+   (blowout, backup QB, soft SOG), UNDER must be scored and can be the better side.
 
 LOCKS FROM THIS NIGHT
 1. Never make the only ticket two PRIMARY legs on the same NBA game.
 2. L5 5/5 still needs script check — sale floors can dud with full minutes.
 3. SOG2 stays C — by-1 is the product. Don’t pyramid after.
 4. Size B structural (MIN ML class) when A props are L5-heater / sale spikes.
+5. EVERY prop + total: score OVER and UNDER; board the clearer side (soft U w/o cush = CUT).

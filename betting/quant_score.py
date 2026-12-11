@@ -73,13 +73,21 @@ def quant_score(
     zeros_l5: Optional[int] = None,
     structural: bool = False,
     force_hunt: bool = False,
+    side: str = "OVER",
 ) -> QuantResult:
     """Score one posted-line candidate.
 
     vals / minutes / season are **oldest→newest** (gate dated order, LOCKED 2026-12-11).
     L7/L5 = the **tail** (most recent). Prior bug used vals[:7] and graded stale games
     as live form (Paul George O17.5 false A on 12/11).
+
+    side = OVER | UNDER (LOCKED 2026-12-11 — lost parlays flipped). Always score both
+    sides on props/totals; pick the clearer side. Soft UNDER without cushion = CUT.
     """
+    side_u = (side or "OVER").upper().strip()
+    if side_u not in ("OVER", "UNDER"):
+        side_u = "OVER"
+
     vals = [float(v) for v in vals if v is not None]
     season = [float(v) for v in (season or vals) if v is not None]
     l7 = vals[-7:]
@@ -104,11 +112,19 @@ def quant_score(
             edge=edge,
         )
 
-    hits = sum(1 for v in l7 if v > line)
+    mean7 = _safe_mean(l7)
+    if side_u == "UNDER":
+        # UNDER clears when print is strictly below the line
+        hits = sum(1 for v in l7 if v < line)
+        cush = line - mean7
+        # by-1: print at/just over line (miss under by ≤1)
+        by1_n = sum(1 for v in l7 if line <= v < (line + 1.0))
+    else:
+        hits = sum(1 for v in l7 if v > line)
+        cush = mean7 - line
+        # by-1: print at floor or miss by ≤1 (classic Queta/Wells/Castle A+R kill)
+        by1_n = sum(1 for v in l7 if (line - 1.0) < v <= line)
     clear7 = hits / n
-    cush = _safe_mean(l7) - line
-    # by-1: print at floor or miss by ≤1 (classic Queta/Wells/Castle A+R kill)
-    by1_n = sum(1 for v in l7 if (line - 1.0) < v <= line)
     by1 = by1_n / n
 
     if minutes:
@@ -120,6 +136,7 @@ def quant_score(
         cliff = sum(1 for v in recent_s if v <= 0) / max(1, len(recent_s))
 
     mkt_u = market.upper()
+    is_game_total = mkt_u in ("OVER", "UNDER")
     hook = False
     if "AST" in mkt_u and line <= 3.5:
         hook = True
@@ -140,31 +157,45 @@ def quant_score(
         for k in ("PTS", "REB", "AST", "3PT", "STL", "BLK", "SOG", "A+R", "PASS", "RUSH", "REC")
     )
     # smash = dead-juice floor (huge cush). Full 7/7 or cush>4.8 on props.
+    # Applies to BOTH sides — U24.5 on a 5-ppg bench is not a hunt, it's noise.
     smash = prop_like and ((cush > 4.8 and hits == n) or (cush > 6.0 and hits >= 6))
     queta = prop_like and (2.0 <= cush <= 3.5) and (hits >= 6) and (not smash)
+
+    # Soft UNDER without real cushion = skip (not an identity play)
+    if side_u == "UNDER" and prop_like and cush < 1.0:
+        force_hunt = True
+        if clear7 < (5 / 7):
+            smash = False
+            queta = False
 
     score = 100.0 * clear7 + 12.0 * cush - 35.0 * by1 - 20.0 * cliff - (25.0 if hook else 0.0)
     if queta:
         score += 18.0
     if smash:
         score -= 30.0
+        # absurd soft unders (cush≥8) are CUT — not C HUNT noise
+        if side_u == "UNDER" and cush >= 8.0:
+            score -= 80.0
     if edge is not None:
         score += max(-20.0, min(20.0, 2.0 * edge))
-        # hard totals lock: < +8 cannot be A spine
-        if edge < 8 and "OVER" in mkt_u:
+        # hard totals lock: < +8 cannot be A spine (OVER or UNDER)
+        if is_game_total and edge < 8:
             force_hunt = True
-        if edge >= 8 and "OVER" in mkt_u and clear7 >= 0.8:
+        if is_game_total and edge >= 8 and clear7 >= 0.8:
             score += 10.0
 
-    # soccer TT hard lock
+    # soccer TT hard lock (OVER only — TT under is not A spine)
     if is_soccer_tt:
-        z = zeros_l5 if zeros_l5 is not None else sum(1 for v in l7[:5] if v <= 0)
+        z = zeros_l5 if zeros_l5 is not None else sum(1 for v in l7[-5:] if v <= 0)
+        if side_u == "UNDER":
+            force_hunt = True
+            score -= 20.0
         if line > 0.5:
             force_hunt = True  # O1.5 = HUNT only
             score -= 8.0
         if z >= 1 and line <= 0.5:
             score -= 40.0  # blank risk on PRIMARY TT
-        if z == 0 and line <= 0.5 and hits >= 5:
+        if z == 0 and line <= 0.5 and hits >= 5 and side_u == "OVER":
             score += 12.0
 
     # tier assignment
@@ -180,7 +211,7 @@ def quant_score(
         and not hook
         and not smash
         and not force_hunt
-        and (not is_soccer_tt or (line <= 0.5 and (zeros_l5 or 0) == 0))
+        and (not is_soccer_tt or (line <= 0.5 and (zeros_l5 or 0) == 0 and side_u == "OVER"))
     ):
         tier, unit = "A", 1.25
     elif score >= 70 and by1 <= 0.35:
@@ -203,14 +234,24 @@ def quant_score(
         tier, unit = "C", 0.5
 
     # Totals with edge≥+8 can stay A only if clear≥5/7 (not 4/7 thin)
-    if tier == "A" and edge is not None and "OVER" in mkt_u and clear7 < (5 / 7):
+    if tier == "A" and edge is not None and is_game_total and clear7 < (5 / 7):
         tier, unit = "C", 0.4
+
+    # Soft UNDER props never A identity (need real cush + clear; still HUNT OK)
+    if side_u == "UNDER" and prop_like and tier == "A":
+        if cush < 2.0 or clear7 < (6 / 7):
+            tier, unit = "C", 0.5
+
+    # Dead-juice smash UNDER (U24.5 on bench) = CUT, not hunt filler
+    if side_u == "UNDER" and prop_like and smash and cush >= 8.0:
+        tier, unit = "CUT", 0.0
 
     # NHL SOG never PRIMARY (PLACE-SYSTEM: SOG2 separate ≤2, never on A)
     if "SOG" in mkt_u and tier == "A":
         tier, unit = "C", 0.5
 
     why_bits = [
+        f"side={side_u[0]}",
         f"clr{hits}/{n}",
         f"cush{cush:+.1f}",
         f"by1={by1:.0%}",
@@ -225,9 +266,15 @@ def quant_score(
     if zeros_l5 is not None:
         why_bits.append(f"zL5={zeros_l5}")
 
+    out_market = market
+    if prop_like and side_u == "UNDER" and not str(market).upper().startswith("U"):
+        out_market = f"U {market}"
+    elif is_game_total:
+        out_market = side_u
+
     return QuantResult(
         pick=pick,
-        market=market,
+        market=out_market,
         line=float(line),
         score=round(score, 2),
         clear7=round(clear7, 3),
@@ -243,6 +290,44 @@ def quant_score(
         vals_l7=l7,
         edge=edge,
     )
+
+
+def best_ou_side(**kwargs) -> QuantResult:
+    """Score OVER and UNDER on the same line; return the clearer side.
+
+    Callers must not default to OVER. Autopsy 12/10: LeBron/Joe/Bertuzzi/Eichel
+    and TNF O39.5 all printed under the line — overs-only analysis missed the flip.
+    """
+    pick_base = kwargs.pop("pick", "")
+    line = kwargs.get("line")
+    edge = kwargs.get("edge")
+    market = str(kwargs.get("market", "")).upper()
+
+    over_pick = pick_base
+    under_pick = pick_base
+    if line is not None and f" O{line} " in pick_base:
+        under_pick = pick_base.replace(f" O{line} ", f" U{line} ", 1)
+    elif pick_base.startswith("OVER "):
+        under_pick = "UNDER " + pick_base[len("OVER ") :]
+    elif line is not None and f" U{line} " in pick_base:
+        over_pick = pick_base.replace(f" U{line} ", f" O{line} ", 1)
+    elif pick_base.startswith("UNDER "):
+        over_pick = "OVER " + pick_base[len("UNDER ") :]
+
+    kw_o = dict(kwargs)
+    kw_u = dict(kwargs)
+    if edge is not None and market in ("OVER", "UNDER"):
+        # edge arg is always OVER-signed (pfpf - ou). Flip for UNDER.
+        kw_o["market"] = "OVER"
+        kw_o["edge"] = float(edge)
+        kw_u["market"] = "UNDER"
+        kw_u["edge"] = -float(edge)
+
+    q_o = quant_score(pick=over_pick, side="OVER", **kw_o)
+    q_u = quant_score(pick=under_pick, side="UNDER", **kw_u)
+    if (q_u.score, q_u.clear7, q_u.cush) > (q_o.score, q_o.clear7, q_o.cush):
+        return q_u
+    return q_o
 
 
 def portfolio_risk(legs: list[QuantResult]) -> dict:

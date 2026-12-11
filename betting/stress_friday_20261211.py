@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
-"""Friday 2026-12-10 — from-scratch full slate. Gate PASS required.
-NBA 13 · NHL 11 · NCAAM 19 · NFL TNF · UEL soccer.
-quant_score → PLACE A–E · max 3 · autopsy locks ON (12/10: no same-game PRIMARY pair · L5≠cash · SOG=C).
+"""Friday 2026-12-11 — from-scratch full slate. Gate PASS required.
+NBA 1 · NHL 4 · NCAAM 17 · SEV/AUX soccer · no NFL.
+quant_score → PLACE A–E · max 3 · autopsy locks ON
+(12/10 same-game · L5≠cash · SOG=C · 12/11 both-side O/U).
 """
 from __future__ import annotations
 
@@ -14,7 +15,7 @@ from pathlib import Path
 from statistics import mean
 from zoneinfo import ZoneInfo
 
-from quant_score import QuantResult, build_cash3, portfolio_risk, quant_score
+from quant_score import QuantResult, best_ou_side, build_cash3, portfolio_risk, quant_score
 
 ET = ZoneInfo("America/New_York")
 STAMP = "20261211"
@@ -247,16 +248,17 @@ def nba_board(sheets, posted):
         if ou is not None and a_form and h_form:
             pfpf = mean(r["pf"] for r in a_form) + mean(r["pf"] for r in h_form)
             edge = pfpf - float(ou)
-            side = "OVER" if edge >= 0 else "UNDER"
             combo = []
             for i in range(min(7, len(a_form), len(h_form))):
                 combo.append(a_form[-(i + 1)]["pf"] + h_form[-(i + 1)]["pf"])
-            q = quant_score(
-                pick=f"{side} {ou} · {aa}@{ha} (PF+PF={pfpf:.1f} edge{edge:+.1f})",
-                market=side,
+            # both sides — do not default OVER (TNF O39.5 autopsy)
+            combo_vals = list(reversed(combo)) if combo else [pfpf] * 7  # oldest→newest
+            q = best_ou_side(
+                pick=f"OVER {ou} · {aa}@{ha} (PF+PF={pfpf:.1f} edge{edge:+.1f})",
+                market="OVER",
                 line=float(ou),
-                vals=combo if len(combo) >= 5 else [pfpf] * 7,
-                edge=edge if side == "OVER" else -edge,
+                vals=combo_vals if len(combo_vals) >= 5 else [pfpf] * 7,
+                edge=edge,
                 force_hunt=(abs(edge) < 8),
             )
             scored.append(q)
@@ -321,7 +323,8 @@ def nba_board(sheets, posted):
                         lines.append(L)
                 for line in lines:
                     is_posted = posted_line is not None and abs(line - posted_line) < 0.01
-                    q = quant_score(
+                    # LOCKED 12/11: score BOTH sides — lost parlays often needed UNDER
+                    q = best_ou_side(
                         pick=f"{name} ({s['team']}) O{line} {stat} · {aa}@{ha}"
                         + (" [posted]" if is_posted else ""),
                         market=stat,
@@ -331,14 +334,16 @@ def nba_board(sheets, posted):
                         minutes=mins,
                         force_hunt=(stat in ("3PT", "STL") and line <= 1.5),
                     )
-                    # prefer posted in ranking later
                     scored.append(q)
                     if q.tier in ("A", "B", "C", "D") and q.score >= 60:
                         props.append(q)
-        # best per player+stat
+        # best per player+stat (O or U — whichever won best_ou_side)
         best = {}
         for q in sorted(props, key=lambda x: (-(1 if "[posted]" in x.pick else 0), -x.score, x.by1)):
-            key = (q.pick.split(" O")[0], q.market)
+            head = q.pick.split(" · ")[0]
+            # strip O/U line token → player key
+            key_name = head.split(" O")[0].split(" U")[0]
+            key = (key_name, q.market.replace("U ", ""))
             if key not in best:
                 best[key] = q
         top = sorted(best.values(), key=lambda x: -x.score)[:14]
@@ -427,7 +432,7 @@ def nhl_board(sheets, posted):
             vals = [v for v in vals if v is not None]
             if len(vals) < 5:
                 continue
-            if mean(vals[:7]) >= 12:
+            if mean(vals[-7:]) >= 12:
                 continue  # goalie SF
             posted_line = posted_sog.get(name.lower())
             lines = ([posted_line] if posted_line is not None else []) + [
@@ -435,22 +440,23 @@ def nhl_board(sheets, posted):
             ]
             for line in lines:
                 is_posted = posted_line is not None and abs(line - posted_line) < 0.01
-                q = quant_score(
+                tail = vals[-7:]
+                q = best_ou_side(
                     pick=f"{name} ({s['team']}) O{line} SOG" + (" [posted]" if is_posted else ""),
                     market="SOG",
                     line=line,
                     vals=vals,
                     season=vals,
                     force_hunt=(line <= 1.5 and not is_posted)
-                    or (is_posted and line >= 2.5 and sum(v > line for v in vals[:7]) < 6),
+                    or (is_posted and line >= 2.5 and sum(v > line for v in tail) < 6),
                 )
                 scored.append(q)
                 if q.tier != "CUT":
                     sog_best.append(q)
-        # dedupe player
+        # dedupe player (O or U)
         seen, top = set(), []
         for q in sorted(sog_best, key=lambda x: (0 if "[posted]" in x.pick else 1, -x.score)):
-            key = q.pick.split(" O")[0]
+            key = q.pick.split(" O")[0].split(" U")[0]
             if key in seen:
                 continue
             seen.add(key)
@@ -490,14 +496,14 @@ def ncaam_board(sheets):
         if ou is not None and a_form and h_form:
             pfpf = mean(r["pf"] for r in a_form) + mean(r["pf"] for r in h_form)
             edge = pfpf - float(ou)
-            side = "OVER" if edge >= 0 else "UNDER"
             combo = [a_form[-(i + 1)]["pf"] + h_form[-(i + 1)]["pf"] for i in range(min(7, len(a_form), len(h_form)))]
-            q = quant_score(
-                pick=f"{side} {ou} · {aa}@{ha} (PF+PF={pfpf:.1f} edge{edge:+.1f})",
-                market=side,
+            combo_vals = list(reversed(combo)) if combo else [pfpf] * 7
+            q = best_ou_side(
+                pick=f"OVER {ou} · {aa}@{ha} (PF+PF={pfpf:.1f} edge{edge:+.1f})",
+                market="OVER",
                 line=float(ou),
-                vals=combo if len(combo) >= 5 else [pfpf] * 7,
-                edge=edge if side == "OVER" else -edge,
+                vals=combo_vals if len(combo_vals) >= 5 else [pfpf] * 7,
+                edge=edge,
                 force_hunt=(abs(edge) < 8),
             )
             scored.append(q)
@@ -555,14 +561,14 @@ def nfl_board(sheets, posted):
         if ou and a_form and h_form:
             pfpf = mean(r["pf"] for r in a_form) + mean(r["pf"] for r in h_form)
             edge = pfpf - float(ou)
-            side = "OVER" if edge >= 0 else "UNDER"
             combo = [a_form[-(i + 1)]["pf"] + h_form[-(i + 1)]["pf"] for i in range(min(7, len(a_form), len(h_form)))]
-            q = quant_score(
-                pick=f"{side} {ou} · {aa}@{ha} TNF (PF+PF={pfpf:.1f} edge{edge:+.1f})",
-                market=side,
+            combo_vals = list(reversed(combo)) if combo else [pfpf] * 7
+            q = best_ou_side(
+                pick=f"OVER {ou} · {aa}@{ha} TNF (PF+PF={pfpf:.1f} edge{edge:+.1f})",
+                market="OVER",
                 line=float(ou),
-                vals=combo if len(combo) >= 5 else [pfpf] * 7,
-                edge=edge if side == "OVER" else -edge,
+                vals=combo_vals if len(combo_vals) >= 5 else [pfpf] * 7,
+                edge=edge,
                 force_hunt=(abs(edge) < 8),
             )
             scored.append(q)
@@ -621,7 +627,7 @@ def nfl_board(sheets, posted):
                         break
                 use_lines = ([pst] if pst is not None else []) + [L for L in floors if pst is None or abs(L - pst) > 0.01]
                 for line in use_lines:
-                    q = quant_score(
+                    q = best_ou_side(
                         pick=f"{name} ({s['team']}) O{line} {market} · {aa}@{ha}"
                         + (" [posted]" if pst is not None and abs(line - pst) < 0.01 else ""),
                         market=market,
@@ -634,7 +640,7 @@ def nfl_board(sheets, posted):
                         props.append(q)
         best = {}
         for q in sorted(props, key=lambda x: -x.score):
-            key = (q.pick.split(" O")[0], q.market)
+            key = (q.pick.split(" O")[0].split(" U")[0], q.market.replace("U ", ""))
             if key not in best:
                 best[key] = q
         top = sorted(best.values(), key=lambda x: -x.score)[:12]
@@ -679,9 +685,9 @@ def main():
     # ---------- BOARD ----------
     lines = []
     lines.append(f"FRIDAY FULL QUANT — {STAMP} · {now}")
-    lines.append("FROM SCRATCH · Gate PASS · NBA 13 · NHL 11 · NCAAM 19 · NFL TNF · UEL")
+    lines.append("FROM SCRATCH · Gate PASS · both-side O/U ON · light slate")
     lines.append("quant_score = 100*clear7 + 12*cush − 35*by1 − 20*cliff − 25*hook + 18*queta − 30*smash + 2*edge")
-    lines.append("Locks: max 3 · soccer A=TT O0.5 zeros0 · overs edge≥+8 · Queta/by-1→C · SOG≠A · PTS>A+R")
+    lines.append("Locks: max 3 · soccer A=TT O0.5 zeros0 · BOTH O/U · edge≥+8 · Queta/by-1→C · SOG≠A · PTS>A+R")
     lines.append(f"SCORED {len(all_scored)} · A={len(by_tier['A'])} B={len(by_tier['B'])} C={len(by_tier['C'])} D={len(by_tier['D'])} E={len(by_tier['E'])} CUT={len(by_tier['CUT'])}")
     lines.append("")
 
@@ -804,12 +810,31 @@ def main():
         key=lambda x: -x.score,
     )
 
+    under_flips = sorted(
+        [
+            q
+            for q in all_scored
+            if q.tier in ("A", "B", "C", "D")
+            and (" U" in q.pick.split(" · ")[0] or q.pick.startswith("UNDER "))
+            and "[posted]" in q.pick
+            and not q.smash
+        ],
+        key=lambda x: -x.score,
+    )
+
     place = []
     place.append(f"FRIDAY PLACE — {STAMP} · {now}")
-    place.append("FROM SCRATCH · quant_score → PLACE · max 3 · Gate PASS 780/780")
-    place.append("Slate: NBA 13 · NHL 11 · NCAAM 19 · MIN@NE TNF · UEL AM")
+    place.append("FROM SCRATCH · quant_score → PLACE · max 3 · Gate PASS · BOTH-SIDE O/U ON")
+    place.append("Locks: dated L5 tail · no same-game PRIMARY · SOG=C · unders scored")
     place.append("")
 
+    place.append("========== UNDER FLIPS (posted · UNDER beat OVER) ==========")
+    for q in under_flips[:12]:
+        place.append(f"  · [{q.tier}] {q.pick} · {q.why}")
+    if not under_flips:
+        place.append("  · (none posted — overs won both-side)")
+
+    place.append("")
     place.append("========== A PRIMARY 40% (floors · 1–1.5u · max 3) ==========")
     place.append("SOCCER TT O0.5 (zeros0 · AM first):")
     for q in soccer_a[:12]:
@@ -832,10 +857,10 @@ def main():
     place.append("CASH3 SOCCER:")
     for i, (chk, risk) in enumerate(s_tickets[:3], 1):
         place.append(f"  S{i}: " + " + ".join(c.pick.split(" · ")[0] for c in chk) + f"  [joint={risk['joint_clear_proxy']}]")
-    place.append("NBA TOTALS A (PF+PF edge≥+8 · clear≥5/7):")
+    place.append("NBA TOTALS A (PF+PF edge≥+8 · clear≥5/7 · both-side winner):")
     for q in nba_totals[:8]:
         place.append(f"  · {q.pick} · {q.why}")
-    place.append("NBA PROP A (posted preferred · non-smash):")
+    place.append("NBA PROP A (posted preferred · non-smash · O or U):")
     for q in (nba_props_a or nba_props_any)[:12]:
         place.append(f"  · {q.pick} · {q.why}")
 
@@ -856,15 +881,17 @@ def main():
     place.append("QUETA PAY-ZONE (never A spine alone):")
     for q in queta[:10]:
         place.append(f"  · {q.pick} · {q.why}")
-    place.append("SOG2 SEPARATE ≤2 (posted preferred):")
+    place.append("SOG2 SEPARATE ≤2 (posted preferred · O or U):")
     for q in sog_best[:10]:
         place.append(f"  · [{q.tier}] {q.pick} · {q.why}")
     place.append("NFL TNF props:")
     for q in nfl_props[:8]:
         place.append(f"  · {q.pick} · {q.why}")
-    place.append("OTHER HUNT:")
+    place.append("OTHER HUNT (no smash-U noise):")
     for q in by_tier["C"][:15]:
         if q in queta or "SOG" in q.pick or "TT O1.5" in q.pick:
+            continue
+        if q.smash:
             continue
         place.append(f"  · {q.pick} · {q.why}")
 
@@ -915,6 +942,7 @@ def main():
     place.append("========== BAN ==========")
     place.append("  blank TT · O1.5 as A · form ML as A · goalie SOG · 3rd SOG · ≥20.5 NCAAM cover")
     place.append("  7–14 SGPMAX · Queta as lone A · AST/3PT hooks · overs edge<+8 as A · same-game dual TT")
+    place.append("  overs-only analysis · smash U24.5 bench unders · soft U cush<+1 as identity")
     place.append("  Win day = separate 3-leg tickets. Do NOT pyramid after a miss.")
 
     PLACE.write_text("\n".join(place) + "\n")

@@ -486,3 +486,12 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 
 ## Locked 2026-12-11 — QUANT TAIL = RECENT (form order bug)
 **Incident:** `quant_score` used `vals[:7]` while gate sheets are oldest→newest → Paul George O17.5 false A (stale heater). Fix: L7/L5 = `vals[-7:]` / dated tail only.
+
+## Locked 2026-12-11 — BOTH-SIDE O/U (user: lost parlays needed unders)
+**Incident:** Thu misses printed under the line — LeBron 12 vs O17.5, Joe 12 vs O14.5, Bertuzzi 0 vs O1.5, Eichel 2 vs O2.5, TNF 19 vs O39.5. Overs-only analysis never graded the flip.
+### Rules
+1. **Every prop + every total:** score OVER **and** UNDER (`best_ou_side`); board the clearer side.
+2. **Soft UNDER without cushion = CUT** (cush <+1.0). UNDER is not automatic revenge — it needs clear + cush like overs.
+3. UNDER props are **not A identity** unless cush ≥+2.0 and clear ≥6/7; else C HUNT max.
+4. Backup-QB / blowout / cold-script spots: explicitly ask “is UNDER the play?” before locking an over hunt.
+5. Code: `betting/quant_score.py` (`side=`, `best_ou_side`).

@@ -72,3 +72,9 @@ When updated data forces a change: write `WHAT-WE-NEED-YYYYMMDD.md` (or amend), 
     - Code: `betting/espn_season.py` + `run_gate.py` (`nba_gamelog` / `nhl_gamelog` / `ncaam_gamelog`).
 
 16. **Quant L7 = tail (LOCKED 2026-12-11).** `quant_score` reads `vals[-7:]` on oldest→newest sheets. Using `vals[:7]` graded stale heaters as live (Paul George O17.5 false A). Stress callers must not reverse form into most-recent-first.
+
+17. **Both-side O/U (LOCKED 2026-12-11 — user).** Lost parlays often needed the **UNDER**, not a worse over. Every posted prop and every game total must run `best_ou_side` (OVER + UNDER) before PLACE.
+    - Board the clearer side (score / clear / cush). Do not default OVER.
+    - Soft UNDER without cushion (≥+1.0 cush, preferably ≥+2.0 for A) = CUT / not identity.
+    - Autopsy 12/10 flips that would have cashed: LeBron U17.5 · Joe U14.5 · Bertuzzi U1.5 · Eichel U2.5 · TNF UNDER 39.5.
+    - Code: `quant_score(side=)` + `best_ou_side()` in `betting/quant_score.py`; stress boards call it on props/SOG/totals.

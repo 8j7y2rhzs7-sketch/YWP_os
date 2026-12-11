@@ -1,12 +1,23 @@
-FRIDAY PLACE — 20261211 · 12:26 PM ET
+FRIDAY PLACE — 20261211 · 12:32 PM ET
 FROM SCRATCH · Gate PASS 427/427 · quant_score ON · max 3
-Locks: dated L5 tail · no same-game PRIMARY pair · SOG=C · Wemby DTD tip
+Locks: dated L5 tail · no same-game PRIMARY pair · SOG=C · BOTH-SIDE O/U ON
 Slate: NBA 1 (SA@BOS 8pm) · NHL 4 · NCAAM 17 · SEV/AUX soccer · no NFL
 
 ========== OBVIOUS FROM DATA ==========
-SA@BOS O/U 214.5 · PF+PF 224.4 · edge +9.9 · clr6/7 → A TOTAL
+SA@BOS O/U 214.5 · PF+PF 224.4 · edge +9.9 · clr6/7 → A TOTAL (OVER still wins both-side)
 OUT/DTD: Kornet/Harris/Keldon OUT · Harper DTD · **Wemby DTD**
-Form fix: quant now uses vals[-7:] (was scoring stale heaters — PG O17.5 false A killed)
+Form fix: quant vals[-7:] · both-side O/U (Thu misses were unders)
+
+========== UNDER FLIPS (posted · UNDER beat OVER on L7) ==========
+  · Queta U9.5 REB [posted] · clr6/7 cush+1.8 · C (PTS O9.5 still better side)
+  · DeBrincat U3.5 SOG [posted] · clr6/7 cush+0.9 · SOG2 alt
+  · Zibanejad U2.5 SOG [posted] · clr6/7 cush+1.1 · SOG2 alt
+  · White U14.5 PTS [posted] · clr5/7 cush+1.5 · C small
+  · Fox U14.5 PTS [posted] · clr4/7 cush+2.1 · C small
+  · PG U17.5 PTS [posted] · clr4/7 cush+1.4 · C (BAN as OVER A)
+  · Vassell U3.5 REB [posted] · clr5/7 cush+0.4 · thin
+  · Panarin U2.5 SOG [posted] · clr5/7 cush+0.4 · tiny alt
+BAN: smash U24.5 bench · soft U cush<+1 as identity · TT unders
 
 ========== A PRIMARY 40% ==========
 SOCCER TT O0.5 zeros0:
@@ -15,10 +26,10 @@ SOCCER TT O0.5 zeros0:
 CASH2: SEV TT O0.5 + AUX TT O0.5
 
 NBA TOTALS A:
-  · OVER 214.5 SA@BOS alone (edge+9.9) — do NOT stack two SA@BOS props on same ticket
+  · OVER 214.5 SA@BOS alone (edge+9.9) — both-side still OVER; do NOT stack SA@BOS props
 
-NBA PROP A: none after dated L5 + DTD weed
-  BAN A: PG O17.5 (L5 1/5) · Vassell soft REB · Castle O19.5 (L5 3/5) · Harper DTD · Wemby until ACTIVE
+NBA PROP A: none after dated L5 + DTD + under weed
+  BAN A: Harper DTD · Wemby until ACTIVE · Castle O19.5 alone · PG as OVER
 
 ========== B STRUCTURAL 25% ==========
   · NYI +1.5 vs CAR (−395) · BEST B
@@ -26,16 +37,19 @@ NBA PROP A: none after dated L5 + DTD weed
   · WYO ML (−1.5) @ CSU · small
   · SA ML only if Wemby ACTIVE tip
   · CGY +1.5 vs PHI · weak → C RISK only
-BAN: ≥20.5 NCAAM covers (NCSU −23.5 etc)
+BAN: ≥20.5 NCAAM covers
 
 ========== C HUNT 20% ==========
 QUETA zone (0.5u · not lone A):
-  · Queta O9.5 PTS [posted] · L5 4/5 · C Q
+  · Queta O9.5 PTS [posted] · L7 6/7 cush+2.8 · C Q (OVER wins both-side)
   · Tatum O4.5/O5.5 REB · Queta-band
-SOG2 (separate ticket ≤2):
-  · Backlund O1.5 SOG [posted] · L5 4/5
-  · Barzal O1.5 SOG [posted] · L5 4/5
-  CUT Panarin O2.5 spine (L5 2/5)
+UNDER hunts (separate · small):
+  · PG U17.5 PTS [posted]
+  · White U14.5 / Fox U14.5 [posted] · small
+SOG2 (separate ≤2 · O or U):
+  · Backlund O1.5 SOG [posted] · L7 6/7 (OVER wins)
+  · Barzal O1.5 SOG [posted] · L7 6/7 (OVER wins)
+  ALT U ticket: DeBrincat U3.5 + Zibanejad U2.5
 NCAAM: OVER 137.5 ARMY@COLU edge+11.1 HUNT small
 Wemby script: if OUT → Castle/Fox usage HUNT · if IN → posted floor C only
 
@@ -43,9 +57,11 @@ Wemby script: if OUT → Castle/Fox usage HUNT · if IN → posted floor C only
 A1: SEV TT O0.5 + AUX TT O0.5
 A2: OVER 214.5 SA@BOS alone
 B1: NYI +1.5 alone
-C1: Backlund O1.5 + Barzal O1.5
+C1: Backlund O1.5 + Barzal O1.5   OR   DeBrincat U3.5 + Zibanejad U2.5
 C2: Queta O9.5 PTS small · tip Wemby before SA props
+C3 UNDER: PG U17.5 alone small (not paired as “safe” with OVER 214.5)
 
 ========== BAN ==========
   same-game dual PRIMARY · PG O17.5 A · fat tickets · 3rd SOG · blank TT
   Wemby props until ACTIVE · ≥20.5 covers · pyramid after a miss
+  overs-only analysis · smash U24.5 bench unders as “edge”

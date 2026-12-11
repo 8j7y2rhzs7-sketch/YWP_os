@@ -1,8 +1,8 @@
-FRIDAY FULL QUANT — 20261211 · 12:25 PM ET
-FROM SCRATCH · Gate PASS · NBA 13 · NHL 11 · NCAAM 19 · NFL TNF · UEL
+FRIDAY FULL QUANT — 20261211 · 12:32 PM ET
+FROM SCRATCH · Gate PASS · both-side O/U ON · light slate
 quant_score = 100*clear7 + 12*cush − 35*by1 − 20*cliff − 25*hook + 18*queta − 30*smash + 2*edge
-Locks: max 3 · soccer A=TT O0.5 zeros0 · overs edge≥+8 · Queta/by-1→C · SOG≠A · PTS>A+R
-SCORED 891 · A=34 B=6 C=92 D=21 E=28 CUT=710
+Locks: max 3 · soccer A=TT O0.5 zeros0 · BOTH O/U · edge≥+8 · Queta/by-1→C · SOG≠A · PTS>A+R
+SCORED 891 · A=59 B=6 C=557 D=46 E=57 CUT=166
 
 ========================================================================
 SOCCER (UEL first — AM window)
@@ -13,132 +13,135 @@ SOCCER (UEL first — AM window)
 
 3:00 PM ET LaLiga Sevilla @ Elche (SEV@ELC) · SEV -110 O/U2.5 · STATUS_SCHEDULED
   A L5 [1.0, 1.0, 1.0, 3.0, 2.0] · H L5 [1.0, 2.0, 2.0, 0.0, 1.0]
-  [A sc=123] SEV TT O0.5 · clr7/7 cush+0.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=123 zL5=0 L5=[1.0, 1.0, 1.0, 3.0, 2.0]
-  [E sc=48] ELC TT O0.5 · clr6/7 cush+1.1 by1=14% cliff=30% Q=0 H=0 S=0 sc=48 zL5=1 L5=[1.0, 2.0, 2.0, 0.0, 1.0]
+  [A sc=123] SEV TT O0.5 · side=O clr7/7 cush+0.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=123 zL5=0 L5=[1.0, 1.0, 1.0, 3.0, 2.0]
+  [E sc=48] ELC TT O0.5 · side=O clr6/7 cush+1.1 by1=14% cliff=30% Q=0 H=0 S=0 sc=48 zL5=1 L5=[1.0, 2.0, 2.0, 0.0, 1.0]
 
 2:45 PM ET SerieA Frosinone @ Udinese (FRO@UDI) · FRO +125 O/U2.5 · STATUS_SCHEDULED
   A L5 [2.0, 1.0, 3.0, 3.0, 0.0] · H L5 [0.0, 3.0, 1.0, 3.0, 1.0]
-  [E sc=44] FRO TT O1.5 · clr4/7 cush+0.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=44 zL5=1 L5=[2.0, 1.0, 3.0, 3.0, 0.0]
+  [E sc=44] FRO TT O1.5 · side=O clr4/7 cush+0.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=44 zL5=1 L5=[2.0, 1.0, 3.0, 3.0, 0.0]
 
 2:30 PM ET Bundesliga Schalke 04 @ Hamburg SV (S04@HSV) · HSV +115 O/U2.5 · STATUS_SCHEDULED
   A L5 [1.0, 0.0, 3.0, 0.0, 0.0] · H L5 [3.0, 2.0, 0.0, 0.0, 0.0]
 
 2:45 PM ET Ligue1 Toulouse @ AJ Auxerre (TOU@AUX) · TOU -120 O/U2.5 · STATUS_SCHEDULED
   A L5 [3.0, 2.0, 0.0, 2.0, 0.0] · H L5 [2.0, 1.0, 1.0, 1.0, 2.0]
-  [A sc=123] AUX TT O0.5 · clr7/7 cush+1.1 by1=0% cliff=10% Q=0 H=0 S=0 sc=123 zL5=0 L5=[2.0, 1.0, 1.0, 1.0, 2.0]
-  [C sc=58] TOU TT O1.5 · clr5/7 cush+0.2 by1=0% cliff=40% Q=0 H=0 S=0 sc=58 zL5=2 L5=[3.0, 2.0, 0.0, 2.0, 0.0]
+  [A sc=123] AUX TT O0.5 · side=O clr7/7 cush+1.1 by1=0% cliff=10% Q=0 H=0 S=0 sc=123 zL5=0 L5=[2.0, 1.0, 1.0, 1.0, 2.0]
+  [C sc=58] TOU TT O1.5 · side=O clr5/7 cush+0.2 by1=0% cliff=40% Q=0 H=0 S=0 sc=58 zL5=2 L5=[3.0, 2.0, 0.0, 2.0, 0.0]
 
 ========================================================================
 NBA — PF+PF + posted props (no skips on sheeted)
 ========================================================================
 
-8:00 PM ET SA@BOS · SA -1.5 O/U214.5 · STATUS_SCHEDULED
+8:00 PM ET SA@BOS · SA -2.5 O/U214.5 · STATUS_SCHEDULED
   OUT: Keldon Johnson, Luke Kornet, Tobias Harris
   [INFO sc=0] OUT Luke Kornet · out
   [INFO sc=0] OUT Tobias Harris · out
   [INFO sc=0] OUT Keldon Johnson · out
-  [A sc=283] OVER 214.5 · SA@BOS (PF+PF=224.4 edge+9.9) · clr6/7 cush+13.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=283 edge+9.9
-  [B sc=60] SA ML (spread -1.5) W8/10 · SA@BOS · clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
-  [C sc=270] Jayson Tatum (BOS) O9.5 PTS · SA@BOS · clr7/7 cush+16.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=270 · L7=[41.0, 20.0, 23.0, 22.0, 17.0, 27.0, 33.0]
-  [C sc=161] Victor Wembanyama (SA) O29.5 PTS · SA@BOS [posted] · clr6/7 cush+8.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=161 · L7=[50.0, 44.0, 25.0, 40.0, 34.0, 40.0, 35.0]
-  [C Q sc=160] Jayson Tatum (BOS) O4.5 REB · SA@BOS · clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160 · L7=[6.0, 9.0, 7.0, 7.0, 11.0, 6.0, 10.0]
-  [A sc=146] Paul George (BOS) O9.5 PTS · SA@BOS · clr5/7 cush+6.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=146 · L7=[19.0, 28.0, 8.0, 12.0, 21.0, 16.0, 9.0]
-  [C Q sc=146] Derrick White (BOS) O9.5 PTS · SA@BOS · clr6/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=146 · L7=[6.0, 13.0, 14.0, 12.0, 18.0, 12.0, 16.0]
-  [C Q sc=131] Neemias Queta (BOS) O4.5 REB · SA@BOS · clr6/7 cush+3.2 by1=14% cliff=30% Q=1 H=0 S=0 sc=131 · L7=[5.0, 22.0, 6.0, 4.0, 5.0, 6.0, 6.0]
-  [C Q sc=131] Neemias Queta (BOS) O9.5 PTS · SA@BOS [posted] · clr6/7 cush+2.8 by1=0% cliff=30% Q=1 H=0 S=0 sc=131 · L7=[21.0, 11.0, 12.0, 12.0, 12.0, 10.0, 8.0]
-  [C Q sc=129] Jayson Tatum (BOS) O4.5 AST · SA@BOS · clr6/7 cush+2.1 by1=0% cliff=0% Q=1 H=0 S=0 sc=129 · L7=[8.0, 5.0, 7.0, 10.0, 7.0, 6.0, 3.0]
-  [C Q sc=111] Mitchell Robinson (BOS) O4.5 REB · SA@BOS · clr6/7 cush+2.5 by1=14% cliff=90% Q=1 H=0 S=0 sc=111 · L7=[7.0, 5.0, 4.0, 8.0, 5.0, 5.0, 15.0]
-  [A sc=105] De'Aaron Fox (SA) O9.5 PTS · SA@BOS · clr5/7 cush+2.9 by1=0% cliff=10% Q=0 H=0 S=0 sc=105 · L7=[5.0, 12.0, 2.0, 17.0, 19.0, 19.0, 13.0]
+  [A sc=283] OVER 214.5 · SA@BOS (PF+PF=224.4 edge+9.9) · side=O clr6/7 cush+13.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=283 edge+9.9
+  [B sc=60] SA ML (spread -2.5) W8/10 · SA@BOS · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [C sc=270] Jayson Tatum (BOS) O9.5 PTS · SA@BOS · side=O clr7/7 cush+16.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=270 · L7=[41.0, 20.0, 23.0, 22.0, 17.0, 27.0, 33.0]
+  [C sc=165] Devin Vassell (SA) U20.5 PTS · SA@BOS · side=U clr7/7 cush+7.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=165 · L7=[18.0, 5.0, 8.0, 17.0, 17.0, 7.0, 16.0]
+  [C sc=161] Victor Wembanyama (SA) O29.5 PTS · SA@BOS [posted] · side=O clr6/7 cush+8.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=161 · L7=[50.0, 44.0, 25.0, 40.0, 34.0, 40.0, 35.0]
+  [C Q sc=160] Jayson Tatum (BOS) O4.5 REB · SA@BOS · side=O clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160 · L7=[6.0, 9.0, 7.0, 7.0, 11.0, 6.0, 10.0]
+  [C Q sc=158] Julian Champagnie (SA) U5.5 AST · SA@BOS · side=U clr7/7 cush+3.5 by1=0% cliff=10% Q=1 H=0 S=0 sc=158 · L7=[1.0, 3.0, 0.0, 4.0, 2.0, 2.0, 2.0]
+  [C Q sc=157] Payton Pritchard (BOS) U5.5 REB · SA@BOS · side=U clr7/7 cush+3.2 by1=0% cliff=0% Q=1 H=0 S=0 sc=157 · L7=[4.0, 3.0, 2.0, 1.0, 3.0, 1.0, 2.0]
+  [C Q sc=155] Victor Wembanyama (SA) U5.5 AST · SA@BOS · side=U clr7/7 cush+3.1 by1=0% cliff=0% Q=1 H=0 S=0 sc=155 · L7=[1.0, 3.0, 2.0, 3.0, 5.0, 2.0, 1.0]
+  [C Q sc=155] Dylan Harper (SA) U6.5 AST · SA@BOS · side=U clr7/7 cush+3.2 by1=0% cliff=10% Q=1 H=0 S=0 sc=155 · L7=[4.0, 2.0, 3.0, 6.0, 4.0, 4.0, 0.0]
+  [A sc=151] Neemias Queta (BOS) U6.5 AST · SA@BOS · side=U clr7/7 cush+4.8 by1=0% cliff=30% Q=0 H=0 S=0 sc=151 · L7=[2.0, 3.0, 0.0, 2.0, 0.0, 2.0, 3.0]
+  [A sc=147] Derrick White (BOS) U7.5 REB · SA@BOS · side=U clr7/7 cush+3.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=147 · L7=[7.0, 3.0, 5.0, 1.0, 2.0, 6.0, 1.0]
 
 ========================================================================
 NHL — dog PL + posted SOG
 ========================================================================
 
 7:00 PM ET NYR@DET · DET -122 O/U5.5
-  [D sc=51] Viktor Arvidsson (DET) O2.5 SOG [posted] · clr4/7 cush+0.1 by1=14% cliff=10% Q=0 H=0 S=0 sc=51 · L7=[2.0, 1.0, 4.0, 3.0, 4.0, 4.0, 0.0]
-  [E sc=44] Moritz Seider (DET) O1.5 SOG [posted] · clr5/7 cush+0.9 by1=29% cliff=20% Q=0 H=1 S=0 sc=44 · L7=[1.0, 1.0, 2.0, 3.0, 4.0, 2.0, 4.0]
-  [C sc=102] Pavel Dorofeyev (NYR) O1.5 SOG · clr6/7 cush+1.8 by1=14% cliff=0% Q=0 H=0 S=0 sc=102 · L7=[1.0, 4.0, 3.0, 6.0, 3.0, 4.0, 2.0]
-  [C sc=69] Alex DeBrincat (DET) O1.5 SOG · clr6/7 cush+1.1 by1=14% cliff=0% Q=0 H=1 S=0 sc=69 · L7=[2.0, 2.0, 2.0, 5.0, 3.0, 1.0, 3.0]
-  [C sc=65] Marco Kasper (DET) O1.5 SOG · clr6/7 cush+0.8 by1=14% cliff=0% Q=0 H=1 S=0 sc=65 · L7=[1.0, 2.0, 2.0, 3.0, 2.0, 2.0, 4.0]
-  [E sc=48] Justin Faulk (DET) O2.5 SOG · clr4/7 cush-0.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=48 · L7=[3.0, 2.0, 3.0, 3.0, 3.0, 1.0, 1.0]
-  [E sc=46] Alexis Lafreniere (NYR) O1.5 SOG · clr5/7 cush+0.9 by1=29% cliff=10% Q=0 H=1 S=0 sc=46 · L7=[4.0, 2.0, 3.0, 4.0, 1.0, 2.0, 1.0]
+  [C sc=97] Alex DeBrincat (DET) U3.5 SOG [posted] · side=U clr6/7 cush+0.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=97 · L7=[2.0, 2.0, 2.0, 5.0, 3.0, 1.0, 3.0]
+  [C sc=95] Mika Zibanejad (NYR) U2.5 SOG [posted] · side=U clr6/7 cush+1.1 by1=0% cliff=20% Q=0 H=0 S=0 sc=95 · L7=[1.0, 4.0, 0.0, 2.0, 2.0, 1.0, 0.0]
+  [C sc=71] J.T. Miller (NYR) U2.5 SOG [posted] · side=U clr5/7 cush+0.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=71 · L7=[1.0, 5.0, 1.0, 2.0, 3.0, 1.0, 2.0]
+  [C sc=69] Marco Kasper (DET) U2.5 SOG [posted] · side=U clr5/7 cush+0.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=69 · L7=[1.0, 2.0, 2.0, 3.0, 2.0, 2.0, 4.0]
+  [D sc=54] Will Cuylle (NYR) U2.5 SOG [posted] · side=U clr4/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=54 · L7=[1.0, 4.0, 1.0, 2.0, 4.0, 3.0, 0.0]
+  [D sc=51] Viktor Arvidsson (DET) O2.5 SOG [posted] · side=O clr4/7 cush+0.1 by1=14% cliff=10% Q=0 H=0 S=0 sc=51 · L7=[2.0, 1.0, 4.0, 3.0, 4.0, 4.0, 0.0]
+  [E sc=44] Moritz Seider (DET) O1.5 SOG [posted] · side=O clr5/7 cush+0.9 by1=29% cliff=20% Q=0 H=1 S=0 sc=44 · L7=[1.0, 1.0, 2.0, 3.0, 4.0, 2.0, 4.0]
+  [C sc=145] Sean Durzi (NYR) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=30% Q=1 H=0 S=0 sc=145 · L7=[0.0, 0.0, 1.0, 2.0, 1.0, 0.0, 1.0]
 
 7:00 PM ET CGY@PHI · PHI -205 O/U5.5
-  [B sc=37] CGY +1.5 vs PHI (chalk -205) · clr4/7 cush+0.1 by1=43% cliff=30% Q=0 H=0 S=0 sc=37 cover7/10
-  [C sc=98] Mikael Backlund (CGY) O1.5 SOG [posted] · clr6/7 cush+1.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=98 · L7=[2.0, 3.0, 0.0, 4.0, 4.0, 3.0, 3.0]
-  [D sc=55] Travis Konecny (PHI) O2.5 SOG [posted] · clr4/7 cush+0.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=55 · L7=[3.0, 4.0, 2.0, 1.0, 5.0, 1.0, 3.0]
-  [D sc=53] Joel Farabee (CGY) O2.5 SOG [posted] · clr4/7 cush+0.5 by1=29% cliff=0% Q=0 H=0 S=0 sc=53 · L7=[5.0, 1.0, 2.0, 4.0, 4.0, 3.0, 2.0]
-  [D sc=51] Tyson Foerster (PHI) O1.5 SOG [posted] · clr5/7 cush+0.9 by1=14% cliff=10% Q=0 H=1 S=0 sc=51 · L7=[2.0, 1.0, 2.0, 2.0, 5.0, 0.0, 5.0]
-  [C sc=95] Matt Coronato (CGY) O1.5 SOG · clr6/7 cush+1.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=95 · L7=[5.0, 4.0, 2.0, 2.0, 1.0, 3.0, 2.0]
-  [C sc=70] Alex Bump (PHI) O2.5 SOG · clr5/7 cush+0.1 by1=0% cliff=12% Q=0 H=0 S=0 sc=70 · L7=[0.0, 3.0, 1.0, 3.0, 3.0, 5.0, 3.0]
+  [B sc=37] CGY +1.5 vs PHI (chalk -205) · side=O clr4/7 cush+0.1 by1=43% cliff=30% Q=0 H=0 S=0 sc=37 cover7/10
+  [C sc=98] Mikael Backlund (CGY) O1.5 SOG [posted] · side=O clr6/7 cush+1.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=98 · L7=[2.0, 3.0, 0.0, 4.0, 4.0, 3.0, 3.0]
+  [C sc=74] Matvei Michkov (PHI) U2.5 SOG [posted] · side=U clr5/7 cush+0.9 by1=14% cliff=20% Q=0 H=0 S=0 sc=74 · L7=[0.0, 1.0, 0.0, 3.0, 2.0, 1.0, 4.0]
+  [C sc=69] Owen Tippett (PHI) U2.5 SOG [posted] · side=U clr5/7 cush+0.8 by1=29% cliff=10% Q=0 H=0 S=0 sc=69 · L7=[3.0, 1.0, 3.0, 1.0, 1.0, 2.0, 1.0]
+  [C sc=58] Noah Cates (PHI) U1.5 SOG [posted] · side=U clr6/7 cush+0.5 by1=14% cliff=20% Q=0 H=1 S=0 sc=58 · L7=[1.0, 1.0, 1.0, 0.0, 2.0, 1.0, 1.0]
+  [D sc=55] Travis Konecny (PHI) O2.5 SOG [posted] · side=O clr4/7 cush+0.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=55 · L7=[3.0, 4.0, 2.0, 1.0, 5.0, 1.0, 3.0]
+  [D sc=53] Joel Farabee (CGY) O2.5 SOG [posted] · side=O clr4/7 cush+0.5 by1=29% cliff=0% Q=0 H=0 S=0 sc=53 · L7=[5.0, 1.0, 2.0, 4.0, 4.0, 3.0, 2.0]
+  [D sc=52] Porter Martone (PHI) U2.5 SOG [posted] · side=U clr4/7 cush+0.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=52 · L7=[1.0, 0.0, 5.0, 1.0, 3.0, 4.0, 1.0]
+  [D sc=51] Tyson Foerster (PHI) O1.5 SOG [posted] · side=O clr5/7 cush+0.9 by1=14% cliff=10% Q=0 H=1 S=0 sc=51 · L7=[2.0, 1.0, 2.0, 2.0, 5.0, 0.0, 5.0]
 
 7:00 PM ET NYI@CAR · CAR -395 O/U6.5
-  [B sc=58] NYI +1.5 vs CAR (chalk -395) · clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58 cover7/10
-  [C sc=107] Logan Stankoven (CAR) O2.5 SOG [posted] · clr6/7 cush+1.9 by1=0% cliff=10% Q=0 H=0 S=0 sc=107 · L7=[3.0, 7.0, 0.0, 4.0, 5.0, 5.0, 7.0]
-  [C sc=95] Seth Jarvis (CAR) O2.5 SOG [posted] · clr6/7 cush+1.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=95 · L7=[3.0, 4.0, 5.0, 4.0, 2.0, 3.0, 5.0]
-  [C sc=70] Mathew Barzal (NYI) O1.5 SOG [posted] · clr6/7 cush+0.9 by1=0% cliff=10% Q=0 H=1 S=0 sc=70 · L7=[2.0, 3.0, 3.0, 0.0, 2.0, 2.0, 5.0]
-  [C sc=67] Taylor Hall (CAR) O2.5 SOG [posted] · clr5/7 cush+0.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=67 · L7=[4.0, 0.0, 2.0, 3.0, 3.0, 4.0, 3.0]
-  [C sc=65] Sean Walker (CAR) O1.5 SOG [posted] · clr6/7 cush+0.9 by1=14% cliff=10% Q=0 H=1 S=0 sc=65 · L7=[4.0, 4.0, 2.0, 1.0, 2.0, 2.0, 2.0]
-  [C sc=61] Jackson Blake (CAR) O2.5 SOG [posted] · clr4/7 cush+0.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=61 · L7=[6.0, 3.0, 1.0, 1.0, 3.0, 5.0, 1.0]
-  [C sc=60] Bo Horvat (NYI) O2.5 SOG [posted] · clr4/7 cush+0.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=60 · L7=[4.0, 3.0, 1.0, 2.0, 1.0, 3.0, 8.0]
-  [E sc=40] Shayne Gostisbehere (CAR) O1.5 SOG [posted] · clr5/7 cush+0.6 by1=29% cliff=20% Q=0 H=1 S=0 sc=40 · L7=[2.0, 2.0, 1.0, 1.0, 4.0, 2.0, 3.0]
+  [B sc=58] NYI +1.5 vs CAR (chalk -395) · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58 cover7/10
+  [C sc=107] Logan Stankoven (CAR) O2.5 SOG [posted] · side=O clr6/7 cush+1.9 by1=0% cliff=10% Q=0 H=0 S=0 sc=107 · L7=[3.0, 7.0, 0.0, 4.0, 5.0, 5.0, 7.0]
+  [C sc=95] Seth Jarvis (CAR) O2.5 SOG [posted] · side=O clr6/7 cush+1.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=95 · L7=[3.0, 4.0, 5.0, 4.0, 2.0, 3.0, 5.0]
+  [C sc=71] Andrei Svechnikov (CAR) U2.5 SOG [posted] · side=U clr5/7 cush-0.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=71 · L7=[2.0, 2.0, 1.0, 1.0, 2.0, 4.0, 6.0]
+  [C sc=70] Mathew Barzal (NYI) O1.5 SOG [posted] · side=O clr6/7 cush+0.9 by1=0% cliff=10% Q=0 H=1 S=0 sc=70 · L7=[2.0, 3.0, 3.0, 0.0, 2.0, 2.0, 5.0]
+  [C sc=67] Taylor Hall (CAR) O2.5 SOG [posted] · side=O clr5/7 cush+0.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=67 · L7=[4.0, 0.0, 2.0, 3.0, 3.0, 4.0, 3.0]
+  [C sc=65] Sean Walker (CAR) O1.5 SOG [posted] · side=O clr6/7 cush+0.9 by1=14% cliff=10% Q=0 H=1 S=0 sc=65 · L7=[4.0, 4.0, 2.0, 1.0, 2.0, 2.0, 2.0]
+  [C sc=61] Jackson Blake (CAR) O2.5 SOG [posted] · side=O clr4/7 cush+0.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=61 · L7=[6.0, 3.0, 1.0, 1.0, 3.0, 5.0, 1.0]
+  [C sc=60] Bo Horvat (NYI) O2.5 SOG [posted] · side=O clr4/7 cush+0.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=60 · L7=[4.0, 3.0, 1.0, 2.0, 1.0, 3.0, 8.0]
 
 10:00 PM ET LA@SJ · LA -135 O/U6.5
-  [C sc=74] Alex Laferriere (LA) O2.5 SOG [posted] · clr5/7 cush+1.1 by1=29% cliff=0% Q=0 H=0 S=0 sc=74 · L7=[4.0, 3.0, 4.0, 7.0, 2.0, 3.0, 2.0]
-  [D sc=50] Alexander Wennberg (SJ) O1.5 SOG [posted] · clr5/7 cush+0.6 by1=0% cliff=20% Q=0 H=1 S=0 sc=50 · L7=[0.0, 3.0, 4.0, 4.0, 0.0, 2.0, 2.0]
-  [E sc=49] Adrian Kempe (LA) O2.5 SOG [posted] · clr4/7 cush+0.5 by1=29% cliff=20% Q=0 H=0 S=0 sc=49 · L7=[3.0, 4.0, 5.0, 1.0, 2.0, 2.0, 4.0]
-  [E sc=48] Trevor Moore (LA) O1.5 SOG [posted] · clr5/7 cush+0.9 by1=29% cliff=0% Q=0 H=1 S=0 sc=48 · L7=[6.0, 1.0, 2.0, 1.0, 2.0, 2.0, 3.0]
-  [E sc=47] Kiefer Sherwood (SJ) O1.5 SOG [posted] · clr5/7 cush+0.6 by1=14% cliff=10% Q=0 H=1 S=0 sc=47 · L7=[2.0, 0.0, 2.0, 1.0, 5.0, 3.0, 2.0]
-  [E sc=47] Brandt Clarke (LA) O1.5 SOG [posted] · clr5/7 cush+0.8 by1=14% cliff=20% Q=0 H=1 S=0 sc=47 · L7=[2.0, 0.0, 3.0, 3.0, 5.0, 2.0, 1.0]
-  [C sc=105] Macklin Celebrini (SJ) O1.5 SOG · clr6/7 cush+1.8 by1=0% cliff=10% Q=0 H=0 S=0 sc=105 · L7=[6.0, 5.0, 2.0, 3.0, 0.0, 5.0, 2.0]
-  [C sc=93] Will Smith (SJ) O1.5 SOG · clr6/7 cush+1.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=93 · L7=[3.0, 2.0, 3.0, 1.0, 2.0, 6.0, 2.0]
+  [C sc=74] Alex Laferriere (LA) O2.5 SOG [posted] · side=O clr5/7 cush+1.1 by1=29% cliff=0% Q=0 H=0 S=0 sc=74 · L7=[4.0, 3.0, 4.0, 7.0, 2.0, 3.0, 2.0]
+  [C sc=71] Artemi Panarin (LA) U2.5 SOG [posted] · side=U clr5/7 cush+0.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=71 · L7=[1.0, 2.0, 4.0, 2.0, 2.0, 1.0, 3.0]
+  [C sc=58] Macklin Celebrini (SJ) U3.5 SOG [posted] · side=U clr4/7 cush+0.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=58 · L7=[6.0, 5.0, 2.0, 3.0, 0.0, 5.0, 2.0]
+  [D sc=54] Kevin Fiala (LA) U2.5 SOG [posted] · side=U clr4/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=54 · L7=[1.0, 0.0, 4.0, 1.0, 2.0, 4.0, 3.0]
+  [D sc=50] Alexander Wennberg (SJ) O1.5 SOG [posted] · side=O clr5/7 cush+0.6 by1=0% cliff=20% Q=0 H=1 S=0 sc=50 · L7=[0.0, 3.0, 4.0, 4.0, 0.0, 2.0, 2.0]
+  [E sc=49] Adrian Kempe (LA) O2.5 SOG [posted] · side=O clr4/7 cush+0.5 by1=29% cliff=20% Q=0 H=0 S=0 sc=49 · L7=[3.0, 4.0, 5.0, 1.0, 2.0, 2.0, 4.0]
+  [E sc=48] Quinton Byfield (LA) U2.5 SOG [posted] · side=U clr4/7 cush+0.6 by1=43% cliff=10% Q=0 H=0 S=0 sc=48 · L7=[1.0, 3.0, 2.0, 3.0, 0.0, 1.0, 3.0]
+  [E sc=48] Trevor Moore (LA) O1.5 SOG [posted] · side=O clr5/7 cush+0.9 by1=29% cliff=0% Q=0 H=1 S=0 sc=48 · L7=[6.0, 1.0, 2.0, 1.0, 2.0, 2.0, 3.0]
 
 ========================================================================
 NCAAM
 ========================================================================
 
 10:00 PM ET MTST@SDSU · SDSU -13.5 O/U146.5
-  [A sc=308] OVER 146.5 · MTST@SDSU (PF+PF=164.1 edge+17.6) · clr5/7 cush+18.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=308 edge+17.6
+  [A sc=308] OVER 146.5 · MTST@SDSU (PF+PF=164.1 edge+17.6) · side=O clr5/7 cush+18.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=308 edge+17.6
 
 8:00 PM ET WYO@CSU · WYO -1.5 O/U148.5
-  [A sc=240] OVER 148.5 · WYO@CSU (PF+PF=158.6 edge+10.1) · clr6/7 cush+10.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=240 edge+10.1
-  [B sc=81] WYO ML (spread -1.5) W8/10 · WYO@CSU · clr6/7 cush+0.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=81
+  [A sc=240] OVER 148.5 · WYO@CSU (PF+PF=158.6 edge+10.1) · side=O clr6/7 cush+10.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=240 edge+10.1
+  [B sc=81] WYO ML (spread -1.5) W8/10 · WYO@CSU · side=O clr6/7 cush+0.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=81
 
 7:30 PM ET NCCU@DRKE · DRKE -17.5 O/U138.5
-  [A sc=228] OVER 138.5 · NCCU@DRKE (PF+PF=149.8 edge+11.3) · clr5/7 cush+11.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=228 edge+11.3
+  [A sc=228] OVER 138.5 · NCCU@DRKE (PF+PF=149.8 edge+11.3) · side=O clr5/7 cush+11.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=228 edge+11.3
 
 7:00 PM ET UNCG@NCSU · NCSU -23.5 O/U148.5
-  [A sc=211] OVER 148.5 · UNCG@NCSU (PF+PF=159.9 edge+11.4) · clr5/7 cush+10.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=211 edge+11.4
+  [A sc=211] OVER 148.5 · UNCG@NCSU (PF+PF=159.9 edge+11.4) · side=O clr5/7 cush+10.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=211 edge+11.4
   [CUT sc=0] BAN NCSU -23.5 cover · ≥20.5
 
 7:00 PM ET ARMY@COLU · COLU -10.5 O/U137.5
-  [A sc=176] OVER 137.5 · ARMY@COLU (PF+PF=148.6 edge+11.1) · clr5/7 cush+7.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=176 edge+11.1
+  [A sc=176] OVER 137.5 · ARMY@COLU (PF+PF=148.6 edge+11.1) · side=O clr5/7 cush+7.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=176 edge+11.1
 
 9:30 PM ET LAM@ORST · ORST -14.5 O/U167.5
-  [A sc=168] OVER 167.5 · LAM@ORST (PF+PF=183.6 edge+16.1) · clr5/7 cush+6.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=168 edge+16.1
+  [A sc=168] OVER 167.5 · LAM@ORST (PF+PF=183.6 edge+16.1) · side=O clr5/7 cush+6.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=168 edge+16.1
 
 7:00 PM ET TNST@WIU · TNST -11.5 O/U146.5
-  [C sc=156] OVER 146.5 · TNST@WIU (PF+PF=159.6 edge+13.1) · clr3/7 cush+7.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=156 edge+13.1
+  [C sc=156] OVER 146.5 · TNST@WIU (PF+PF=159.6 edge+13.1) · side=O clr3/7 cush+7.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=156 edge+13.1
 
 8:00 PM ET TENN@PUR · TENN -2.5 O/U136.5
-  [C sc=150] OVER 136.5 · TENN@PUR (PF+PF=147.7 edge+11.2) · clr4/7 cush+6.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=150 edge+11.2
-  [B sc=60] TENN ML (spread -2.5) W8/10 · TENN@PUR · clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [C sc=150] OVER 136.5 · TENN@PUR (PF+PF=147.7 edge+11.2) · side=O clr4/7 cush+6.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=150 edge+11.2
+  [B sc=60] TENN ML (spread -2.5) W8/10 · TENN@PUR · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
 
-8:00 PM ET GCU@MEM · MEM -1.5 O/U161.5
-  [C sc=103] OVER 161.5 · GCU@MEM (PF+PF=169.1 edge+7.6) · clr5/7 cush+1.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=103 edge+7.6
-  [B sc=58] MEM ML (spread -1.5) W7/10 · GCU@MEM · clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
-
-8:30 PM ET WICH@KSU · WICH -6.5 O/U155.5
-  [C sc=94] OVER 155.5 · WICH@KSU (PF+PF=163.7 edge+8.2) · clr3/7 cush+2.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=94 edge+8.2
-
-10:00 PM ET UNI@UCI · UCI -11.5 O/U146.5
-  [CUT sc=40] OVER 146.5 · UNI@UCI (PF+PF=152.3 edge+5.8) · clr3/7 cush-1.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=40 edge+5.8
-
-7:00 PM ET SCST@NKU · NKU -8.5 O/U146.5
-  [CUT sc=-49] UNDER 146.5 · SCST@NKU (PF+PF=145.7 edge-0.8) · clr3/7 cush-7.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=-49 edge+0.8
+7:00 PM ET SCST@NKU · NKU -8.5 O/U145.5
+  [C sc=138] UNDER 145.5 · SCST@NKU (PF+PF=145.7 edge+0.2) · side=U clr4/7 cush+6.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=138 edge-0.2
 
 9:30 PM ET PV@USD · USD -18.5 O/U137.5
-  [CUT sc=-14] OVER 137.5 · PV@USD (PF+PF=144.0 edge+6.5) · clr2/7 cush-4.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=-14 edge+6.5
+  [C sc=114] UNDER 137.5 · PV@USD (PF+PF=144.0 edge+6.5) · side=U clr5/7 cush+4.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=114 edge-6.5
+
+8:00 PM ET GCU@MEM · MEM -1.5 O/U161.5
+  [C sc=103] OVER 161.5 · GCU@MEM (PF+PF=169.1 edge+7.6) · side=O clr5/7 cush+1.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=103 edge+7.6
+  [B sc=58] MEM ML (spread -1.5) W7/10 · GCU@MEM · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+
+8:30 PM ET WICH@KSU · WICH -6.5 O/U155.5
+  [C sc=94] OVER 155.5 · WICH@KSU (PF+PF=163.7 edge+8.2) · side=O clr3/7 cush+2.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=94 edge+8.2
+
+10:00 PM ET UNI@UCI · UCI -11.5 O/U146.5
+  [C sc=60] UNDER 146.5 · UNI@UCI (PF+PF=152.3 edge+5.8) · side=U clr4/7 cush+1.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=60 edge-5.8
 
 ========================================================================
 NFL TNF
@@ -149,73 +152,73 @@ TOP GLOBAL A / B / C
 ========================================================================
 
 --- A ---
-  [308] OVER 146.5 · MTST@SDSU (PF+PF=164.1 edge+17.6) · clr5/7 cush+18.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=308 edge+17.6
-  [283] OVER 214.5 · SA@BOS (PF+PF=224.4 edge+9.9) · clr6/7 cush+13.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=283 edge+9.9
-  [240] OVER 148.5 · WYO@CSU (PF+PF=158.6 edge+10.1) · clr6/7 cush+10.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=240 edge+10.1
-  [228] OVER 138.5 · NCCU@DRKE (PF+PF=149.8 edge+11.3) · clr5/7 cush+11.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=228 edge+11.3
-  [211] OVER 148.5 · UNCG@NCSU (PF+PF=159.9 edge+11.4) · clr5/7 cush+10.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=211 edge+11.4
-  [176] OVER 137.5 · ARMY@COLU (PF+PF=148.6 edge+11.1) · clr5/7 cush+7.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=176 edge+11.1
-  [168] OVER 167.5 · LAM@ORST (PF+PF=183.6 edge+16.1) · clr5/7 cush+6.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=168 edge+16.1
-  [153] Dylan Harper (SA) O14.5 PTS · SA@BOS · clr5/7 cush+7.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=153
-  [152] Victor Wembanyama (SA) O7.5 REB · SA@BOS · clr6/7 cush+5.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=152
-  [148] Stephon Castle (SA) O16.5 PTS · SA@BOS · clr6/7 cush+5.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=148
-  [146] Paul George (BOS) O9.5 PTS · SA@BOS · clr5/7 cush+6.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=146
-  [140] Victor Wembanyama (SA) O8.5 REB · SA@BOS · clr6/7 cush+4.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=140
-  [134] Jayson Tatum (BOS) O20.5 PTS · SA@BOS · clr5/7 cush+5.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=134
-  [134] Dylan Harper (SA) O16.5 PTS · SA@BOS · clr5/7 cush+5.4 by1=0% cliff=10% Q=0 H=0 S=0 sc=134
-  [123] SEV TT O0.5 · LaLiga SEV@ELC 3:00 PM ET · clr7/7 cush+0.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=123 zL5=0
-  [123] AUX TT O0.5 · Ligue1 TOU@AUX 2:45 PM ET · clr7/7 cush+1.1 by1=0% cliff=10% Q=0 H=0 S=0 sc=123 zL5=0
-  [110] Stephon Castle (SA) O18.5 PTS · SA@BOS · clr5/7 cush+3.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=110
-  [110] Dylan Harper (SA) O18.5 PTS · SA@BOS · clr5/7 cush+3.4 by1=0% cliff=10% Q=0 H=0 S=0 sc=110
-  [108] Payton Pritchard (BOS) O12.5 PTS · SA@BOS · clr5/7 cush+3.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=108
-  [105] De'Aaron Fox (SA) O9.5 PTS · SA@BOS · clr5/7 cush+2.9 by1=0% cliff=10% Q=0 H=0 S=0 sc=105
-  [98] Stephon Castle (SA) O19.5 PTS · SA@BOS [posted] · clr5/7 cush+2.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=98
-  [98] Stephon Castle (SA) O5.5 AST · SA@BOS · clr5/7 cush+2.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=98
-  [98] Dylan Harper (SA) O19.5 PTS · SA@BOS [posted] · clr5/7 cush+2.4 by1=0% cliff=10% Q=0 H=0 S=0 sc=98
-  [96] Paul George (BOS) O12.5 PTS · SA@BOS · clr4/7 cush+3.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=96
-  [96] Jayson Tatum (BOS) O22.5 PTS · SA@BOS · clr4/7 cush+3.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=96
-  [94] Devin Vassell (SA) O9.5 PTS · SA@BOS · clr4/7 cush+3.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=94
-  [93] De'Aaron Fox (SA) O4.5 AST · SA@BOS · clr5/7 cush+1.9 by1=0% cliff=10% Q=0 H=0 S=0 sc=93
-  [86] Stephon Castle (SA) O6.5 AST · SA@BOS [posted] · clr5/7 cush+1.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=86
-  [79] Jayson Tatum (BOS) O5.5 AST · SA@BOS · clr5/7 cush+1.1 by1=14% cliff=0% Q=0 H=0 S=0 sc=79
-  [77] Paul George (BOS) O14.5 PTS · SA@BOS · clr4/7 cush+1.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=77
+  [308] OVER 146.5 · MTST@SDSU (PF+PF=164.1 edge+17.6) · side=O clr5/7 cush+18.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=308 edge+17.6
+  [283] OVER 214.5 · SA@BOS (PF+PF=224.4 edge+9.9) · side=O clr6/7 cush+13.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=283 edge+9.9
+  [240] OVER 148.5 · WYO@CSU (PF+PF=158.6 edge+10.1) · side=O clr6/7 cush+10.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=240 edge+10.1
+  [228] OVER 138.5 · NCCU@DRKE (PF+PF=149.8 edge+11.3) · side=O clr5/7 cush+11.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=228 edge+11.3
+  [211] OVER 148.5 · UNCG@NCSU (PF+PF=159.9 edge+11.4) · side=O clr5/7 cush+10.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=211 edge+11.4
+  [176] OVER 137.5 · ARMY@COLU (PF+PF=148.6 edge+11.1) · side=O clr5/7 cush+7.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=176 edge+11.1
+  [168] OVER 167.5 · LAM@ORST (PF+PF=183.6 edge+16.1) · side=O clr5/7 cush+6.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=168 edge+16.1
+  [153] Dylan Harper (SA) O14.5 PTS · SA@BOS · side=O clr5/7 cush+7.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=153
+  [152] Devin Vassell (SA) U7.5 REB · SA@BOS · side=U clr7/7 cush+4.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=152
+  [152] Julian Champagnie (SA) U6.5 AST · SA@BOS · side=U clr7/7 cush+4.5 by1=0% cliff=10% Q=0 H=0 S=0 sc=152
+  [152] Victor Wembanyama (SA) O7.5 REB · SA@BOS · side=O clr6/7 cush+5.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=152
+  [151] Neemias Queta (BOS) U6.5 AST · SA@BOS · side=U clr7/7 cush+4.8 by1=0% cliff=30% Q=0 H=0 S=0 sc=151
+  [151] Payton Pritchard (BOS) U6.5 REB · SA@BOS · side=U clr7/7 cush+4.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=151
+  [149] Victor Wembanyama (SA) U6.5 AST · SA@BOS · side=U clr7/7 cush+4.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=149
+  [148] Stephon Castle (SA) O16.5 PTS · SA@BOS · side=O clr6/7 cush+5.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=148
+  [147] Derrick White (BOS) U7.5 REB · SA@BOS · side=U clr7/7 cush+3.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=147
+  [146] Paul George (BOS) O9.5 PTS · SA@BOS · side=O clr5/7 cush+6.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=146
+  [146] Sam Hauser (BOS) U5.5 AST · SA@BOS · side=U clr7/7 cush+4.6 by1=0% cliff=50% Q=0 H=0 S=0 sc=146
+  [145] Payton Pritchard (BOS) U20.5 PTS · SA@BOS · side=U clr6/7 cush+4.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=145
+  [145] De'Aaron Fox (SA) U9.5 REB · SA@BOS · side=U clr6/7 cush+5.5 by1=14% cliff=10% Q=0 H=0 S=0 sc=145
+  [140] Victor Wembanyama (SA) O8.5 REB · SA@BOS · side=O clr6/7 cush+4.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=140
+  [139] Neemias Queta (BOS) U5.5 AST · SA@BOS · side=U clr7/7 cush+3.8 by1=0% cliff=30% Q=0 H=0 S=0 sc=139
+  [139] Mitchell Robinson (BOS) U5.5 AST · SA@BOS · side=U clr7/7 cush+4.8 by1=0% cliff=90% Q=0 H=0 S=0 sc=139
+  [138] Carter Bryant (SA) U5.5 AST · SA@BOS · side=U clr7/7 cush+4.4 by1=0% cliff=70% Q=0 H=0 S=0 sc=138
+  [138] De'Aaron Fox (SA) U8.5 REB · SA@BOS · side=U clr6/7 cush+4.5 by1=0% cliff=10% Q=0 H=0 S=0 sc=138
+  [137] Sam Hauser (BOS) U6.5 REB · SA@BOS · side=U clr7/7 cush+3.9 by1=0% cliff=50% Q=0 H=0 S=0 sc=137
+  [137] Carter Bryant (SA) U8.5 REB · SA@BOS · side=U clr7/7 cush+4.2 by1=0% cliff=70% Q=0 H=0 S=0 sc=137
+  [136] Paul George (BOS) U9.5 REB · SA@BOS · side=U clr6/7 cush+4.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=136
+  [136] Julian Champagnie (SA) U14.5 PTS · SA@BOS · side=U clr6/7 cush+4.4 by1=0% cliff=10% Q=0 H=0 S=0 sc=136
+  [135] Sam Hauser (BOS) U9.5 PTS · SA@BOS · side=U clr7/7 cush+3.8 by1=0% cliff=50% Q=0 H=0 S=0 sc=135
 
 --- B ---
-  [81] WYO ML (spread -1.5) W8/10 · WYO@CSU · clr6/7 cush+0.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=81
-  [60] SA ML (spread -1.5) W8/10 · SA@BOS · clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
-  [60] TENN ML (spread -2.5) W8/10 · TENN@PUR · clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
-  [58] NYI +1.5 vs CAR (chalk -395) · clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
-  [58] MEM ML (spread -1.5) W7/10 · GCU@MEM · clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
-  [37] CGY +1.5 vs PHI (chalk -205) · clr4/7 cush+0.1 by1=43% cliff=30% Q=0 H=0 S=0 sc=37
+  [81] WYO ML (spread -1.5) W8/10 · WYO@CSU · side=O clr6/7 cush+0.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=81
+  [60] SA ML (spread -2.5) W8/10 · SA@BOS · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [60] TENN ML (spread -2.5) W8/10 · TENN@PUR · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [58] NYI +1.5 vs CAR (chalk -395) · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+  [58] MEM ML (spread -1.5) W7/10 · GCU@MEM · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+  [37] CGY +1.5 vs PHI (chalk -205) · side=O clr4/7 cush+0.1 by1=43% cliff=30% Q=0 H=0 S=0 sc=37
 
 --- C ---
-  [415] Victor Wembanyama (SA) O9.5 PTS · SA@BOS · clr7/7 cush+28.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=415
-  [379] Victor Wembanyama (SA) O12.5 PTS · SA@BOS · clr7/7 cush+25.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=379
-  [355] Victor Wembanyama (SA) O14.5 PTS · SA@BOS · clr7/7 cush+23.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=355
-  [331] Victor Wembanyama (SA) O16.5 PTS · SA@BOS · clr7/7 cush+21.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=331
-  [307] Victor Wembanyama (SA) O18.5 PTS · SA@BOS · clr7/7 cush+19.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=307
-  [283] Victor Wembanyama (SA) O20.5 PTS · SA@BOS · clr7/7 cush+17.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=283
-  [270] Jayson Tatum (BOS) O9.5 PTS · SA@BOS · clr7/7 cush+16.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=270
-  [259] Victor Wembanyama (SA) O22.5 PTS · SA@BOS · clr7/7 cush+15.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=259
-  [235] Victor Wembanyama (SA) O24.5 PTS · SA@BOS · clr7/7 cush+13.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=235
-  [234] Jayson Tatum (BOS) O12.5 PTS · SA@BOS · clr7/7 cush+13.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=234
-  [217] Stephon Castle (SA) O9.5 PTS · SA@BOS · clr7/7 cush+12.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=217
-  [210] Jayson Tatum (BOS) O14.5 PTS · SA@BOS · clr7/7 cush+11.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=210
-  [202] Dylan Harper (SA) O9.5 PTS · SA@BOS · clr6/7 cush+12.4 by1=0% cliff=10% Q=0 H=0 S=1 sc=202
-  [186] Jayson Tatum (BOS) O16.5 PTS · SA@BOS · clr7/7 cush+9.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=186
-  [181] Stephon Castle (SA) O12.5 PTS · SA@BOS · clr7/7 cush+9.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=181
-  [172] Victor Wembanyama (SA) O4.5 REB · SA@BOS · clr7/7 cush+8.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=172
-  [166] Dylan Harper (SA) O12.5 PTS · SA@BOS · clr6/7 cush+9.4 by1=0% cliff=10% Q=0 H=0 S=1 sc=166
-  [161] Victor Wembanyama (SA) O29.5 PTS · SA@BOS [posted] · clr6/7 cush+8.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=161
-  [160] Victor Wembanyama (SA) O5.5 REB · SA@BOS · clr7/7 cush+7.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=160
-  [160] Jayson Tatum (BOS) O4.5 REB · SA@BOS · clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
-  [156] OVER 146.5 · TNST@WIU (PF+PF=159.6 edge+13.1) · clr3/7 cush+7.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=156 edge+13.1
-  [150] OVER 136.5 · TENN@PUR (PF+PF=147.7 edge+11.2) · clr4/7 cush+6.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=150 edge+11.2
-  [148] Jayson Tatum (BOS) O5.5 REB · SA@BOS · clr7/7 cush+2.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=148
-  [147] Jayson Tatum (BOS) O18.5 PTS · SA@BOS · clr6/7 cush+7.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=147
-  [146] Victor Wembanyama (SA) O9.5 REB · SA@BOS · clr6/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=146
-  [146] Derrick White (BOS) O9.5 PTS · SA@BOS · clr6/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=146
-  [145] Seth Jarvis (CAR) O1.5 SOG · clr7/7 cush+2.2 by1=0% cliff=0% Q=1 H=0 S=0 sc=145
-  [143] Alex Laferriere (LA) O1.5 SOG · clr7/7 cush+2.1 by1=0% cliff=0% Q=1 H=0 S=0 sc=143
-  [137] Stephon Castle (SA) O14.5 PTS · SA@BOS · clr6/7 cush+7.2 by1=14% cliff=0% Q=0 H=0 S=1 sc=137
-  [137] Logan Stankoven (CAR) O1.5 SOG · clr6/7 cush+2.9 by1=0% cliff=10% Q=1 H=0 S=0 sc=137
+  [415] Victor Wembanyama (SA) O9.5 PTS · SA@BOS · side=O clr7/7 cush+28.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=415
+  [379] Victor Wembanyama (SA) O12.5 PTS · SA@BOS · side=O clr7/7 cush+25.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=379
+  [355] Victor Wembanyama (SA) O14.5 PTS · SA@BOS · side=O clr7/7 cush+23.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=355
+  [331] Victor Wembanyama (SA) O16.5 PTS · SA@BOS · side=O clr7/7 cush+21.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=331
+  [307] Victor Wembanyama (SA) O18.5 PTS · SA@BOS · side=O clr7/7 cush+19.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=307
+  [283] Victor Wembanyama (SA) O20.5 PTS · SA@BOS · side=O clr7/7 cush+17.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=283
+  [270] Jayson Tatum (BOS) O9.5 PTS · SA@BOS · side=O clr7/7 cush+16.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=270
+  [259] Victor Wembanyama (SA) O22.5 PTS · SA@BOS · side=O clr7/7 cush+15.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=259
+  [235] Victor Wembanyama (SA) O24.5 PTS · SA@BOS · side=O clr7/7 cush+13.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=235
+  [234] Jayson Tatum (BOS) O12.5 PTS · SA@BOS · side=O clr7/7 cush+13.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=234
+  [217] Stephon Castle (SA) O9.5 PTS · SA@BOS · side=O clr7/7 cush+12.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=217
+  [210] Jayson Tatum (BOS) O14.5 PTS · SA@BOS · side=O clr7/7 cush+11.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=210
+  [202] Dylan Harper (SA) O9.5 PTS · SA@BOS · side=O clr6/7 cush+12.4 by1=0% cliff=10% Q=0 H=0 S=1 sc=202
+  [186] Jayson Tatum (BOS) O16.5 PTS · SA@BOS · side=O clr7/7 cush+9.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=186
+  [181] Stephon Castle (SA) O12.5 PTS · SA@BOS · side=O clr7/7 cush+9.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=181
+  [172] Victor Wembanyama (SA) O4.5 REB · SA@BOS · side=O clr7/7 cush+8.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=172
+  [166] Dylan Harper (SA) O12.5 PTS · SA@BOS · side=O clr6/7 cush+9.4 by1=0% cliff=10% Q=0 H=0 S=1 sc=166
+  [165] Devin Vassell (SA) U20.5 PTS · SA@BOS · side=U clr7/7 cush+7.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=165
+  [161] Victor Wembanyama (SA) O29.5 PTS · SA@BOS [posted] · side=O clr6/7 cush+8.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=161
+  [160] Victor Wembanyama (SA) O5.5 REB · SA@BOS · side=O clr7/7 cush+7.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=160
+  [160] Jayson Tatum (BOS) O4.5 REB · SA@BOS · side=O clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
+  [160] Derrick White (BOS) U20.5 PTS · SA@BOS · side=U clr7/7 cush+7.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=160
+  [158] Devin Vassell (SA) U6.5 REB · SA@BOS · side=U clr7/7 cush+3.4 by1=0% cliff=0% Q=1 H=0 S=0 sc=158
+  [158] Julian Champagnie (SA) U5.5 AST · SA@BOS · side=U clr7/7 cush+3.5 by1=0% cliff=10% Q=1 H=0 S=0 sc=158
+  [157] Payton Pritchard (BOS) U5.5 REB · SA@BOS · side=U clr7/7 cush+3.2 by1=0% cliff=0% Q=1 H=0 S=0 sc=157
+  [157] Payton Pritchard (BOS) U9.5 REB · SA@BOS · side=U clr7/7 cush+7.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=157
+  [156] OVER 146.5 · TNST@WIU (PF+PF=159.6 edge+13.1) · side=O clr3/7 cush+7.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=156 edge+13.1
+  [155] Victor Wembanyama (SA) U5.5 AST · SA@BOS · side=U clr7/7 cush+3.1 by1=0% cliff=0% Q=1 H=0 S=0 sc=155
+  [155] Dylan Harper (SA) U6.5 AST · SA@BOS · side=U clr7/7 cush+3.2 by1=0% cliff=10% Q=1 H=0 S=0 sc=155
+  [150] OVER 136.5 · TENN@PUR (PF+PF=147.7 edge+11.2) · side=O clr4/7 cush+6.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=150 edge+11.2
