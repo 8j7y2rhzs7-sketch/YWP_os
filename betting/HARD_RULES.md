@@ -474,3 +474,11 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 2. **Rows are unique by eventId, sorted by `gameDate`, last N kept** (oldest→newest). Ban `rows[:12]` category-order slices.
 3. **Weed/PLACE L5 must print dates** (or be derived from dated sheets). If L5 contradicts user last-5 check, re-pull season before cutting.
 4. NCAAM already had season pin — NBA/NHL must match. Code: `betting/espn_season.py`, `betting/run_gate.py`.
+
+## Locked 2026-12-11 — AUTOPSY 12/10 (LeBron+Joe same-game · SOG by-1)
+**Receipts:** LeBron O17.5 → 12 · Joe O14.5 → 12 (DET@PHI blowout) · Bertuzzi SOG 0 · Eichel SOG 2 (by-1) · MIN ML 10–9 HIT.
+### Rules
+1. **No lone ticket = two PRIMARY props from the same NBA game** (same or opp). Correlate the dud.
+2. **L5 5/5 ≠ cash.** Sale floors / OUT-usage narratives still need blowout + matchup humility; size down or split.
+3. **SOG2 stays C** — blanks and by-1 are the product (Bertuzzi 0 / Eichel 2).
+4. When props are L5-heater/sale spikes, **prefer B structural** (MIN ML / Maye-out class) as the day-anchor.
