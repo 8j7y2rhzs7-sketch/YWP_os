@@ -1,49 +1,48 @@
-NBA ALLOW PARLAYS — mixed totals + player props — 20261212 · max 3
+NBA ALLOW PARLAYS — no Trae REB · no Giannis REB (not on book) — 20261212 · max 3
 
-HOW TO READ THE ALLOW BOARD INTO LEGS:
-  STINGY PTS (ATL 104.7, MEM 101.9, MIN 107, ORL 105.6)
-    → game UNDER · opponent player PTS unders · NOT opponent PTS overs
-  STINGY REB (CHA 39.4, ORL 38.7)
-    → opponent REB unders (Trae U5.5 vs CHA) · NOT glass overs into that D
-  SOFT PTS (CLE 121, MIL 118.9, DEN 119)
-    → opponent player PTS overs (Podz/Curry vs CLE) · can skip game under on that card
-  SOFT REB (PHX 44.8)
-    → opponent REB overs
-  SOFT AST (WSH 30.1, CLE 29.7, GS 29)
-    → opponent AST overs (not required tonight)
+CUT from prior cards: Trae U5.5 REB · Giannis O6.5 REB
 
-RULE: max 3 · no two PRIMARY from same NBA game
-  (so U233.5 GS@CLE cannot sit with Curry/Podz on same ticket)
+POSTED / FLOOR SWAPS THAT FIT ALLOW BOARD:
+  Allen O9.5 PTS (or Naz Reid O17.5 / Coby White O20.5) · CHA vs WSH
+  Diabate O6.5 REB · CHA glass (not with Allen same ticket)
+  Podziemski O15.5 PTS · vs CLE PTS 121 SOFT
+  Curry O24.5 PTS · vs CLE soft (main — not with U233.5)
+  da Silva O10.5 PTS · ORL@PHI
+  KAT O4.5 REB floor OR Bridges O12.5 PTS · NY@MIA
+  Jaden McDaniels O5.5 REB · vs PHX REB 44.8 SOFT
+  UNDER 233.5 / 228.5 / 236.5 · MIA ML
 
-========== PLAY THESE ==========
+========== PLAY ==========
 
-CASH3 A — BEST MIX (total + score + glass)
-  1. UNDER 228.5 ATL@POR     ← ATL PTS 104.7 STINGY + outs
-  2. Grayson Allen O9.5 PTS  ← CHA scoring floor vs WSH mid
-  3. Giannis O6.5 REB        ← glass vs NY mid REB
+CASH3 A — BEST (total + 2 scorers, diff games)
+  1. UNDER 228.5 ATL@POR        ← ATL PTS 104.7 STINGY
+  2. Grayson Allen O9.5 PTS     ← CHA scoring
+  3. Podziemski O15.5 PTS       ← vs CLE 121 SOFT
 
-CASH3 B — soft-D scoring attack (use CLE soft, no GS under)
-  1. Brandin Podziemski O15.5 PTS · GS@CLE   ← vs CLE PTS 121 SOFT · L7 5/7 avg18
-  2. Trae Young U5.5 REB                     ← vs CHA REB 39.4 STINGY
-  3. UNDER 228.5 ATL@POR
-
-CASH3 C — score + under + ML
-  1. Grayson Allen O9.5 PTS
-  2. UNDER 233.5 GS@CLE
+CASH3 B — under spine + score + ML
+  1. UNDER 233.5 GS@CLE
+  2. Allen O9.5 PTS
   3. MIA ML
 
-CASH3 D — two scorers + under (diff games)
-  1. Allen O9.5 PTS · CHA@WSH
-  2. Podz O15.5 PTS · GS@CLE     ← CLE soft
+CASH3 C — under + glass + under
+  1. UNDER 233.5 GS@CLE
+  2. Diabate O6.5 REB           ← not with Allen
   3. UNDER 228.5 ATL@POR
-  (no GS under — Podz is the GS leg)
 
-ALT adds (singles / swap legs):
-  Diabate O6.5 REB · KAT O4.5 REB · Curry O24.5 PTS vs CLE soft (main, not floor)
-  UNDER 236.5 DEN@UTAH
+CASH3 D — soft REB + score + under
+  1. McDaniels O5.5 REB         ← vs PHX REB 44.8 SOFT
+  2. Allen O9.5 PTS
+  3. UNDER 228.5 ATL@POR
 
-BAN on these cards:
-  U233.5 + any GS prop same ticket
-  Trae + Allen/Diabate same ticket
-  Embiid REB vs ORL STINGY
-  MEM player PTS overs (Spencer/Coward soft clears) even into MIL soft
+CASH3 E — juice scorers
+  1. Naz Reid O17.5 PTS · CHA@WSH
+  2. Podz O15.5 PTS · GS@CLE
+  3. UNDER 228.5 ATL@POR
+
+SWAP BOARD if Allen O9.5 not up: Naz O17.5 or Coby O20.5 or da Silva O10.5
+
+BAN still:
+  U233.5 + Curry/Podz same ticket
+  Allen + Diabate same ticket
+  AD O REB into CHA STINGY 39.4
+  Trae REB / Giannis REB (not offered)
