@@ -1,0 +1,64 @@
+SATURDAY FULL LIST — 20261212 · nothing skipped
+Gate PASS 780/780 · scored 3423 · both-side O/U ON
+
+========== NBA GAMES (8) ==========
+5:00  MIL@MEM  MEM -9.5  O/U226.5  → UNDER lean C (edge +7.7)
+7:00  CHA@WSH  WSH -1.5  O/U217.5  → neutral/C
+7:30  ORL@PHI  PHI -3.5  O/U215.5  → under lean C · Banchero OUT
+8:00  GS@CLE   CLE -3.5  O/U233.5  → UNDER A (edge +14) · Butler OUT
+8:30  NY@MIA   MIA -2.5  O/U224.5  → over lean C (edge +5)
+9:00  MIN@PHX  MIN -2.5  O/U215.5  → over C only (edge +8 · clr4/7)
+9:30  DEN@UTAH DEN -5.5  O/U236.5  → UNDER A (edge +10)
+10:00 ATL@POR  POR -1.5  O/U228.5  → UNDER A (edge +9.8)
+
+NBA TOTALS A: U233.5 GS@CLE · U228.5 ATL@POR · U236.5 DEN@UTAH
+NBA TOTALS C: U226.5 MIL@MEM · O215.5 MIN@PHX · O224.5 NY@MIA · O217.5 CHA@WSH · U215.5 ORL@PHI
+
+========== NHL GAMES (13) ==========
+1:00  NJ@BOS · MTL@CBJ
+3:30  PIT@TB · WPG@MIN (−198) → WPG +1.5 BEST B
+7:00  ANA@BUF · VGK@TOR · EDM@OTT (O/U5.5) · FLA@DET (−192) · UTA@CHI (−205)
+8:00  STL@DAL (−185) → STL +1.5 soft B
+9:00  WSH@COL
+10:00 VAN@LA (−265) BAN VAN+1.5 · NSH@SEA
+
+DOG PL KEEP: WPG +1.5 · STL +1.5 (small)
+DOG PL BAN: CHI +1.5 · DET +1.5 · VAN +1.5
+
+SOG2 VOLUME (not soft U3.5 depth):
+  Gritsyuk O1.5 · Gauthier O1.5 · Draisaitl O1.5
+  Posted only: Nazar U2.5
+
+========== SOCCER TT O0.5 zeros0 (A list) ==========
+7:30  MID · STK
+9:30  FCA
+10:00 WHU · SOU · WOL · BRE · WBA · BUR
+10:15 RAY
+11:15 PSG
+12:00 SAS
+12:30 BAR · MNC
+also: NEW · BET · DOR · MNS (weaker / cliff)
+
+========== NCAAM (top totals A · short MLs) ==========
+TOTALS A (edge≥+8 · clr≥5/7): O153.5 MIA@TEX · U144.5 UAPB@EIU · O143.5 SBU@TEM
+  O134.5 ETSU@JXST · O136.5 GW@BC · O140.5 HALL@RUTG · O126.5 ODU@GMU
+  O150.5 MIZ@NEB · O141.5 LAS@STBK · O145.5 IDHO@SDST · O148.5 KU@CONN
+  + many more overs on full board (see SATURDAY-20261212.txt NCAAM section)
+SHORT ML B: TEX · STBK · SBU · ETSU · URI · MUR · SJU (≤3.5) · BAN ≥20.5 covers
+
+========== POSTED UNDER FLIPS (U beat O) ==========
+Edey U9.5 PTS · Bitadze U7.5 PTS · Spencer U7.5 AST · Spencer U19.5 PTS
+Tyson U8.5 PTS · Coward U18.5 PTS · Miller U4.5 REB · Maxey U2.5 3PT
+Bane U3.5 REB · Draymond U6.5 AST · Mitchell U2.5 3PT · Brunson U2.5 3PT
+
+========== POSTED PROP LEANS (C · singles) ==========
+da Silva O10.5 PTS · Allen O9.5 PTS · Diabate O6.5 REB · George O15.5 PTS
+Bridges O12.5 · Podziemski O15.5 · Wagner O5.5 AST · Black O3.5 REB
+WEED/cliff: Hyland (cliff40) · Harden-on-CLE verify tip · smash heaters
+
+========== FILES ==========
+SATURDAY-TAP-20261212.txt     ← tap tickets
+SATURDAY-PLACE-20261212.txt   ← buckets
+SATURDAY-20261212.txt         ← full scored board
+SATURDAY-QUANT-20261212.json  ← machine
+posted-mains-20261212.json    ← 389 posted

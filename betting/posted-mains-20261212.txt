@@ -1,0 +1,587 @@
+POSTED MAINS (Betravon consensus) — 2026-12-12
+These are book-posted mains across ~12–14 books — NOT soft floors.
+Actionable when ODDS_API_KEY / HR feed missing. Soft alts = internal only.
+Optional upgrade: set ODDS_API_KEY → python3 betting/pull_hr_odds.py for hardrockbet tags.
+
+NBA ATL@POR · Aaron Wiggins
+  3PT O2.5  books=5  betravon_L10=6/10
+  AST O2.5  books=7  betravon_L10=4/10
+  PTS O14.5  books=3  betravon_L10=5/10
+  REB O3.5  books=7  betravon_L10=3/10
+
+NBA ATL@POR · Dyson Daniels
+  3PT O0.5  books=4  betravon_L10=4/10
+  AST O5.5  books=5  betravon_L10=4/10
+  PTS O10.5  books=9  betravon_L10=5/10
+  REB O8.5  books=8  betravon_L10=7/10
+
+NBA ATL@POR · Jalen Johnson
+  3PT O1.5  books=6  betravon_L10=3/10
+  AST O5.5  books=4  betravon_L10=5/10
+  PTS O21.5  books=5  betravon_L10=6/10
+  REB O9.5  books=5  betravon_L10=5/10
+
+NBA ATL@POR · Onyeka Okongwu
+  3PT O1.5  books=6  betravon_L10=5/10
+  AST O2.5  books=7  betravon_L10=2/10
+  PTS O14.5  books=9  betravon_L10=5/10
+  REB O7.5  books=5  betravon_L10=7/10
+
+NBA CHA@WSH · Brandon Miller
+  3PT O2.5  books=12  betravon_L10=5/10
+  AST O3.5  books=13  betravon_L10=4/10
+  PTS O19.5  books=15  betravon_L10=4/10
+  REB O4.5  books=13  betravon_L10=2/10
+
+NBA CHA@WSH · Coby White
+  3PT O2.5  books=12  betravon_L10=6/10
+  AST O4.5  books=14  betravon_L10=3/10
+  PTS O20.5  books=15  betravon_L10=6/10
+  REB O3.5  books=13  betravon_L10=3/10
+
+NBA CHA@WSH · Dennis Schröder
+  AST O2.5  books=12  betravon_L10=7/10
+  PTS O5.5  books=12  betravon_L10=5/10
+
+NBA CHA@WSH · Grant Williams
+  3PT O1.5  books=11  betravon_L10=6/9
+  PTS O7.5  books=15  betravon_L10=6/9
+  REB O3.5  books=13  betravon_L10=5/9
+
+NBA CHA@WSH · Grayson Allen
+  3PT O2.5  books=12  betravon_L10=4/10
+  AST O3.5  books=13  betravon_L10=4/10
+  PTS O13.5  books=15  betravon_L10=5/10
+  REB O3.5  books=13  betravon_L10=5/10
+
+NBA CHA@WSH · Moussa Diabaté
+  AST O2.5  books=13  betravon_L10=4/10
+  PTS O9.5  books=15  betravon_L10=7/10
+  REB O11.5  books=14  betravon_L10=5/10
+
+NBA CHA@WSH · Naz Reid
+  3PT O2.5  books=12  betravon_L10=5/10
+  AST O2.5  books=13  betravon_L10=5/10
+  PTS O17.5  books=15  betravon_L10=6/10
+  REB O8.5  books=14  betravon_L10=4/10
+
+NBA CLE@GS · Donovan Mitchell
+  3PT O2.5  books=12  betravon_L10=1/10
+  AST O4.5  books=14  betravon_L10=3/10
+  PTS O24.5  books=15  betravon_L10=7/10
+  REB O4.5  books=14  betravon_L10=3/10
+
+NBA CLE@GS · Evan Mobley
+  3PT O1.5  books=12  betravon_L10=4/10
+  AST O3.5  books=13  betravon_L10=4/10
+  PTS O12.5  books=15  betravon_L10=5/10
+  REB O7.5  books=14  betravon_L10=3/10
+
+NBA CLE@GS · James Harden
+  3PT O2.5  books=12  betravon_L10=5/10
+  AST O6.5  books=14  betravon_L10=5/10
+  PTS O19.5  books=15  betravon_L10=6/10
+  REB O4.5  books=14  betravon_L10=7/10
+
+NBA CLE@GS · Jarrett Allen
+  AST O1.5  books=13  betravon_L10=6/10
+  PTS O13.5  books=15  betravon_L10=5/10
+  REB O8.5  books=14  betravon_L10=6/10
+
+NBA CLE@GS · Jaylon Tyson
+  3PT O1.5  books=12  betravon_L10=5/10
+  AST O1.5  books=12  betravon_L10=6/10
+  PTS O8.5  books=15  betravon_L10=4/10
+  REB O3.5  books=13  betravon_L10=5/10
+
+NBA CLE@GS · Peyton Watson
+  3PT O1.5  books=12  betravon_L10=5/10
+  AST O1.5  books=13  betravon_L10=6/10
+  PTS O11.5  books=15  betravon_L10=5/10
+  REB O4.5  books=14  betravon_L10=2/10
+
+NBA CLE@GS · Sam Merrill
+  3PT O1.5  books=13  betravon_L10=4/10
+  AST O1.5  books=13  betravon_L10=6/10
+  PTS O7.5  books=16  betravon_L10=3/10
+
+NBA DEN@UTAH · Aaron Gordon
+  3PT O1.5  books=5  betravon_L10=1/10
+  AST O2.5  books=7  betravon_L10=5/10
+  PTS O10.5  books=8  betravon_L10=5/10
+  REB O4.5  books=3  betravon_L10=5/10
+
+NBA DEN@UTAH · Christian Braun
+  3PT O1.5  books=5  betravon_L10=5/10
+  AST O2.5  books=7  betravon_L10=8/10
+  PTS O11.5  books=8  betravon_L10=5/10
+  REB O4.5  books=7  betravon_L10=6/10
+  STL O1.5  books=2  betravon_L10=3/10
+
+NBA DEN@UTAH · Jamal Murray
+  3PT O2.5  books=5  betravon_L10=3/10
+  AST O5.5  books=4  betravon_L10=4/10
+  PTS O24.5  books=4  betravon_L10=4/10
+  REB O3.5  books=7  betravon_L10=4/10
+  STL O0.5  books=4  betravon_L10=8/10
+
+NBA DEN@UTAH · Nikola Jokić
+  3PT O1.5  books=5  betravon_L10=6/10
+  AST O5.5  books=7  betravon_L10=7/10
+  PTS O24.5  books=8  betravon_L10=4/10
+  REB O11.5  books=7  betravon_L10=4/10
+  STL O1.5  books=2  betravon_L10=3/10
+
+NBA GS@CLE · Brandin Podziemski
+  3PT O2.5  books=12  betravon_L10=8/10
+  AST O3.5  books=13  betravon_L10=5/10
+  PTS O15.5  books=15  betravon_L10=5/10
+  REB O5.5  books=14  betravon_L10=4/10
+
+NBA GS@CLE · Draymond Green
+  3PT O0.5  books=11  betravon_L10=6/10
+  AST O6.5  books=14  betravon_L10=3/10
+  PTS O5.5  books=15  betravon_L10=5/10
+  REB O5.5  books=13  betravon_L10=3/10
+
+NBA GS@CLE · Stephen Curry
+  3PT O4.5  books=12  betravon_L10=7/10
+  AST O4.5  books=14  betravon_L10=5/10
+  PTS O24.5  books=15  betravon_L10=7/10
+  REB O3.5  books=13  betravon_L10=5/10
+
+NBA GS@CLE · Yaxel Lendeborg
+  3PT O1.5  books=12  betravon_L10=3/10
+  AST O3.5  books=13  betravon_L10=5/10
+  PTS O17.5  books=15  betravon_L10=5/10
+  REB O7.5  books=14  betravon_L10=8/10
+
+NBA MEM@MIL · Cam Spencer
+  3PT O2.5  books=13  betravon_L10=2/10
+  AST O7.5  books=16  betravon_L10=1/10
+  PTS O19.5  books=17  betravon_L10=3/10
+  REB O3.5  books=14  betravon_L10=6/10
+  STL O0.5  books=3  betravon_L10=5/10
+
+NBA MEM@MIL · Cedric Coward
+  3PT O2.5  books=13  betravon_L10=4/10
+  AST O3.5  books=14  betravon_L10=4/10
+  PTS O18.5  books=17  betravon_L10=4/10
+  REB O7.5  books=16  betravon_L10=6/10
+  STL O1.5  books=5  betravon_L10=2/10
+
+NBA MEM@MIL · Isaiah Stewart
+  3PT O0.5  books=12  betravon_L10=4/10
+  AST O0.5  books=5  betravon_L10=5/10
+  BLK O0.5  books=2  betravon_L10=5/10
+  PTS O9.5  books=17  betravon_L10=6/10
+  REB O4.5  books=16  betravon_L10=5/10
+
+NBA MEM@MIL · Jaylen Wells
+  3PT O1.5  books=13  betravon_L10=6/10
+  AST O1.5  books=13  betravon_L10=2/10
+  PTS O10.5  books=16  betravon_L10=3/10
+  REB O3.5  books=15  betravon_L10=6/10
+
+NBA MEM@MIL · Kris Murray
+  3PT O0.5  books=10  betravon_L10=6/10
+  AST O1.5  books=14  betravon_L10=5/10
+  PTS O6.5  books=17  betravon_L10=6/10
+  REB O3.5  books=14  betravon_L10=5/10
+  STL O1.5  books=5  betravon_L10=5/10
+
+NBA MEM@MIL · Taylor Hendricks
+  3PT O1.5  books=12  betravon_L10=3/10
+  AST O0.5  books=7  betravon_L10=6/10
+  PTS O9.5  books=14  betravon_L10=5/10
+  REB O5.5  books=13  betravon_L10=3/10
+  STL O0.5  books=3  betravon_L10=5/10
+
+NBA MEM@MIL · Zach Edey
+  AST O0.5  books=5  betravon_L10=6/10
+  BLK O0.5  books=3  betravon_L10=5/10
+  PTS O9.5  books=17  betravon_L10=2/10
+  REB O7.5  books=15  betravon_L10=3/10
+
+NBA MIA@NY · Andrew Wiggins
+  3PT O1.5  books=12  betravon_L10=3/10
+  PTS O9.5  books=15  betravon_L10=4/10
+  REB O3.5  books=13  betravon_L10=4/10
+
+NBA MIA@NY · Bam Adebayo
+  3PT O1.5  books=12  betravon_L10=4/10
+  AST O3.5  books=14  betravon_L10=4/10
+  PTS O18.5  books=16  betravon_L10=7/10
+  REB O8.5  books=15  betravon_L10=6/10
+
+NBA MIA@NY · Bobby Portis Jr.
+  3PT O1.5  books=11  betravon_L10=4/10
+  PTS O7.5  books=14  betravon_L10=8/10
+  REB O5.5  books=13  betravon_L10=6/10
+  STL O0.5  books=1  betravon_L10=4/10
+
+NBA MIA@NY · Davion Mitchell
+  3PT O1.5  books=13  betravon_L10=4/10
+  AST O8.5  books=15  betravon_L10=6/10
+  PTS O13.5  books=16  betravon_L10=7/10
+  REB O2.5  books=14  betravon_L10=4/10
+
+NBA MIA@NY · Giannis Antetokounmpo
+  3PT O0.5  books=5  betravon_L10=4/10
+  AST O5.5  books=15  betravon_L10=4/10
+  PTS O27.5  books=16  betravon_L10=5/10
+  REB O12.5  books=15  betravon_L10=6/10
+
+NBA MIA@NY · Klay Thompson
+  3PT O3.5  books=13  betravon_L10=4/10
+  AST O1.5  books=14  betravon_L10=5/10
+  PTS O13.5  books=16  betravon_L10=4/10
+  REB O2.5  books=14  betravon_L10=5/10
+
+NBA MIA@NY · Ryan Conwell
+  3PT O2.5  books=11  betravon_L10=3/10
+  PTS O9.5  books=14  betravon_L10=5/10
+  REB O2.5  books=13  betravon_L10=3/10
+
+NBA MIL@MEM · AJ Green
+  3PT O1.5  books=12  betravon_L10=5/10
+  AST O0.5  books=6  betravon_L10=6/10
+  PTS O5.5  books=15  betravon_L10=5/10
+  REB O1.5  books=5  betravon_L10=4/10
+
+NBA MIL@MEM · Brayden Burries
+  3PT O0.5  books=12  betravon_L10=8/10
+  AST O2.5  books=14  betravon_L10=7/10
+  PTS O11.5  books=16  betravon_L10=6/10
+  REB O5.5  books=15  betravon_L10=6/10
+
+NBA MIL@MEM · Jaime Jaquez Jr.
+  3PT O1.5  books=12  betravon_L10=2/10
+  AST O3.5  books=14  betravon_L10=4/10
+  PTS O13.5  books=14  betravon_L10=4/10
+  REB O4.5  books=15  betravon_L10=5/10
+
+NBA MIL@MEM · Kel'el Ware
+  3PT O1.5  books=13  betravon_L10=4/10
+  AST O1.5  books=8  betravon_L10=5/10
+  BLK O1.5  books=2  betravon_L10=6/10
+  PTS O13.5  books=15  betravon_L10=3/10
+  REB O7.5  books=15  betravon_L10=7/10
+  STL O0.5  books=3  betravon_L10=6/10
+
+NBA MIL@MEM · Nate Ament
+  3PT O0.5  books=12  betravon_L10=3/10
+  PTS O8.5  books=15  betravon_L10=2/10
+  REB O3.5  books=15  betravon_L10=5/10
+
+NBA MIL@MEM · Ousmane Dieng
+  3PT O1.5  books=13  betravon_L10=5/10
+  AST O3.5  books=15  betravon_L10=5/10
+  PTS O8.5  books=17  betravon_L10=5/10
+  REB O3.5  books=15  betravon_L10=3/10
+
+NBA MIL@MEM · Ryan Rollins
+  3PT O1.5  books=13  betravon_L10=5/10
+  AST O4.5  books=15  betravon_L10=6/10
+  PTS O13.5  books=16  betravon_L10=3/10
+  REB O3.5  books=15  betravon_L10=5/10
+  STL O1.5  books=3  betravon_L10=3/10
+
+NBA MIL@MEM · Tyler Herro
+  3PT O3.5  books=13  betravon_L10=5/10
+  AST O4.5  books=15  betravon_L10=6/10
+  PTS O21.5  books=16  betravon_L10=4/10
+  REB O4.5  books=15  betravon_L10=4/10
+  STL O0.5  books=3  betravon_L10=6/10
+
+NBA MIN@PHX · Ayo Dosunmu
+  3PT O2.5  books=11  betravon_L10=4/10
+  AST O3.5  books=13  betravon_L10=5/10
+  PTS O18.5  books=14  betravon_L10=5/10
+  REB O3.5  books=13  betravon_L10=5/10
+
+NBA MIN@PHX · Bones Hyland
+  3PT O2.5  books=11  betravon_L10=7/10
+  AST O4.5  books=13  betravon_L10=2/10
+  PTS O13.5  books=13  betravon_L10=7/10
+  REB O2.5  books=12  betravon_L10=5/10
+
+NBA MIN@PHX · Jaden McDaniels
+  3PT O1.5  books=11  betravon_L10=5/10
+  AST O3.5  books=13  betravon_L10=6/10
+  PTS O17.5  books=14  betravon_L10=4/10
+  REB O5.5  books=13  betravon_L10=5/10
+
+NBA MIN@PHX · Jonathan Kuminga
+  3PT O1.5  books=11  betravon_L10=5/10
+  AST O2.5  books=13  betravon_L10=6/10
+  PTS O15.5  books=14  betravon_L10=6/10
+  REB O5.5  books=13  betravon_L10=3/10
+
+NBA MIN@PHX · Rudy Gobert
+  AST O1.5  books=13  betravon_L10=7/10
+  PTS O10.5  books=14  betravon_L10=4/10
+  REB O10.5  books=13  betravon_L10=4/10
+
+NBA MIN@PHX · Terrence Shannon Jr.
+  3PT O1.5  books=11  betravon_L10=6/10
+  AST O3.5  books=13  betravon_L10=4/10
+  PTS O14.5  books=14  betravon_L10=5/10
+  REB O3.5  books=13  betravon_L10=4/10
+
+NBA NY@MIA · Jalen Brunson
+  3PT O2.5  books=13  betravon_L10=3/10
+  AST O6.5  books=15  betravon_L10=5/10
+  PTS O26.5  books=16  betravon_L10=4/10
+  REB O3.5  books=14  betravon_L10=2/10
+
+NBA NY@MIA · Josh Hart
+  3PT O1.5  books=13  betravon_L10=3/10
+  AST O5.5  books=15  betravon_L10=4/10
+  PTS O9.5  books=16  betravon_L10=6/10
+  REB O7.5  books=14  betravon_L10=4/10
+
+NBA NY@MIA · Karl-Anthony Towns
+  3PT O1.5  books=13  betravon_L10=6/10
+  AST O3.5  books=14  betravon_L10=8/10
+  PTS O19.5  books=16  betravon_L10=7/10
+  REB O12.5  books=15  betravon_L10=5/10
+
+NBA NY@MIA · Landry Shamet
+  3PT O2.5  books=4  betravon_L10=5/10
+  PTS O10.5  books=8  betravon_L10=7/10
+
+NBA NY@MIA · Mikal Bridges
+  3PT O1.5  books=13  betravon_L10=6/10
+  AST O3.5  books=14  betravon_L10=3/10
+  PTS O12.5  books=16  betravon_L10=5/10
+  REB O3.5  books=13  betravon_L10=4/10
+
+NBA NY@MIA · OG Anunoby
+  3PT O1.5  books=13  betravon_L10=6/10
+  AST O1.5  books=14  betravon_L10=5/10
+  PTS O16.5  books=16  betravon_L10=4/10
+  REB O5.5  books=15  betravon_L10=5/10
+
+NBA ORL@PHI · Anthony Black
+  3PT O1.5  books=13  betravon_L10=4/10
+  AST O3.5  books=14  betravon_L10=7/10
+  PTS O10.5  books=16  betravon_L10=5/10
+  REB O3.5  books=14  betravon_L10=6/10
+  STL O1.5  books=2  betravon_L10=4/10
+
+NBA ORL@PHI · Desmond Bane
+  3PT O3.5  books=13  betravon_L10=6/10
+  AST O2.5  books=14  betravon_L10=7/10
+  PTS O17.5  books=16  betravon_L10=7/10
+  REB O3.5  books=14  betravon_L10=2/10
+  STL O0.5  books=2  betravon_L10=7/10
+
+NBA ORL@PHI · Franz Wagner
+  3PT O1.5  books=13  betravon_L10=2/10
+  AST O5.5  books=15  betravon_L10=10/10
+  PTS O24.5  books=16  betravon_L10=5/10
+  REB O7.5  books=15  betravon_L10=5/10
+  STL O0.5  books=2  betravon_L10=5/10
+
+NBA ORL@PHI · Goga Bitadze
+  BLK O1.5  books=2  betravon_L10=4/10
+  PTS O7.5  books=16  betravon_L10=3/10
+  REB O7.5  books=15  betravon_L10=5/10
+
+NBA ORL@PHI · Jalen Suggs
+  3PT O1.5  books=13  betravon_L10=5/10
+  AST O3.5  books=14  betravon_L10=6/10
+  PTS O9.5  books=16  betravon_L10=5/10
+  REB O3.5  books=14  betravon_L10=8/10
+  STL O1.5  books=2  betravon_L10=4/10
+
+NBA ORL@PHI · Tristan da Silva
+  3PT O2.5  books=13  betravon_L10=7/10
+  PTS O10.5  books=16  betravon_L10=7/10
+  REB O3.5  books=14  betravon_L10=4/10
+
+NBA ORL@PHI · Wendell Carter Jr.
+  3PT O0.5  books=12  betravon_L10=6/10
+  AST O1.5  books=14  betravon_L10=8/10
+  PTS O11.5  books=16  betravon_L10=4/10
+  REB O7.5  books=15  betravon_L10=6/10
+
+NBA PHI@ORL · Anfernee Simons
+  3PT O1.5  books=12  betravon_L10=6/10
+  AST O1.5  books=5  betravon_L10=3/10
+  PTS O8.5  books=14  betravon_L10=5/10
+  REB O1.5  books=9  betravon_L10=3/10
+
+NBA PHI@ORL · Dominick Barlow
+  3PT O0.5  books=3  betravon_L10=1/7
+  PTS O8.5  books=16  betravon_L10=5/7
+  REB O5.5  books=15  betravon_L10=3/7
+  STL O0.5  books=3  betravon_L10=4/7
+
+NBA PHI@ORL · Joel Embiid
+  3PT O0.5  books=12  betravon_L10=4/10
+  AST O4.5  books=15  betravon_L10=5/10
+  PTS O22.5  books=16  betravon_L10=4/10
+  REB O8.5  books=15  betravon_L10=4/10
+  STL O0.5  books=2  betravon_L10=7/10
+
+NBA PHI@ORL · Kentavious Caldwell-Pope
+  3PT O1.5  books=12  betravon_L10=5/10
+  AST O1.5  books=13  betravon_L10=3/10
+  PTS O5.5  books=15  betravon_L10=6/10
+  REB O2.5  books=13  betravon_L10=4/10
+
+NBA PHI@ORL · LeBron James
+  3PT O2.5  books=13  betravon_L10=4/10
+  AST O6.5  books=15  betravon_L10=3/10
+  PTS O19.5  books=16  betravon_L10=7/10
+  REB O6.5  books=15  betravon_L10=6/10
+  STL O0.5  books=2  betravon_L10=4/10
+
+NBA PHI@ORL · Tyrese Maxey
+  3PT O2.5  books=13  betravon_L10=2/10
+  AST O5.5  books=15  betravon_L10=5/10
+  PTS O23.5  books=16  betravon_L10=4/10
+  REB O3.5  books=14  betravon_L10=5/10
+  STL O1.5  books=2  betravon_L10=3/10
+
+NBA PHI@ORL · VJ Edgecombe
+  3PT O1.5  books=13  betravon_L10=4/10
+  AST O3.5  books=14  betravon_L10=9/10
+  PTS O12.5  books=16  betravon_L10=6/10
+  REB O5.5  books=15  betravon_L10=5/10
+  STL O1.5  books=2  betravon_L10=5/10
+
+NBA PHX@MIN · Collin Gillespie
+  3PT O2.5  books=11  betravon_L10=4/10
+  AST O3.5  books=13  betravon_L10=4/10
+  PTS O9.5  books=14  betravon_L10=6/10
+  REB O3.5  books=13  betravon_L10=6/10
+
+NBA PHX@MIN · Dejounte Murray
+  3PT O0.5  books=11  betravon_L10=7/10
+  AST O3.5  books=12  betravon_L10=7/10
+  PTS O10.5  books=13  betravon_L10=6/10
+  REB O3.5  books=12  betravon_L10=4/10
+
+NBA PHX@MIN · Devin Booker
+  3PT O2.5  books=11  betravon_L10=2/10
+  AST O4.5  books=13  betravon_L10=7/10
+  PTS O24.5  books=14  betravon_L10=5/10
+  REB O3.5  books=13  betravon_L10=4/10
+
+NBA PHX@MIN · Dillon Brooks
+  3PT O2.5  books=11  betravon_L10=4/10
+  AST O2.5  books=13  betravon_L10=5/10
+  PTS O17.5  books=14  betravon_L10=6/10
+  REB O3.5  books=13  betravon_L10=3/10
+
+NBA PHX@MIN · Khaman Maluach
+  PTS O8.5  books=14  betravon_L10=5/10
+  REB O7.5  books=13  betravon_L10=3/10
+
+NBA PHX@MIN · Miles Bridges
+  3PT O1.5  books=11  betravon_L10=4/10
+  AST O2.5  books=13  betravon_L10=6/10
+  PTS O13.5  books=14  betravon_L10=4/10
+  REB O6.5  books=13  betravon_L10=5/10
+
+NBA POR@ATL · Deni Avdija
+  3PT O2.5  books=6  betravon_L10=6/10
+  AST O6.5  books=4  betravon_L10=5/10
+  PTS O25.5  books=9  betravon_L10=6/10
+  REB O7.5  books=8  betravon_L10=7/10
+
+NBA POR@ATL · Donovan Clingan
+  3PT O0.5  books=5  betravon_L10=5/10
+  AST O2.5  books=7  betravon_L10=4/10
+  PTS O11.5  books=3  betravon_L10=5/10
+  REB O11.5  books=4  betravon_L10=8/10
+
+NBA POR@ATL · Ja Morant
+  3PT O1.5  books=6  betravon_L10=5/8
+  AST O6.5  books=8  betravon_L10=3/8
+  PTS O18.5  books=4  betravon_L10=3/8
+  REB O3.5  books=7  betravon_L10=2/8
+
+NBA UTAH@DEN · Ace Bailey
+  3PT O1.5  books=5  betravon_L10=6/10
+  AST O2.5  books=6  betravon_L10=3/10
+  PTS O14.5  books=4  betravon_L10=6/10
+  REB O5.5  books=3  betravon_L10=5/10
+  STL O0.5  books=4  betravon_L10=8/10
+
+NBA UTAH@DEN · Darryn Peterson
+  3PT O1.5  books=4  betravon_L10=3/10
+  AST O4.5  books=7  betravon_L10=5/10
+  PTS O15.5  books=5  betravon_L10=6/10
+  REB O4.5  books=4  betravon_L10=5/10
+  STL O0.5  books=4  betravon_L10=8/10
+
+NBA UTAH@DEN · Jusuf Nurkić
+  3PT O0.5  books=4  betravon_L10=3/6
+  AST O5.5  books=4  betravon_L10=5/6
+  PTS O7.5  books=4  betravon_L10=3/6
+  REB O7.5  books=4  betravon_L10=3/6
+
+NBA UTAH@DEN · Keyonte George
+  3PT O2.5  books=5  betravon_L10=4/10
+  AST O7.5  books=7  betravon_L10=2/10
+  PTS O19.5  books=3  betravon_L10=5/10
+  REB O3.5  books=7  betravon_L10=6/10
+  STL O0.5  books=4  betravon_L10=7/10
+
+NBA UTAH@DEN · Lauri Markkanen
+  3PT O2.5  books=5  betravon_L10=6/9
+  AST O1.5  books=7  betravon_L10=4/9
+  PTS O19.5  books=8  betravon_L10=5/9
+  REB O6.5  books=7  betravon_L10=5/9
+
+NBA WSH@CHA · AJ Dybantsa
+  3PT O1.5  books=12  betravon_L10=5/10
+  AST O3.5  books=14  betravon_L10=4/10
+  PTS O17.5  books=16  betravon_L10=6/10
+  REB O7.5  books=15  betravon_L10=7/10
+
+NBA WSH@CHA · Alex Sarr
+  3PT O0.5  books=2  betravon_L10=8/10
+  AST O1.5  books=2  betravon_L10=5/10
+  PTS O8.5  books=4  betravon_L10=4/10
+  REB O5.5  books=4  betravon_L10=2/10
+
+NBA WSH@CHA · Alexandre Sarr
+  3PT O1.5  books=9  betravon_L10=3/10
+  AST O1.5  books=4  betravon_L10=5/10
+  PTS O8.5  books=11  betravon_L10=5/10
+  REB O5.5  books=10  betravon_L10=3/10
+
+NBA WSH@CHA · Anthony Davis
+  3PT O0.5  books=12  betravon_L10=3/10
+  AST O3.5  books=14  betravon_L10=5/10
+  PTS O23.5  books=16  betravon_L10=4/10
+  REB O10.5  books=15  betravon_L10=6/10
+
+NBA WSH@CHA · Bilal Coulibaly
+  3PT O0.5  books=12  betravon_L10=6/10
+  PTS O6.5  books=16  betravon_L10=5/10
+  REB O3.5  books=14  betravon_L10=4/10
+
+NBA WSH@CHA · Kyshawn George
+  3PT O3.5  books=13  betravon_L10=5/10
+  AST O3.5  books=15  betravon_L10=7/10
+  PTS O15.5  books=16  betravon_L10=7/10
+  REB O4.5  books=15  betravon_L10=6/10
+
+NBA WSH@CHA · Trae Young
+  3PT O3.5  books=13  betravon_L10=4/10
+  AST O8.5  books=15  betravon_L10=6/10
+  PTS O16.5  books=16  betravon_L10=4/10
+  REB O2.5  books=14  betravon_L10=3/10
+
+NBA WSH@CHA · Will Riley
+  3PT O0.5  books=8  betravon_L10=4/10
+  PTS O9.5  books=13  betravon_L10=1/10
+
+NHL CHI@UTA · Frank Nazar
+  SOG O2.5  books=5  betravon_L10=1/10

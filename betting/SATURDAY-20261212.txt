@@ -1,0 +1,854 @@
+SATURDAY FULL QUANT — 20261212 · 3:11 AM ET
+FROM SCRATCH · Gate PASS · both-side O/U ON · light slate
+quant_score = 100*clear7 + 12*cush − 35*by1 − 20*cliff − 25*hook + 18*queta − 30*smash + 2*edge
+Locks: max 3 · soccer A=TT O0.5 zeros0 · BOTH O/U · edge≥+8 · Queta/by-1→C · SOG≠A · PTS>A+R
+SCORED 3423 · A=421 B=17 C=1939 D=203 E=208 CUT=635
+
+========================================================================
+SOCCER (UEL first — AM window)
+========================================================================
+
+10:00 AM ET EPL Brentford @ Fulham (BRE@FUL) · BRE +125 O/U2.5 · STATUS_SCHEDULED
+  A L5 [3.0, 2.0, 1.0, 1.0, 3.0] · H L5 [1.0, 0.0, 2.0, 0.0, 2.0]
+  [A sc=126] BRE TT O0.5 · side=O clr7/7 cush+1.4 by1=0% cliff=10% Q=0 H=0 S=0 sc=126 zL5=0 L5=[3.0, 2.0, 1.0, 1.0, 3.0]
+
+10:00 AM ET EPL Newcastle United @ Ipswich Town (NEW@IPS) · NEW +105 O/U2.5 · STATUS_SCHEDULED
+  A L5 [2.0, 1.0, 2.0, 2.0, 2.0] · H L5 [0.0, 3.0, 0.0, 2.0, 2.0]
+  [A sc=100] NEW TT O0.5 · side=O clr6/7 cush+0.9 by1=14% cliff=20% Q=0 H=0 S=0 sc=100 zL5=0 L5=[2.0, 1.0, 2.0, 2.0, 2.0]
+  [C sc=60] IPS TT O1.5 · side=O clr5/7 cush+0.1 by1=0% cliff=20% Q=0 H=0 S=0 sc=60 zL5=2 L5=[0.0, 3.0, 0.0, 2.0, 2.0]
+
+10:00 AM ET EPL Leeds United @ Liverpool (LEE@LIV) · LIV +100 O/U2.5 · STATUS_SCHEDULED
+  A L5 [0.0, 4.0, 1.0, 1.0, 1.0] · H L5 [1.0, 0.0, 2.0, 2.0, 2.0]
+  [E sc=44] LEE TT O0.5 · side=O clr6/7 cush+0.8 by1=14% cliff=30% Q=0 H=0 S=0 sc=44 zL5=1 L5=[0.0, 4.0, 1.0, 1.0, 1.0]
+
+12:30 PM ET EPL Chelsea @ Manchester City (CHE@MNC) · MNC -165 O/U3.5 · STATUS_SCHEDULED
+  A L5 [0.0, 2.0, 1.0, 4.0, 3.0] · H L5 [5.0, 1.0, 1.0, 4.0, 2.0]
+  [A sc=137] MNC TT O0.5 · side=O clr7/7 cush+2.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=137 zL5=0 L5=[5.0, 1.0, 1.0, 4.0, 2.0]
+  [C sc=66] MNC TT O1.5 · side=O clr5/7 cush+1.2 by1=29% cliff=10% Q=0 H=0 S=0 sc=66 zL5=0 L5=[5.0, 1.0, 1.0, 4.0, 2.0]
+  [C sc=64] CHE TT O1.5 · side=O clr5/7 cush+0.9 by1=14% cliff=30% Q=0 H=0 S=0 sc=64 zL5=1 L5=[0.0, 2.0, 1.0, 4.0, 3.0]
+  [D sc=58] CHE TT O0.5 · side=O clr6/7 cush+1.9 by1=14% cliff=30% Q=0 H=0 S=0 sc=58 zL5=1 L5=[0.0, 2.0, 1.0, 4.0, 3.0]
+
+7:30 AM ET CHAMP Middlesbrough @ Preston North End (MID@PNE) · MID -210 O/U2.5 · STATUS_SCHEDULED
+  A L5 [1.0, 1.0, 3.0, 1.0, 2.0] · H L5 [2.0, 1.0, 0.0, 1.0, 1.0]
+  [A sc=130] MID TT O0.5 · side=O clr7/7 cush+1.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=130 zL5=0 L5=[1.0, 1.0, 3.0, 1.0, 2.0]
+  [E sc=40] MID TT O1.5 · side=O clr4/7 cush+0.5 by1=43% cliff=0% Q=0 H=0 S=0 sc=40 zL5=0 L5=[1.0, 1.0, 3.0, 1.0, 2.0]
+
+7:30 AM ET CHAMP Watford @ Queens Park Rangers (WAT@QPR) · QPR -185 O/U2.5 · STATUS_SCHEDULED
+  A L5 [0.0, 0.0, 1.0, 1.0, 2.0] · H L5 [0.0, 2.0, 2.0, 0.0, 3.0]
+
+7:30 AM ET CHAMP West Bromwich Albion @ Stoke City (WBA@STK) · WBA +155 O/U2.5 · STATUS_SCHEDULED
+  A L5 [1.0, 1.0, 1.0, 3.0, 2.0] · H L5 [4.0, 1.0, 1.0, 1.0, 1.0]
+  [A sc=125] STK TT O0.5 · side=O clr7/7 cush+1.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=125 zL5=0 L5=[4.0, 1.0, 1.0, 1.0, 1.0]
+  [A sc=119] WBA TT O0.5 · side=O clr7/7 cush+0.9 by1=0% cliff=20% Q=0 H=0 S=0 sc=119 zL5=0 L5=[1.0, 1.0, 1.0, 3.0, 2.0]
+
+10:00 AM ET CHAMP Derby County @ Blackburn Rovers (DER@BLK) · BLK +130 O/U2.5 · STATUS_SCHEDULED
+  A L5 [0.0, 2.0, 0.0, 2.0, 1.0] · H L5 [1.0, 0.0, 1.0, 2.0, 2.0]
+  [E sc=50] BLK TT O0.5 · side=O clr6/7 cush+0.9 by1=14% cliff=10% Q=0 H=0 S=0 sc=50 zL5=1 L5=[1.0, 0.0, 1.0, 2.0, 2.0]
+
+10:00 AM ET CHAMP Southampton @ Cardiff City (SOU@CAR) · SOU +120 O/U3.5 · STATUS_SCHEDULED
+  A L5 [1.0, 1.0, 5.0, 3.0, 1.0] · H L5 [0.0, 1.0, 2.0, 2.0, 1.0]
+  [A sc=137] SOU TT O0.5 · side=O clr7/7 cush+2.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=137 zL5=0 L5=[1.0, 1.0, 5.0, 3.0, 1.0]
+  [E sc=47] SOU TT O1.5 · side=O clr4/7 cush+1.1 by1=43% cliff=0% Q=0 H=0 S=0 sc=47 zL5=0 L5=[1.0, 1.0, 5.0, 3.0, 1.0]
+
+10:00 AM ET CHAMP Swansea City @ Charlton Athletic (SWA@CHA) · SWA +135 O/U2.5 · STATUS_SCHEDULED
+  A L5 [0.0, 2.0, 3.0, 0.0, 2.0] · H L5 [0.0, 1.0, 1.0, 2.0, 2.0]
+  [E sc=41] SWA TT O1.5 · side=O clr4/7 cush+0.1 by1=14% cliff=20% Q=0 H=0 S=0 sc=41 zL5=2 L5=[0.0, 2.0, 3.0, 0.0, 2.0]
+
+10:00 AM ET CHAMP Birmingham City @ Portsmouth (BIR@POR) · BIR +155 O/U2.5 · STATUS_SCHEDULED
+  A L5 [2.0, 1.0, 2.0, 2.0, 0.0] · H L5 [2.0, 0.0, 1.0, 3.0, 1.0]
+  [E sc=50] BIR TT O0.5 · side=O clr6/7 cush+0.9 by1=14% cliff=10% Q=0 H=0 S=0 sc=50 zL5=1 L5=[2.0, 1.0, 2.0, 2.0, 0.0]
+
+10:00 AM ET CHAMP Burnley @ Sheffield United (BUR@SHU) · SHU -120 O/U2.5 · STATUS_SCHEDULED
+  A L5 [1.0, 1.0, 1.0, 1.0, 2.0] · H L5 [1.0, 3.0, 2.0, 0.0, 0.0]
+  [A sc=120] BUR TT O0.5 · side=O clr7/7 cush+0.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=120 zL5=0 L5=[1.0, 1.0, 1.0, 1.0, 2.0]
+
+10:00 AM ET CHAMP Bristol City @ West Ham United (BRC@WHU) · WHU -205 O/U2.5 · STATUS_SCHEDULED
+  A L5 [2.0, 3.0, 2.0, 2.0, 0.0] · H L5 [3.0, 4.0, 1.0, 1.0, 2.0]
+  [A sc=140] WHU TT O0.5 · side=O clr7/7 cush+2.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=140 zL5=0 L5=[3.0, 4.0, 1.0, 1.0, 2.0]
+  [C sc=70] WHU TT O1.5 · side=O clr5/7 cush+1.4 by1=29% cliff=0% Q=0 H=0 S=0 sc=70 zL5=0 L5=[3.0, 4.0, 1.0, 1.0, 2.0]
+
+10:00 AM ET CHAMP Millwall @ Wolverhampton Wanderers (MIL@WOL) · WOL -210 O/U2.5 · STATUS_SCHEDULED
+  A L5 [4.0, 0.0, 1.0, 3.0, 2.0] · H L5 [2.0, 2.0, 4.0, 3.0, 2.0]
+  [A sc=130] WOL TT O0.5 · side=O clr7/7 cush+1.6 by1=0% cliff=10% Q=0 H=0 S=0 sc=130 zL5=0 L5=[2.0, 2.0, 4.0, 3.0, 2.0]
+  [C sc=59] WOL TT O1.5 · side=O clr5/7 cush+0.6 by1=29% cliff=10% Q=0 H=0 S=0 sc=59 zL5=0 L5=[2.0, 2.0, 4.0, 3.0, 2.0]
+  [D sc=53] MIL TT O0.5 · side=O clr6/7 cush+1.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=53 zL5=1 L5=[4.0, 0.0, 1.0, 3.0, 2.0]
+
+8:00 AM ET LaLiga Alavés @ Levante (ALA@LEV) · ALA +150 O/U2.5 · STATUS_SCHEDULED
+  A L5 [1.0, 5.0, 1.0, 1.0, 3.0] · H L5 [2.0, 0.0, 5.0, 0.0, 0.0]
+  [C sc=82] ALA TT O0.5 · side=O clr5/7 cush+1.1 by1=29% cliff=20% Q=0 H=0 S=0 sc=82 zL5=0 L5=[1.0, 5.0, 1.0, 1.0, 3.0]
+
+10:15 AM ET LaLiga Rayo Vallecano @ Villarreal (RAY@VIL) · VIL -150 O/U3.5 · STATUS_SCHEDULED
+  A L5 [1.0, 3.0, 2.0, 1.0, 1.0] · H L5 [1.0, 2.0, 0.0, 2.0, 2.0]
+  [A sc=123] RAY TT O0.5 · side=O clr7/7 cush+1.1 by1=0% cliff=10% Q=0 H=0 S=0 sc=123 zL5=0 L5=[1.0, 3.0, 2.0, 1.0, 1.0]
+  [C sc=57] VIL TT O1.5 · side=O clr5/7 cush+0.4 by1=14% cliff=30% Q=0 H=0 S=0 sc=57 zL5=1 L5=[1.0, 2.0, 0.0, 2.0, 2.0]
+  [D sc=51] VIL TT O0.5 · side=O clr6/7 cush+1.4 by1=14% cliff=30% Q=0 H=0 S=0 sc=51 zL5=1 L5=[1.0, 2.0, 0.0, 2.0, 2.0]
+
+12:30 PM ET LaLiga Barcelona @ Málaga (BAR@MCF) · BAR -600 O/U4.5 · STATUS_SCHEDULED
+  A L5 [4.0, 5.0, 5.0, 2.0, 5.0] · H L5 [1.0, 0.0, 0.0, 1.0, 0.0]
+  [A sc=159] BAR TT O0.5 · side=O clr7/7 cush+3.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=159 zL5=0 L5=[4.0, 5.0, 5.0, 2.0, 5.0]
+  [C sc=127] BAR TT O1.5 · side=O clr7/7 cush+2.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=127 zL5=0 L5=[4.0, 5.0, 5.0, 2.0, 5.0]
+
+3:00 PM ET LaLiga Racing Santander @ Real Betis (RAC@BET) · BET -200 O/U3.5 · STATUS_SCHEDULED
+  A L5 [2.0, 2.0, 3.0, 0.0, 2.0] · H L5 [2.0, 1.0, 2.0, 1.0, 1.0]
+  [A sc=119] BET TT O0.5 · side=O clr7/7 cush+0.8 by1=0% cliff=10% Q=0 H=0 S=0 sc=119 zL5=0 L5=[2.0, 1.0, 2.0, 1.0, 1.0]
+  [C sc=58] RAC TT O1.5 · side=O clr5/7 cush+0.1 by1=0% cliff=30% Q=0 H=0 S=0 sc=58 zL5=1 L5=[2.0, 2.0, 3.0, 0.0, 2.0]
+
+6:30 PM ET MLS Charlotte FC @ New England Revolution (CLT@NE) · NE +105 O/U2.5 · STATUS_SCHEDULED
+  A L5 [6.0, 0.0, 3.0, 0.0, 1.0] · H L5 [3.0, 1.0, 6.0, 0.0, 1.0]
+  [D sc=57] NE TT O0.5 · side=O clr6/7 cush+1.5 by1=14% cliff=10% Q=0 H=0 S=0 sc=57 zL5=1 L5=[3.0, 1.0, 6.0, 0.0, 1.0]
+
+9:00 PM ET MLS St. Louis CITY SC @ Vancouver Whitecaps (STL@VAN) · VAN -185 O/U2.5 · STATUS_SCHEDULED
+  A L5 [3.0, 0.0, 0.0, 0.0, 1.0] · H L5 [0.0, 6.0, 4.0, 3.0, 1.0]
+  [C sc=71] VAN TT O1.5 · side=O clr5/7 cush+1.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=71 zL5=1 L5=[0.0, 6.0, 4.0, 3.0, 1.0]
+  [C sc=65] VAN TT O0.5 · side=O clr6/7 cush+2.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=65 zL5=1 L5=[0.0, 6.0, 4.0, 3.0, 1.0]
+
+9:00 AM ET SerieA Venezia @ Cagliari (VEN@CAG) · VEN +145 O/U2.5 · STATUS_SCHEDULED
+  A L5 [0.0, 2.0, 2.0, 0.0, 0.0] · H L5 [1.0, 2.0, 1.0, 0.0, 1.0]
+
+12:00 PM ET SerieA Sassuolo @ Lecce (SAS@LEC) · SAS +150 O/U2.5 · STATUS_SCHEDULED
+  A L5 [1.0, 3.0, 2.0, 2.0, 1.0] · H L5 [0.0, 3.0, 0.0, 0.0, 2.0]
+  [A sc=125] SAS TT O0.5 · side=O clr7/7 cush+1.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=125 zL5=0 L5=[1.0, 3.0, 2.0, 2.0, 1.0]
+
+2:45 PM ET SerieA Bologna @ Como (BOL@COMO) · COMO -170 O/U2.5 · STATUS_SCHEDULED
+  A L5 [1.0, 0.0, 2.0, 0.0, 0.0] · H L5 [0.0, 2.0, 4.0, 2.0, 1.0]
+  [E sc=43] COMO TT O1.5 · side=O clr4/7 cush+0.2 by1=14% cliff=20% Q=0 H=0 S=0 sc=43 zL5=1 L5=[0.0, 2.0, 4.0, 2.0, 1.0]
+
+9:30 AM ET Bundesliga FC Augsburg @ Borussia Dortmund (FCA@DOR) · DOR -170 O/U3.5 · STATUS_SCHEDULED
+  A L5 [2.0, 2.0, 2.0, 4.0, 3.0] · H L5 [2.0, 1.0, 3.0, 3.0, 2.0]
+  [A sc=135] FCA TT O0.5 · side=O clr7/7 cush+1.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=135 zL5=0 L5=[2.0, 2.0, 2.0, 4.0, 3.0]
+  [A sc=105] DOR TT O0.5 · side=O clr6/7 cush+1.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=105 zL5=0 L5=[2.0, 1.0, 3.0, 3.0, 2.0]
+  [C sc=84] FCA TT O1.5 · side=O clr6/7 cush+0.9 by1=14% cliff=0% Q=0 H=0 S=0 sc=84 zL5=0 L5=[2.0, 2.0, 2.0, 4.0, 3.0]
+
+9:30 AM ET Bundesliga RB Leipzig @ FC Cologne (RBL@KOE) · RBL -125 O/U3.5 · STATUS_SCHEDULED
+  A L5 [6.0, 0.0, 5.0, 1.0, 3.0] · H L5 [2.0, 1.0, 1.0, 1.0, 3.0]
+  [C sc=77] KOE TT O0.5 · side=O clr5/7 cush+0.6 by1=29% cliff=20% Q=0 H=0 S=0 sc=77 zL5=0 L5=[2.0, 1.0, 1.0, 1.0, 3.0]
+  [C sc=67] RBL TT O0.5 · side=O clr6/7 cush+2.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=67 zL5=1 L5=[6.0, 0.0, 5.0, 1.0, 3.0]
+  [D sc=53] RBL TT O1.5 · side=O clr4/7 cush+1.4 by1=29% cliff=10% Q=0 H=0 S=0 sc=53 zL5=1 L5=[6.0, 0.0, 5.0, 1.0, 3.0]
+
+9:30 AM ET Bundesliga SV Elversberg @ SC Paderborn 07 (ELV@SCP) · SCP +135 O/U3.5 · STATUS_SCHEDULED
+  A L5 [0.0, 0.0, 1.0, 4.0, 3.0] · H L5 [0.0, 3.0, 0.0, 0.0, 0.0]
+
+9:30 AM ET Bundesliga 1. FC Union Berlin @ VfB Stuttgart (FCU@VFB) · VFB -245 O/U3.5 · STATUS_SCHEDULED
+  A L5 [1.0, 0.0, 1.0, 0.0, 3.0] · H L5 [2.0, 0.0, 1.0, 4.0, 1.0]
+
+12:30 PM ET Bundesliga Eintracht Frankfurt @ Borussia Mönchengladbach (SGE@BMG) · SGE +115 O/U3.5 · STATUS_SCHEDULED
+  A L5 [0.0, 2.0, 3.0, 1.0, 3.0] · H L5 [1.0, 3.0, 0.0, 3.0, 0.0]
+
+11:15 AM ET Ligue1 Paris FC @ Paris Saint-Germain (PAR@PSG) · PSG -200 O/U3.5 · STATUS_SCHEDULED
+  A L5 [2.0, 0.0, 3.0, 3.0, 0.0] · H L5 [2.0, 1.0, 1.0, 2.0, 2.0]
+  [A sc=130] PSG TT O0.5 · side=O clr7/7 cush+1.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=130 zL5=0 L5=[2.0, 1.0, 1.0, 2.0, 2.0]
+  [C sc=59] PSG TT O1.5 · side=O clr5/7 cush+0.5 by1=29% cliff=0% Q=0 H=0 S=0 sc=59 zL5=0 L5=[2.0, 1.0, 1.0, 2.0, 2.0]
+  [E sc=46] PAR TT O1.5 · side=O clr4/7 cush+0.2 by1=0% cliff=30% Q=0 H=0 S=0 sc=46 zL5=2 L5=[2.0, 0.0, 3.0, 3.0, 0.0]
+
+2:45 PM ET Ligue1 Strasbourg @ Angers (STR@ANG) · STR -105 O/U2.5 · STATUS_SCHEDULED
+  A L5 [1.0, 1.0, 6.0, 2.0, 0.0] · H L5 [2.0, 0.0, 1.0, 3.0, 0.0]
+  [D sc=51] STR TT O0.5 · side=O clr6/7 cush+1.2 by1=14% cliff=20% Q=0 H=0 S=0 sc=51 zL5=1 L5=[1.0, 1.0, 6.0, 2.0, 0.0]
+
+2:45 PM ET Ligue1 Troyes @ Brest (TRY@BRE) · BRE -135 O/U2.5 · STATUS_SCHEDULED
+  A L5 [0.0, 0.0, 2.0, 2.0, 0.0] · H L5 [1.0, 0.0, 2.0, 2.0, 2.0]
+  [D sc=55] BRE TT O0.5 · side=O clr6/7 cush+1.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=55 zL5=1 L5=[1.0, 0.0, 2.0, 2.0, 2.0]
+  [E sc=41] BRE TT O1.5 · side=O clr4/7 cush+0.4 by1=29% cliff=10% Q=0 H=0 S=0 sc=41 zL5=1 L5=[1.0, 0.0, 2.0, 2.0, 2.0]
+
+2:45 PM ET Ligue1 Le Mans @ Le Havre AC (MNS@HAC) · HAC +165 O/U2.5 · STATUS_SCHEDULED
+  A L5 [2.0, 2.0, 1.0, 2.0, 2.0] · H L5 [2.0, 0.0, 1.0, 1.0, 0.0]
+  [A sc=100] MNS TT O0.5 · side=O clr6/7 cush+0.9 by1=14% cliff=20% Q=0 H=0 S=0 sc=100 zL5=0 L5=[2.0, 2.0, 1.0, 2.0, 2.0]
+
+2:45 PM ET Ligue1 Lens @ Nice (RCL@NICE) · NICE +135 O/U2.5 · STATUS_SCHEDULED
+  A L5 [1.0, 2.0, 0.0, 1.0, 5.0] · H L5 [2.0, 0.0, 1.0, 0.0, 0.0]
+  [D sc=55] RCL TT O0.5 · side=O clr6/7 cush+1.5 by1=14% cliff=20% Q=0 H=0 S=0 sc=55 zL5=1 L5=[1.0, 2.0, 0.0, 1.0, 5.0]
+  [E sc=41] RCL TT O1.5 · side=O clr4/7 cush+0.5 by1=29% cliff=20% Q=0 H=0 S=0 sc=41 zL5=1 L5=[1.0, 2.0, 0.0, 1.0, 5.0]
+
+========================================================================
+NBA — PF+PF + posted props (no skips on sheeted)
+========================================================================
+
+5:00 PM ET MIL@MEM · MEM -9.5 O/U226.5 · STATUS_SCHEDULED
+  OUT: Cameron Boozer, GG Jackson, Kyle Kuzma, Myles Turner, Richie Saunders, Ty Jerome
+  [INFO sc=0] OUT Ty Jerome · out
+  [INFO sc=0] OUT Cameron Boozer · out
+  [INFO sc=0] OUT GG Jackson · out
+  [INFO sc=0] OUT Richie Saunders · out
+  [INFO sc=0] OUT Kyle Kuzma · out
+  [INFO sc=0] OUT Myles Turner · out
+  [C sc=263] UNDER 226.5 · MIL@MEM (PF+PF=218.8 edge-7.7) · side=U clr6/7 cush+13.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=263 edge+7.7
+  [CUT sc=0] BAN MEM -9.5 cover — prefer ML · DEN-class cover
+  [C Q sc=160] Cedric Coward (MEM) U6.5 AST · MIL@MEM · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160 · L7=[1.0, 3.0, 4.0, 4.0, 3.0, 2.0, 4.0]
+  [C Q sc=158] Tyler Herro (MIL) U7.5 REB · MIL@MEM · side=U clr7/7 cush+3.4 by1=0% cliff=0% Q=1 H=0 S=0 sc=158 · L7=[6.0, 2.0, 3.0, 4.0, 5.0, 4.0, 5.0]
+  [C Q sc=158] Jaime Jaquez Jr. (MIL) U6.5 AST · MIL@MEM · side=U clr7/7 cush+3.5 by1=0% cliff=10% Q=1 H=0 S=0 sc=158 · L7=[1.0, 2.0, 4.0, 3.0, 3.0, 3.0, 5.0]
+  [C Q sc=158] Kel'el Ware (MIL) U5.5 AST · MIL@MEM · side=U clr7/7 cush+3.5 by1=0% cliff=10% Q=1 H=0 S=0 sc=158 · L7=[2.0, 2.0, 1.0, 5.0, 2.0, 1.0, 1.0]
+  [C Q sc=156] Jaylen Wells (MEM) U4.5 AST · MIL@MEM · side=U clr7/7 cush+3.4 by1=0% cliff=10% Q=1 H=0 S=0 sc=156 · L7=[1.0, 2.0, 1.0, 0.0, 2.0, 1.0, 1.0]
+  [C Q sc=154] Jerami Grant (MEM) U4.5 REB · MIL@MEM · side=U clr7/7 cush+3.5 by1=0% cliff=30% Q=1 H=0 S=0 sc=154 · L7=[0.0, 3.0, 2.0, 1.0, 1.0, 0.0, 0.0]
+  [C sc=153] Pete Nance (MIL) U14.5 PTS · MIL@MEM · side=U clr7/7 cush+7.9 by1=0% cliff=62% Q=0 H=0 S=1 sc=153 · L7=[7.0, 0.0, 9.0, 7.0, 8.0, 5.0, 10.0]
+  [C Q sc=153] Kris Murray (MEM) U5.5 AST · MIL@MEM · side=U clr7/7 cush+3.2 by1=0% cliff=20% Q=1 H=0 S=0 sc=153 · L7=[3.0, 2.0, 3.0, 3.0, 0.0, 4.0, 1.0]
+  [A sc=151] Taylor Hendricks (MEM) U5.5 AST · MIL@MEM · side=U clr7/7 cush+4.8 by1=0% cliff=30% Q=0 H=0 S=0 sc=151 · L7=[1.0, 0.0, 0.0, 2.0, 0.0, 0.0, 2.0]
+  [A sc=150] Kel'el Ware (MIL) U20.5 PTS · MIL@MEM · side=U clr6/7 cush+5.5 by1=0% cliff=10% Q=0 H=0 S=0 sc=150 · L7=[13.0, 7.0, 30.0, 20.0, 18.0, 8.0, 9.0]
+
+7:00 PM ET CHA@WSH · WSH -1.5 O/U217.5 · STATUS_SCHEDULED
+  OUT: Jamir Watkins, Justin Champagnie, Kon Knueppel, Tristan Vukcevic
+  [INFO sc=0] OUT Tristan Vukcevic · out
+  [INFO sc=0] OUT Justin Champagnie · out
+  [INFO sc=0] OUT Jamir Watkins · out
+  [INFO sc=0] OUT Kon Knueppel · out
+  [C sc=79] OVER 217.5 · CHA@WSH (PF+PF=216.5 edge-1.0) · side=O clr5/7 cush+0.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=79 edge-1.0
+  [CUT sc=12] WSH ML (spread -1.5) W5/10 · CHA@WSH · side=O clr3/7 cush-0.1 by1=57% cliff=50% Q=0 H=0 S=0 sc=12
+  [C sc=182] AJ Dybantsa (WSH) O9.5 PTS · CHA@WSH · side=O clr7/7 cush+9.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=182 · L7=[16.0, 20.0, 16.0, 17.0, 25.0, 22.0, 16.0]
+  [C Q sc=160] Grayson Allen (CHA) O9.5 PTS · CHA@WSH · side=O clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160 · L7=[14.0, 12.0, 16.0, 11.0, 10.0, 13.0, 15.0]
+  [C Q sc=160] Moussa Diabate (CHA) U6.5 AST · CHA@WSH · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160 · L7=[2.0, 3.0, 2.0, 6.0, 3.0, 2.0, 3.0]
+  [C Q sc=158] Naz Reid (CHA) U5.5 AST · CHA@WSH · side=U clr7/7 cush+3.4 by1=0% cliff=0% Q=1 H=0 S=0 sc=158 · L7=[3.0, 2.0, 2.0, 4.0, 1.0, 1.0, 2.0]
+  [C Q sc=157] Brandon Miller (CHA) U6.5 AST · CHA@WSH · side=U clr7/7 cush+3.2 by1=0% cliff=0% Q=1 H=0 S=0 sc=157 · L7=[5.0, 1.0, 3.0, 6.0, 3.0, 2.0, 3.0]
+  [C Q sc=156] Bilal Coulibaly (WSH) U4.5 AST · CHA@WSH · side=U clr7/7 cush+3.5 by1=0% cliff=20% Q=1 H=0 S=0 sc=156 · L7=[1.0, 1.0, 1.0, 1.0, 2.0, 0.0, 1.0]
+  [C Q sc=155] Grayson Allen (CHA) U6.5 AST · CHA@WSH · side=U clr7/7 cush+3.1 by1=0% cliff=0% Q=1 H=0 S=0 sc=155 · L7=[6.0, 4.0, 2.0, 3.0, 3.0, 3.0, 3.0]
+  [C Q sc=153] Trae Young (WSH) U5.5 REB · CHA@WSH · side=U clr7/7 cush+2.9 by1=0% cliff=0% Q=1 H=0 S=0 sc=153 · L7=[4.0, 0.0, 3.0, 2.0, 2.0, 2.0, 5.0]
+  [A sc=151] Moussa Diabate (CHA) O6.5 REB · CHA@WSH · side=O clr7/7 cush+4.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=151 · L7=[15.0, 10.0, 14.0, 7.0, 9.0, 11.0, 9.0]
+  [C Q sc=151] Alex Sarr (WSH) U4.5 AST · CHA@WSH · side=U clr7/7 cush+3.2 by1=0% cliff=30% Q=1 H=0 S=0 sc=151 · L7=[2.0, 0.0, 1.0, 0.0, 2.0, 2.0, 2.0]
+
+7:30 PM ET ORL@PHI · PHI -3.5 O/U215.5 · STATUS_SCHEDULED
+  OUT: Ariel Hukporti, Dean Wade, Izaiyah Nelson, Jaylen Brown, Jonathan Isaac, Noah Penda, Paolo Banchero
+  [INFO sc=0] OUT Dean Wade · out
+  [INFO sc=0] OUT Jaylen Brown · out
+  [INFO sc=0] OUT Ariel Hukporti · out
+  [INFO sc=0] OUT Izaiyah Nelson · out
+  [INFO sc=0] OUT Noah Penda · out
+  [INFO sc=0] OUT Jonathan Isaac · out
+  [INFO sc=0] OUT Paolo Banchero · out
+  [C sc=153] UNDER 215.5 · ORL@PHI (PF+PF=216.5 edge+1.0) · side=U clr5/7 cush+7.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=153 edge-1.0
+  [CUT sc=35] PHI ML (spread -3.5) W6/10 · ORL@PHI · side=O clr4/7 cush+0.1 by1=43% cliff=40% Q=0 H=0 S=0 sc=35
+  [C sc=254] Franz Wagner (ORL) O9.5 PTS · ORL@PHI · side=O clr7/7 cush+15.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=254 · L7=[16.0, 20.0, 23.0, 31.0, 26.0, 37.0, 21.0]
+  [C sc=222] Joel Embiid (PHI) O9.5 PTS · ORL@PHI · side=O clr7/7 cush+12.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=222 · L7=[37.0, 26.0, 26.0, 14.0, 14.0, 24.0, 14.0]
+  [C Q sc=160] Tristan da Silva (ORL) U4.5 AST · ORL@PHI · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160 · L7=[0.0, 1.0, 2.0, 2.0, 1.0, 1.0, 0.0]
+  [A sc=157] Tristan da Silva (ORL) U8.5 REB · ORL@PHI · side=U clr7/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=157 · L7=[3.0, 3.0, 4.0, 4.0, 8.0, 3.0, 1.0]
+  [A sc=157] VJ Edgecombe (PHI) U9.5 REB · ORL@PHI · side=U clr7/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=157 · L7=[6.0, 5.0, 4.0, 6.0, 3.0, 6.0, 3.0]
+  [A sc=157] Joel Embiid (PHI) O4.5 REB · ORL@PHI · side=O clr7/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=157 · L7=[5.0, 6.0, 17.0, 11.0, 11.0, 7.0, 8.0]
+  [C Q sc=155] Desmond Bane (ORL) U6.5 AST · ORL@PHI · side=U clr7/7 cush+3.1 by1=0% cliff=0% Q=1 H=0 S=0 sc=155 · L7=[5.0, 5.0, 5.0, 2.0, 2.0, 3.0, 2.0]
+  [C Q sc=151] Kentavious Caldwell-Pope (PHI) U4.5 AST · ORL@PHI · side=U clr7/7 cush+3.2 by1=0% cliff=30% Q=1 H=0 S=0 sc=151 · L7=[3.0, 1.0, 4.0, 0.0, 0.0, 0.0, 1.0]
+  [C sc=148] Wendell Carter Jr. (ORL) U18.5 PTS · ORL@PHI · side=U clr7/7 cush+6.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=148 · L7=[9.0, 9.0, 17.0, 11.0, 7.0, 13.0, 18.0]
+  [C Q sc=147] Anfernee Simons (PHI) U4.5 AST · ORL@PHI · side=U clr7/7 cush+3.2 by1=0% cliff=50% Q=1 H=0 S=0 sc=147 · L7=[1.0, 3.0, 0.0, 1.0, 1.0, 2.0, 1.0]
+
+8:00 PM ET GS@CLE · CLE -3.5 O/U233.5 · STATUS_SCHEDULED
+  OUT: Jimmy Butler III, Moses Moody, Nae'Qwan Tomlin, Norchad Omier
+  [INFO sc=0] OUT Norchad Omier · out
+  [INFO sc=0] OUT Nae'Qwan Tomlin · out
+  [INFO sc=0] OUT Moses Moody · out
+  [INFO sc=0] OUT Jimmy Butler III · out
+  [A sc=302] UNDER 233.5 · GS@CLE (PF+PF=219.5 edge-14.0) · side=U clr7/7 cush+14.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=302 edge+14.0
+  [CUT sc=-34] CLE ML (spread -3.5) W3/10 · GS@CLE · side=O clr1/7 cush-0.4 by1=86% cliff=70% Q=0 H=0 S=0 sc=-34
+  [C Q sc=160] Donovan Mitchell (CLE) U7.5 REB · GS@CLE · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160 · L7=[3.0, 4.0, 4.0, 1.0, 6.0, 5.0, 5.0]
+  [C Q sc=158] Jaylon Tyson (CLE) U5.5 AST · GS@CLE · side=U clr7/7 cush+3.5 by1=0% cliff=10% Q=1 H=0 S=0 sc=158 · L7=[0.0, 4.0, 3.0, 2.0, 3.0, 0.0, 2.0]
+  [A sc=157] Jarrett Allen (CLE) U6.5 AST · GS@CLE · side=U clr7/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=157 · L7=[0.0, 1.0, 2.0, 3.0, 1.0, 4.0, 1.0]
+  [A sc=157] Peyton Watson (CLE) U6.5 AST · GS@CLE · side=U clr7/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=157 · L7=[3.0, 2.0, 1.0, 3.0, 2.0, 0.0, 1.0]
+  [C Q sc=157] Evan Mobley (CLE) U6.5 AST · GS@CLE · side=U clr7/7 cush+3.2 by1=0% cliff=0% Q=1 H=0 S=0 sc=157 · L7=[4.0, 3.0, 4.0, 5.0, 3.0, 3.0, 1.0]
+  [C Q sc=156] Stephen Curry (GS) U6.5 REB · GS@CLE · side=U clr7/7 cush+3.5 by1=0% cliff=20% Q=1 H=0 S=0 sc=156 · L7=[6.0, 1.0, 6.0, 5.0, 0.0, 2.0, 1.0]
+  [C Q sc=154] Sam Merrill (CLE) U5.5 REB · GS@CLE · side=U clr7/7 cush+3.5 by1=0% cliff=30% Q=1 H=0 S=0 sc=154 · L7=[3.0, 1.0, 1.0, 5.0, 3.0, 0.0, 1.0]
+  [A sc=154] Jaylon Tyson (CLE) U8.5 REB · GS@CLE · side=U clr7/7 cush+4.6 by1=0% cliff=10% Q=0 H=0 S=0 sc=154 · L7=[2.0, 6.0, 4.0, 6.0, 5.0, 1.0, 3.0]
+  [C Q sc=152] Sam Merrill (CLE) U5.5 AST · GS@CLE · side=U clr7/7 cush+3.4 by1=0% cliff=30% Q=1 H=0 S=0 sc=152 · L7=[2.0, 0.0, 2.0, 3.0, 2.0, 5.0, 1.0]
+  [C sc=151] Peyton Watson (CLE) U18.5 PTS · GS@CLE · side=U clr7/7 cush+6.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=151 · L7=[8.0, 8.0, 11.0, 17.0, 18.0, 18.0, 2.0]
+
+8:30 PM ET NY@MIA · MIA -2.5 O/U224.5 · STATUS_SCHEDULED
+  OUT: Jordan Clarkson, Miles McBride
+  [INFO sc=0] OUT Miles McBride · out
+  [INFO sc=0] OUT Jordan Clarkson · out
+  [C sc=107] OVER 224.5 · NY@MIA (PF+PF=229.5 edge+5.0) · side=O clr4/7 cush+3.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=107 edge+5.0
+  [B sc=60] MIA ML (spread -2.5) W8/10 · NY@MIA · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [C sc=289] Giannis Antetokounmpo (MIA) O9.5 PTS · NY@MIA · side=O clr7/7 cush+18.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=289 · L7=[27.0, 32.0, 22.0, 36.0, 27.0, 29.0, 21.0]
+  [C Q sc=160] Landry Shamet (NY) U5.5 AST · NY@MIA · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160 · L7=[0.0, 3.0, 0.0, 5.0, 3.0, 2.0, 1.0]
+  [A sc=157] Landry Shamet (NY) U8.5 REB · NY@MIA · side=U clr7/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=157 · L7=[2.0, 7.0, 0.0, 5.0, 3.0, 2.0, 7.0]
+  [C Q sc=156] Andrew Wiggins (MIA) U6.5 REB · NY@MIA · side=U clr7/7 cush+3.5 by1=0% cliff=20% Q=1 H=0 S=0 sc=156 · L7=[2.0, 4.0, 2.0, 4.0, 1.0, 5.0, 3.0]
+  [A sc=155] Giannis Antetokounmpo (MIA) O6.5 REB · NY@MIA · side=O clr6/7 cush+5.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=155 · L7=[14.0, 14.0, 23.0, 9.0, 9.0, 13.0, 4.0]
+  [A sc=153] Pelle Larsson (MIA) U14.5 PTS · NY@MIA · side=U clr7/7 cush+4.8 by1=0% cliff=20% Q=0 H=0 S=0 sc=153 · L7=[8.0, 11.0, 12.0, 13.0, 0.0, 14.0, 10.0]
+  [A sc=153] Andrew Wiggins (MIA) U6.5 AST · NY@MIA · side=U clr7/7 cush+4.8 by1=0% cliff=20% Q=0 H=0 S=0 sc=153 · L7=[2.0, 2.0, 2.0, 1.0, 0.0, 2.0, 3.0]
+  [C sc=153] Karl-Anthony Towns (NY) O4.5 REB · NY@MIA · side=O clr7/7 cush+6.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=153 · L7=[13.0, 10.0, 10.0, 11.0, 13.0, 13.0, 10.0]
+  [A sc=152] Mikal Bridges (NY) U8.5 REB · NY@MIA · side=U clr7/7 cush+4.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=152 · L7=[8.0, 6.0, 2.0, 4.0, 3.0, 2.0, 4.0]
+  [C sc=151] Davion Mitchell (MIA) U20.5 PTS · NY@MIA · side=U clr7/7 cush+6.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=151 · L7=[20.0, 12.0, 14.0, 16.0, 16.0, 11.0, 7.0]
+
+9:00 PM ET MIN@PHX · MIN -2.5 O/U215.5 · STATUS_SCHEDULED
+  OUT: Anthony Edwards, Donte DiVincenzo, Jaylen Clark, LaMelo Ball, Mark Williams
+  [INFO sc=0] OUT Mark Williams · out
+  [INFO sc=0] OUT Jaylen Clark · out
+  [INFO sc=0] OUT LaMelo Ball · out
+  [INFO sc=0] OUT Donte DiVincenzo · out
+  [INFO sc=0] OUT Anthony Edwards · out
+  [C sc=102] OVER 215.5 · MIN@PHX (PF+PF=223.5 edge+8.0) · side=O clr4/7 cush+2.8 by1=14% cliff=0% Q=0 H=0 S=0 sc=102 edge+8.0
+  [B sc=58] MIN ML (spread -2.5) W7/10 · MIN@PHX · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+  [C sc=253] Devin Booker (PHX) O9.5 PTS · MIN@PHX · side=O clr7/7 cush+15.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=253 · L7=[25.0, 31.0, 23.0, 13.0, 31.0, 31.0, 19.0]
+  [C sc=159] Terrence Shannon Jr. (MIN) U22.5 PTS · MIN@PHX · side=U clr7/7 cush+7.8 by1=0% cliff=20% Q=0 H=0 S=1 sc=159 · L7=[8.0, 14.0, 12.0, 17.0, 21.0, 18.0, 13.0]
+  [C sc=158] Jonathan Kuminga (MIN) U22.5 PTS · MIN@PHX · side=U clr7/7 cush+7.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=158 · L7=[7.0, 19.0, 14.0, 20.0, 16.0, 21.0, 9.0]
+  [A sc=157] Ayo Dosunmu (MIN) U8.5 REB · MIN@PHX · side=U clr7/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=157 · L7=[3.0, 4.0, 6.0, 4.0, 2.0, 2.0, 5.0]
+  [A sc=157] Dillon Brooks (PHX) U6.5 AST · MIN@PHX · side=U clr7/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=157 · L7=[4.0, 3.0, 1.0, 0.0, 2.0, 0.0, 2.0]
+  [C Q sc=156] Terrence Shannon Jr. (MIN) U6.5 AST · MIN@PHX · side=U clr7/7 cush+3.5 by1=0% cliff=20% Q=1 H=0 S=0 sc=156 · L7=[3.0, 4.0, 4.0, 2.0, 1.0, 5.0, 2.0]
+  [C Q sc=155] Miles Bridges (PHX) U5.5 AST · MIN@PHX · side=U clr7/7 cush+3.1 by1=0% cliff=0% Q=1 H=0 S=0 sc=155 · L7=[4.0, 0.0, 1.0, 4.0, 4.0, 2.0, 2.0]
+  [C Q sc=153] Jonathan Kuminga (MIN) U5.5 AST · MIN@PHX · side=U clr7/7 cush+2.9 by1=0% cliff=0% Q=1 H=0 S=0 sc=153 · L7=[1.0, 1.0, 3.0, 4.0, 4.0, 3.0, 2.0]
+  [C Q sc=150] Miles Bridges (PHX) U8.5 REB · MIN@PHX · side=U clr7/7 cush+2.6 by1=0% cliff=0% Q=1 H=0 S=0 sc=150 · L7=[8.0, 5.0, 7.0, 6.0, 4.0, 8.0, 3.0]
+  [A sc=149] Rudy Gobert (MIN) U6.5 AST · MIN@PHX · side=U clr7/7 cush+4.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=149 · L7=[3.0, 0.0, 6.0, 2.0, 3.0, 2.0, 1.0]
+
+9:30 PM ET DEN@UTAH · DEN -5.5 O/U236.5 · STATUS_SCHEDULED
+  OUT: Jaren Jackson Jr., Josh Green, Spencer Jones, Svi Mykhailiuk
+  [INFO sc=0] OUT Svi Mykhailiuk · out
+  [INFO sc=0] OUT Jaren Jackson Jr. · out
+  [INFO sc=0] OUT Josh Green · out
+  [INFO sc=0] OUT Spencer Jones · out
+  [A sc=264] UNDER 236.5 · DEN@UTAH (PF+PF=226.5 edge-10.0) · side=U clr5/7 cush+14.8 by1=14% cliff=0% Q=0 H=0 S=0 sc=264 edge+10.0
+
+10:00 PM ET ATL@POR · POR -1.5 O/U228.5 · STATUS_SCHEDULED
+  OUT: Asa Newell, CJ McCollum, Damian Lillard, Henri Veesaar, Jrue Holiday, Luguentz Dort, Mouhamed Gueye, Shaedon Sharpe, Vit Krejci
+  [INFO sc=0] OUT Jrue Holiday · out
+  [INFO sc=0] OUT Damian Lillard · out
+  [INFO sc=0] OUT Vit Krejci · out
+  [INFO sc=0] OUT Shaedon Sharpe · out
+  [INFO sc=0] OUT Mouhamed Gueye · out
+  [INFO sc=0] OUT Luguentz Dort · out
+  [INFO sc=0] OUT Asa Newell · out
+  [INFO sc=0] OUT CJ McCollum · out
+  [INFO sc=0] OUT Henri Veesaar · out
+  [A sc=265] UNDER 228.5 · ATL@POR (PF+PF=218.7 edge-9.8) · side=U clr5/7 cush+14.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=265 edge+9.8
+  [CUT sc=35] POR ML (spread -1.5) W6/10 · ATL@POR · side=O clr4/7 cush+0.1 by1=43% cliff=40% Q=0 H=0 S=0 sc=35
+
+========================================================================
+NHL — dog PL + posted SOG
+========================================================================
+
+1:00 PM ET NJ@BOS · NJ -155 O/U6.5
+  [C sc=144] Cody Glass (NJ) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=30% Q=1 H=0 S=0 sc=144 · L7=[1.0, 2.0, 0.0, 1.0, 1.0, 1.0, 0.0]
+  [C sc=144] Stefan Noesen (NJ) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=30% Q=1 H=0 S=0 sc=144 · L7=[1.0, 0.0, 1.0, 0.0, 1.0, 2.0, 1.0]
+  [C sc=144] Will Borgen (BOS) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=30% Q=1 H=0 S=0 sc=144 · L7=[0.0, 0.0, 1.0, 1.0, 1.0, 0.0, 3.0]
+  [C sc=143] Amadeus Lombardi (NJ) U3.5 SOG · side=U clr7/7 cush+3.2 by1=0% cliff=70% Q=1 H=0 S=0 sc=143 · L7=[0.0, 0.0, 1.0, 0.0, 0.0, 1.0, 0.0]
+  [C sc=143] Anthony Mantha (NJ) U3.5 SOG · side=U clr7/7 cush+2.2 by1=0% cliff=10% Q=1 H=0 S=0 sc=143 · L7=[1.0, 1.0, 2.0, 1.0, 1.0, 3.0, 0.0]
+  [C sc=141] Arseny Gritsyuk (NJ) O1.5 SOG · side=O clr7/7 cush+2.1 by1=0% cliff=10% Q=1 H=0 S=0 sc=141 · L7=[4.0, 3.0, 5.0, 3.0, 4.0, 4.0, 2.0]
+  [C sc=140] Lenni Hameenaho (NJ) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=38% Q=1 H=0 S=0 sc=140 · L7=[2.0, 0.0, 0.0, 2.0, 1.0, 2.0, 0.0]
+  [C sc=139] Mark Kastelic (BOS) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=60% Q=1 H=0 S=0 sc=139 · L7=[0.0, 0.0, 0.0, 3.0, 1.0, 1.0, 0.0]
+
+1:00 PM ET MTL@CBJ · MTL -125 O/U6.5
+  [C sc=144] Mathieu Olivier (CBJ) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=20% Q=1 H=0 S=0 sc=144 · L7=[2.0, 1.0, 1.0, 0.0, 1.0, 2.0, 0.0]
+  [C sc=144] Mikael Pyyhtia (CBJ) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=38% Q=1 H=0 S=0 sc=144 · L7=[0.0, 0.0, 1.0, 1.0, 2.0, 1.0, 0.0]
+  [C sc=144] Oliver Kapanen (MTL) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=30% Q=1 H=0 S=0 sc=144 · L7=[1.0, 0.0, 1.0, 3.0, 0.0, 0.0, 1.0]
+  [C sc=143] Danton Heinen (CBJ) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=50% Q=1 H=0 S=0 sc=143 · L7=[2.0, 0.0, 0.0, 0.0, 1.0, 1.0, 0.0]
+  [C sc=143] Ryan Lomberg (CBJ) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=50% Q=1 H=0 S=0 sc=143 · L7=[1.0, 1.0, 0.0, 1.0, 0.0, 0.0, 1.0]
+  [C sc=143] Alexandre Texier (MTL) U3.5 SOG · side=U clr7/7 cush+2.2 by1=0% cliff=10% Q=1 H=0 S=0 sc=143 · L7=[1.0, 2.0, 0.0, 1.0, 1.0, 3.0, 1.0]
+  [C sc=143] Florian Xhekaj (MTL) U3.5 SOG · side=U clr7/7 cush+2.2 by1=0% cliff=10% Q=1 H=0 S=0 sc=143 · L7=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 3.0]
+  [C sc=143] Conor Garland (CBJ) U3.5 SOG · side=U clr7/7 cush+2.2 by1=0% cliff=10% Q=1 H=0 S=0 sc=143 · L7=[0.0, 2.0, 1.0, 1.0, 3.0, 1.0, 1.0]
+
+3:30 PM ET PIT@TB · TB -155 O/U6.5
+  [C sc=145] Justin Brazeau (PIT) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=30% Q=1 H=0 S=0 sc=145 · L7=[1.0, 1.0, 0.0, 1.0, 1.0, 1.0, 0.0]
+  [C sc=142] Connor Dewar (PIT) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=30% Q=1 H=0 S=0 sc=142 · L7=[1.0, 2.0, 1.0, 2.0, 1.0, 0.0, 0.0]
+  [C sc=142] Sam O'Reilly (TB) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=40% Q=1 H=0 S=0 sc=142 · L7=[2.0, 1.0, 0.0, 1.0, 0.0, 1.0, 1.0]
+  [C sc=141] Conor Geekie (TB) U3.5 SOG · side=U clr7/7 cush+2.1 by1=0% cliff=10% Q=1 H=0 S=0 sc=141 · L7=[1.0, 1.0, 3.0, 0.0, 2.0, 1.0, 2.0]
+  [C sc=141] Yanni Gourde (TB) U3.5 SOG · side=U clr7/7 cush+2.1 by1=0% cliff=10% Q=1 H=0 S=0 sc=141 · L7=[2.0, 2.0, 1.0, 1.0, 1.0, 1.0, 2.0]
+  [C sc=140] Atley Calvert (PIT) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=38% Q=1 H=0 S=0 sc=140 · L7=[2.0, 0.0, 0.0, 1.0, 1.0, 3.0, 0.0]
+  [C sc=140] Jeffrey Viel (TB) U3.5 SOG · side=U clr7/7 cush+2.4 by1=0% cliff=30% Q=1 H=0 S=0 sc=140 · L7=[0.0, 2.0, 1.0, 0.0, 0.0, 2.0, 3.0]
+  [C sc=140] Ville Koivunen (PIT) U3.5 SOG · side=U clr7/7 cush+2.4 by1=0% cliff=30% Q=1 H=0 S=0 sc=140 · L7=[2.0, 0.0, 2.0, 0.0, 3.0, 1.0, 0.0]
+
+3:30 PM ET WPG@MIN · MIN -198 O/U6.5
+  [B sc=106] WPG +1.5 vs MIN (chalk -198) · side=O clr7/7 cush+0.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=106 cover10/10
+  [C sc=145] Zach Bogosian (MIN) U3.5 SOG · side=U clr7/7 cush+3.1 by1=0% cliff=50% Q=1 H=0 S=0 sc=145 · L7=[0.0, 0.0, 1.0, 1.0, 0.0, 1.0, 0.0]
+  [C sc=144] Gabriel Vilardi (WPG) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=20% Q=1 H=0 S=0 sc=144 · L7=[0.0, 2.0, 2.0, 0.0, 1.0, 1.0, 1.0]
+  [C sc=144] Jonas Brodin (MIN) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=30% Q=1 H=0 S=0 sc=144 · L7=[1.0, 0.0, 2.0, 2.0, 0.0, 0.0, 1.0]
+  [C sc=143] Yakov Trenin (MIN) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=40% Q=1 H=0 S=0 sc=143 · L7=[1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 2.0]
+  [C sc=143] Isak Rosen (WPG) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=50% Q=1 H=0 S=0 sc=143 · L7=[1.0, 0.0, 0.0, 0.0, 1.0, 1.0, 1.0]
+  [C sc=141] Dawson Mercer (WPG) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=50% Q=1 H=0 S=0 sc=141 · L7=[0.0, 1.0, 1.0, 0.0, 1.0, 2.0, 0.0]
+  [C sc=141] Nico Sturm (MIN) U3.5 SOG · side=U clr7/7 cush+3.1 by1=0% cliff=70% Q=1 H=0 S=0 sc=141 · L7=[1.0, 0.0, 1.0, 1.0, 0.0, 0.0, 0.0]
+  [C sc=141] Adam Lowry (WPG) U3.5 SOG · side=U clr7/7 cush+2.2 by1=0% cliff=20% Q=1 H=0 S=0 sc=141 · L7=[1.0, 2.0, 2.0, 0.0, 0.0, 3.0, 1.0]
+
+7:00 PM ET ANA@BUF · BUF -130 O/U6.5
+  [C sc=145] Tim Washe (ANA) U3.5 SOG · side=U clr7/7 cush+3.1 by1=0% cliff=50% Q=1 H=0 S=0 sc=145 · L7=[1.0, 0.0, 0.0, 1.0, 0.0, 1.0, 0.0]
+  [C sc=145] Mikael Granlund (ANA) U3.5 SOG · side=U clr7/7 cush+2.2 by1=0% cliff=0% Q=1 H=0 S=0 sc=145 · L7=[1.0, 3.0, 1.0, 1.0, 1.0, 1.0, 1.0]
+  [C sc=145] Cutter Gauthier (ANA) O1.5 SOG · side=O clr7/7 cush+2.2 by1=0% cliff=0% Q=1 H=0 S=0 sc=145 · L7=[5.0, 4.0, 3.0, 7.0, 2.0, 2.0, 3.0]
+  [C sc=143] Noah Ostlund (BUF) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=50% Q=1 H=0 S=0 sc=143 · L7=[0.0, 1.0, 0.0, 0.0, 1.0, 2.0, 0.0]
+  [C sc=143] Peyton Krebs (BUF) U3.5 SOG · side=U clr7/7 cush+3.1 by1=0% cliff=60% Q=1 H=0 S=0 sc=143 · L7=[0.0, 1.0, 1.0, 0.0, 1.0, 0.0, 0.0]
+  [C sc=142] Jason Zucker (BUF) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=30% Q=1 H=0 S=0 sc=142 · L7=[3.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0]
+  [C sc=141] Konsta Helenius (BUF) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=50% Q=1 H=0 S=0 sc=141 · L7=[1.0, 0.0, 2.0, 0.0, 1.0, 1.0, 0.0]
+  [C sc=141] Nikita Nesterenko (ANA) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=50% Q=1 H=0 S=0 sc=141 · L7=[0.0, 3.0, 0.0, 0.0, 1.0, 0.0, 1.0]
+
+7:00 PM ET VGK@TOR · VGK -155 O/U6.5
+  [C sc=147] Brett Howden (VGK) U3.5 SOG · side=U clr7/7 cush+3.1 by1=0% cliff=40% Q=1 H=0 S=0 sc=147 · L7=[1.0, 0.0, 1.0, 0.0, 0.0, 1.0, 0.0]
+  [C sc=144] Zack MacEwen (TOR) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=30% Q=1 H=0 S=0 sc=144 · L7=[1.0, 2.0, 0.0, 0.0, 0.0, 2.0, 1.0]
+  [C sc=143] Dakota Joshua (TOR) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=40% Q=1 H=0 S=0 sc=143 · L7=[1.0, 0.0, 2.0, 1.0, 0.0, 0.0, 1.0]
+  [C sc=143] Colton Sissons (TOR) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=40% Q=1 H=0 S=0 sc=143 · L7=[0.0, 1.0, 0.0, 1.0, 1.0, 2.0, 0.0]
+  [C sc=142] Nic Dowd (VGK) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=40% Q=1 H=0 S=0 sc=142 · L7=[1.0, 2.0, 0.0, 1.0, 2.0, 0.0, 0.0]
+  [C sc=142] Raphael Lavoie (VGK) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=40% Q=1 H=0 S=0 sc=142 · L7=[0.0, 1.0, 0.0, 2.0, 2.0, 1.0, 0.0]
+  [C sc=141] Braeden Bowman (VGK) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=50% Q=1 H=0 S=0 sc=141 · L7=[0.0, 1.0, 0.0, 0.0, 1.0, 1.0, 2.0]
+  [C sc=135] Gavin McKenna (TOR) U3.5 SOG · side=U clr7/7 cush+2.1 by1=0% cliff=40% Q=1 H=0 S=0 sc=135 · L7=[2.0, 1.0, 3.0, 0.0, 0.0, 1.0, 3.0]
+
+7:00 PM ET EDM@OTT · OTT -135 O/U5.5
+  [C sc=145] Michael Amadio (OTT) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=40% Q=1 H=0 S=0 sc=145 · L7=[0.0, 1.0, 0.0, 0.0, 0.0, 2.0, 1.0]
+  [C sc=145] Sammy Blais (OTT) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=33% Q=1 H=0 S=0 sc=145 · L7=[0.0, 1.0, 1.0, 2.0, 0.0, 0.0, 1.0]
+  [C sc=143] Leon Draisaitl (EDM) O1.5 SOG · side=O clr7/7 cush+2.1 by1=0% cliff=0% Q=1 H=0 S=0 sc=143 · L7=[4.0, 2.0, 4.0, 5.0, 3.0, 2.0, 5.0]
+  [C sc=143] Max Jones (EDM) U3.5 SOG · side=U clr7/7 cush+3.1 by1=0% cliff=60% Q=1 H=0 S=0 sc=143 · L7=[1.0, 0.0, 0.0, 0.0, 1.0, 0.0, 1.0]
+  [C sc=143] Trent Frederic (EDM) U3.5 SOG · side=U clr7/7 cush+3.2 by1=0% cliff=70% Q=1 H=0 S=0 sc=143 · L7=[0.0, 0.0, 0.0, 0.0, 2.0, 0.0, 0.0]
+  [C sc=143] Owen Michaels (EDM) U3.5 SOG · side=U clr7/7 cush+3.2 by1=0% cliff=70% Q=1 H=0 S=0 sc=143 · L7=[1.0, 0.0, 1.0, 0.0, 0.0, 0.0, 0.0]
+  [C sc=142] Jason Dickinson (EDM) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=30% Q=1 H=0 S=0 sc=142 · L7=[2.0, 1.0, 1.0, 0.0, 1.0, 0.0, 2.0]
+  [C sc=142] Ridly Greig (OTT) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=40% Q=1 H=0 S=0 sc=142 · L7=[2.0, 0.0, 3.0, 1.0, 0.0, 0.0, 0.0]
+
+7:00 PM ET FLA@DET · FLA -192 O/U5.5
+  [C sc=12] DET +1.5 vs FLA (chalk -192) · side=O clr3/7 cush-0.1 by1=57% cliff=50% Q=0 H=0 S=0 sc=12 cover5/10
+  [C sc=146] Bokondji Imama (FLA) U3.5 SOG · side=U clr7/7 cush+3.4 by1=0% cliff=60% Q=1 H=0 S=0 sc=146 · L7=[0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0]
+  [C sc=145] Kirby Dach (DET) U3.5 SOG · side=U clr7/7 cush+3.2 by1=0% cliff=60% Q=1 H=0 S=0 sc=145 · L7=[0.0, 0.0, 0.0, 1.0, 0.0, 0.0, 1.0]
+  [C sc=145] Carter Mazur (DET) U3.5 SOG · side=U clr7/7 cush+3.2 by1=0% cliff=60% Q=1 H=0 S=0 sc=145 · L7=[0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+  [C sc=143] Nate Danielson (DET) U3.5 SOG · side=U clr7/7 cush+3.2 by1=0% cliff=70% Q=1 H=0 S=0 sc=143 · L7=[0.0, 1.0, 0.0, 0.0, 1.0, 0.0, 0.0]
+  [C sc=143] Michael Rasmussen (DET) U3.5 SOG · side=U clr7/7 cush+2.2 by1=0% cliff=10% Q=1 H=0 S=0 sc=143 · L7=[1.0, 1.0, 1.0, 2.0, 2.0, 2.0, 0.0]
+  [C sc=142] Garnet Hathaway (FLA) U3.5 SOG · side=U clr7/7 cush+3.4 by1=0% cliff=80% Q=1 H=0 S=0 sc=142 · L7=[0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+  [C sc=142] Lars Eller (FLA) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=30% Q=1 H=0 S=0 sc=142 · L7=[1.0, 2.0, 2.0, 1.0, 0.0, 1.0, 0.0]
+  [C sc=142] Sandis Vilmanis (FLA) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=30% Q=1 H=0 S=0 sc=142 · L7=[1.0, 1.0, 1.0, 0.0, 3.0, 0.0, 1.0]
+
+7:00 PM ET UTA@CHI · UTAH -205 O/U6.5
+  [C sc=-9] CHI +1.5 vs UTA (chalk -205) · side=O clr2/7 cush-0.2 by1=71% cliff=50% Q=0 H=0 S=0 sc=-9 cover5/10
+  [C sc=91] Frank Nazar (CHI) U2.5 SOG [posted] · side=U clr6/7 cush+1.2 by1=14% cliff=20% Q=0 H=0 S=0 sc=91 · L7=[1.0, 1.0, 1.0, 1.0, 3.0, 0.0, 2.0]
+  [C sc=147] Kailer Yamamoto (UTA) U3.5 SOG · side=U clr7/7 cush+3.1 by1=0% cliff=40% Q=1 H=0 S=0 sc=147 · L7=[1.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0]
+  [C sc=144] Jordan Greenway (CHI) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=20% Q=1 H=0 S=0 sc=144 · L7=[1.0, 1.0, 0.0, 0.0, 3.0, 1.0, 1.0]
+  [C sc=143] Dillon Boucher (CHI) U3.5 SOG · side=U clr7/7 cush+3.2 by1=0% cliff=70% Q=1 H=0 S=0 sc=143 · L7=[0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 1.0]
+  [C sc=141] Liam O'Brien (UTA) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=50% Q=1 H=0 S=0 sc=141 · L7=[0.0, 1.0, 0.0, 0.0, 3.0, 0.0, 1.0]
+  [C sc=141] Nick Lardis (CHI) U3.5 SOG · side=U clr6/6 cush+2.5 by1=0% cliff=33% Q=1 H=0 S=0 sc=141 · L7=[2.0, 0.0, 1.0, 0.0, 1.0, 2.0]
+  [C sc=141] Teuvo Teravainen (CHI) U3.5 SOG · side=U clr7/7 cush+2.2 by1=0% cliff=20% Q=1 H=0 S=0 sc=141 · L7=[2.0, 1.0, 1.0, 0.0, 2.0, 1.0, 2.0]
+  [C sc=140] Ryan Donato (CHI) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=40% Q=1 H=0 S=0 sc=140 · L7=[2.0, 1.0, 0.0, 0.0, 2.0, 0.0, 2.0]
+
+8:00 PM ET STL@DAL · DAL -185 O/U5.5
+  [B sc=60] STL +1.5 vs DAL (chalk -185) · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60 cover8/10
+  [C sc=147] Pavel Buchnevich (STL) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=30% Q=1 H=0 S=0 sc=147 · L7=[1.0, 1.0, 0.0, 1.0, 0.0, 1.0, 0.0]
+  [C sc=145] Jonatan Berggren (STL) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=40% Q=1 H=0 S=0 sc=145 · L7=[0.0, 1.0, 0.0, 0.0, 1.0, 0.0, 2.0]
+  [C sc=144] Robert Thomas (STL) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=20% Q=1 H=0 S=0 sc=144 · L7=[1.0, 1.0, 0.0, 3.0, 1.0, 1.0, 0.0]
+  [C sc=144] Sam Steel (DAL) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=30% Q=1 H=0 S=0 sc=144 · L7=[1.0, 0.0, 1.0, 3.0, 1.0, 0.0, 0.0]
+  [C sc=143] Aleksanteri Kaskimaki (STL) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=40% Q=1 H=0 S=0 sc=143 · L7=[1.0, 0.0, 1.0, 2.0, 1.0, 0.0, 0.0]
+  [C sc=143] Alexey Toropchenko (STL) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=40% Q=1 H=0 S=0 sc=143 · L7=[2.0, 0.0, 0.0, 1.0, 0.0, 1.0, 1.0]
+  [C sc=143] Oskar Back (DAL) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=50% Q=1 H=0 S=0 sc=143 · L7=[0.0, 0.0, 0.0, 1.0, 1.0, 0.0, 2.0]
+  [C sc=143] Ross Johnston (STL) U3.5 SOG · side=U clr7/7 cush+3.1 by1=0% cliff=60% Q=1 H=0 S=0 sc=143 · L7=[1.0, 1.0, 0.0, 1.0, 0.0, 0.0, 0.0]
+
+9:00 PM ET WSH@COL · COL -155 O/U6.5
+  [C sc=146] Adam Beckman (COL) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=33% Q=1 H=0 S=0 sc=146 · L7=[0.0, 0.0, 1.0, 1.0, 0.0, 1.0, 1.0]
+  [C sc=146] Pierre-Luc Dubois (WSH) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=20% Q=1 H=0 S=0 sc=146 · L7=[2.0, 1.0, 1.0, 1.0, 1.0, 0.0, 0.0]
+  [C sc=143] Alex Ovechkin (WSH) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=40% Q=1 H=0 S=0 sc=143 · L7=[0.0, 0.0, 0.0, 0.0, 1.0, 2.0, 2.0]
+  [C sc=143] Vincent Desharnais (WSH) U3.5 SOG · side=U clr7/7 cush+3.2 by1=0% cliff=70% Q=1 H=0 S=0 sc=143 · L7=[0.0, 1.0, 0.0, 0.0, 0.0, 0.0, 1.0]
+  [C sc=142] Aliaksei Protas (WSH) U3.5 SOG · side=U clr7/7 cush+2.4 by1=0% cliff=20% Q=1 H=0 S=0 sc=142 · L7=[1.0, 2.0, 2.0, 2.0, 1.0, 0.0, 0.0]
+  [C sc=141] Dylan Strome (WSH) U3.5 SOG · side=U clr7/7 cush+2.1 by1=0% cliff=10% Q=1 H=0 S=0 sc=141 · L7=[1.0, 1.0, 0.0, 2.0, 3.0, 2.0, 1.0]
+  [C sc=140] Taylor Makar (COL) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=56% Q=1 H=0 S=0 sc=140 · L7=[0.0, 0.0, 0.0, 2.0, 2.0, 0.0, 1.0]
+  [C sc=140] Anthony Beauvillier (WSH) U3.5 SOG · side=U clr7/7 cush+2.4 by1=0% cliff=30% Q=1 H=0 S=0 sc=140 · L7=[0.0, 2.0, 1.0, 0.0, 2.0, 1.0, 2.0]
+
+10:00 PM ET VAN@LA · LA -265 O/U6.5
+  [CUT sc=-36] VAN +1.5 vs LA (chalk -265) · side=O clr1/7 cush-0.4 by1=86% cliff=80% Q=0 H=0 S=0 sc=-36 cover2/10
+  [C sc=143] Jacob Quillan (VAN) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=50% Q=1 H=0 S=0 sc=143 · L7=[0.0, 0.0, 1.0, 1.0, 0.0, 0.0, 2.0]
+  [C sc=143] Mikey Anderson (LA) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=50% Q=1 H=0 S=0 sc=143 · L7=[0.0, 1.0, 1.0, 1.0, 0.0, 1.0, 0.0]
+  [C sc=143] Samuel Helenius (LA) U3.5 SOG · side=U clr7/7 cush+3.1 by1=0% cliff=60% Q=1 H=0 S=0 sc=143 · L7=[0.0, 1.0, 0.0, 0.0, 0.0, 1.0, 1.0]
+  [C sc=142] Arshdeep Bains (VAN) U3.5 SOG · side=U clr7/7 cush+3.4 by1=0% cliff=80% Q=1 H=0 S=0 sc=142 · L7=[0.0, 0.0, 0.0, 0.0, 0.0, 1.0, 0.0]
+  [C sc=142] Cole Reinhardt (VAN) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=56% Q=1 H=0 S=0 sc=142 · L7=[1.0, 0.0, 0.0, 1.0, 2.0, 0.0, 0.0]
+  [C sc=142] Alex Turcotte (LA) U3.5 SOG · side=U clr7/7 cush+2.5 by1=0% cliff=30% Q=1 H=0 S=0 sc=142 · L7=[1.0, 2.0, 0.0, 1.0, 2.0, 1.0, 0.0]
+  [C sc=142] Elias Pettersson (VAN) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=40% Q=1 H=0 S=0 sc=142 · L7=[0.0, 0.0, 1.0, 1.0, 1.0, 0.0, 3.0]
+  [C sc=142] Mats Zuccarello (LA) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=40% Q=1 H=0 S=0 sc=142 · L7=[2.0, 2.0, 0.0, 0.0, 1.0, 0.0, 1.0]
+
+10:00 PM ET NSH@SEA · NSH -155 O/U6.5
+  [C sc=145] Reid Schaefer (NSH) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=30% Q=1 H=0 S=0 sc=145 · L7=[0.0, 1.0, 1.0, 0.0, 2.0, 1.0, 0.0]
+  [C sc=145] Mackie Samoskevich (SEA) U3.5 SOG · side=U clr7/7 cush+2.8 by1=0% cliff=30% Q=1 H=0 S=0 sc=145 · L7=[1.0, 1.0, 0.0, 1.0, 0.0, 2.0, 0.0]
+  [C sc=144] Ben Meyers (SEA) U3.5 SOG · side=U clr7/7 cush+3.4 by1=0% cliff=70% Q=1 H=0 S=0 sc=144 · L7=[1.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0]
+  [C sc=144] Jani Nyman (SEA) U3.5 SOG · side=U clr6/6 cush+2.2 by1=0% cliff=0% Q=1 H=0 S=0 sc=144 · L7=[1.0, 2.0, 1.0, 1.0, 1.0, 2.0]
+  [C sc=144] Kaapo Kakko (SEA) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=30% Q=1 H=0 S=0 sc=144 · L7=[2.0, 1.0, 1.0, 0.0, 2.0, 0.0, 0.0]
+  [C sc=143] Chandler Stephenson (SEA) U3.5 SOG · side=U clr7/7 cush+2.9 by1=0% cliff=50% Q=1 H=0 S=0 sc=143 · L7=[2.0, 0.0, 0.0, 2.0, 0.0, 0.0, 0.0]
+  [C sc=142] Matthew Wood (SEA) U3.5 SOG · side=U clr7/7 cush+2.4 by1=0% cliff=20% Q=1 H=0 S=0 sc=142 · L7=[1.0, 1.0, 1.0, 1.0, 1.0, 3.0, 0.0]
+  [C sc=142] Nils Hoglander (NSH) U3.5 SOG · side=U clr7/7 cush+2.6 by1=0% cliff=40% Q=1 H=0 S=0 sc=142 · L7=[2.0, 1.0, 2.0, 0.0, 0.0, 0.0, 1.0]
+
+========================================================================
+NCAAM
+========================================================================
+
+5:30 PM ET MIA@TEX · TEX -1.5 O/U153.5
+  [A sc=433] OVER 153.5 · MIA@TEX (PF+PF=181.7 edge+28.2) · side=O clr7/7 cush+25.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=433 edge+28.2
+  [B sc=106] TEX ML (spread -1.5) W10/10 · MIA@TEX · side=O clr7/7 cush+0.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=106
+
+3:00 PM ET UAPB@EIU · EIU -13.5 O/U144.5
+  [A sc=407] UNDER 144.5 · UAPB@EIU (PF+PF=124.6 edge-19.9) · side=U clr7/7 cush+23.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=407 edge+19.9
+
+2:00 PM ET SBU@TEM · SBU -2.5 O/U143.5
+  [A sc=393] OVER 143.5 · SBU@TEM (PF+PF=161.5 edge+18.0) · side=O clr6/7 cush+23.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=393 edge+18.0
+  [B sc=81] SBU ML (spread -2.5) W8/10 · SBU@TEM · side=O clr6/7 cush+0.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=81
+
+5:00 PM ET ETSU@JXST · ETSU -1.5 O/U134.5
+  [A sc=374] OVER 134.5 · ETSU@JXST (PF+PF=146.7 edge+12.2) · side=O clr7/7 cush+20.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=374 edge+12.2
+  [B sc=79] ETSU ML (spread -1.5) W7/10 · ETSU@JXST · side=O clr6/7 cush+0.4 by1=14% cliff=30% Q=0 H=0 S=0 sc=79
+
+12:00 PM ET GW@BC · BC -3.5 O/U136.5
+  [A sc=371] OVER 136.5 · GW@BC (PF+PF=154.5 edge+18.0) · side=O clr7/7 cush+20.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=371 edge+18.0
+  [B sc=60] BC ML (spread -3.5) W8/10 · GW@BC · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+
+4:30 PM ET HALL@RUTG · RUTG -2.5 O/U140.5
+  [A sc=363] OVER 140.5 · HALL@RUTG (PF+PF=159.6 edge+19.1) · side=O clr6/7 cush+20.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=363 edge+19.1
+  [CUT sc=36] RUTG ML (spread -2.5) W6/10 · HALL@RUTG · side=O clr4/7 cush+0.1 by1=43% cliff=33% Q=0 H=0 S=0 sc=36
+
+12:30 PM ET ODU@GMU · GMU -11.5 O/U126.5
+  [A sc=322] OVER 126.5 · ODU@GMU (PF+PF=146.6 edge+20.1) · side=O clr6/7 cush+17.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=322 edge+20.1
+
+7:00 PM ET MIZ@NEB · NEB -5.5 O/U150.5
+  [A sc=307] OVER 150.5 · MIZ@NEB (PF+PF=172.3 edge+21.8) · side=O clr6/7 cush+15.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=307 edge+21.8
+
+2:00 PM ET LAS@STBK · STBK -3.5 O/U141.5
+  [A sc=307] OVER 141.5 · LAS@STBK (PF+PF=155.5 edge+14.0) · side=O clr5/7 cush+17.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=307 edge+14.0
+  [B sc=102] STBK ML (spread -3.5) W8/10 · LAS@STBK · side=O clr7/7 cush+0.5 by1=0% cliff=20% Q=0 H=0 S=0 sc=102
+
+5:30 PM ET IDHO@SDST · SDST -4.5 O/U145.5
+  [A sc=303] OVER 145.5 · IDHO@SDST (PF+PF=160.0 edge+14.5) · side=O clr6/7 cush+15.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=303 edge+14.5
+
+8:00 PM ET KU@CONN · CONN -3.5 O/U148.5
+  [A sc=298] OVER 148.5 · KU@CONN (PF+PF=168.9 edge+20.4) · side=O clr5/7 cush+17.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=298 edge+20.4
+  [CUT sc=36] CONN ML (spread -3.5) W6/10 · KU@CONN · side=O clr4/7 cush+0.1 by1=43% cliff=33% Q=0 H=0 S=0 sc=36
+
+4:00 PM ET SFA@LT · LT -1.5 O/U139.5
+  [A sc=294] OVER 139.5 · SFA@LT (PF+PF=155.1 edge+15.6) · side=O clr7/7 cush+13.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=294 edge+15.6
+  [C sc=56] LT ML (spread -1.5) W6/10 · SFA@LT · side=O clr5/7 cush+0.2 by1=29% cliff=40% Q=0 H=0 S=0 sc=56
+
+8:00 PM ET YALE@UCSB · UCSB -7.5 O/U134.5
+  [A sc=291] OVER 134.5 · YALE@UCSB (PF+PF=153.8 edge+19.3) · side=O clr6/7 cush+14.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=291 edge+19.3
+
+2:30 PM ET VCU@FAU · VCU -10.5 O/U154.5
+  [A sc=289] OVER 154.5 · VCU@FAU (PF+PF=166.8 edge+12.3) · side=O clr7/7 cush+13.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=289 edge+12.3
+
+3:00 PM ET ARST@STMN · STMN -2.5 O/U167.5
+  [A sc=285] OVER 167.5 · ARST@STMN (PF+PF=177.1 edge+9.6) · side=O clr6/7 cush+14.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=285 edge+9.6
+  [CUT sc=12] STMN ML (spread -2.5) W5/10 · ARST@STMN · side=O clr3/7 cush-0.1 by1=57% cliff=50% Q=0 H=0 S=0 sc=12
+
+7:00 PM ET SAM@PRES · SAM -2.5 O/U151.5
+  [A sc=283] OVER 151.5 · SAM@PRES (PF+PF=163.9 edge+12.4) · side=O clr5/7 cush+15.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=283 edge+12.4
+  [C sc=57] SAM ML (spread -2.5) W6/10 · SAM@PRES · side=O clr5/7 cush+0.2 by1=29% cliff=33% Q=0 H=0 S=0 sc=57
+
+1:30 PM ET MINN@SMU · MINN -1.5 O/U146.5
+  [A sc=277] OVER 146.5 · MINN@SMU (PF+PF=164.1 edge+17.6) · side=O clr5/7 cush+15.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=277 edge+17.6
+  [CUT sc=37] MINN ML (spread -1.5) W7/10 · MINN@SMU · side=O clr4/7 cush+0.1 by1=43% cliff=30% Q=0 H=0 S=0 sc=37
+
+2:30 PM ET TNTC@ARIZ · ARIZ -24.5 O/U174.5
+  [A sc=269] OVER 174.5 · TNTC@ARIZ (PF+PF=184.4 edge+9.9) · side=O clr6/7 cush+12.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=269 edge+9.9
+  [CUT sc=0] BAN ARIZ -24.5 cover · ≥20.5
+
+2:00 PM ET WGA@VAN · VAN -42.5 O/U157.5
+  [C sc=263] OVER 157.5 · WGA@VAN (PF+PF=166.3 edge+8.8) · side=O clr5/7 cush+15.4 by1=29% cliff=0% Q=0 H=0 S=0 sc=263 edge+8.8
+  [CUT sc=0] BAN VAN -42.5 cover · ≥20.5
+
+5:00 PM ET MERC@SYR · SYR -23.5 O/U134.5
+  [A sc=262] OVER 134.5 · MERC@SYR (PF+PF=151.3 edge+16.8) · side=O clr5/7 cush+14.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=262 edge+16.8
+  [CUT sc=0] BAN SYR -23.5 cover · ≥20.5
+
+12:00 PM ET UCF@IU · IU -12.5 O/U157.5
+  [A sc=261] OVER 157.5 · UCF@IU (PF+PF=171.1 edge+13.6) · side=O clr6/7 cush+12.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=261 edge+13.6
+
+1:00 PM ET M-OH@HPU · HPU -9.5 O/U156.5
+  [A sc=259] OVER 156.5 · M-OH@HPU (PF+PF=166.5 edge+10.0) · side=O clr6/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=259 edge+10.0
+
+4:30 PM ET SF@FRES · FRES -2.5 O/U145.5
+  [A sc=257] OVER 145.5 · SF@FRES (PF+PF=157.4 edge+11.9) · side=O clr5/7 cush+13.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=257 edge+11.9
+  [B sc=58] FRES ML (spread -2.5) W7/10 · SF@FRES · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+
+10:00 PM ET WIN@USU · USU -31.5 O/U172.5
+  [A sc=255] OVER 172.5 · WIN@USU (PF+PF=183.2 edge+10.7) · side=O clr6/7 cush+11.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=255 edge+10.7
+  [CUT sc=0] BAN USU -31.5 cover · ≥20.5
+
+10:00 PM ET GONZ@CREI · GONZ -1.5 O/U159.5
+  [A sc=250] OVER 159.5 · GONZ@CREI (PF+PF=171.7 edge+12.2) · side=O clr5/7 cush+13.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=250 edge+12.2
+  [B sc=58] GONZ ML (spread -1.5) W7/10 · GONZ@CREI · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+
+6:30 PM ET MSST@MARQ · MARQ -8.5 O/U143.5
+  [C sc=246] OVER 143.5 · MSST@MARQ (PF+PF=161.6 edge+18.1) · side=O clr4/7 cush+14.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=246 edge+18.1
+
+5:30 PM ET MONT@CP · CP -3.5 O/U153.5
+  [C sc=246] UNDER 153.5 · MONT@CP (PF+PF=143.7 edge-9.8) · side=U clr4/7 cush+14.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=246 edge+9.8
+  [CUT sc=-12] CP ML (spread -3.5) W3/10 · MONT@CP · side=O clr2/7 cush-0.2 by1=71% cliff=62% Q=0 H=0 S=0 sc=-12
+
+2:30 PM ET OSU@ND · OSU -1.5 O/U149.5
+  [A sc=235] OVER 149.5 · OSU@ND (PF+PF=165.7 edge+16.2) · side=O clr5/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=235 edge+16.2
+  [CUT sc=35] OSU ML (spread -1.5) W6/10 · OSU@ND · side=O clr4/7 cush+0.1 by1=43% cliff=40% Q=0 H=0 S=0 sc=35
+
+7:00 PM ET COLG@IONA · COLG -1.5 O/U128.5
+  [A sc=234] OVER 128.5 · COLG@IONA (PF+PF=138.3 edge+9.8) · side=O clr5/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=234 edge+9.8
+  [C sc=77] COLG ML (spread -1.5) W6/10 · COLG@IONA · side=O clr6/7 cush+0.4 by1=14% cliff=40% Q=0 H=0 S=0 sc=77
+
+2:00 PM ET MRMK@MSU · MSU -28.5 O/U133.5
+  [A sc=233] OVER 133.5 · MRMK@MSU (PF+PF=147.1 edge+13.6) · side=O clr5/7 cush+11.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=233 edge+13.6
+  [CUT sc=0] BAN MSU -28.5 cover · ≥20.5
+
+4:00 PM ET NCAT@FUR · FUR -11.5 O/U147.5
+  [A sc=233] OVER 147.5 · NCAT@FUR (PF+PF=164.3 edge+16.8) · side=O clr5/7 cush+11.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=233 edge+16.8
+
+2:00 PM ET PSU@ILL · ILL -30.5 O/U175.5
+  [A sc=228] OVER 175.5 · PSU@ILL (PF+PF=187.4 edge+11.9) · side=O clr6/7 cush+9.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=228 edge+11.9
+  [CUT sc=0] BAN ILL -30.5 cover · ≥20.5
+
+4:30 PM ET CLEM@TCU · TCU -9.5 O/U144.5
+  [A sc=218] OVER 144.5 · CLEM@TCU (PF+PF=163.4 edge+18.9) · side=O clr6/7 cush+8.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=218 edge+18.9
+
+2:30 PM ET OKST@OU · OKST -6.5 O/U149.5
+  [A sc=214] OVER 149.5 · OKST@OU (PF+PF=162.5 edge+13.0) · side=O clr5/7 cush+10.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=214 edge+13.0
+
+4:00 PM ET UPST@DAV · DAV -22.5 O/U138.5
+  [C sc=208] OVER 138.5 · UPST@DAV (PF+PF=149.1 edge+10.6) · side=O clr4/7 cush+10.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=208 edge+10.6
+  [CUT sc=0] BAN DAV -22.5 cover · ≥20.5
+
+4:00 PM ET NORF@HAMP · HAMP -4.5 O/U133.5
+  [A sc=202] UNDER 133.5 · NORF@HAMP (PF+PF=124.4 edge-9.1) · side=U clr5/7 cush+9.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=202 edge+9.1
+
+5:00 PM ET UNCW@GASO · UNCW -7.5 O/U161.5
+  [A sc=198] OVER 161.5 · UNCW@GASO (PF+PF=170.2 edge+8.7) · side=O clr5/7 cush+9.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=198 edge+8.7
+
+6:30 PM ET DEP@SLU · SLU -2.5 O/U147.5
+  [A sc=197] OVER 147.5 · DEP@SLU (PF+PF=164.2 edge+16.7) · side=O clr5/7 cush+8.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=197 edge+16.7
+  [CUT sc=14] SLU ML (spread -2.5) W6/10 · DEP@SLU · side=O clr3/7 cush-0.1 by1=57% cliff=40% Q=0 H=0 S=0 sc=14
+
+4:00 PM ET INST@ORE · ORE -20.5 O/U146.5
+  [A sc=188] OVER 146.5 · INST@ORE (PF+PF=157.9 edge+11.4) · side=O clr5/7 cush+8.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=188 edge+11.4
+  [CUT sc=0] BAN ORE -20.5 cover · ≥20.5
+
+2:00 PM ET PFW@BUF · BUF -6.5 O/U145.5
+  [C sc=187] OVER 145.5 · PFW@BUF (PF+PF=153.5 edge+8.0) · side=O clr4/7 cush+9.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=187 edge+8.0
+
+3:00 PM ET FSU@TA&M · TA&M -5.5 O/U171.5
+  [A sc=185] OVER 171.5 · FSU@TA&M (PF+PF=184.3 edge+12.8) · side=O clr5/7 cush+8.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=185 edge+12.8
+
+9:00 PM ET CARK@COLO · COLO -10.5 O/U147.5
+  [A sc=181] OVER 147.5 · CARK@COLO (PF+PF=159.2 edge+11.7) · side=O clr5/7 cush+7.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=181 edge+11.7
+
+7:00 PM ET SIE@UALB · SIE -10.5 O/U167.5
+  [C sc=176] UNDER 167.5 · SIE@UALB (PF+PF=157.3 edge-10.2) · side=U clr4/7 cush+8.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=176 edge+10.2
+
+10:00 PM ET SHSU@NEV · NEV -13.5 O/U152.5
+  [A sc=175] OVER 152.5 · SHSU@NEV (PF+PF=161.0 edge+8.5) · side=O clr6/7 cush+5.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=175 edge+8.5
+
+6:00 PM ET ELON@RICH · RICH -7.5 O/U146.5
+  [C sc=175] OVER 146.5 · ELON@RICH (PF+PF=155.1 edge+8.6) · side=O clr4/7 cush+8.8 by1=14% cliff=0% Q=0 H=0 S=0 sc=175 edge+8.6
+
+7:00 PM ET USF@DAY · DAY -2.5 O/U153.5
+  [A sc=175] OVER 153.5 · USF@DAY (PF+PF=163.5 edge+10.0) · side=O clr5/7 cush+6.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=175 edge+10.0
+  [CUT sc=33] DAY ML (spread -2.5) W5/10 · USF@DAY · side=O clr4/7 cush+0.1 by1=43% cliff=50% Q=0 H=0 S=0 sc=33
+
+6:30 PM ET SMC@UNM · UNM -5.5 O/U156.5
+  [C sc=174] OVER 156.5 · SMC@UNM (PF+PF=169.6 edge+13.1) · side=O clr4/7 cush+8.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=174 edge+13.1
+
+5:00 PM ET UVU@PAC · PAC -3.5 O/U140.5
+  [A sc=171] OVER 140.5 · UVU@PAC (PF+PF=151.0 edge+10.5) · side=O clr5/7 cush+6.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=171 edge+10.5
+  [CUT sc=35] PAC ML (spread -3.5) W6/10 · UVU@PAC · side=O clr4/7 cush+0.1 by1=43% cliff=40% Q=0 H=0 S=0 sc=35
+
+12:00 PM ET UNC@GTWN · GTWN -1.5 O/U158.5
+  [A sc=167] OVER 158.5 · UNC@GTWN (PF+PF=167.4 edge+8.9) · side=O clr5/7 cush+6.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=167 edge+8.9
+  [B sc=60] GTWN ML (spread -1.5) W8/10 · UNC@GTWN · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+
+1:00 PM ET PRIN@LIU · PRIN -5.5 O/U142.5
+  [C sc=162] OVER 142.5 · PRIN@LIU (PF+PF=144.3 edge+1.8) · side=O clr5/7 cush+7.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=162 edge+1.8
+
+1:00 PM ET MOST@TAR · TAR -7.5 O/U135.5
+  [C sc=159] OVER 135.5 · MOST@TAR (PF+PF=147.3 edge+11.8) · side=O clr4/7 cush+6.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=159 edge+11.8
+
+3:00 PM ET FAMU@TLSA · TLSA -32.5 O/U145.5
+  [C sc=157] UNDER 145.5 · FAMU@TLSA (PF+PF=144.5 edge-1.0) · side=U clr5/7 cush+6.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=157 edge+1.0
+  [CUT sc=0] BAN TLSA -32.5 cover · ≥20.5
+
+4:00 PM ET LOU@UK · LOU -2.5 O/U152.5
+  [A sc=156] OVER 152.5 · LOU@UK (PF+PF=161.8 edge+9.3) · side=O clr5/7 cush+5.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=156 edge+9.3
+  [B sc=58] LOU ML (spread -2.5) W7/10 · LOU@UK · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+
+12:00 PM ET GT@FLA · FLA -23.5 O/U156.5
+  [C sc=152] OVER 156.5 · GT@FLA (PF+PF=163.8 edge+7.3) · side=O clr5/7 cush+5.9 by1=14% cliff=0% Q=0 H=0 S=0 sc=152 edge+7.3
+  [CUT sc=0] BAN FLA -23.5 cover · ≥20.5
+
+1:00 PM ET CAM@GWEB · CAM -7.5 O/U147.5
+  [C sc=139] OVER 147.5 · CAM@GWEB (PF+PF=144.7 edge-2.8) · side=O clr5/7 cush+6.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=139 edge-2.8
+
+8:00 PM ET SIU@LR · SIU -3.5 O/U153.5
+  [C sc=138] OVER 153.5 · SIU@LR (PF+PF=158.3 edge+4.8) · side=O clr5/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=138 edge+4.8
+  [CUT sc=12] SIU ML (spread -3.5) W5/10 · SIU@LR · side=O clr3/7 cush-0.1 by1=57% cliff=50% Q=0 H=0 S=0 sc=12
+
+3:00 PM ET CHST@VAL · VAL -15.5 O/U138.5
+  [C sc=133] OVER 138.5 · CHST@VAL (PF+PF=145.3 edge+6.8) · side=O clr4/7 cush+5.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=133 edge+6.8
+
+1:00 PM ET BU@ME · BU -4.5 O/U137.5
+  [C sc=131] OVER 137.5 · BU@ME (PF+PF=142.5 edge+5.0) · side=O clr4/7 cush+5.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=131 edge+5.0
+
+3:00 PM ET UIC@MILW · UIC -5.5 O/U142.5
+  [C sc=128] OVER 142.5 · UIC@MILW (PF+PF=153.7 edge+11.2) · side=O clr4/7 cush+4.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=128 edge+11.2
+
+2:00 PM ET UNF@SDAK · SDAK -7.5 O/U157.5
+  [C sc=126] OVER 157.5 · UNF@SDAK (PF+PF=152.8 edge-4.7) · side=O clr5/7 cush+5.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=126 edge-4.7
+
+3:00 PM ET UL@ORU · ORU -5.5 O/U134.5
+  [C sc=126] OVER 134.5 · UL@ORU (PF+PF=138.6 edge+4.1) · side=O clr4/7 cush+5.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=126 edge+4.1
+
+4:30 PM ET NU@MICH · MICH -17.5 O/U150.5
+  [C sc=123] UNDER 150.5 · NU@MICH (PF+PF=153.2 edge+2.7) · side=U clr4/7 cush+5.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=123 edge-2.7
+
+2:00 PM ET NIU@LIN · NIU -5.5 O/U144.5
+  [C sc=123] OVER 144.5 · NIU@LIN (PF+PF=157.1 edge+12.6) · side=O clr4/7 cush+3.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=123 edge+12.6
+
+2:00 PM ET TOL@WMU · WMU -2.5 O/U149.5
+  [C sc=115] OVER 149.5 · TOL@WMU (PF+PF=151.9 edge+2.4) · side=O clr5/7 cush+3.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=115 edge+2.4
+  [B sc=58] WMU ML (spread -2.5) W7/10 · TOL@WMU · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+
+11:59 PM ET SCU@MUR · MUR -3.5 O/U166.5
+  [C sc=115] OVER 166.5 · SCU@MUR (PF+PF=172.4 edge+5.9) · side=O clr5/7 cush+2.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=115 edge+5.9
+  [B sc=83] MUR ML (spread -3.5) W9/10 · SCU@MUR · side=O clr6/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=83
+
+2:00 PM ET BTLR@PROV · PROV -7.5 O/U151.5
+  [C sc=115] OVER 151.5 · BTLR@PROV (PF+PF=156.7 edge+5.2) · side=O clr4/7 cush+3.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=115 edge+5.2
+
+2:30 PM ET AMCC@BOIS · BOIS -16.5 O/U156.5
+  [A sc=113] OVER 156.5 · AMCC@BOIS (PF+PF=167.5 edge+11.0) · side=O clr5/7 cush+1.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=113 edge+11.0
+
+3:45 PM ET WSU@UNLV · UNLV -5.5 O/U155.5
+  [C sc=112] UNDER 155.5 · WSU@UNLV (PF+PF=158.7 edge+3.2) · side=U clr5/7 cush+3.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=112 edge-3.2
+
+1:00 PM ET UMBC@WAG · UMBC -1.5 O/U132.5
+  [C sc=108] UNDER 132.5 · UMBC@WAG (PF+PF=125.6 edge-6.9) · side=U clr4/7 cush+3.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=108 edge+6.9
+  [CUT sc=12] UMBC ML (spread -1.5) W5/10 · UMBC@WAG · side=O clr3/7 cush-0.1 by1=57% cliff=50% Q=0 H=0 S=0 sc=12
+
+2:00 PM ET URI@TULN · URI -3.5 O/U147.5
+  [C sc=106] OVER 147.5 · URI@TULN (PF+PF=153.7 edge+6.2) · side=O clr4/7 cush+3.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=106 edge+6.2
+  [B sc=83] URI ML (spread -3.5) W9/10 · URI@TULN · side=O clr6/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=83
+
+6:00 PM ET FIU@XAV · XAV -23.5 O/U167.5
+  [C sc=106] UNDER 167.5 · FIU@XAV (PF+PF=168.0 edge+0.5) · side=U clr5/7 cush+2.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=106 edge-0.5
+  [CUT sc=0] BAN XAV -23.5 cover · ≥20.5
+
+8:00 PM ET IUIN@LUC · LUC -13.5 O/U152.5
+  [C sc=105] UNDER 152.5 · IUIN@LUC (PF+PF=151.1 edge-1.4) · side=U clr4/7 cush+3.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=105 edge+1.4
+
+2:00 PM ET HOF@QUIN · HOF -2.5 O/U133.5
+  [C sc=101] OVER 133.5 · HOF@QUIN (PF+PF=134.6 edge+1.1) · side=O clr4/7 cush+3.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=101 edge+1.1
+  [CUT sc=-13] HOF ML (spread -2.5) W3/10 · HOF@QUIN · side=O clr2/7 cush-0.2 by1=71% cliff=70% Q=0 H=0 S=0 sc=-13
+
+4:30 PM ET KC@SEMO · SEMO -1.5 O/U149.5
+  [C sc=98] OVER 149.5 · KC@SEMO (PF+PF=155.3 edge+5.8) · side=O clr3/7 cush+3.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=98 edge+5.8
+  [CUT sc=-36] SEMO ML (spread -1.5) W2/10 · KC@SEMO · side=O clr1/7 cush-0.4 by1=86% cliff=80% Q=0 H=0 S=0 sc=-36
+
+4:00 PM ET YSU@SC · SC -17.5 O/U143.5
+  [C sc=98] OVER 143.5 · YSU@SC (PF+PF=149.0 edge+5.5) · side=O clr3/7 cush+4.1 by1=14% cliff=0% Q=0 H=0 S=0 sc=98 edge+5.5
+
+2:00 PM ET LONG@DSU · LONG -6.5 O/U147.5
+  [C sc=94] OVER 147.5 · LONG@DSU (PF+PF=149.2 edge+1.7) · side=O clr4/7 cush+2.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=94 edge+1.7
+
+11:59 PM ET SELA@HAW · HAW -11.5 O/U136.5
+  [C sc=89] OVER 136.5 · SELA@HAW (PF+PF=145.1 edge+8.6) · side=O clr3/7 cush+3.6 by1=43% cliff=0% Q=0 H=0 S=0 sc=89 edge+8.6
+
+10:00 PM ET UND@CSUN · CSUN -9.5 O/U165.5
+  [C sc=88] OVER 165.5 · UND@CSUN (PF+PF=164.7 edge-0.8) · side=O clr3/7 cush+3.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=88 edge-0.8
+
+3:00 PM ET UCR@CAL · CAL -15.5 O/U151.5
+  [C sc=86] OVER 151.5 · UCR@CAL (PF+PF=154.2 edge+2.7) · side=O clr4/7 cush+1.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=86 edge+2.7
+
+3:30 PM ET SJU@ALA · SJU -3.5 O/U174.5
+  [C sc=78] UNDER 174.5 · SJU@ALA (PF+PF=178.4 edge+3.9) · side=U clr4/7 cush+2.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=78 edge-3.9
+  [B sc=83] SJU ML (spread -3.5) W9/10 · SJU@ALA · side=O clr6/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=83
+
+1:00 PM ET DART@UNH · DART -1.5 O/U140.5
+  [C sc=77] OVER 140.5 · DART@UNH (PF+PF=148.6 edge+8.1) · side=O clr3/7 cush+1.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=77 edge+8.1
+  [CUT sc=12] DART ML (spread -1.5) W5/10 · DART@UNH · side=O clr3/7 cush-0.1 by1=57% cliff=50% Q=0 H=0 S=0 sc=12
+
+2:00 PM ET CMU@EMU · EMU -6.5 O/U143.5
+  [C sc=77] OVER 143.5 · CMU@EMU (PF+PF=151.4 edge+7.9) · side=O clr3/7 cush+1.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=77 edge+7.9
+
+7:30 PM ET CAN@DUQ · DUQ -21.5 O/U136.5
+  [C sc=75] UNDER 136.5 · CAN@DUQ (PF+PF=140.7 edge+4.2) · side=U clr4/7 cush+2.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=75 edge-4.2
+  [CUT sc=0] BAN DUQ -21.5 cover · ≥20.5
+
+2:00 PM ET ULM@MISS · MISS -30.5 O/U150.5
+  [C sc=75] OVER 150.5 · ULM@MISS (PF+PF=157.1 edge+6.6) · side=O clr2/7 cush+3.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=75 edge+6.6
+  [CUT sc=0] BAN MISS -30.5 cover · ≥20.5
+
+4:30 PM ET CSUF@BYU · BYU -21.5 O/U172.5
+  [C sc=75] OVER 172.5 · CSUF@BYU (PF+PF=176.6 edge+4.1) · side=O clr4/7 cush+0.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=75 edge+4.1
+  [CUT sc=0] BAN BYU -21.5 cover · ≥20.5
+
+2:00 PM ET STO@UML · UML -9.5 O/U137.5
+  [C sc=60] UNDER 137.5 · STO@UML (PF+PF=135.6 edge-1.9) · side=U clr4/7 cush-0.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=60 edge+1.9
+
+12:00 PM ET VILL@WIS · VILL -4.5 O/U144.5
+  [C sc=58] UNDER 144.5 · VILL@WIS (PF+PF=149.7 edge+5.2) · side=U clr5/7 cush-0.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=58 edge-5.2
+
+9:00 PM ET SUU@SJSU · SJSU -13.5 O/U150.5
+  [C sc=58] OVER 150.5 · SUU@SJSU (PF+PF=155.8 edge+5.3) · side=O clr3/7 cush+0.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=58 edge+5.3
+
+3:00 PM ET TXSO@GAST · GAST -13.5 O/U150.5
+  [C sc=56] OVER 150.5 · TXSO@GAST (PF+PF=152.2 edge+1.7) · side=O clr4/7 cush-0.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=56 edge+1.7
+
+7:00 PM ET UAB@WKU · WKU -6.5 O/U157.5
+  [E sc=49] UNDER 157.5 · UAB@WKU (PF+PF=158.4 edge+0.9) · side=U clr3/7 cush+1.1 by1=14% cliff=0% Q=0 H=0 S=0 sc=49 edge-0.9
+
+7:00 PM ET MASS@KENT · KENT -5.5 O/U146.5
+  [E sc=48] UNDER 146.5 · MASS@KENT (PF+PF=146.7 edge+0.2) · side=U clr3/7 cush+0.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=49 edge-0.2
+
+========================================================================
+NFL TNF
+========================================================================
+
+========================================================================
+TOP GLOBAL A / B / C
+========================================================================
+
+--- A ---
+  [433] OVER 153.5 · MIA@TEX (PF+PF=181.7 edge+28.2) · side=O clr7/7 cush+25.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=433 edge+28.2
+  [407] UNDER 144.5 · UAPB@EIU (PF+PF=124.6 edge-19.9) · side=U clr7/7 cush+23.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=407 edge+19.9
+  [393] OVER 143.5 · SBU@TEM (PF+PF=161.5 edge+18.0) · side=O clr6/7 cush+23.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=393 edge+18.0
+  [374] OVER 134.5 · ETSU@JXST (PF+PF=146.7 edge+12.2) · side=O clr7/7 cush+20.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=374 edge+12.2
+  [371] OVER 136.5 · GW@BC (PF+PF=154.5 edge+18.0) · side=O clr7/7 cush+20.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=371 edge+18.0
+  [363] OVER 140.5 · HALL@RUTG (PF+PF=159.6 edge+19.1) · side=O clr6/7 cush+20.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=363 edge+19.1
+  [322] OVER 126.5 · ODU@GMU (PF+PF=146.6 edge+20.1) · side=O clr6/7 cush+17.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=322 edge+20.1
+  [307] OVER 150.5 · MIZ@NEB (PF+PF=172.3 edge+21.8) · side=O clr6/7 cush+15.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=307 edge+21.8
+  [307] OVER 141.5 · LAS@STBK (PF+PF=155.5 edge+14.0) · side=O clr5/7 cush+17.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=307 edge+14.0
+  [303] OVER 145.5 · IDHO@SDST (PF+PF=160.0 edge+14.5) · side=O clr6/7 cush+15.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=303 edge+14.5
+  [302] UNDER 233.5 · GS@CLE (PF+PF=219.5 edge-14.0) · side=U clr7/7 cush+14.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=302 edge+14.0
+  [298] OVER 148.5 · KU@CONN (PF+PF=168.9 edge+20.4) · side=O clr5/7 cush+17.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=298 edge+20.4
+  [294] OVER 139.5 · SFA@LT (PF+PF=155.1 edge+15.6) · side=O clr7/7 cush+13.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=294 edge+15.6
+  [291] OVER 134.5 · YALE@UCSB (PF+PF=153.8 edge+19.3) · side=O clr6/7 cush+14.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=291 edge+19.3
+  [289] OVER 154.5 · VCU@FAU (PF+PF=166.8 edge+12.3) · side=O clr7/7 cush+13.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=289 edge+12.3
+  [285] OVER 167.5 · ARST@STMN (PF+PF=177.1 edge+9.6) · side=O clr6/7 cush+14.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=285 edge+9.6
+  [283] OVER 151.5 · SAM@PRES (PF+PF=163.9 edge+12.4) · side=O clr5/7 cush+15.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=283 edge+12.4
+  [277] OVER 146.5 · MINN@SMU (PF+PF=164.1 edge+17.6) · side=O clr5/7 cush+15.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=277 edge+17.6
+  [269] OVER 174.5 · TNTC@ARIZ (PF+PF=184.4 edge+9.9) · side=O clr6/7 cush+12.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=269 edge+9.9
+  [265] UNDER 228.5 · ATL@POR (PF+PF=218.7 edge-9.8) · side=U clr5/7 cush+14.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=265 edge+9.8
+  [264] UNDER 236.5 · DEN@UTAH (PF+PF=226.5 edge-10.0) · side=U clr5/7 cush+14.8 by1=14% cliff=0% Q=0 H=0 S=0 sc=264 edge+10.0
+  [262] OVER 134.5 · MERC@SYR (PF+PF=151.3 edge+16.8) · side=O clr5/7 cush+14.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=262 edge+16.8
+  [261] OVER 157.5 · UCF@IU (PF+PF=171.1 edge+13.6) · side=O clr6/7 cush+12.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=261 edge+13.6
+  [259] OVER 156.5 · M-OH@HPU (PF+PF=166.5 edge+10.0) · side=O clr6/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=259 edge+10.0
+  [257] OVER 145.5 · SF@FRES (PF+PF=157.4 edge+11.9) · side=O clr5/7 cush+13.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=257 edge+11.9
+  [255] OVER 172.5 · WIN@USU (PF+PF=183.2 edge+10.7) · side=O clr6/7 cush+11.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=255 edge+10.7
+  [250] OVER 159.5 · GONZ@CREI (PF+PF=171.7 edge+12.2) · side=O clr5/7 cush+13.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=250 edge+12.2
+  [235] OVER 149.5 · OSU@ND (PF+PF=165.7 edge+16.2) · side=O clr5/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=235 edge+16.2
+  [234] OVER 128.5 · COLG@IONA (PF+PF=138.3 edge+9.8) · side=O clr5/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=234 edge+9.8
+  [233] OVER 133.5 · MRMK@MSU (PF+PF=147.1 edge+13.6) · side=O clr5/7 cush+11.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=233 edge+13.6
+
+--- B ---
+  [106] WPG +1.5 vs MIN (chalk -198) · side=O clr7/7 cush+0.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=106
+  [106] TEX ML (spread -1.5) W10/10 · MIA@TEX · side=O clr7/7 cush+0.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=106
+  [102] STBK ML (spread -3.5) W8/10 · LAS@STBK · side=O clr7/7 cush+0.5 by1=0% cliff=20% Q=0 H=0 S=0 sc=102
+  [83] URI ML (spread -3.5) W9/10 · URI@TULN · side=O clr6/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=83
+  [83] SJU ML (spread -3.5) W9/10 · SJU@ALA · side=O clr6/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=83
+  [83] MUR ML (spread -3.5) W9/10 · SCU@MUR · side=O clr6/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=83
+  [81] SBU ML (spread -2.5) W8/10 · SBU@TEM · side=O clr6/7 cush+0.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=81
+  [79] ETSU ML (spread -1.5) W7/10 · ETSU@JXST · side=O clr6/7 cush+0.4 by1=14% cliff=30% Q=0 H=0 S=0 sc=79
+  [60] MIA ML (spread -2.5) W8/10 · NY@MIA · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [60] STL +1.5 vs DAL (chalk -185) · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [60] BC ML (spread -3.5) W8/10 · GW@BC · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [60] GTWN ML (spread -1.5) W8/10 · UNC@GTWN · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [58] MIN ML (spread -2.5) W7/10 · MIN@PHX · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+  [58] WMU ML (spread -2.5) W7/10 · TOL@WMU · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+  [58] LOU ML (spread -2.5) W7/10 · LOU@UK · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+  [58] FRES ML (spread -2.5) W7/10 · SF@FRES · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+  [58] GONZ ML (spread -1.5) W7/10 · GONZ@CREI · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+
+--- C ---
+  [289] Giannis Antetokounmpo (MIA) O9.5 PTS · NY@MIA · side=O clr7/7 cush+18.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=289
+  [284] Stephen Curry (GS) O9.5 PTS · GS@CLE · side=O clr6/7 cush+19.4 by1=0% cliff=20% Q=0 H=0 S=1 sc=284
+  [273] Donovan Mitchell (CLE) O9.5 PTS · GS@CLE · side=O clr7/7 cush+16.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=273
+  [268] Anthony Davis (WSH) O9.5 PTS · CHA@WSH · side=O clr7/7 cush+16.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=268
+  [263] OVER 157.5 · WGA@VAN (PF+PF=166.3 edge+8.8) · side=O clr5/7 cush+15.4 by1=29% cliff=0% Q=0 H=0 S=0 sc=263 edge+8.8
+  [263] UNDER 226.5 · MIL@MEM (PF+PF=218.8 edge-7.7) · side=U clr6/7 cush+13.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=263 edge+7.7
+  [254] Franz Wagner (ORL) O9.5 PTS · ORL@PHI · side=O clr7/7 cush+15.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=254
+  [253] Giannis Antetokounmpo (MIA) O12.5 PTS · NY@MIA · side=O clr7/7 cush+15.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=253
+  [253] Devin Booker (PHX) O9.5 PTS · MIN@PHX · side=O clr7/7 cush+15.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=253
+  [249] James Harden (CLE) O9.5 PTS · GS@CLE · side=O clr7/7 cush+14.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=249
+  [248] Stephen Curry (GS) O12.5 PTS · GS@CLE · side=O clr6/7 cush+16.4 by1=0% cliff=20% Q=0 H=0 S=1 sc=248
+  [246] OVER 143.5 · MSST@MARQ (PF+PF=161.6 edge+18.1) · side=O clr4/7 cush+14.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=246 edge+18.1
+  [246] UNDER 153.5 · MONT@CP (PF+PF=143.7 edge-9.8) · side=U clr4/7 cush+14.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=246 edge+9.8
+  [240] Coby White (CHA) O9.5 PTS · CHA@WSH · side=O clr7/7 cush+14.4 by1=0% cliff=10% Q=0 H=0 S=1 sc=240
+  [239] Jalen Brunson (NY) O9.5 PTS · NY@MIA · side=O clr7/7 cush+14.1 by1=0% cliff=0% Q=0 H=0 S=1 sc=239
+  [237] Donovan Mitchell (CLE) O12.5 PTS · GS@CLE · side=O clr7/7 cush+13.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=237
+  [237] Karl-Anthony Towns (NY) O9.5 PTS · NY@MIA · side=O clr7/7 cush+13.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=237
+  [235] Tyler Herro (MIL) O9.5 PTS · MIL@MEM · side=O clr7/7 cush+13.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=235
+  [232] Anthony Davis (WSH) O12.5 PTS · CHA@WSH · side=O clr7/7 cush+13.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=232
+  [229] Giannis Antetokounmpo (MIA) O14.5 PTS · NY@MIA · side=O clr7/7 cush+13.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=229
+  [224] Stephen Curry (GS) O14.5 PTS · GS@CLE · side=O clr6/7 cush+14.4 by1=0% cliff=20% Q=0 H=0 S=1 sc=224
+  [222] Joel Embiid (PHI) O9.5 PTS · ORL@PHI · side=O clr7/7 cush+12.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=222
+  [218] Franz Wagner (ORL) O12.5 PTS · ORL@PHI · side=O clr7/7 cush+12.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=218
+  [217] Devin Booker (PHX) O12.5 PTS · MIN@PHX · side=O clr7/7 cush+12.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=217
+  [213] Tyrese Maxey (PHI) O9.5 PTS · ORL@PHI · side=O clr7/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=213
+  [213] LeBron James (PHI) O9.5 PTS · ORL@PHI · side=O clr7/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=213
+  [213] Donovan Mitchell (CLE) O14.5 PTS · GS@CLE · side=O clr7/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=213
+  [208] OVER 138.5 · UPST@DAV (PF+PF=149.1 edge+10.6) · side=O clr4/7 cush+10.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=208 edge+10.6
+  [208] Anthony Davis (WSH) O14.5 PTS · CHA@WSH · side=O clr7/7 cush+11.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=208
+  [208] Dillon Brooks (PHX) O9.5 PTS · MIN@PHX · side=O clr7/7 cush+11.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=208
