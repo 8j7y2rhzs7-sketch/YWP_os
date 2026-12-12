@@ -57,8 +57,9 @@ Bridges O12.5 · Podziemski O15.5 · Wagner O5.5 AST · Black O3.5 REB
 WEED/cliff: Hyland (cliff40) · Harden-on-CLE verify tip · smash heaters
 
 ========== FILES ==========
-SATURDAY-TAP-20261212.txt     ← tap tickets
-SATURDAY-PLACE-20261212.txt   ← buckets
-SATURDAY-20261212.txt         ← full scored board
-SATURDAY-QUANT-20261212.json  ← machine
-posted-mains-20261212.json    ← 389 posted
+SATURDAY-CANDIDATES-20261212.txt  ← ALL SPORTS raw board (DIY parlays)
+SATURDAY-TAP-20261212.txt         ← tap tickets (ignore if building yourself)
+SATURDAY-PLACE-20261212.txt       ← buckets
+SATURDAY-20261212.txt             ← full scored board
+SATURDAY-QUANT-20261212.json      ← machine
+posted-mains-20261212.json        ← 389 posted
