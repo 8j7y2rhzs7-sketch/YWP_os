@@ -1,0 +1,384 @@
+TUESDAY 2026-12-08 — GAME-BY-GAME (USER INSIGHTS LOCKED)
+Generated 10:33 AM ET · Gate PASS sheets 651
+INSIGHTS LOCKED FROM YOUR TAPE:
+  1) YOU called CHA@TOR over (jazz/scoring) → 228 HIT — trust your overs/scoring reads
+  2) Star PTS climbs HIT (Scottie/Curry/Randle/Zion/Siakam) — OK on HUNT tickets
+  3) Hook add-ons kill by 1 (Fears O3.5 AST, IQ O1.5 3PT, CeeDee O5.5 REC, Podz O12.5) — BAN as spines
+  4) Soft cushion when team stays close (NO +15.5 / 1-pt game) ≠ skinny VAN +1.5
+  5) OBVIOUS-FROM-DATA (you 12/08 AM): every total AND prop must show the math that makes it clear
+     — totals = usual PF+PF vs O/U · props = L7 clears + cushion + minutes + OUTs
+     — if 7/7 with real cush → OBVIOUS · scorer climbs data clears → HUNT · hook AST/3PT ≠ spines
+  6) Competitive game → lead scorers · tip-check OUT · user thesis > agent dart
+  7) PRIMARY = soft floors cush≥1–2 · climbs = HUNT · max 3 A/B/C · sides≠props · SOG≤2 alone
+  8) USER: BOTH games OVER — same both-sides scoring read
+     BOS@ATL: BOS > usual 105 (due to win) · ATL pays → OVER 217.5 (override neutral −0.7)
+     SA@MEM: SAME THING — Spurs put up · Memphis pays → OVER 219.5 (usual +4.3 + your tape)
+  9) USER SCRIPT: BOS@ATL = DOG FIGHT (no blowout side) · SA@MEM = MEM leads 1H then Spurs BLOWOUT
+     → SA full-game ML/−8.5 · MEM 1H only as small single · overs + lead scorers / SA takeover props
+  10) USER: love ATL for REBOUNDS — board Daniels O5.5 + JJ O5.5 as A glass · JJ O7.5 HUNT · Okongwu not A
+  11) USER top scorers: Tatum LOCK O16.5 · Castle LOCK O12.5 · Ty Jerome MAYBE — still DTD, tip-check; O9.5 only if IN
+
+
+########################################################################
+NBA — ONE GAME AT A TIME
+########################################################################
+
+============================================================
+7:00 PM ET Boston Celtics @ Atlanta Hawks · BOS -5.5 O/U 217.5
+OUT: Asa Newell, CJ McCollum, Henri Veesaar, Luguentz Dort, Mouhamed Gueye
+  ATL: Luguentz Dort — Out
+  ATL: Asa Newell — Out
+  ATL: CJ McCollum — Out
+  ATL: Mouhamed Gueye — Out
+  ATL: Henri Veesaar — Out
+  SCORING L5 PF A[86, 105, 125, 105, 117] H[87, 132, 100, 119, 107] · game-tots A[173, 231, 226, 204, 220] H[173, 240, 205, 246, 205]
+  OVER LENS (your jazz-style read): expPF+PF=216.8 vs 217.5 edge=-0.7 · A tots O217.5 5/10 · H 5/10
+  [LEAN] BOS ML — mid BOS -5.5
+  PROPS (KEEP/RISK — star PTS climbs OK on HUNT; AST O3.5/3PT hooks demoted):
+  [KEEP] Dyson Daniels (id 4869342) O5.5 REB — ATL vs BOS — L7 7/7 [10.0, 7.0, 9.0, 9.0, 6.0, 14.0, 8.0] miss=[] · season 12/12 (100%) · MIN35.6 PTS10.1 REB9.0 AST6.1
+  [KEEP] Dyson Daniels (id 4869342) O2.5 AST — ATL vs BOS — L7 7/7 [3.0, 6.0, 5.0, 6.0, 5.0, 8.0, 10.0] miss=[] · season 12/12 (100%) · MIN35.6 PTS10.1 REB9.0 AST6.1 · HOOK-CLASS — not spine
+  [KEEP] Jalen Johnson (id 4701230) O9.5 PTS — ATL vs BOS — L7 7/7 [23.0, 26.0, 29.0, 26.0, 24.0, 12.0, 26.0] miss=[] · season 12/12 (100%) · MIN33.7 PTS23.7 REB9.6 AST4.7
+  [KEEP] Jalen Johnson (id 4701230) O5.5 REB — ATL vs BOS — L7 7/7 [9.0, 8.0, 9.0, 12.0, 12.0, 11.0, 6.0] miss=[] · season 12/12 (100%) · MIN33.7 PTS23.7 REB9.6 AST4.7
+  [KEEP] Jayson Tatum (id 4065648) O16.5 PTS — BOS vs ATL — L7 7/7 [27.0, 17.0, 22.0, 23.0, 20.0, 41.0, 27.0] miss=[] · season 12/12 (100%) · MIN36.0 PTS25.3 REB8.0 AST7.0
+  [KEEP] Jayson Tatum (id 4065648) O5.5 REB — BOS vs ATL — L7 7/7 [6.0, 11.0, 7.0, 7.0, 9.0, 6.0, 10.0] miss=[] · season 12/12 (100%) · MIN36.0 PTS25.3 REB8.0 AST7.0
+  [KEEP] Jayson Tatum (id 4065648) O4.5 AST — BOS vs ATL — L7 7/7 [6.0, 7.0, 10.0, 7.0, 5.0, 8.0, 6.0] miss=[] · season 9/12 (75%) · MIN36.0 PTS25.3 REB8.0 AST7.0
+  [RISK-KEEP] Aaron Wiggins (id 4397183) O9.5 PTS — ATL vs BOS — L7 6/7 [18.0, 16.0, 11.0, 15.0, 11.0, 9.0, 19.0] miss=[9.0] · season 9/12 (75%) · MIN24.9 PTS14.1 REB3.3 AST2.1
+  [RISK-KEEP] Derrick White (id 3078576) O9.5 PTS — BOS vs ATL — L7 6/7 [12.0, 18.0, 12.0, 14.0, 13.0, 6.0, 14.0] miss=[6.0] · season 9/12 (75%) · MIN30.0 PTS12.7 REB3.9 AST5.0
+  [RISK-KEEP] Derrick White (id 3078576) O2.5 AST — BOS vs ATL — L7 6/7 [8.0, 4.0, 8.0, 5.0, 0.0, 5.0, 5.0] miss=[0.0] · season 9/12 (75%) · MIN30.0 PTS12.7 REB3.9 AST5.0 · HOOK-CLASS — not spine
+  [RISK-KEEP] Derrick White (id 3078576) O1.5 3PT — BOS vs ATL — L7 7/7 [2.0, 4.0, 2.0, 2.0, 2.0, 2.0, 2.0] miss=[] · season 9/12 (75%) · MIN30.0 PTS12.7 REB3.9 AST5.0 · HOOK-CLASS — not spine
+  [RISK-KEEP] Jalen Johnson (id 4701230) O2.5 AST — ATL vs BOS — L7 6/7 [6.0, 4.0, 7.0, 7.0, 3.0, 0.0, 6.0] miss=[0.0] · season 11/12 (92%) · MIN33.7 PTS23.7 REB9.6 AST4.7 · HOOK-CLASS — not spine
+  [RISK-KEEP] Neemias Queta (id 4397424) O9.5 PTS — BOS vs ATL — L7 6/7 [10.0, 12.0, 12.0, 12.0, 11.0, 21.0, 6.0] miss=[6.0] · season 9/12 (75%) · MIN24.7 PTS12.0 REB8.3 AST1.9
+  [RISK-KEEP] Neemias Queta (id 4397424) O4.5 REB — BOS vs ATL — L7 6/7 [6.0, 5.0, 4.0, 6.0, 22.0, 5.0, 10.0] miss=[4.0] · season 11/12 (92%) · MIN24.7 PTS12.0 REB8.3 AST1.9
+  [RISK-KEEP] Nickeil Alexander-Walker (id 4278039) O16.5 PTS — ATL vs BOS — L7 6/7 [21.0, 9.0, 17.0, 19.0, 20.0, 27.0, 17.0] miss=[9.0] · season 10/12 (83%) · MIN30.4 PTS18.6 REB2.7 AST2.4
+  [RISK-KEEP] Paul George (id 4251) O9.5 PTS — BOS vs ATL — L7 6/7 [16.0, 21.0, 12.0, 8.0, 28.0, 19.0, 10.0] miss=[8.0] · season 9/12 (75%) · MIN30.7 PTS16.3 REB4.7 AST4.0
+  [LEAN] Nickeil Alexander-Walker O1.5 3PT L7 6/7
+  [LEAN] Aaron Wiggins O1.5 3PT L7 6/7
+  [CUT Reed Luka Garza (BOS) min11.7 cliff12]
+  [CUT Reed Mike Conley (BOS) min11.1 cliff9]
+  [CUT Reed Mitchell Robinson (BOS) min17.1 cliff11]
+  [CUT Reed Ron Harper Jr. (BOS) min8.1 cliff12]
+  [CUT Reed Hugo Gonzalez (BOS) min15.9 cliff10]
+  [CUT Reed Chris Cenac Jr. (BOS) min10.1 cliff10]
+  [CUT Reed Sam Hauser (BOS) min20.6 cliff5]
+  [CUT Reed Jordan Walsh (BOS) min11.4 cliff12]
+
+============================================================
+9:30 PM ET San Antonio Spurs @ Memphis Grizzlies · SA -8.5 O/U 219.5
+OUT: Cameron Boozer, Jayden Quaintance, Jerami Grant, Scotty Pippen Jr., Tobias Harris
+  MEM: Cedric Coward — Day-To-Day
+  MEM: Jerami Grant — Out
+  MEM: Scotty Pippen Jr. — Out
+  MEM: Ty Jerome — Day-To-Day
+  MEM: Cameron Boozer — Out
+  SA: Tobias Harris — Out
+  SA: Jayden Quaintance — Out
+  SCORING L5 PF A[99, 126, 125, 120, 129] H[114, 95, 97, 89, 102] · game-tots A[195, 231, 257, 229, 251] H[223, 198, 200, 186, 190]
+  OVER LENS (your jazz-style read): expPF+PF=223.8 vs 219.5 edge=+4.3 · A tots O219.5 7/10 · H 4/10
+  [LEAN] SA ML — mid SA -8.5
+  [LEAN] OVER 219.5 — mild edge
+  PROPS (KEEP/RISK — star PTS climbs OK on HUNT; AST O3.5/3PT hooks demoted):
+  [KEEP] Cam Spencer (id 4433083) O3.5 AST — MEM vs SA — L7 7/7 [7.0, 5.0, 7.0, 6.0, 4.0, 4.0, 5.0] miss=[] · season 12/12 (100%) · MIN26.6 PTS16.7 REB3.3 AST5.4 · HOOK-CLASS — not spine
+  [KEEP] Stephon Castle (id 4845367) O12.5 PTS — SA vs MEM — L7 7/7 [14.0, 27.0, 17.0, 26.0, 20.0, 28.0, 19.0] miss=[] · season 10/12 (83%) · MIN33.9 PTS21.6 REB6.4 AST8.0
+  [KEEP] Stephon Castle (id 4845367) O3.5 AST — SA vs MEM — L7 7/7 [4.0, 8.0, 9.0, 9.0, 9.0, 11.0, 6.0] miss=[] · season 11/12 (92%) · MIN33.9 PTS21.6 REB6.4 AST8.0 · HOOK-CLASS — not spine
+  [KEEP] Ty Jerome (id 4065733) O9.5 PTS — MEM vs SA — L7 7/7 [15.0, 17.0, 12.0, 11.0, 18.0, 17.0, 29.0] miss=[] · season 12/12 (100%) · MIN27.1 PTS17.0 REB3.4 AST4.0
+  [KEEP] Ty Jerome (id 4065733) O2.5 AST — MEM vs SA — L7 7/7 [3.0, 4.0, 4.0, 4.0, 3.0, 7.0, 3.0] miss=[] · season 11/12 (92%) · MIN27.1 PTS17.0 REB3.4 AST4.0 · HOOK-CLASS — not spine
+  [KEEP] Victor Wembanyama (id 5104157) O24.5 PTS — SA vs MEM — L7 7/7 [40.0, 34.0, 40.0, 25.0, 44.0, 50.0, 32.0] miss=[] · season 11/12 (92%) · MIN33.9 PTS37.9 REB12.6 AST2.7
+  [KEEP] Victor Wembanyama (id 5104157) O5.5 REB — SA vs MEM — L7 7/7 [6.0, 11.0, 10.0, 16.0, 16.0, 18.0, 11.0] miss=[] · season 12/12 (100%) · MIN33.9 PTS37.9 REB12.6 AST2.7
+  [RISK-KEEP] Cam Spencer (id 4433083) O9.5 PTS — MEM vs SA — L7 6/7 [24.0, 10.0, 21.0, 6.0, 16.0, 16.0, 24.0] miss=[6.0] · season 9/12 (75%) · MIN26.6 PTS16.7 REB3.3 AST5.4
+  [RISK-KEEP] Cedric Coward (id 4903027) O9.5 PTS — MEM vs SA — L7 6/7 [9.0, 12.0, 24.0, 16.0, 22.0, 14.0, 16.0] miss=[9.0] · season 11/12 (92%) · MIN29.1 PTS16.1 REB8.0 AST2.9
+  [RISK-KEEP] De'Aaron Fox (id 4066259) O2.5 AST — SA vs MEM — L7 6/7 [13.0, 5.0, 5.0, 3.0, 2.0, 10.0, 5.0] miss=[2.0] · season 9/12 (75%) · MIN30.7 PTS12.0 REB3.7 AST6.1 · HOOK-CLASS — not spine
+  [RISK-KEEP] Dylan Harper (id 5037871) O12.5 PTS — SA vs MEM — L7 6/7 [31.0, 31.0, 21.0, 14.0, 20.0, 31.0, 9.0] miss=[9.0] · season 11/12 (92%) · MIN30.1 PTS22.4 REB4.6 AST3.9
+  [RISK-KEEP] Dylan Harper (id 5037871) O2.5 AST — SA vs MEM — L7 6/7 [4.0, 4.0, 6.0, 3.0, 2.0, 4.0, 4.0] miss=[2.0] · season 10/12 (83%) · MIN30.1 PTS22.4 REB4.6 AST3.9 · HOOK-CLASS — not spine
+  [RISK-KEEP] Stephon Castle (id 4845367) O1.5 3PT — SA vs MEM — L7 7/7 [3.0, 5.0, 3.0, 4.0, 2.0, 4.0, 5.0] miss=[] · season 10/12 (83%) · MIN33.9 PTS21.6 REB6.4 AST8.0 · HOOK-CLASS — not spine
+  [LEAN] Victor Wembanyama O1.5 3PT L7 6/7
+  [CUT Reed Harrison Barnes (SA) min13.6 cliff11]
+  [CUT Reed Ja'Kobi Gillespie (SA) min5.8 cliff5]
+  [CUT Reed Carter Bryant (SA) min18.3 cliff9]
+  [CUT Reed David Jones Garcia (SA) min3.3 cliff6]
+  [CUT Reed Keldon Johnson (SA) min22.7 cliff6]
+  [CUT Reed Tarris Reed Jr. (SA) min8.3 cliff12]
+  [CUT Reed Jordan McLaughlin (SA) min11.9 cliff12]
+  [CUT Reed Luke Kornet (SA) min16.3 cliff10]
+
+########################################################################
+NHL — ONE GAME AT A TIME
+########################################################################
+
+============================================================
+7:00 PM ET Vegas Golden Knights @ Montreal Canadiens
+  ML away VGK -112 · home MTL -108 · O/U 6.5 · spread 1.5
+  [RISK-KEEP] Jack Eichel (id 3648002) O1.5 SOG — VGK · L7 6/7 [1.0, 4.0, 4.0, 4.0, 3.0, 4.0, 4.0] avg3.4
+  [RISK-KEEP] Dylan Larkin (id 3114755) O1.5 SOG — MTL · L7 6/7 [7.0, 3.0, 0.0, 2.0, 2.0, 4.0, 3.0] avg3.0
+  [RISK-KEEP] Nick Suzuki (id 4233594) O1.5 SOG — MTL · L7 6/7 [6.0, 3.0, 1.0, 3.0, 4.0, 2.0, 2.0] avg3.0
+  [RISK-KEEP] Lane Hutson (id 5080230) O1.5 SOG — MTL · L7 6/7 [1.0, 2.0, 2.0, 4.0, 2.0, 2.0, 5.0] avg2.6
+
+============================================================
+7:00 PM ET Anaheim Ducks @ Ottawa Senators
+  ML away ANA 160 · home OTT -192 · O/U 6.5 · spread -1.5
+  [RISK-KEEP] Cutter Gauthier (id 5080145) O1.5 SOG — ANA · L7 7/7 [2.0, 7.0, 3.0, 4.0, 5.0, 2.0, 4.0] avg3.9
+
+============================================================
+7:00 PM ET Boston Bruins @ Florida Panthers
+  ML away BOS 130 · home FLA -155 · O/U 5.5 · spread -1.5
+  [RISK-KEEP] Brad Marchand (id 3852) O1.5 SOG — FLA · L7 6/7 [3.0, 3.0, 1.0, 2.0, 2.0, 6.0, 2.0] avg2.7
+  [RISK-KEEP] Morgan Geekie (id 4268466) O1.5 SOG — BOS · L7 6/7 [3.0, 1.0, 4.0, 3.0, 2.0, 3.0, 2.0] avg2.6
+  [RISK-KEEP] Matthew Tkachuk (id 4024854) O1.5 SOG — FLA · L7 6/7 [2.0, 2.0, 2.0, 0.0, 3.0, 2.0, 7.0] avg2.6
+
+============================================================
+7:00 PM ET New York Rangers @ Carolina Hurricanes
+  ML away NYR 270 · home CAR -340 · O/U 6.5 · spread -1.5
+  DOG PL LENS NYR +1.5 vs chalk -340: L10 within1 6/10 · within3 7/10
+  [RISK-KEEP] NYR +1.5 — stays close (Pelicans-style)
+  [RISK-KEEP] CAR ML — prefer ML over -1.5 cover on big chalk
+  [RISK-KEEP] Seth Jarvis (id 4697396) O1.5 SOG — CAR · L7 7/7 [3.0, 2.0, 4.0, 5.0, 4.0, 3.0, 2.0] avg3.3
+  [RISK-KEEP] Pavel Dorofeyev (id 4587588) O1.5 SOG — NYR · L7 6/7 [2.0, 4.0, 3.0, 6.0, 3.0, 4.0, 1.0] avg3.3
+  [RISK-KEEP] Taylor Hall (id 5428) O1.5 SOG — CAR · L7 6/7 [4.0, 3.0, 3.0, 2.0, 0.0, 4.0, 2.0] avg2.6
+
+============================================================
+7:00 PM ET Philadelphia Flyers @ Winnipeg Jets
+  ML away PHI 114 · home WPG -135 · O/U 5.5 · spread -1.5
+  [RISK-KEEP] Kyle Connor (id 3899952) O1.5 SOG — WPG · L7 7/7 [4.0, 2.0, 2.0, 4.0, 3.0, 9.0, 2.0] avg3.7
+
+============================================================
+7:30 PM ET Chicago Blackhawks @ Pittsburgh Penguins
+  ML away CHI 180 · home PIT -218 · O/U 6.5 · spread -1.5
+  DOG PL LENS CHI +1.5 vs chalk -218: L10 within1 6/10 · within3 9/10
+  [RISK-KEEP] CHI +1.5 — stays close (Pelicans-style)
+  [RISK-KEEP] PIT ML — prefer ML over -1.5 cover on big chalk
+  [RISK-KEEP] Ben Kindel (id 5291947) O1.5 SOG — PIT · L7 7/7 [2.0, 3.0, 5.0, 2.0, 4.0, 5.0, 4.0] avg3.6
+  [RISK-KEEP] Patrick Kane (id 3735) O1.5 SOG — CHI · L7 6/7 [1.0, 3.0, 7.0, 2.0, 2.0, 3.0, 4.0] avg3.1
+  [RISK-KEEP] Connor Bedard (id 5149125) O1.5 SOG — CHI · L7 6/7 [2.0, 3.0, 2.0, 1.0, 4.0, 4.0, 4.0] avg2.9
+  [RISK-KEEP] Evgeni Malkin (id 3124) O1.5 SOG — PIT · L7 6/7 [3.0, 2.0, 1.0, 3.0, 6.0, 3.0, 2.0] avg2.9
+  [RISK-KEEP] Tyler Bertuzzi (id 3042056) O1.5 SOG — CHI · L7 6/7 [4.0, 2.0, 2.0, 4.0, 1.0, 3.0, 3.0] avg2.7
+
+============================================================
+8:00 PM ET Colorado Avalanche @ St. Louis Blues
+  ML away COL -115 · home STL -105 · O/U 6.5 · spread 1.5
+  [RISK-KEEP] Artturi Lehkonen (id 3042050) O1.5 SOG — COL · L7 7/7 [2.0, 2.0, 2.0, 3.0, 4.0, 5.0, 2.0] avg2.9
+  [RISK-KEEP] Martin Necas (id 4233586) O1.5 SOG — COL · L7 6/7 [3.0, 5.0, 5.0, 3.0, 2.0, 3.0, 1.0] avg3.1
+  [RISK-KEEP] Brock Nelson (id 5798) O1.5 SOG — COL · L7 6/7 [2.0, 0.0, 5.0, 3.0, 4.0, 2.0, 5.0] avg3.0
+
+============================================================
+8:00 PM ET Nashville Predators @ Calgary Flames
+  ML away NSH -148 · home CGY 124 · O/U 5.5 · spread 1.5
+  [RISK-KEEP] Matt Coronato (id 4874730) O1.5 SOG — CGY · L7 6/7 [1.0, 2.0, 2.0, 4.0, 5.0, 2.0, 7.0] avg3.3
+  [RISK-KEEP] Roman Josi (id 5436) O1.5 SOG — NSH · L7 6/7 [8.0, 2.0, 2.0, 5.0, 2.0, 1.0, 3.0] avg3.3
+  [RISK-KEEP] Mavrik Bourque (id 4697413) O1.5 SOG — NSH · L7 6/7 [4.0, 2.0, 1.0, 2.0, 3.0, 4.0, 4.0] avg2.9
+  [RISK-KEEP] Mikael Backlund (id 3797) O1.5 SOG — CGY · L7 6/7 [4.0, 4.0, 0.0, 3.0, 2.0, 2.0, 4.0] avg2.7
+  [RISK-KEEP] Filip Forsberg (id 2968772) O1.5 SOG — NSH · L7 6/7 [3.0, 5.0, 2.0, 1.0, 2.0, 3.0, 3.0] avg2.7
+
+============================================================
+8:00 PM ET Edmonton Oilers @ Minnesota Wild
+  ML away EDM 136 · home MIN -162 · O/U 6.5 · spread -1.5
+  [RISK-KEEP] Joel Eriksson Ek (id 3904091) O1.5 SOG — MIN · L7 7/7 [2.0, 2.0, 3.0, 3.0, 5.0, 5.0, 4.0] avg3.4
+  [RISK-KEEP] Connor McDavid (id 3895074) O1.5 SOG — EDM · L7 7/7 [4.0, 5.0, 2.0, 2.0, 2.0, 4.0, 2.0] avg3.0
+  [RISK-KEEP] Leon Draisaitl (id 3114727) O1.5 SOG — EDM · L7 6/7 [3.0, 5.0, 4.0, 2.0, 4.0, 1.0, 2.0] avg3.0
+
+============================================================
+10:00 PM ET Seattle Kraken @ San Jose Sharks
+  ML away SEA 114 · home SJ -135 · O/U 6.5 · spread -1.5
+  [RISK-KEEP] Matty Beniers (id 4781552) O1.5 SOG — SEA · L7 6/7 [2.0, 3.0, 1.0, 5.0, 2.0, 5.0, 6.0] avg3.4
+  [RISK-KEEP] Macklin Celebrini (id 5206628) O1.5 SOG — SJ · L7 6/7 [0.0, 3.0, 2.0, 5.0, 6.0, 4.0, 2.0] avg3.1
+
+########################################################################
+NCAAM — FEATURED (ML / BAN ≥20.5) one board
+########################################################################
+6:00 PM ET BUCK @ UMBC · UMBC -4.5 O/U 141.5
+  [RISK-KEEP] UMBC ML — ML not cover
+6:30 PM ET ALA @ HOU · HOU -11.5 O/U 156.5
+  [RISK-KEEP] HOU ML — ML not cover
+6:30 PM ET WAG @ SJU · SJU -39.5 O/U 142.5
+  [CUT] BAN cover SJU -39.5 — ML only if played
+6:30 PM ET DEN @ KC · KC -2.5 O/U 142.5
+  [RISK-KEEP] KC ML — ML not cover
+7:00 PM ET ILL @ MINN · ILL -11.5 O/U 161.5
+  [RISK-KEEP] ILL ML — ML not cover
+7:00 PM ET BCU @ UVA · UVA -32.5 O/U 152.5
+  [CUT] BAN cover UVA -32.5 — ML only if played
+7:00 PM ET MVSU @ CONN · CONN -43.5 O/U 141.5
+  [CUT] BAN cover CONN -43.5 — ML only if played
+7:00 PM ET EVAN @ BALL · BALL -3.5 O/U 140.5
+  [RISK-KEEP] BALL ML — ML not cover
+7:00 PM ET PRES @ ETSU · ETSU -6.5 O/U 135.5
+  [RISK-KEEP] ETSU ML — ML not cover
+7:00 PM ET LAS @ MONM · LAS -1.5 O/U 147.5
+  [RISK-KEEP] LAS ML — ML not cover
+7:00 PM ET HOF @ COLU · COLU -5.5 O/U 134.5
+  [RISK-KEEP] COLU ML — ML not cover
+7:00 PM ET UALB @ COR · COR -10.5 O/U 159.5
+  [RISK-KEEP] COR ML — ML not cover
+7:00 PM ET L-MD @ MAN · MAN -5.5 O/U 143.5
+  [RISK-KEEP] MAN ML — ML not cover
+7:00 PM ET BU @ JOES · JOES -8.5 O/U 145.5
+  [RISK-KEEP] JOES ML — ML not cover
+7:00 PM ET MORG @ GMU · GMU -28.5 O/U 141.5
+  [CUT] BAN cover GMU -28.5 — ML only if played
+7:00 PM ET LIU @ ND · ND -23.5 O/U 146.5
+  [CUT] BAN cover ND -23.5 — ML only if played
+7:00 PM ET BEL @ UAB · UAB -6.5 O/U 146.5
+  [RISK-KEEP] UAB ML — ML not cover
+7:00 PM ET HAMP @ WAKE · WAKE -23.5 O/U 141.5
+  [CUT] BAN cover WAKE -23.5 — ML only if played
+7:00 PM ET COLG @ SYR · SYR -12.5 O/U 140.5
+  [RISK-KEEP] SYR ML — ML not cover
+7:00 PM ET FAIR @ PROV · PROV -23.5 O/U 139.5
+  [CUT] BAN cover PROV -23.5 — ML only if played
+7:30 PM ET OMA @ TTU · TTU -32.5 O/U 143.5
+  [CUT] BAN cover TTU -32.5 — ML only if played
+7:30 PM ET BRY @ UK · UK -24.5 O/U 143.5
+  [CUT] BAN cover UK -24.5 — ML only if played
+7:30 PM ET BING @ DSU · BING -1.5 O/U 134.5
+  [RISK-KEEP] BING ML — ML not cover
+8:00 PM ET JKST @ TEX · TEX -38.5 O/U 154.5
+  [CUT] BAN cover TEX -38.5 — ML only if played
+8:00 PM ET NEB @ PSU · NEB -7.5 O/U 152.5
+  [RISK-KEEP] NEB ML — ML not cover
+8:00 PM ET GB @ BRAD · BRAD -1.5 O/U 133.5
+  [RISK-KEEP] BRAD ML — ML not cover
+8:00 PM ET MILW @ SDST · SDST -5.5 O/U 146.5
+  [RISK-KEEP] SDST ML — ML not cover
+8:00 PM ET RGV @ TXST · TXST -12.5 O/U 137.5
+  [RISK-KEEP] TXST ML — ML not cover
+8:00 PM ET ALST @ TCU · TCU -31.5 O/U 145.5
+  [CUT] BAN cover TCU -31.5 — ML only if played
+9:00 PM ET UGA @ DUKE · DUKE -12.5 O/U 155.5
+  [RISK-KEEP] DUKE ML — ML not cover
+9:00 PM ET OAK @ ARK · ARK -24.5 O/U 151.5
+  [CUT] BAN cover ARK -24.5 — ML only if played
+9:00 PM ET NDSU @ IDHO · IDHO -1.5 O/U 149.5
+  [RISK-KEEP] IDHO ML — ML not cover
+9:00 PM ET QUC @ CSU · CSU -10.5 O/U 165.5
+  [RISK-KEEP] CSU ML — ML not cover
+9:00 PM ET SDAK @ MONT · MONT -4.5 O/U 142.5
+  [RISK-KEEP] MONT ML — ML not cover
+9:00 PM ET PUR @ WIS · WIS -2.5 O/U 139.5
+  [RISK-KEEP] WIS ML — ML not cover
+9:00 PM ET NWST @ GCU · GCU -24.5 O/U 144.5
+  [CUT] BAN cover GCU -24.5 — ML only if played
+9:00 PM ET IUIN @ KSU · KSU -14.5 O/U 163.5
+  [RISK-KEEP] KSU ML — ML not cover
+9:00 PM ET ME @ DEP · DEP -30.5 O/U 133.5
+  [CUT] BAN cover DEP -30.5 — ML only if played
+9:30 PM ET USC @ USD · USC -10.5 O/U 148.5
+  [RISK-KEEP] USC ML — ML not cover
+10:00 PM ET LBSU @ SJSU · SJSU -8.5 O/U 143.5
+  [RISK-KEEP] SJSU ML — ML not cover
+
+########################################################################
+LIST 2 — BETTER (37)
+########################################################################
+1. [KEEP] Victor Wembanyama (id 5104157) O5.5 REB — SA vs MEM — L7 7/7 [6.0, 11.0, 10.0, 16.0, 16.0, 18.0, 11.0] miss=[] · season 12/12 (100%) · MIN33.9 PTS37.9 REB12.6 AST2.7
+2. [KEEP] Jayson Tatum (id 4065648) O4.5 AST — BOS vs ATL — L7 7/7 [6.0, 7.0, 10.0, 7.0, 5.0, 8.0, 6.0] miss=[] · season 9/12 (75%) · MIN36.0 PTS25.3 REB8.0 AST7.0
+3. [KEEP] Jayson Tatum (id 4065648) O5.5 REB — BOS vs ATL — L7 7/7 [6.0, 11.0, 7.0, 7.0, 9.0, 6.0, 10.0] miss=[] · season 12/12 (100%) · MIN36.0 PTS25.3 REB8.0 AST7.0
+4. [KEEP] Ty Jerome (id 4065733) O9.5 PTS — MEM vs SA — L7 7/7 [15.0, 17.0, 12.0, 11.0, 18.0, 17.0, 29.0] miss=[] · season 12/12 (100%) · MIN27.1 PTS17.0 REB3.4 AST4.0
+5. [KEEP] Jalen Johnson (id 4701230) O5.5 REB — ATL vs BOS — L7 7/7 [9.0, 8.0, 9.0, 12.0, 12.0, 11.0, 6.0] miss=[] · season 12/12 (100%) · MIN33.7 PTS23.7 REB9.6 AST4.7
+6. [KEEP] Stephon Castle (id 4845367) O12.5 PTS — SA vs MEM — L7 7/7 [14.0, 27.0, 17.0, 26.0, 20.0, 28.0, 19.0] miss=[] · season 10/12 (83%) · MIN33.9 PTS21.6 REB6.4 AST8.0
+7. [KEEP] Dyson Daniels (id 4869342) O5.5 REB — ATL vs BOS — L7 7/7 [10.0, 7.0, 9.0, 9.0, 6.0, 14.0, 8.0] miss=[] · season 12/12 (100%) · MIN35.6 PTS10.1 REB9.0 AST6.1
+8. [KEEP] Jayson Tatum (id 4065648) O16.5 PTS — BOS vs ATL — L7 7/7 [27.0, 17.0, 22.0, 23.0, 20.0, 41.0, 27.0] miss=[] · season 12/12 (100%) · MIN36.0 PTS25.3 REB8.0 AST7.0
+9. [KEEP] Jalen Johnson (id 4701230) O9.5 PTS — ATL vs BOS — L7 7/7 [23.0, 26.0, 29.0, 26.0, 24.0, 12.0, 26.0] miss=[] · season 12/12 (100%) · MIN33.7 PTS23.7 REB9.6 AST4.7
+10. [RISK-KEEP] UMBC ML · 6:00 PM ET · BUCK@UMBC · UMBC -4.5
+11. [RISK-KEEP] JOES ML · 7:00 PM ET · BU@JOES · JOES -8.5
+12. [RISK-KEEP] KC ML · 6:30 PM ET · DEN@KC · KC -2.5
+13. [RISK-KEEP] MONT ML · 9:00 PM ET · SDAK@MONT · MONT -4.5
+14. [RISK-KEEP] ETSU ML · 7:00 PM ET · PRES@ETSU · ETSU -6.5
+15. [RISK-KEEP] LAS ML · 7:00 PM ET · LAS@MONM · LAS -1.5
+16. [RISK-KEEP] HOU ML · 6:30 PM ET · ALA@HOU · HOU -11.5
+17. [RISK-KEEP] BING ML · 7:30 PM ET · BING@DSU · BING -1.5
+18. [RISK-KEEP] CHI +1.5 · CHI@PIT · close rate 6/10
+19. [RISK-KEEP] SJSU ML · 10:00 PM ET · LBSU@SJSU · SJSU -8.5
+20. [RISK-KEEP] TXST ML · 8:00 PM ET · RGV@TXST · TXST -12.5
+21. [RISK-KEEP] COLU ML · 7:00 PM ET · HOF@COLU · COLU -5.5
+22. [RISK-KEEP] BALL ML · 7:00 PM ET · EVAN@BALL · BALL -3.5
+23. [RISK-KEEP] CSU ML · 9:00 PM ET · QUC@CSU · CSU -10.5
+24. [RISK-KEEP] DUKE ML · 9:00 PM ET · UGA@DUKE · DUKE -12.5
+25. [RISK-KEEP] KSU ML · 9:00 PM ET · IUIN@KSU · KSU -14.5
+26. [RISK-KEEP] ILL ML · 7:00 PM ET · ILL@MINN · ILL -11.5
+27. [RISK-KEEP] SYR ML · 7:00 PM ET · COLG@SYR · SYR -12.5
+28. [RISK-KEEP] MAN ML · 7:00 PM ET · L-MD@MAN · MAN -5.5
+29. [RISK-KEEP] SDST ML · 8:00 PM ET · MILW@SDST · SDST -5.5
+30. [RISK-KEEP] NYR +1.5 · NYR@CAR · close rate 6/10
+31. [RISK-KEEP] COR ML · 7:00 PM ET · UALB@COR · COR -10.5
+32. [RISK-KEEP] WIS ML · 9:00 PM ET · PUR@WIS · WIS -2.5
+33. [RISK-KEEP] BRAD ML · 8:00 PM ET · GB@BRAD · BRAD -1.5
+34. [RISK-KEEP] UAB ML · 7:00 PM ET · BEL@UAB · UAB -6.5
+35. [RISK-KEEP] IDHO ML · 9:00 PM ET · NDSU@IDHO · IDHO -1.5
+36. [RISK-KEEP] NEB ML · 8:00 PM ET · NEB@PSU · NEB -7.5
+37. [RISK-KEEP] USC ML · 9:30 PM ET · USC@USD · USC -10.5
+
+########################################################################
+LIST 1 — DIFFICULT / HOOK / PUSHED (64)
+########################################################################
+1. [KEEP] Dyson Daniels (id 4869342) O2.5 AST — ATL vs BOS — L7 7/7 [3.0, 6.0, 5.0, 6.0, 5.0, 8.0, 10.0] miss=[] · season 12/12 (100%) · MIN35.6 PTS10.1 REB9.0 AST6.1 · HOOK-CLASS — not spine
+2. [KEEP] Stephon Castle (id 4845367) O3.5 AST — SA vs MEM — L7 7/7 [4.0, 8.0, 9.0, 9.0, 9.0, 11.0, 6.0] miss=[] · season 11/12 (92%) · MIN33.9 PTS21.6 REB6.4 AST8.0 · HOOK-CLASS — not spine
+3. [KEEP] Ty Jerome (id 4065733) O2.5 AST — MEM vs SA — L7 7/7 [3.0, 4.0, 4.0, 4.0, 3.0, 7.0, 3.0] miss=[] · season 11/12 (92%) · MIN27.1 PTS17.0 REB3.4 AST4.0 · HOOK-CLASS — not spine
+4. [KEEP] Victor Wembanyama (id 5104157) O24.5 PTS — SA vs MEM — L7 7/7 [40.0, 34.0, 40.0, 25.0, 44.0, 50.0, 32.0] miss=[] · season 11/12 (92%) · MIN33.9 PTS37.9 REB12.6 AST2.7
+5. [KEEP] Cam Spencer (id 4433083) O3.5 AST — MEM vs SA — L7 7/7 [7.0, 5.0, 7.0, 6.0, 4.0, 4.0, 5.0] miss=[] · season 12/12 (100%) · MIN26.6 PTS16.7 REB3.3 AST5.4 · HOOK-CLASS — not spine
+6. [RISK-KEEP] Stephon Castle (id 4845367) O1.5 3PT — SA vs MEM — L7 7/7 [3.0, 5.0, 3.0, 4.0, 2.0, 4.0, 5.0] miss=[] · season 10/12 (83%) · MIN33.9 PTS21.6 REB6.4 AST8.0 · HOOK-CLASS — not spine
+7. [RISK-KEEP] Paul George (id 4251) O9.5 PTS — BOS vs ATL — L7 6/7 [16.0, 21.0, 12.0, 8.0, 28.0, 19.0, 10.0] miss=[8.0] · season 9/12 (75%) · MIN30.7 PTS16.3 REB4.7 AST4.0
+8. [RISK-KEEP] Roman Josi (id 5436) O1.5 SOG — NSH · L7 6/7 [8.0, 2.0, 2.0, 5.0, 2.0, 1.0, 3.0] avg3.3 · NSH@CGY
+9. [RISK-KEEP] Jack Eichel (id 3648002) O1.5 SOG — VGK · L7 6/7 [1.0, 4.0, 4.0, 4.0, 3.0, 4.0, 4.0] avg3.4 · VGK@MTL
+10. [RISK-KEEP] Matty Beniers (id 4781552) O1.5 SOG — SEA · L7 6/7 [2.0, 3.0, 1.0, 5.0, 2.0, 5.0, 6.0] avg3.4 · SEA@SJ
+11. [RISK-KEEP] Neemias Queta (id 4397424) O9.5 PTS — BOS vs ATL — L7 6/7 [10.0, 12.0, 12.0, 12.0, 11.0, 21.0, 6.0] miss=[6.0] · season 9/12 (75%) · MIN24.7 PTS12.0 REB8.3 AST1.9
+12. [RISK-KEEP] Artturi Lehkonen (id 3042050) O1.5 SOG — COL · L7 7/7 [2.0, 2.0, 2.0, 3.0, 4.0, 5.0, 2.0] avg2.9 · COL@STL
+13. [RISK-KEEP] Evgeni Malkin (id 3124) O1.5 SOG — PIT · L7 6/7 [3.0, 2.0, 1.0, 3.0, 6.0, 3.0, 2.0] avg2.9 · CHI@PIT
+14. [RISK-KEEP] Neemias Queta (id 4397424) O4.5 REB — BOS vs ATL — L7 6/7 [6.0, 5.0, 4.0, 6.0, 22.0, 5.0, 10.0] miss=[4.0] · season 11/12 (92%) · MIN24.7 PTS12.0 REB8.3 AST1.9
+15. [RISK-KEEP] Dylan Harper (id 5037871) O2.5 AST — SA vs MEM — L7 6/7 [4.0, 4.0, 6.0, 3.0, 2.0, 4.0, 4.0] miss=[2.0] · season 10/12 (83%) · MIN30.1 PTS22.4 REB4.6 AST3.9 · HOOK-CLASS — not spine
+16. [RISK-KEEP] Brad Marchand (id 3852) O1.5 SOG — FLA · L7 6/7 [3.0, 3.0, 1.0, 2.0, 2.0, 6.0, 2.0] avg2.7 · BOS@FLA
+17. [RISK-KEEP] Tyler Bertuzzi (id 3042056) O1.5 SOG — CHI · L7 6/7 [4.0, 2.0, 2.0, 4.0, 1.0, 3.0, 3.0] avg2.7 · CHI@PIT
+18. [RISK-KEEP] Nickeil Alexander-Walker (id 4278039) O16.5 PTS — ATL vs BOS — L7 6/7 [21.0, 9.0, 17.0, 19.0, 20.0, 27.0, 17.0] miss=[9.0] · season 10/12 (83%) · MIN30.4 PTS18.6 REB2.7 AST2.4
+19. [RISK-KEEP] Dylan Larkin (id 3114755) O1.5 SOG — MTL · L7 6/7 [7.0, 3.0, 0.0, 2.0, 2.0, 4.0, 3.0] avg3.0 · VGK@MTL
+20. [RISK-KEEP] Cutter Gauthier (id 5080145) O1.5 SOG — ANA · L7 7/7 [2.0, 7.0, 3.0, 4.0, 5.0, 2.0, 4.0] avg3.9 · ANA@OTT
+21. [RISK-KEEP] Martin Necas (id 4233586) O1.5 SOG — COL · L7 6/7 [3.0, 5.0, 5.0, 3.0, 2.0, 3.0, 1.0] avg3.1 · COL@STL
+22. [RISK-KEEP] Jalen Johnson (id 4701230) O2.5 AST — ATL vs BOS — L7 6/7 [6.0, 4.0, 7.0, 7.0, 3.0, 0.0, 6.0] miss=[0.0] · season 11/12 (92%) · MIN33.7 PTS23.7 REB9.6 AST4.7 · HOOK-CLASS — not spine
+23. [RISK-KEEP] Seth Jarvis (id 4697396) O1.5 SOG — CAR · L7 7/7 [3.0, 2.0, 4.0, 5.0, 4.0, 3.0, 2.0] avg3.3 · NYR@CAR
+24. [RISK-KEEP] Derrick White (id 3078576) O9.5 PTS — BOS vs ATL — L7 6/7 [12.0, 18.0, 12.0, 14.0, 13.0, 6.0, 14.0] miss=[6.0] · season 9/12 (75%) · MIN30.0 PTS12.7 REB3.9 AST5.0
+25. [RISK-KEEP] Cedric Coward (id 4903027) O9.5 PTS — MEM vs SA — L7 6/7 [9.0, 12.0, 24.0, 16.0, 22.0, 14.0, 16.0] miss=[9.0] · season 11/12 (92%) · MIN29.1 PTS16.1 REB8.0 AST2.9
+26. [RISK-KEEP] Kyle Connor (id 3899952) O1.5 SOG — WPG · L7 7/7 [4.0, 2.0, 2.0, 4.0, 3.0, 9.0, 2.0] avg3.7 · PHI@WPG
+27. [RISK-KEEP] Dylan Harper (id 5037871) O12.5 PTS — SA vs MEM — L7 6/7 [31.0, 31.0, 21.0, 14.0, 20.0, 31.0, 9.0] miss=[9.0] · season 11/12 (92%) · MIN30.1 PTS22.4 REB4.6 AST3.9
+28. [RISK-KEEP] Matt Coronato (id 4874730) O1.5 SOG — CGY · L7 6/7 [1.0, 2.0, 2.0, 4.0, 5.0, 2.0, 7.0] avg3.3 · NSH@CGY
+29. [RISK-KEEP] Connor Bedard (id 5149125) O1.5 SOG — CHI · L7 6/7 [2.0, 3.0, 2.0, 1.0, 4.0, 4.0, 4.0] avg2.9 · CHI@PIT
+30. [RISK-KEEP] Brock Nelson (id 5798) O1.5 SOG — COL · L7 6/7 [2.0, 0.0, 5.0, 3.0, 4.0, 2.0, 5.0] avg3.0 · COL@STL
+31. [RISK-KEEP] De'Aaron Fox (id 4066259) O2.5 AST — SA vs MEM — L7 6/7 [13.0, 5.0, 5.0, 3.0, 2.0, 10.0, 5.0] miss=[2.0] · season 9/12 (75%) · MIN30.7 PTS12.0 REB3.7 AST6.1 · HOOK-CLASS — not spine
+32. [RISK-KEEP] Patrick Kane (id 3735) O1.5 SOG — CHI · L7 6/7 [1.0, 3.0, 7.0, 2.0, 2.0, 3.0, 4.0] avg3.1 · CHI@PIT
+33. [RISK-KEEP] Lane Hutson (id 5080230) O1.5 SOG — MTL · L7 6/7 [1.0, 2.0, 2.0, 4.0, 2.0, 2.0, 5.0] avg2.6 · VGK@MTL
+34. [RISK-KEEP] Pavel Dorofeyev (id 4587588) O1.5 SOG — NYR · L7 6/7 [2.0, 4.0, 3.0, 6.0, 3.0, 4.0, 1.0] avg3.3 · NYR@CAR
+35. [RISK-KEEP] Filip Forsberg (id 2968772) O1.5 SOG — NSH · L7 6/7 [3.0, 5.0, 2.0, 1.0, 2.0, 3.0, 3.0] avg2.7 · NSH@CGY
+36. [RISK-KEEP] Nick Suzuki (id 4233594) O1.5 SOG — MTL · L7 6/7 [6.0, 3.0, 1.0, 3.0, 4.0, 2.0, 2.0] avg3.0 · VGK@MTL
+37. [RISK-KEEP] Cam Spencer (id 4433083) O9.5 PTS — MEM vs SA — L7 6/7 [24.0, 10.0, 21.0, 6.0, 16.0, 16.0, 24.0] miss=[6.0] · season 9/12 (75%) · MIN26.6 PTS16.7 REB3.3 AST5.4
+38. [RISK-KEEP] Aaron Wiggins (id 4397183) O9.5 PTS — ATL vs BOS — L7 6/7 [18.0, 16.0, 11.0, 15.0, 11.0, 9.0, 19.0] miss=[9.0] · season 9/12 (75%) · MIN24.9 PTS14.1 REB3.3 AST2.1
+39. [RISK-KEEP] Morgan Geekie (id 4268466) O1.5 SOG — BOS · L7 6/7 [3.0, 1.0, 4.0, 3.0, 2.0, 3.0, 2.0] avg2.6 · BOS@FLA
+40. [RISK-KEEP] Macklin Celebrini (id 5206628) O1.5 SOG — SJ · L7 6/7 [0.0, 3.0, 2.0, 5.0, 6.0, 4.0, 2.0] avg3.1 · SEA@SJ
+41. [RISK-KEEP] Mavrik Bourque (id 4697413) O1.5 SOG — NSH · L7 6/7 [4.0, 2.0, 1.0, 2.0, 3.0, 4.0, 4.0] avg2.9 · NSH@CGY
+42. [RISK-KEEP] Ben Kindel (id 5291947) O1.5 SOG — PIT · L7 7/7 [2.0, 3.0, 5.0, 2.0, 4.0, 5.0, 4.0] avg3.6 · CHI@PIT
+43. [RISK-KEEP] Taylor Hall (id 5428) O1.5 SOG — CAR · L7 6/7 [4.0, 3.0, 3.0, 2.0, 0.0, 4.0, 2.0] avg2.6 · NYR@CAR
+44. [RISK-KEEP] Mikael Backlund (id 3797) O1.5 SOG — CGY · L7 6/7 [4.0, 4.0, 0.0, 3.0, 2.0, 2.0, 4.0] avg2.7 · NSH@CGY
+45. [RISK-KEEP] Leon Draisaitl (id 3114727) O1.5 SOG — EDM · L7 6/7 [3.0, 5.0, 4.0, 2.0, 4.0, 1.0, 2.0] avg3.0 · EDM@MIN
+46. [RISK-KEEP] Derrick White (id 3078576) O2.5 AST — BOS vs ATL — L7 6/7 [8.0, 4.0, 8.0, 5.0, 0.0, 5.0, 5.0] miss=[0.0] · season 9/12 (75%) · MIN30.0 PTS12.7 REB3.9 AST5.0 · HOOK-CLASS — not spine
+47. [RISK-KEEP] Joel Eriksson Ek (id 3904091) O1.5 SOG — MIN · L7 7/7 [2.0, 2.0, 3.0, 3.0, 5.0, 5.0, 4.0] avg3.4 · EDM@MIN
+48. [RISK-KEEP] Connor McDavid (id 3895074) O1.5 SOG — EDM · L7 7/7 [4.0, 5.0, 2.0, 2.0, 2.0, 4.0, 2.0] avg3.0 · EDM@MIN
+49. [RISK-KEEP] Derrick White (id 3078576) O1.5 3PT — BOS vs ATL — L7 7/7 [2.0, 4.0, 2.0, 2.0, 2.0, 2.0, 2.0] miss=[] · season 9/12 (75%) · MIN30.0 PTS12.7 REB3.9 AST5.0 · HOOK-CLASS — not spine
+50. [RISK-KEEP] Matthew Tkachuk (id 4024854) O1.5 SOG — FLA · L7 6/7 [2.0, 2.0, 2.0, 0.0, 3.0, 2.0, 7.0] avg2.6 · BOS@FLA
+51. [CUT] BAN PROV -23.5 · FAIR@PROV
+52. [CUT] BAN UVA -32.5 · BCU@UVA
+53. [CUT] BAN TTU -32.5 · OMA@TTU
+54. [CUT] BAN DEP -30.5 · ME@DEP
+55. [CUT] BAN SJU -39.5 · WAG@SJU
+56. [CUT] BAN ND -23.5 · LIU@ND
+57. [CUT] BAN GMU -28.5 · MORG@GMU
+58. [CUT] BAN WAKE -23.5 · HAMP@WAKE
+59. [CUT] BAN TCU -31.5 · ALST@TCU
+60. [CUT] BAN UK -24.5 · BRY@UK
+61. [CUT] BAN GCU -24.5 · NWST@GCU
+62. [CUT] BAN TEX -38.5 · JKST@TEX
+63. [CUT] BAN CONN -43.5 · MVSU@CONN
+64. [CUT] BAN ARK -24.5 · OAK@ARK
+
+########################################################################
+BANGERS (HUNT — star PTS climbs OK per your insight)
+########################################################################
+1. [KEEP] Victor Wembanyama (id 5104157) O24.5 PTS — SA vs MEM — L7 7/7 [40.0, 34.0, 40.0, 25.0, 44.0, 50.0, 32.0] miss=[] · season 11/12 (92%) · MIN33.9 PTS37.9 REB12.6 AST2.7
+
+########################################################################
+SOCCER RUN LOCKED · see TUESDAY-SOCCER-20261208.txt + PLACE soccer section
+CASH3: PSG TT O0.5 + BAR TT O0.5 + Bayern TT O0.5
+########################################################################

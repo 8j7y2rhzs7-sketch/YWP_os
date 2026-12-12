@@ -10,12 +10,14 @@ If those files are missing, any claim that a gate exists is false.
 
 
 ## Daily run order
+0. **Construction law first:** follow `betting/DAILY-CONSTRUCTION.md` (autopsy `WHAT-WE-NEED-20261206.md` + `PLACE-SYSTEM.md`). Only override if user requests otherwise or a newer locked autopsy/data update supersedes it.
 1. Identify every sport with games today (NBA, NFL, NHL, MLB, WNBA, NCAAF, soccer if posted).
 2. For each sport, exhaustive boards with **sport-specific** grading.
 3. **Regular season only for L10/L5 — never mix preseason into hit rates.**
 4. Main-first + ladders; HR playable only (no PP soft ghosts).
 5. Role-aware stitch; when unsure → CUR_ONLY.
 6. Separated lists by sport first; then mix if asked.
+7. **Ship PLACE card** (A/B/C/D/E taps) every run — not KEEP lists alone.
 
 ## Locked — NFL ≠ NBA grading
 - NFL: MATCHUP → script → role → then L10. Never L10-first.
@@ -285,7 +287,8 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 3. Split into **LIST 1 DIFFICULT** and **LIST 2 BETTER**.
 4. **Paste FULL detail in chat** — every pick with hit rate, player, Over line, stat, team vs opponent, what that D allows. No summaries that force a follow-up. No GitHub/file links as the answer. No "see the file."
 5. Then standouts / decision tickets (CASH3, BEST, WEST, LATE, +500, NHL SOG) from List 2 + autopsy lessons.
-6. Do **only** what was asked — no bonus essays, no extra products unless requested.
+6. **Soccer daily lock (from 2026-12-02):** if any EPL / La Liga / UCL / top-league slate is up, run the full multi-category soccer board **unprompted** (TT → DC/priced ML → BTTS/O/U adds). Do not wait for the user to ask. Soccer is a core daily product again — size/conviction stays on the board, not an afterthought.
+7. Do **only** what was asked — no bonus essays, no extra products unless requested. (Soccer on a soccer day is asked-by-lock, not bonus.)
 
 ### Mandatory every user parlay / screenshot review (unprompted)
 1. Every leg: L7/L10 vs the posted line (full cats), role/minutes/OUT check.
@@ -351,6 +354,14 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 3. **ARS/City/Bayern-class −1.5** = RISK/BANG only.
 4. If user doubts −1.5, **CUT it** — do not KEEP-validate the trap.
 
+## Locked 2026-12-02 — soccer daily lock-in (hit confirmation)
+**User:** Soccer hit; “we should have put more money”; “we usually do really good in soccer”; “we are going to start locking back in everyday.”
+### Rules
+1. **Soccer is back on the mandatory daily run** whenever a top-league slate posts (EPL, La Liga, UCL, and other boarded leagues that day).
+2. Ship a **CASH3 / BEST soccer ticket in chat** every soccer day — TT/DC first, then priced ML. No “soccer only if asked.”
+3. Prefer **unit size on soccer floors** (TT O0.5/O1.5, DC vs dead sides) over stretching NBA juice chalk when both are live.
+4. Keep the 2026-11-04 multi-category board (below) — still no mega-fav ML spines.
+
 ## Locked 2026-11-04 — soccer is multi-category (not ML-only)
 **User:** “Remember for soccer there’s other categories you can get picks from.”
 ### Rules
@@ -375,3 +386,112 @@ The "1 player" is usually the **climb we weeded** or a **soft-cush PRIMARY** tha
 4. **Early NCAAM (openers ≤2 weeks):** no side/ML as SAFE. Troy + KSU outright losses. Skip or RISK-only with ≥90% + ranked chalk.
 5. **Prefer soft PL (+1.5/+2.5 on near-pick'em) over a third star SOG** when building mix length.
 6. **Weed bias check:** dog +1.5 needs an explicit failure mode before CUT (Jets/Perfetti class).
+
+## Locked 2026-12-03 — NCAAM cash4 died on NEB (disaster night grade)
+**User:** “Yesterday was a disaster lost everything but soccer by 1.”
+**NCAAM cash4 grade (2026-12-02):**
+| Pick | Final | Grade |
+|---|---|---|
+| VAN −5.5 @ ND | VAN 82–67 | **WIN** (+15) |
+| NEB −7.5 vs OSU | OSU 85–75 NEB | **LOSS** (lost outright) |
+| MIA −5.5 vs ALA | MIA 101–68 | **WIN** (+33) |
+| HPU −3.5 vs GMU | HPU 72–49 | **WIN** (+23) |
+**Ticket = 3/4 · killed by NEB alone.** Adds: O147.5 UTM/EKU **LOSS** (139) · USC ML **WIN** (77–72). Teen MLs: MSST/TA&M/NEV/MSU **WIN** · UVA ML **LOSS** (UK 76–73).
+### Rules
+1. **NEB-class ban:** early-season home chalk **≤80% model** + facing a Power conf road dog with real offense = **not a 4-leg spine**. Model 79% / 7–0 cover sample still lost outright. Treat as **single / RISK only**, never cash4 identity.
+2. **3/4 ≠ process pass:** when three legs crush and one chalk loses outright, shrink NCAAM ticket length (prefer **CASH3** of the hottest mid-numbers) over forcing a 4th “almost as good” home chalk.
+3. **Split soccer:** soccer almost-hit nights stay on their own unit — do not rebuild confidence by stacking more NCAAM length the same night.
+4. **Next NCAAM cash spine bar:** mid-number fav needs **model ≥82% AND cover ≥7/8 AND opponent not a P4 with recent double-digit wins** — else drop to 3 legs or ML-only pack separate.
+
+## Locked 2026-12-05 — BOU/BHA blank killed primary (S1/S3/S4 hit)
+**User:** morning grade — then “Make adjustments according to this don’t fuck me up.”
+**Receipts:** TT board ~19–5 but **published primary X3 / S2 MISS** (BOU 0 GF, BHA 0–0, FLA ML 2–4). **S1 / S3 / S4 HIT** (MON·B04·FCA / MNC·BRE·INT / RAY·SCF·SVW).
+### Rules
+1. **TT spine hygiene:** a TT O0.5 is **KEEP for volume**, but **not PRIMARY/X3 spine** if L5 GF has **≥2 zeros** OR L10 has **≥3 zeros** (BOU/BHA-class). Prefer teams with L5 all ≥1 or at most one blank.
+2. **Primary soccer 3 = cleanest ticket, not “headline” clubs.** Rank published CASH3 by blank-risk first (S1/S4 style). Do not lead the day with a soft EPL TT that has recent zeros just because it’s “the card.”
+3. **Split after a TT miss cluster:** if two+ soft TT blanks land same window, **stop chasing TT** that day — rebuild remaining card on sides/PL/props (night adjustment).
+4. **Form ML ≠ auto mix spine:** FLA W7/10 still lost outright. Cap **one** form-ML on a blessed mix unless second is mega-chalk dog PL (TOR +1.5 class). Prefer dog PL on −250+ chalk over a second mid-price ML.
+5. **Same-day form-ML miss → ban from PRIMARY:** after FLA ML died AM, **COL form ML must not be NIGHT1**. Rebuild primary on dog PLs / injury structural only. Form ML = LEAN single at most that night.
+6. **Published primary ≠ loudest card:** X3/S2 missed while S1/S3/S4 hit — lead with the cleanest ticket shape, not the “headline” mix.
+7. **What hit stays the template:** diversified KEEP TT across leagues/matches with clean GF (no correlated same-team TT+DC) beats a “star” TT with holey L5.
+
+## Locked 2026-12-06 — PLACE SYSTEM (how we bet, not only what we pick)
+**User:** picks are down — need the system to place so we clap.
+**Source of truth:** `betting/PLACE-SYSTEM.md` + daily `*-PLACE-*.txt`.
+### Rules
+1. **Buckets every day:** A PRIMARY 40% · B STRUCTURAL 25% · C HUNT 20% · D BANG 10% · E SINGLES 5%.
+2. **PRIMARY/STRUCTURAL/HUNT = max 3 legs.** BANG max 5. No 8–10 leg bankroll SGPMAX.
+3. **Split families:** soccer PRIMARY alone · NFL sides ≠ NFL props · NHL PL ≠ SOG2 · don’t let one McDavid/Reed miss nuke the day.
+4. **Place by clock:** AM soccer → 1pm NFL → NBA OUT scripts → NHL PL → SOG last. Two misses in one market family → stop chasing that family.
+5. **Stake ≠ vibes:** PRIMARY 1–1.5u · STRUCTURAL 0.75–1u · HUNT 0.5u · BANG 0.25–0.4u.
+6. **Win the day = A or B cashes.** HUNT/BANG dead can still be a green day.
+7. Every run ships a **PLACE card** (concrete tickets + order), not only KEEP lists.
+
+## Locked 2026-12-06 — WHAT-WE-NEED is daily construction law
+**User:** add `WHAT-WE-NEED-20261206.md` to daily construction — **only way we do things** unless user requests otherwise or updated data says change.
+**Canonical file:** `betting/DAILY-CONSTRUCTION.md` (wraps the autopsy + place OS).
+### Rules
+1. **Default every day:** construction + placement follow DAILY-CONSTRUCTION / WHAT-WE-NEED / PLACE-SYSTEM. No alternate “agent style.”
+2. **PRIMARY never climbs**; blank TT off X3; SOG2 separate ≤2; no Reed-class bolt-ons; form ML off PRIMARY; cleanest ≠ loudest.
+3. **Override only if:** (a) user explicitly asks for a different shape, or (b) a newer graded autopsy / HARD_RULES lock / ACCURACY_RULES refresh explicitly supersedes a rule.
+4. Agent vibes, one hot climb cash, or “just this once” 8-leg primary **do not** override.
+5. Always-on rule + AGENTS.md point here so new runs don’t “forget.”
+
+## Locked 2026-12-05 — Paul Reed 1 REB killed 8/9 SGP (BOS 117–103 DET)
+**Receipts:** User 9-leg cashed 8 legs (Celtics ML · Tatum 27/6 · Ausar 10 AST · Joe 21 · Duncan 10 · Jenkins 22 · O199.5→220). **Only miss: Reed O3.5 REB → 1 REB in 12 MIN** (bench). Agent had upgraded Reed O3.5 to KEEP off Duren-out + L7 7/7 floor 4.
+### Rules
+1. **Duren-out ≠ Reed auto-glass.** If **John Collins (or another big) starts**, Reed is a bench dart — **minutes cliff**. Do not KEEP Reed REB unless he’s projected/confirmed starter or 24+ mpg locked.
+2. **Soft REB floor (O3.5) still dies on 12 minutes.** Clear rate on 22–28 mpg samples does not transfer to a 12-minute night.
+3. **Never upgrade a RISK-KEEP bench big to KEEP** just because the starter is OUT — verify who eats the minutes first (Collins/Stewart/Ausar glass).
+4. **8/9 autopsy:** the cut that would have cashed was Reed — Ausar/Joe/Jenkins/O199.5 were correct Cade-out path.
+5. **User thesis > agent dart:** when the user already has the correct script (Cade-out → Ausar/Joe/Jenkins/O199.5/BOS ML/Tatum), **do not add a random bench/role big** to “diversify.” That person is the screw-up leg. Stick to the named usage heirs of the thesis.
+6. **No KEEP on guys the slip doesn’t need:** if removing the player doesn’t hurt the story, they don’t belong on the ticket.
+
+## OBVIOUS-FROM-DATA (LOCKED 2026-12-08)
+**User lock:** Picks must be obvious from the stats — totals AND player props. Looking at sheets without stating the math = failed analysis.
+
+1. **Totals first every game:** Team A L10 PF + Team B L10 PF vs posted O/U. Edge ≥+8 = OBVIOUS OVER (CHA usual 106 + TOR usual 110 = 216 vs 207.5). State the number; do not bury under props.
+2. **Props:** L7 clear rate + average + cushion + minutes + OUTs. 7/7 with real cushion and role → board **OBVIOUS**. Scorer climbs the data clears → HUNT (Mon: Scottie/Curry/Randle/Zion climbs HIT).
+3. **Hooks are not obvious spines:** AST O≤3.5 / 3PT O1.5 / soft catch O5.5 — even at 7/7 — are add-ons (Fears/IQ/CeeDee/Podz by-1).
+4. Soft posted floors (JJ O9.5 when he averages 23) stay A; the **obvious juice** is the climb the L7 still clears (JJ O20.5 6/7) on HUNT.
+
+## Locked 2026-12-09 — QUANT SCORE PORTFOLIO (after $115 wipe)
+**Receipts:** Tue overs dead (208/200) · Queta/Castle A+R/Wells by-1 · fat 7–14 tickets · soccer O1.5 raises.
+**Code:** `betting/quant_score.py` + daily `stress_*` → PLACE. Formula:
+`score = 100*clear7 + 12*cush − 35*by1 − 20*cliff − 25*hook + 18*queta − 30*smash + 2*edge`
+### Rules
+1. Every card runs **quant_score → PLACE**. Max **3 legs** on A/B/C. No 7–14 SGPMAX.
+2. **by-1 / Queta-shape / smash** demote off A (pay-zone cush +2–3.5 = C HUNT, not spine).
+3. **Soccer A = TT O0.5 zerosL5=0 only.** O1.5 / O3.5 = HUNT.
+4. **Overs need PF+PF edge ≥+8 AND clear ≥5/7 for A**; else C 0.25–0.5u (user override sized).
+5. Castle-class **PTS > A+R**. Diversify families on CASH3 (soccer alone · NHL PL ≠ SOG2 · don’t stack 3 NCAAM overs).
+6. Win the day = separate 3-leg tickets across buckets, not one nuke.
+
+## Locked 2026-12-10 — CURRENT-SEASON DATED L5 (user catch on Sleeper 9-weed)
+**Incident:** Agent weeded Thu slip using **2025-26** / unsorted sheet tails. User L5 was right (LeBron/Joe/Zion clean). Wrong-season form is an accuracy failure equal to preseason mix.
+### Rules
+1. **Gate pull pins ESPN `?season=`** via `espn_season_year()` (Aug–Dec → year+1). Dec 2026 = **2027** (2026-27).
+2. **Rows are unique by eventId, sorted by `gameDate`, last N kept** (oldest→newest). Ban `rows[:12]` category-order slices.
+3. **Weed/PLACE L5 must print dates** (or be derived from dated sheets). If L5 contradicts user last-5 check, re-pull season before cutting.
+4. NCAAM already had season pin — NBA/NHL must match. Code: `betting/espn_season.py`, `betting/run_gate.py`.
+
+## Locked 2026-12-11 — AUTOPSY 12/10 (LeBron+Joe same-game · SOG by-1)
+**Receipts:** LeBron O17.5 → 12 · Joe O14.5 → 12 (DET@PHI blowout) · Bertuzzi SOG 0 · Eichel SOG 2 (by-1) · MIN ML 10–9 HIT.
+### Rules
+1. **No lone ticket = two PRIMARY props from the same NBA game** (same or opp). Correlate the dud.
+2. **L5 5/5 ≠ cash.** Sale floors / OUT-usage narratives still need blowout + matchup humility; size down or split.
+3. **SOG2 stays C** — blanks and by-1 are the product (Bertuzzi 0 / Eichel 2).
+4. When props are L5-heater/sale spikes, **prefer B structural** (MIN ML / Maye-out class) as the day-anchor.
+
+
+## Locked 2026-12-11 — QUANT TAIL = RECENT (form order bug)
+**Incident:** `quant_score` used `vals[:7]` while gate sheets are oldest→newest → Paul George O17.5 false A (stale heater). Fix: L7/L5 = `vals[-7:]` / dated tail only.
+
+## Locked 2026-12-11 — BOTH-SIDE O/U (user: lost parlays needed unders)
+**Incident:** Thu misses printed under the line — LeBron 12 vs O17.5, Joe 12 vs O14.5, Bertuzzi 0 vs O1.5, Eichel 2 vs O2.5, TNF 19 vs O39.5. Overs-only analysis never graded the flip.
+### Rules
+1. **Every prop + every total:** score OVER **and** UNDER (`best_ou_side`); board the clearer side.
+2. **Soft UNDER without cushion = CUT** (cush <+1.0). UNDER is not automatic revenge — it needs clear + cush like overs.
+3. UNDER props are **not A identity** unless cush ≥+2.0 and clear ≥6/7; else C HUNT max.
+4. Backup-QB / blowout / cold-script spots: explicitly ask “is UNDER the play?” before locking an over hunt.
+5. Code: `betting/quant_score.py` (`side=`, `best_ou_side`).

@@ -1,0 +1,128 @@
+ATL GLASS LOCK: Daniels O5.5 REB + JJ O5.5 REB OBVIOUS · JJ O7.5 HUNT · Okongwu CUT A
+SCRIPT LOCK 10:40 AM ET: BOS@ATL dog fight · SA@MEM MEM 1H lead → SA blowout
+
+TUESDAY 2026-12-08 — OBVIOUS-FROM-DATA RUN
+10:34 AM ET · Gate PASS · USER LOCK ACTIVE
+
+LOCKED STANDARD (you called this out):
+  If usual scoring / L7 clears / role / OUTs make a pick OBVIOUS → board it as OBVIOUS.
+  No waffle. Totals AND player props. Same method that made CHA+TOR vs 207.5 a free square.
+  YDAY proof: CHA 106+TOR 110=216 vs 207.5 (+9) → OVER · you were right · I under-weighted it.
+  Also: scorer climbs that data clears → board · hook add-ons (O3.5 AST/O1.5 3PT) → not spines.
+
+========================================================================
+NBA 7:00 PM ET Boston Celtics @ Atlanta Hawks
+  Line: BOS -5.5 · O/U 217.5
+  OUT: Asa Newell, CJ McCollum, Henri Veesaar, Luguentz Dort, Mouhamed Gueye
+    ATL: Luguentz Dort — Out
+    ATL: Asa Newell — Out
+    ATL: CJ McCollum — Out
+    ATL: Mouhamed Gueye — Out
+    ATL: Henri Veesaar — Out
+  TOTAL MATH (obvious test):
+    BOS usually scores 105.8 L10 [105, 101, 96, 87, 131, 86, 105, 125, 105, 117]
+    ATL usually scores 111.0 L10 [117, 113, 117, 111, 107, 87, 132, 100, 119, 107]
+    SUM 216.8 vs 217.5 → edge -0.7 · blend-with-allows 213.3
+    → USER OVERRIDE → BOARD OVER 217.5 (BOS due-win above usual 105 + ATL pays a good game)
+  SIDE: mid BOS -5.5 — no forced side
+  PROP OBVIOUS TEST (L7 clear + minutes + role):
+  OBVIOUS PROPS:
+    OBVIOUS Jayson Tatum (id 4065648) O16.5 PTS — BOS — 7/7 L7=[27.0, 17.0, 22.0, 23.0, 20.0, 41.0, 27.0] avg25.3 cush+8.8 min36
+    OBVIOUS Jalen Johnson (id 4701230) O9.5 PTS — ATL — 7/7 L7=[23.0, 26.0, 29.0, 26.0, 24.0, 12.0, 26.0] avg23.7 cush+14.2 min34
+    OBVIOUS Dyson Daniels (id 4869342) O5.5 REB — ATL — 7/7 glass L7=[10.0, 7.0, 9.0, 9.0, 6.0, 14.0, 8.0] avg9.0 cush+3.5
+    OBVIOUS Jalen Johnson (id 4701230) O5.5 REB — ATL — 7/7 glass L7=[9.0, 8.0, 9.0, 12.0, 12.0, 11.0, 6.0] avg9.6 cush+4.1
+    OBVIOUS Jayson Tatum (id 4065648) O5.5 REB — BOS — 7/7 glass L7=[6.0, 11.0, 7.0, 7.0, 9.0, 6.0, 10.0] avg8.0 cush+2.5
+    OBVIOUS Jayson Tatum (id 4065648) O4.5 AST — BOS — 7/7 AST floor L7=[6.0, 7.0, 10.0, 7.0, 5.0, 8.0, 6.0] avg7.0 cush+2.5
+  HUNT SCORER CLIMBS (data-clear · your Mon insight):
+  OUT SCRIPT → usage to remaining stars (already in obvious/hunt if data clears)
+========================================================================
+NBA 9:30 PM ET San Antonio Spurs @ Memphis Grizzlies
+  Line: SA -8.5 · O/U 219.5
+  OUT: Cameron Boozer, Jayden Quaintance, Jerami Grant, Scotty Pippen Jr., Tobias Harris
+    MEM: Cedric Coward — Day-To-Day
+    MEM: Jerami Grant — Out
+    MEM: Scotty Pippen Jr. — Out
+    MEM: Ty Jerome — Day-To-Day
+    MEM: Cameron Boozer — Out
+    SA: Tobias Harris — Out
+    SA: Jayden Quaintance — Out
+  TOTAL MATH (obvious test):
+    SA usually scores 116.4 L10 [93, 124, 114, 123, 111, 99, 126, 125, 120, 129]
+    MEM usually scores 107.4 L10 [124, 126, 95, 117, 115, 114, 95, 97, 89, 102]
+    SUM 223.8 vs 219.5 → edge +4.3 · blend-with-allows 218.2
+    → USER SAME READ → BOARD OVER 219.5 (Spurs put up + MEM pays · usual +4.3)
+  SIDE: mid SA -8.5 — no forced side
+  PROP OBVIOUS TEST (L7 clear + minutes + role):
+  OBVIOUS PROPS:
+    OBVIOUS Victor Wembanyama (id 5104157) O24.5 PTS — SA — scorer climb L7 7/7 [40.0, 34.0, 40.0, 25.0, 44.0, 50.0, 32.0] avg37.9
+    OBVIOUS Stephon Castle (id 4845367) O12.5 PTS — SA — 7/7 L7=[14.0, 27.0, 17.0, 26.0, 20.0, 28.0, 19.0] avg21.6 cush+9.1 min34
+    OBVIOUS Victor Wembanyama (id 5104157) O5.5 REB — SA — 7/7 glass L7=[6.0, 11.0, 10.0, 16.0, 16.0, 18.0, 11.0] avg12.6 cush+7.1
+  HUNT SCORER CLIMBS (data-clear · your Mon insight):
+  OUT SCRIPT → usage to remaining stars (already in obvious/hunt if data clears)
+
+========================================================================
+NHL — OBVIOUS TEST (close-rate for +1.5 · ML over -1.5 on chalk)
+
+7:00 PM ET VGK@MTL · ML VGK -112 / MTL -108
+
+7:00 PM ET ANA@OTT · ML ANA 160 / OTT -192
+  OBVIOUS SOG Cutter Gauthier (id 5080145) O1.5 — ANA L7 [2.0, 7.0, 3.0, 4.0, 5.0, 2.0, 4.0] avg3.9 (SOG2 ticket only)
+
+7:00 PM ET BOS@FLA · ML BOS 130 / FLA -155
+
+7:00 PM ET NYR@CAR · ML NYR 270 / CAR -340
+  chalk CAR -340 → dog NYR +1.5 · within1 6/10 within3 7/10 · margins [4.0, 2.0, -3.0, -4.0, -1.0, 1.0, -5.0, 7.0, -1.0, -7.0]
+  → CLEAR NYR +1.5 RISK (6/10)
+  OBVIOUS SOG Seth Jarvis (id 4697396) O1.5 — CAR L7 [3.0, 2.0, 4.0, 5.0, 4.0, 3.0, 2.0] avg3.3 (SOG2 ticket only)
+
+7:00 PM ET PHI@WPG · ML PHI 114 / WPG -135
+  OBVIOUS SOG Kyle Connor (id 3899952) O1.5 — WPG L7 [4.0, 2.0, 2.0, 4.0, 3.0, 9.0, 2.0] avg3.7 (SOG2 ticket only)
+
+7:30 PM ET CHI@PIT · ML CHI 180 / PIT -218
+  chalk PIT -218 → dog CHI +1.5 · within1 6/10 within3 9/10 · margins [-2.0, 1.0, 3.0, 2.0, 1.0, 1.0, 1.0, -6.0, -3.0, -2.0]
+  → CLEAR CHI +1.5 RISK (6/10)
+  OBVIOUS SOG Ben Kindel (id 5291947) O1.5 — PIT L7 [2.0, 3.0, 5.0, 2.0, 4.0, 5.0, 4.0] avg3.6 (SOG2 ticket only)
+
+8:00 PM ET COL@STL · ML COL -115 / STL -105
+
+8:00 PM ET NSH@CGY · ML NSH -148 / CGY 124
+
+8:00 PM ET EDM@MIN · ML EDM 136 / MIN -162
+  OBVIOUS SOG Joel Eriksson Ek (id 3904091) O1.5 — MIN L7 [2.0, 2.0, 3.0, 3.0, 5.0, 5.0, 4.0] avg3.4 (SOG2 ticket only)
+  OBVIOUS SOG Connor McDavid (id 3895074) O1.5 — EDM L7 [4.0, 5.0, 2.0, 2.0, 2.0, 4.0, 2.0] avg3.0 (SOG2 ticket only)
+
+10:00 PM ET SEA@SJ · ML SEA 114 / SJ -135
+
+========================================================================
+NCAAM — OBVIOUS = short ML only · BAN ≥20.5 cover
+  SHORT 6:30 PM ET DEN@KC KC -2.5 → KC ML (E single)
+  SHORT 7:00 PM ET EVAN@BALL BALL -3.5 → BALL ML (E single)
+  SHORT 7:00 PM ET LAS@MONM LAS -1.5 → LAS ML (E single)
+  SHORT 7:30 PM ET BING@DSU BING -1.5 → BING ML (E single)
+  SHORT 8:00 PM ET GB@BRAD BRAD -1.5 → BRAD ML (E single)
+  SHORT 9:00 PM ET NDSU@IDHO IDHO -1.5 → IDHO ML (E single)
+  SHORT 9:00 PM ET PUR@WIS WIS -2.5 → WIS ML (E single)
+
+########################################################################
+OBVIOUS BOARD (paste)
+########################################################################
+1. OVER 217.5 BOS@ATL — YOUR call · BOS due-win >105 · ATL pays
+2. OVER 219.5 SA@MEM — SAME THING · Spurs put up + MEM pays · usual 223.8 vs 219.5
+1. OBVIOUS Jayson Tatum (id 4065648) O16.5 PTS — BOS — 7/7 L7=[27.0, 17.0, 22.0, 23.0, 20.0, 41.0, 27.0] avg25.3 cush+8.8 min36
+2. OBVIOUS Jalen Johnson (id 4701230) O9.5 PTS — ATL — 7/7 L7=[23.0, 26.0, 29.0, 26.0, 24.0, 12.0, 26.0] avg23.7 cush+14.2 min34
+3. OBVIOUS Dyson Daniels (id 4869342) O5.5 REB — ATL — 7/7 glass L7=[10.0, 7.0, 9.0, 9.0, 6.0, 14.0, 8.0] avg9.0 cush+3.5
+4. OBVIOUS Jalen Johnson (id 4701230) O5.5 REB — ATL — 7/7 glass L7=[9.0, 8.0, 9.0, 12.0, 12.0, 11.0, 6.0] avg9.6 cush+4.1
+5. OBVIOUS Jayson Tatum (id 4065648) O5.5 REB — BOS — 7/7 glass L7=[6.0, 11.0, 7.0, 7.0, 9.0, 6.0, 10.0] avg8.0 cush+2.5
+6. OBVIOUS Jayson Tatum (id 4065648) O4.5 AST — BOS — 7/7 AST floor L7=[6.0, 7.0, 10.0, 7.0, 5.0, 8.0, 6.0] avg7.0 cush+2.5
+7. OBVIOUS Victor Wembanyama (id 5104157) O24.5 PTS — SA — scorer climb L7 7/7 [40.0, 34.0, 40.0, 25.0, 44.0, 50.0, 32.0] avg37.9
+8. OBVIOUS Stephon Castle (id 4845367) O12.5 PTS — SA — 7/7 L7=[14.0, 27.0, 17.0, 26.0, 20.0, 28.0, 19.0] avg21.6 cush+9.1 min34
+9. OBVIOUS Victor Wembanyama (id 5104157) O5.5 REB — SA — 7/7 glass L7=[6.0, 11.0, 10.0, 16.0, 16.0, 18.0, 11.0] avg12.6 cush+7.1
+
+HUNT BOARD
+1. OVER 219.5 · SA@MEM · edge +4.3
+2. SOG Cutter Gauthier O1.5 ANA
+3. SOG Seth Jarvis O1.5 CAR
+4. SOG Kyle Connor O1.5 WPG
+5. SOG Ben Kindel O1.5 PIT
+6. SOG Joel Eriksson Ek O1.5 MIN
+7. SOG Connor McDavid O1.5 EDM

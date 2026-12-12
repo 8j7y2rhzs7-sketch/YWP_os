@@ -1,0 +1,76 @@
+SATURDAY PLACE — 20261212 · 3:15 AM ET
+FROM SCRATCH · Gate PASS 780/780 · quant both-side O/U · L7=tail · max 3
+Locks ON: dated season · no same-game PRIMARY · SOG=C · soft U w/o cush=CUT · edge≥+8 for totals A
+Slate: NBA 8 · NHL 13 · NCAAM 102 · soccer 33 · NFL 0
+
+========== OBVIOUS FROM DATA ==========
+NBA totals (both-side · PF+PF vs posted):
+  GS@CLE  U233.5 · PF+PF 219.5 · edge +14.0 · clr7/7 → A BEST
+  ATL@POR U228.5 · PF+PF 218.7 · edge +9.8 · clr5/7 → A
+  DEN@UTAH U236.5 · PF+PF 226.5 · edge +10.0 · clr5/7 → A
+  MIL@MEM U226.5 · edge +7.7 → C only (<+8)
+  MIN@PHX O215.5 · edge +8.0 but clr4/7 → C only
+  CHA@WSH / ORL@PHI / NY@MIA → neutral/C
+Butler OUT (GS) · Banchero OUT (ORL) · Turner OUT (MEM) — tip-check rest
+
+========== UNDER FLIPS (posted · U beat O) ==========
+  Edey U9.5 PTS · Bitadze U7.5 PTS · Spencer U7.5 AST / U19.5 PTS
+  Tyson U8.5 PTS · Coward U18.5 PTS · Maxey U2.5 3PT
+  Mitchell U2.5 3PT · Brunson U2.5 3PT · Bane U3.5 REB
+  Nazar U2.5 SOG [only NHL posted SOG]
+BAN: smash U24.5 bench · cush <+1 as identity
+
+========== A PRIMARY 40% ==========
+SOCCER TT O0.5 zeros0 (AM first):
+  MID TT O0.5 · 7:30 · sc130
+  STK TT O0.5 · 7:30 · sc125
+  FCA TT O0.5 · 9:30 · sc135
+  WHU TT O0.5 · 10:00 · sc140
+  SOU TT O0.5 · 10:00 · sc137
+  WOL TT O0.5 · 10:00 · sc130
+  BRE TT O0.5 · 10:00 · sc126
+  RAY TT O0.5 · 10:15 · sc123
+  PSG TT O0.5 · 11:15 · sc130
+  SAS TT O0.5 · 12:00 · sc125
+  BAR TT O0.5 · 12:30 · sc159
+  MNC TT O0.5 · 12:30 · sc137
+CASH2/3: MID+STK · or WHU+SOU+FCA · or BAR+MNC (later)
+
+NBA TOTALS A (alone · no stack with same-game props as PRIMARY):
+  UNDER 233.5 GS@CLE
+  UNDER 228.5 ATL@POR
+  UNDER 236.5 DEN@UTAH
+NBA PROP A: none as spine after OUT/cliff/heater weed — props = C
+
+========== B STRUCTURAL 25% ==========
+  WPG +1.5 vs MIN (−198) · BEST B · cover 10/10 proxy
+  STL +1.5 vs DAL (−185) · softer · C/B small
+  TEX ML (−1.5) vs MIA · NCAAM short
+  STBK / SBU / ETSU short MLs · small
+BAN: CHI +1.5 · DET +1.5 · VAN +1.5 · ≥20.5 covers
+
+========== C HUNT 20% ==========
+NCAAM totals (edge≥+8 · separate from NBA):
+  OVER 153.5 MIA@TEX · OVER 143.5 SBU@TEM · OVER 136.5 GW@BC
+  OVER 140.5 HALL@RUTG · OVER 134.5 ETSU@JXST · UNDER 144.5 UAPB@EIU
+SOG2 ≤2:
+  Gauthier O1.5 · Gritsyuk O1.5 · Draisaitl O1.5
+  ALT U: Nazar U2.5 [posted]
+  BAN soft U3.5 depth as “board”
+NBA props (posted · singles · not dual PRIMARY same game):
+  da Silva O10.5 PTS · Allen O9.5 PTS · Diabate O6.5 REB
+  Kyshawn George O15.5 · Bridges O12.5 · Podz O15.5
+  Under: Maxey U2.5 3PT · Mitchell U2.5 3PT · Brunson U2.5 3PT
+Queta-band: Allen O9.5 · Carter O5.5 REB · da Silva floors — 0.5u
+
+========== TAP ORDER ==========
+A1: MID TT O0.5 + STK TT O0.5 (+ FCA if 3)
+A2: UNDER 233.5 GS@CLE alone
+B1: WPG +1.5 alone
+C1: Gauthier O1.5 + Gritsyuk O1.5
+C2: da Silva O10.5 OR Allen O9.5 single
+C3 under: Maxey U2.5 3PT small
+
+========== BAN ==========
+  same-game dual PRIMARY · fat tickets · SOG≠A · blank TT · O1.5 as A
+  overs-only · edge<+8 totals as A · 4/7 clear totals as A · pyramid after miss

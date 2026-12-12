@@ -1,0 +1,629 @@
+SUNDAY THOROUGH — 2026-12-06
+Generated 11:12 PM ET · Gate PASS 20261206 · sheets 702
+Locks live: no BOU-class TT spine · one form ML · no Reed-class bench dart · SOG≤2 · no ≥20.5 NCAAM · user thesis > dart
+
+########################################################################
+SOCCER
+########################################################################
+
+9:00 AM ET Fulham @ Everton (EPL) · EVE +135 O/U 2.5
+  [LEAN] FUL TT O0.5 — TT0.5 8/10 GF L5=[1.0, 0.0, 2.0, 0.0, 2.0] zerosL5=2
+
+9:00 AM ET Sunderland @ Newcastle United (EPL) · NEW -130 O/U 2.5
+  [RISK-KEEP] NEW TT O0.5 — TT0.5 8/10 GF L5=[2.0, 1.0, 2.0, 2.0, 2.0] zerosL5=0
+
+11:30 AM ET Arsenal @ Tottenham Hotspur (EPL) · ARS -105 O/U 2.5
+  [KEEP] ARS TT O0.5 — TT0.5 9/10 GF L5=[0.0, 2.0, 2.0, 1.0, 3.0] zerosL5=1
+
+8:00 AM ET Elche @ Osasuna (LaLiga) · OSA +100 O/U 2.5
+  (no TT clears / blank risk)
+
+10:15 AM ET Real Madrid @ Athletic Club (LaLiga) · RMA -190 O/U 3.5
+  [KEEP] RMA TT O0.5 — TT0.5 9/10 GF L5=[4.0, 0.0, 4.0, 4.0, 2.0] zerosL5=1
+
+12:30 PM ET Valencia @ Getafe (LaLiga) · GET +165 O/U 1.5
+  (no TT clears / blank risk)
+
+3:00 PM ET Real Betis @ Atlético Madrid (LaLiga) · ATM -170 O/U 3.5
+  [KEEP] BET TT O0.5 — TT0.5 9/10 GF L5=[2.0, 1.0, 2.0, 1.0, 1.0] zerosL5=0
+  [KEEP] ATM TT O0.5 — TT0.5 9/10 GF L5=[3.0, 0.0, 3.0, 2.0, 2.0] zerosL5=1
+
+6:30 AM ET Torino @ Genoa (SerieA) · GEN +125 O/U 2.5
+  [RISK-KEEP] TOR TT O0.5 — TT0.5 8/10 GF L5=[1.0, 0.0, 2.0, 1.0, 1.0] zerosL5=1
+
+9:00 AM ET Atalanta @ Lazio (SerieA) · LAZ +100 O/U 3.5
+  [RISK-KEEP] ATA TT O0.5 — TT0.5 8/10 GF L5=[0.0, 1.0, 1.0, 1.0, 2.0] zerosL5=1
+  [KEEP] LAZ TT O0.5 — TT0.5 10/10 GF L5=[2.0, 2.0, 2.0, 1.0, 1.0] zerosL5=0
+  [LEAN] LAZ TT O1.5 — TT1.5 8/10 L5=[2.0, 2.0, 2.0, 1.0, 1.0]
+
+12:00 PM ET Udinese @ Juventus (SerieA) · JUV -240 O/U 2.5
+  [RISK-KEEP] JUV TT O0.5 — TT0.5 8/10 GF L5=[2.0, 2.0, 1.0, 2.0, 1.0] zerosL5=0
+
+2:45 PM ET Parma @ AC Milan (SerieA) · MIL -475 O/U 3.5
+  [KEEP] MIL TT O0.5 — TT0.5 10/10 GF L5=[3.0, 2.0, 1.0, 2.0, 2.0] zerosL5=0
+  [LEAN] MIL TT O1.5 — TT1.5 8/10 L5=[3.0, 2.0, 1.0, 2.0, 2.0]
+
+9:30 AM ET Borussia Dortmund @ Schalke 04 (Bundesliga) · DOR -170 O/U 2.5
+  [KEEP] DOR TT O0.5 — TT0.5 9/10 GF L5=[2.0, 1.0, 3.0, 3.0, 2.0] zerosL5=0
+
+11:30 AM ET VfB Stuttgart @ SV Elversberg (Bundesliga) · VFB -120 O/U 3.5
+  (no TT clears / blank risk)
+
+12:00 PM ET FC Cincinnati @ Charlotte FC (MLS) · CLT +125 O/U 3.5
+  [LEAN] CIN TT O0.5 — TT0.5 8/10 GF L5=[4.0, 1.0, 0.0, 0.0, 2.0] zerosL5=2
+  [LEAN] CLT TT O0.5 — TT0.5 8/10 GF L5=[6.0, 0.0, 3.0, 0.0, 1.0] zerosL5=2
+
+3:30 PM ET St. Louis CITY SC @ FC Dallas (MLS) · DAL -110 O/U 2.5
+  (no TT clears / blank risk)
+
+6:30 PM ET San Jose Earthquakes @ Vancouver Whitecaps (MLS) · VAN -265 O/U 3.5
+  [KEEP] SJ TT O0.5 — TT0.5 9/10 GF L5=[1.0, 0.0, 1.0, 2.0, 3.0] zerosL5=1
+  [KEEP] VAN TT O0.5 — TT0.5 9/10 GF L5=[0.0, 6.0, 4.0, 3.0, 1.0] zerosL5=1
+
+########################################################################
+NFL
+########################################################################
+
+1:00 PM ET Detroit Lions @ Atlanta Falcons · DET -6.5 O/U 53.5
+  form L5 margins A[4, 10, 25, 10, -4] H[9, -16, -17, -22, -14]
+  OUTS: ATL: Billy Bowman Jr.; DET: Ennis Rakestraw Jr.
+  [RISK-KEEP] DET ML — short number · ATS 5/10 · prefer ML
+
+1:00 PM ET Jacksonville Jaguars @ Chicago Bears · CHI -3 O/U 43.5
+  PROP HUNT CHI (user: hunt wins not just ML):
+    [KEEP] Odunze O2.5 REC · Odunze O29.5 YDS · Caleb O0.5 PASS TD
+    [RISK-KEEP] Caleb O199.5 PASS YDS · Burden O2.5 REC / O39.5 YDS · Swift O39.5 RUSH
+    [KEEP] Trev O199.5 PASS YDS · Tuten O9.5 ATT | [RISK-KEEP] Meyers O29.5 YDS
+    CASH3: Odunze O2.5 · Odunze O29.5 · Burden O2.5 | CUT Loveland OUT
+  form L5 margins A[35, 23, 17, -5, 17] H[6, 17, 3, 8, 4]
+  OUTS: CHI: Colston Loveland; JAX: Wyatt Milum
+  [RISK-KEEP] CHI ML — short number · ATS 7/10 · prefer ML
+  [LEAN] CHI -3 — short spread cover 7/10 — RISK
+
+1:00 PM ET Cincinnati Bengals @ Cleveland Browns · CIN -7 O/U 40.5
+  form L5 margins A[7, 17, 20, -2, 10] H[3, -21, -1, 3, -3]
+  OUTS: CLE: Malachi Corley; CLE: Derek Barnett; CIN: Demetrius Knight Jr.
+  [RISK-KEEP] CIN ML — short number · ATS 5/10 · prefer ML
+
+1:00 PM ET Washington Commanders @ Tennessee Titans · WSH -3.5 O/U 42.5
+  form L5 margins A[17, -7, 3, 2, 10] H[-3, -7, -17, -21, -17]
+  OUTS: TEN: Dan Moore Jr.; TEN: Chandler Zavala; WSH: Luke McCaffrey; WSH: Amik Robertson; WSH: Antonio Williams
+  [LEAN] WSH ML — short number · ATS 2/10 · prefer ML
+  [LEAN] WSH -3.5 — short spread cover 2/10 — RISK
+
+1:00 PM ET Green Bay Packers @ New Orleans Saints · GB -5.5 O/U 43.5
+  form L5 margins A[-3, 8, 18, -20, -13] H[-6, 1, -3, -8, -10]
+  OUTS: NO: Tyler Shough
+  [LEAN] GB ML — short number · ATS 4/10 · prefer ML
+
+1:00 PM ET San Francisco 49ers @ New York Giants · SF -7.5 O/U 47.5
+  form L5 margins A[-9, 21, 6, 25, 3] H[6, 8, -3, 5, 4]
+  OUTS: NYG: Tavierre Thomas; SF: Deebo Samuel Sr.
+  [LEAN] SF ML — mid/teen chalk — ML over cover · ATS 4/10 vs 7.5
+  [LEAN] NYG +7.5 — dog number live · not primary
+
+1:00 PM ET Los Angeles Chargers @ Tampa Bay Buccaneers · TB -6 O/U 41.5
+  form L5 margins A[-15, -22, 3, -3, -25] H[30, 16, -3, -10, -18]
+  OUTS: TB: Antoine Winfield Jr.; LAC: Logan Taylor; LAC: Daiyan Henley; LAC: Derius Davis
+  [LEAN] TB ML — short number · ATS 3/10 · prefer ML
+
+4:05 PM ET Miami Dolphins @ Denver Broncos · DEN -16.5 O/U 36.5
+  form L5 margins A[-5, -10, -2, -17, -11] H[14, 4, 5, 14, -22]
+  OUTS: MIA: Bradley Pinion; MIA: Austin Jackson
+  [LEAN] MIA +16.5 — BAN cover spine ≥15.5 chalk (DEN -16.5) — dog PL only / skip fav cover
+  [LEAN] DEN ML — mega chalk ML not spine
+
+4:05 PM ET Philadelphia Eagles @ Arizona Cardinals · PHI -3.5 O/U 37.5
+  form L5 margins A[-17, -17, -8, 3, 1] H[3, -14, -28, -27, -10]
+  OUTS: ARI: Bam Knight; ARI: Carson Beck; PHI: Jonathan Jones; PHI: Marcus Epps; PHI: Dallas Goedert
+  [LEAN] PHI ML — short number · ATS 1/10 · prefer ML
+  [LEAN] PHI -3.5 — short spread cover 1/10 — RISK
+
+4:25 PM ET Carolina Panthers @ Minnesota Vikings · MIN -7 O/U 44.5
+  form L5 margins A[-8, -5, 3, 2, 18] H[-4, -17, 20, -25, 14]
+  OUTS: MIN: Isaiah Rodgers; MIN: Blake Cashman
+  [LEAN] MIN ML — short number · ATS 3/10 · prefer ML
+
+4:25 PM ET Buffalo Bills @ New England Patriots · BUF -8.5 O/U 44.5
+  form L5 margins A[26, 17, 19, 17, 3] H[-6, 5, -18, -25, 25]
+  OUTS: NE: Christian Barmore; NE: Carlton Davis III; BUF: Dorian Strong
+  [LEAN] BUF ML — mid/teen chalk — ML over cover · ATS 5/10 vs 8.5
+  [LEAN] NE +8.5 — dog number live · not primary
+
+8:20 PM ET Houston Texans @ Pittsburgh Steelers · HOU -1.5 O/U 36.5
+  form L5 margins A[-6, 22, -3, 23, 3] H[6, 21, -20, -3, 22]
+  OUTS: PIT: Jack Sawyer; PIT: Brandin Echols; HOU: Jake Hansen; HOU: Nikko Remigio; HOU: Danielle Hunter
+  [RISK-KEEP] HOU ML — short number · ATS 5/10 · prefer ML
+  [LEAN] HOU -1.5 — short spread cover 5/10 — RISK
+
+########################################################################
+NBA
+########################################################################
+
+3:30 PM ET Phoenix Suns @ Houston Rockets · HOU -9.5 O/U 221.5
+  HOU: Tari Eason — Day-To-Day
+  HOU: Isaiah Crawford — Day-To-Day
+  PHX: Dejounte Murray — Out
+  PHX: Mark Williams — Out
+  [RISK-KEEP] HOU ML — big number HOU -9.5 — ML not cover
+  [LEAN] PHX +9.5 — dog alt
+  PROPS:
+  [KEEP] Amen Thompson (HOU) O14.5 PTS · L7 7/7 [18.0, 22.0, 20.0, 18.0, 20.0, 22.0, 15.0] miss=[] · season 10/12 (83%) · MIN 31.7 drift 1.2
+  [KEEP] Devin Booker (PHX) O12.5 PTS · L7 7/7 [31.0, 13.0, 23.0, 31.0, 25.0, 22.0, 23.0] miss=[] · season 12/12 (100%) · MIN 37.1 drift 0.6
+  [KEEP] Dillon Brooks (PHX) O9.5 PTS · L7 7/7 [20.0, 25.0, 13.0, 12.0, 12.0, 16.0, 18.0] miss=[] · season 10/12 (83%) · MIN 29.1 drift 1.2
+  [KEEP] Fred VanVleet (HOU) O2.5 AST · L7 7/7 [10.0, 3.0, 6.0, 4.0, 9.0, 6.0, 6.0] miss=[] · season 11/12 (92%) · MIN 29.4 drift 1.1
+  [KEEP] Fred VanVleet (HOU) O1.5 3PT · L7 7/7 [2.0, 3.0, 3.0, 2.0, 3.0, 3.0, 2.0] miss=[] · season 12/12 (100%) · MIN 29.4 drift -0.4
+  [KEEP] Jabari Smith Jr. (HOU) O12.5 PTS · L7 7/7 [14.0, 18.0, 17.0, 13.0, 13.0, 21.0, 17.0] miss=[] · season 9/12 (75%) · MIN 29.3 drift 2.1
+  [KEEP] Kevin Durant (HOU) O14.5 PTS · L7 7/7 [23.0, 15.0, 16.0, 20.0, 32.0, 16.0, 21.0] miss=[] · season 12/12 (100%) · MIN 32.7 drift -0.8
+  [RISK-KEEP] Alperen Sengun (HOU) O18.5 PTS · L7 6/7 [19.0, 27.0, 21.0, 23.0, 20.0, 28.0, 7.0] miss=[7.0] · season 11/12 (92%) · MIN 31.3 drift -1.7
+  [RISK-KEEP] Alperen Sengun (HOU) O6.5 REB · L7 6/7 [10.0, 3.0, 7.0, 11.0, 8.0, 11.0, 7.0] miss=[3.0] · season 11/12 (92%) · MIN 31.3 drift -0.9
+  [RISK-KEEP] Alperen Sengun (HOU) O3.5 AST · L7 6/7 [8.0, 8.0, 4.0, 11.0, 7.0, 10.0, 1.0] miss=[1.0] · season 10/12 (83%) · MIN 31.3 drift 0.2
+  [RISK-KEEP] Devin Booker (PHX) O2.5 AST · L7 6/7 [4.0, 6.0, 2.0, 5.0, 5.0, 8.0, 3.0] miss=[2.0] · season 11/12 (92%) · MIN 37.1 drift -0.8
+  [RISK-KEEP] Devin Booker (PHX) O1.5 3PT · L7 6/7 [3.0, 2.0, 2.0, 5.0, 2.0, 2.0, 1.0] miss=[1.0] · season 9/12 (75%) · MIN 37.1 drift 0.3
+  [RISK-KEEP] Miles Bridges (PHX) O12.5 PTS · L7 6/7 [13.0, 18.0, 14.0, 13.0, 2.0, 14.0, 18.0] miss=[2.0] · season 9/12 (75%) · MIN 29.4 drift 0.3
+  [RISK-KEEP] Miles Bridges (PHX) O4.5 REB · L7 6/7 [4.0, 6.0, 7.0, 5.0, 8.0, 11.0, 9.0] miss=[4.0] · season 9/12 (75%) · MIN 29.4 drift 0.7
+
+5:00 PM ET Milwaukee Bucks @ Utah Jazz · UTAH -3.5 O/U 229.5
+  UTAH: Svi Mykhailiuk — Out
+  UTAH: Josh Green — Out
+  UTAH: Lauri Markkanen — Out
+  UTAH: Jaren Jackson Jr. — Out
+  MIL: Kasparas Jakucionis — Out
+  MIL: Myles Turner — Out
+  [RISK-KEEP] UTAH ML — short UTAH -3.5 — ML
+  PROPS:
+  [KEEP] Keyonte George (UTAH) O12.5 PTS · L7 7/7 [19.0, 18.0, 32.0, 25.0, 14.0, 15.0, 14.0] miss=[] · season 12/12 (100%) · MIN 36.0 drift -1.3
+  [KEEP] Kyle Kuzma (MIL) O9.5 PTS · L7 7/7 [23.0, 18.0, 11.0, 13.0, 18.0, 12.0, 26.0] miss=[] · season 10/12 (83%) · MIN 30.3 drift 1.5
+  [KEEP] Kyle Kuzma (MIL) O1.5 3PT · L7 7/7 [3.0, 2.0, 3.0, 3.0, 2.0, 2.0, 2.0] miss=[] · season 9/12 (75%) · MIN 30.3 drift 0.0
+  [KEEP] Tyler Herro (MIL) O16.5 PTS · L7 7/7 [19.0, 19.0, 20.0, 28.0, 32.0, 50.0, 19.0] miss=[] · season 9/12 (75%) · MIN 35.3 drift 5.2
+  [KEEP] Tyler Herro (MIL) O2.5 AST · L7 7/7 [7.0, 6.0, 4.0, 5.0, 8.0, 7.0, 3.0] miss=[] · season 10/12 (83%) · MIN 35.3 drift 0.9
+  [KEEP] Tyler Herro (MIL) O1.5 3PT · L7 7/7 [3.0, 2.0, 2.0, 3.0, 4.0, 7.0, 4.0] miss=[] · season 9/12 (75%) · MIN 35.3 drift 1.1
+  [RISK-KEEP] Ace Bailey (UTAH) O4.5 REB · L7 6/7 [8.0, 6.0, 6.0, 3.0, 5.0, 5.0, 7.0] miss=[3.0] · season 9/12 (75%) · MIN 31.4 drift 0.1
+  [RISK-KEEP] Brayden Burries (MIL) O4.5 REB · L7 6/7 [9.0, 5.0, 7.0, 6.0, 3.0, 10.0, 8.0] miss=[3.0] · season 9/12 (75%) · MIN 25.1 drift 0.6
+  [RISK-KEEP] Brice Sensabaugh (UTAH) O9.5 PTS · L7 6/7 [12.0, 18.0, 12.0, 12.0, 6.0, 10.0, 18.0] miss=[6.0] · season 9/12 (75%) · MIN 24.0 drift -2.1
+  [RISK-KEEP] Cormac Ryan (MIL) O9.5 PTS · L7 7/7 [22.0, 28.0, 16.0, 14.0, 21.0, 11.0, 25.0] miss=[] · season 8/11 (73%) · MIN 33.0 drift 5.3
+  [RISK-KEEP] Cormac Ryan (MIL) O1.5 3PT · L7 7/7 [3.0, 5.0, 3.0, 3.0, 3.0, 2.0, 4.0] miss=[] · season 8/11 (73%) · MIN 33.0 drift 0.8
+  [RISK-KEEP] Darryn Peterson (UTAH) O12.5 PTS · L7 6/7 [22.0, 19.0, 19.0, 20.0, 13.0, 6.0, 20.0] miss=[6.0] · season 10/12 (83%) · MIN 32.9 drift -0.5
+  [RISK-KEEP] Darryn Peterson (UTAH) O2.5 AST · L7 6/7 [3.0, 4.0, 2.0, 3.0, 5.0, 5.0, 8.0] miss=[2.0] · season 9/12 (75%) · MIN 32.9 drift 0.5
+  [RISK-KEEP] Kel'el Ware (MIL) O4.5 REB · L7 6/7 [13.0, 11.0, 13.0, 7.0, 14.0, 3.0, 8.0] miss=[3.0] · season 10/12 (83%) · MIN 25.3 drift 1.6
+  [RISK-KEEP] Keyonte George (UTAH) O2.5 AST · L7 6/7 [3.0, 5.0, 5.0, 4.0, 2.0, 7.0, 6.0] miss=[2.0] · season 11/12 (92%) · MIN 36.0 drift -1.7
+  [RISK-KEEP] Ryan Rollins (MIL) O2.5 AST · L7 6/7 [6.0, 8.0, 6.0, 6.0, 3.0, 3.0, 1.0] miss=[1.0] · season 9/12 (75%) · MIN 29.1 drift 0.3
+
+6:00 PM ET Orlando Magic @ Cleveland Cavaliers · CLE -2.5 O/U 221.5
+  CLE: Jarrett Allen — Day-To-Day
+  CLE: Norchad Omier — Out
+  CLE: Nae'Qwan Tomlin — Out
+  CLE: Evan Mobley — Out
+  ORL: Izaiyah Nelson — Out
+  ORL: Noah Penda — Out
+  ORL: Jonathan Isaac — Out
+  ORL: Paolo Banchero — Out
+  [RISK-KEEP] CLE ML — short CLE -2.5 — ML
+  PROPS:
+  [KEEP] Donovan Mitchell (CLE) O18.5 PTS · L7 7/7 [22.0, 27.0, 27.0, 30.0, 28.0, 20.0, 34.0] miss=[] · season 11/12 (92%) · MIN 34.6 drift -0.1
+  [KEEP] Donovan Mitchell (CLE) O2.5 AST · L7 7/7 [4.0, 3.0, 9.0, 4.0, 5.0, 3.0, 3.0] miss=[] · season 12/12 (100%) · MIN 34.6 drift -0.2
+  [KEEP] Franz Wagner (ORL) O14.5 PTS · L7 7/7 [26.0, 31.0, 23.0, 20.0, 16.0, 35.0, 27.0] miss=[] · season 12/12 (100%) · MIN 35.1 drift -2.5
+  [KEEP] Franz Wagner (ORL) O5.5 AST · L7 7/7 [6.0, 7.0, 6.0, 6.0, 6.0, 7.0, 11.0] miss=[] · season 11/12 (92%) · MIN 35.1 drift -0.4
+  [KEEP] James Harden (CLE) O4.5 AST · L7 7/7 [9.0, 9.0, 5.0, 5.0, 6.0, 9.0, 10.0] miss=[] · season 10/12 (83%) · MIN 35.6 drift 1.1
+  [KEEP] Tristan da Silva (ORL) O1.5 3PT · L7 7/7 [7.0, 3.0, 6.0, 4.0, 4.0, 2.0, 2.0] miss=[] · season 12/12 (100%) · MIN 28.3 drift 0.3
+  [KEEP] Wendell Carter Jr. (ORL) O5.5 REB · L7 7/7 [9.0, 10.0, 7.0, 13.0, 6.0, 8.0, 8.0] miss=[] · season 11/12 (92%) · MIN 33.0 drift 0.3
+  [RISK-KEEP] Desmond Bane (ORL) O14.5 PTS · L7 6/7 [22.0, 27.0, 7.0, 21.0, 17.0, 21.0, 15.0] miss=[7.0] · season 11/12 (92%) · MIN 33.6 drift -0.6
+  [RISK-KEEP] Desmond Bane (ORL) O2.5 3PT · L7 6/7 [7.0, 4.0, 1.0, 4.0, 3.0, 7.0, 5.0] miss=[1.0] · season 11/12 (92%) · MIN 33.6 drift -0.1
+  [RISK-KEEP] Franz Wagner (ORL) O4.5 REB · L7 6/7 [12.0, 6.0, 4.0, 9.0, 8.0, 5.0, 8.0] miss=[4.0] · season 11/12 (92%) · MIN 35.1 drift -0.1
+  [RISK-KEEP] James Harden (CLE) O12.5 PTS · L7 6/7 [19.0, 20.0, 28.0, 21.0, 51.0, 14.0, 9.0] miss=[9.0] · season 9/12 (75%) · MIN 35.6 drift 2.4
+  [RISK-KEEP] James Harden (CLE) O1.5 3PT · L7 6/7 [4.0, 2.0, 1.0, 3.0, 7.0, 3.0, 2.0] miss=[1.0] · season 10/12 (83%) · MIN 35.6 drift 0.2
+  [RISK-KEEP] Jarrett Allen (CLE) O4.5 REB · L7 6/7 [12.0, 12.0, 11.0, 5.0, 4.0, 8.0, 9.0] miss=[4.0] · season 10/12 (83%) · MIN 31.3 drift -0.0
+
+6:00 PM ET Washington Wizards @ New York Knicks · NY -10.5 O/U 217.5
+  NY: Jordan Clarkson — Out
+  NY: OG Anunoby — Day-To-Day
+  NY: Jaden Akins — Day-To-Day
+  WSH: Deandre Ayton — Day-To-Day
+  WSH: Tristan Vukcevic — Out
+  WSH: Felix Okpara — Suspension
+  WSH: Justin Champagnie — Out
+  WSH: Jamir Watkins — Out
+  [RISK-KEEP] NY ML — big number NY -10.5 — ML not cover
+  [LEAN] WSH +10.5 — dog alt
+  PROPS:
+  [KEEP] AJ Dybantsa (WSH) O14.5 PTS · L7 7/7 [25.0, 17.0, 16.0, 20.0, 16.0, 20.0, 23.0] miss=[] · season 10/12 (83%) · MIN 36.1 drift 1.8
+  [KEEP] AJ Dybantsa (WSH) O5.5 REB · L7 7/7 [14.0, 6.0, 6.0, 11.0, 8.0, 10.0, 12.0] miss=[] · season 10/12 (83%) · MIN 36.1 drift 1.3
+  [KEEP] Anthony Davis (WSH) O18.5 PTS · L7 7/7 [19.0, 20.0, 33.0, 22.0, 36.0, 25.0, 23.0] miss=[] · season 11/12 (92%) · MIN 35.4 drift -0.7
+  [KEEP] Jalen Brunson (NY) O12.5 PTS · L7 7/7 [13.0, 27.0, 20.0, 27.0, 19.0, 22.0, 30.0] miss=[] · season 12/12 (100%) · MIN 35.4 drift -2.3
+  [KEEP] Jalen Brunson (NY) O2.5 AST · L7 7/7 [9.0, 6.0, 3.0, 8.0, 5.0, 7.0, 5.0] miss=[] · season 12/12 (100%) · MIN 35.4 drift -0.5
+  [KEEP] Karl-Anthony Towns (NY) O9.5 PTS · L7 7/7 [23.0, 27.0, 19.0, 12.0, 30.0, 22.0, 16.0] miss=[] · season 12/12 (100%) · MIN 32.9 drift -1.3
+  [KEEP] Karl-Anthony Towns (NY) O9.5 REB · L7 7/7 [13.0, 11.0, 10.0, 10.0, 13.0, 12.0, 16.0] miss=[] · season 12/12 (100%) · MIN 32.9 drift -0.9
+  [KEEP] Karl-Anthony Towns (NY) O3.5 AST · L7 7/7 [7.0, 4.0, 4.0, 7.0, 5.0, 4.0, 8.0] miss=[] · season 9/12 (75%) · MIN 32.9 drift 0.5
+  [KEEP] Kyshawn George (WSH) O9.5 PTS · L7 7/7 [28.0, 13.0, 13.0, 24.0, 24.0, 11.0, 20.0] miss=[] · season 12/12 (100%) · MIN 34.6 drift 1.2
+  [KEEP] Kyshawn George (WSH) O2.5 AST · L7 7/7 [7.0, 5.0, 4.0, 3.0, 4.0, 5.0, 4.0] miss=[] · season 10/12 (83%) · MIN 34.6 drift 0.7
+  [KEEP] OG Anunoby (NY) O9.5 PTS · L7 7/7 [20.0, 17.0, 10.0, 15.0, 16.0, 21.0, 11.0] miss=[] · season 12/12 (100%) · MIN 36.1 drift -0.5
+  [KEEP] Trae Young (WSH) O9.5 PTS · L7 7/7 [12.0, 26.0, 19.0, 17.0, 11.0, 16.0, 11.0] miss=[] · season 11/12 (92%) · MIN 31.7 drift -0.4
+  [KEEP] Trae Young (WSH) O4.5 AST · L7 7/7 [10.0, 7.0, 7.0, 12.0, 11.0, 5.0, 8.0] miss=[] · season 11/12 (92%) · MIN 31.7 drift -0.2
+  [RISK-KEEP] Anthony Davis (WSH) O6.5 REB · L7 6/7 [14.0, 10.0, 13.0, 7.0, 11.0, 14.0, 4.0] miss=[4.0] · season 11/12 (92%) · MIN 35.4 drift -0.6
+  [RISK-KEEP] Josh Hart (NY) O4.5 REB · L7 6/7 [5.0, 9.0, 7.0, 11.0, 8.0, 6.0, 4.0] miss=[4.0] · season 10/12 (83%) · MIN 33.7 drift 0.8
+  [RISK-KEEP] Landry Shamet (NY) O1.5 3PT · L7 6/7 [2.0, 2.0, 2.0, 1.0, 3.0, 3.0, 6.0] miss=[1.0] · season 10/12 (83%) · MIN 31.4 drift 0.2
+
+7:00 PM ET LA Clippers @ Minnesota Timberwolves · MIN -7.5 O/U 218.5
+  MIN: LaMelo Ball — Out
+  MIN: Jaylen Clark — Out
+  MIN: Donte DiVincenzo — Out
+  MIN: Anthony Edwards — Out
+  LAC: Yanic Konan Niederhauser — Out
+  LAC: Bradley Beal — Out
+  LAC: Jordan Miller — Out
+  [LEAN] MIN ML — MIN -7.5 mid — ML lean
+  PROPS:
+  [KEEP] Rudy Gobert (MIN) O4.5 REB · L7 7/7 [12.0, 11.0, 5.0, 7.0, 6.0, 11.0, 7.0] miss=[] · season 11/12 (92%) · MIN 30.9 drift -0.7
+  [KEEP] Rui Hachimura (LAC) O12.5 PTS · L7 7/7 [17.0, 19.0, 14.0, 14.0, 19.0, 19.0, 17.0] miss=[] · season 10/12 (83%) · MIN 32.9 drift 2.2
+  [RISK-KEEP] Ayo Dosunmu (MIN) O9.5 PTS · L7 6/7 [10.0, 6.0, 34.0, 27.0, 16.0, 23.0, 19.0] miss=[6.0] · season 9/12 (75%) · MIN 34.3 drift 0.9
+  [RISK-KEEP] Darius Garland (LAC) O9.5 PTS · L7 6/7 [8.0, 28.0, 10.0, 19.0, 12.0, 26.0, 16.0] miss=[8.0] · season 11/12 (92%) · MIN 30.6 drift -1.8
+  [RISK-KEEP] Darius Garland (LAC) O3.5 AST · L7 6/7 [8.0, 7.0, 8.0, 9.0, 4.0, 8.0, 2.0] miss=[2.0] · season 11/12 (92%) · MIN 30.6 drift 0.1
+  [RISK-KEEP] Jaden McDaniels (MIN) O9.5 PTS · L7 6/7 [11.0, 17.0, 6.0, 13.0, 32.0, 34.0, 25.0] miss=[6.0] · season 11/12 (92%) · MIN 33.1 drift 1.0
+  [RISK-KEEP] Jaden McDaniels (MIN) O4.5 REB · L7 6/7 [12.0, 7.0, 3.0, 8.0, 10.0, 10.0, 5.0] miss=[3.0] · season 10/12 (83%) · MIN 33.1 drift 0.9
+  [RISK-KEEP] Jonathan Kuminga (MIN) O12.5 PTS · L7 6/7 [16.0, 20.0, 14.0, 19.0, 7.0, 15.0, 16.0] miss=[7.0] · season 9/12 (75%) · MIN 33.7 drift 1.0
+  [RISK-KEEP] Rui Hachimura (LAC) O1.5 3PT · L7 6/7 [3.0, 3.0, 4.0, 1.0, 2.0, 4.0, 2.0] miss=[1.0] · season 9/12 (75%) · MIN 32.9 drift 0.3
+  [RISK-KEEP] Terrence Shannon Jr. (MIN) O9.5 PTS · L7 6/7 [21.0, 17.0, 12.0, 14.0, 8.0, 17.0, 15.0] miss=[8.0] · season 10/12 (83%) · MIN 27.0 drift -0.1
+
+7:00 PM ET Los Angeles Lakers @ Oklahoma City Thunder · LAL -2.5 O/U 224.5
+  OKC: Jaylin Williams — Out
+  OKC: Jalen Williams — Out
+  OKC: Thomas Sorber — Out
+  OKC: Cason Wallace — Out
+  OKC: Chet Holmgren — Out
+  [RISK-KEEP] LAL ML — short LAL -2.5 — ML
+  PROPS:
+  [KEEP] Austin Reaves (LAL) O16.5 PTS · L7 7/7 [19.0, 18.0, 27.0, 21.0, 18.0, 43.0, 25.0] miss=[] · season 11/12 (92%) · MIN 35.9 drift 1.5
+  [KEEP] Luka Doncic (LAL) O24.5 PTS · L7 7/7 [45.0, 26.0, 38.0, 31.0, 28.0, 25.0, 29.0] miss=[] · season 12/12 (100%) · MIN 36.6 drift -3.1
+  [KEEP] Luka Doncic (LAL) O5.5 AST · L7 7/7 [11.0, 9.0, 6.0, 8.0, 8.0, 8.0, 7.0] miss=[] · season 10/12 (83%) · MIN 36.6 drift 0.4
+  [KEEP] Walker Kessler (LAL) O9.5 PTS · L7 7/7 [11.0, 10.0, 11.0, 10.0, 10.0, 15.0, 10.0] miss=[] · season 12/12 (100%) · MIN 33.0 drift -1.5
+  [KEEP] Walker Kessler (LAL) O6.5 REB · L7 7/7 [10.0, 12.0, 16.0, 13.0, 12.0, 7.0, 11.0] miss=[] · season 12/12 (100%) · MIN 33.0 drift -0.3
+  [RISK-KEEP] Luka Doncic (LAL) O1.5 3PT · L7 6/7 [7.0, 2.0, 6.0, 1.0, 3.0, 2.0, 2.0] miss=[1.0] · season 11/12 (92%) · MIN 36.6 drift -0.5
+
+9:00 PM ET Sacramento Kings @ Denver Nuggets · DEN -13.5 O/U 229.5
+  DEN: Spencer Jones — Out
+  SAC: Zach LaVine — Out
+  SAC: Ben Simmons — Out
+  [RISK-KEEP] DEN ML — big number DEN -13.5 — ML not cover
+  [LEAN] SAC +13.5 — dog alt
+  PROPS:
+
+########################################################################
+NHL
+########################################################################
+
+3:00 PM ET San Jose Sharks @ Pittsburgh Penguins · PIT -135 O/U 6.5
+  [KEEP] Yaroslav Askarov O2.5 SOG · L7 7/7 [29.0, 8.0, 32.0, 28.0, 29.0, 28.0, 32.0]
+  [KEEP] Sergei Murashov O2.5 SOG · L7 7/7 [30.0, 23.0, 29.0, 34.0, 36.0, 28.0, 27.0]
+  [KEEP] Alex Nedeljkovic O2.5 SOG · L7 7/7 [22.0, 27.0, 30.0, 30.0, 35.0, 31.0, 34.0]
+  [KEEP] Arturs Silovs O2.5 SOG · L7 7/7 [33.0, 22.0, 16.0, 26.0, 23.0, 32.0, 24.0]
+  [RISK-KEEP] Macklin Celebrini O1.5 SOG · L7 6/7 [3.0, 2.0, 5.0, 6.0, 4.0, 2.0, 1.0]
+  [RISK-KEEP] Ben Kindel O1.5 SOG · L7 6/7 [3.0, 5.0, 2.0, 4.0, 5.0, 4.0, 1.0]
+  [RISK-KEEP] Kris Letang O1.5 SOG · L7 6/7 [3.0, 3.0, 3.0, 3.0, 3.0, 1.0, 3.0]
+
+5:00 PM ET Nashville Predators @ St. Louis Blues · STL -155 O/U 5.5
+  [KEEP] Jordan Binnington O2.5 SOG · L7 7/7 [33.0, 43.0, 31.0, 37.0, 21.0, 24.0, 23.0]
+  [KEEP] Joel Hofer O2.5 SOG · L7 7/7 [19.0, 28.0, 28.0, 29.0, 31.0, 33.0, 28.0]
+  [KEEP] Juuse Saros O2.5 SOG · L7 7/7 [25.0, 11.0, 31.0, 35.0, 21.0, 25.0, 18.0]
+  [RISK-KEEP] Dylan Holloway O1.5 SOG · L7 6/7 [5.0, 2.0, 0.0, 4.0, 3.0, 2.0, 2.0]
+  [RISK-KEEP] Filip Forsberg O1.5 SOG · L7 6/7 [5.0, 2.0, 1.0, 2.0, 3.0, 3.0, 3.0]
+  [RISK-KEEP] Justus Annunen O1.5 SOG · L7 7/7 [34.0, 2.0, 20.0, 29.0, 33.0, 26.0, 21.0]
+
+7:00 PM ET Ottawa Senators @ Montreal Canadiens · MTL -125 O/U 6.5
+  [KEEP] Jakub Dobes O2.5 SOG · L7 7/7 [19.0, 22.0, 27.0, 26.0, 20.0, 19.0, 30.0]
+  [KEEP] Samuel Ersson O2.5 SOG · L7 7/7 [38.0, 19.0, 17.0, 33.0, 25.0, 23.0, 22.0]
+  [KEEP] Jacob Fowler O2.5 SOG · L7 7/7 [25.0, 19.0, 21.0, 38.0, 20.0, 28.0, 26.0]
+  [KEEP] Linus Ullmark O2.5 SOG · L7 7/7 [27.0, 21.0, 28.0, 21.0, 31.0, 35.0, 21.0]
+  [RISK-KEEP] Dylan Larkin O1.5 SOG · L7 6/7 [3.0, 0.0, 2.0, 2.0, 4.0, 3.0, 4.0]
+  [RISK-KEEP] Shane Pinto O1.5 SOG · L7 6/7 [3.0, 2.0, 1.0, 3.0, 3.0, 2.0, 4.0]
+  [RISK-KEEP] Lane Hutson O1.5 SOG · L7 6/7 [2.0, 2.0, 4.0, 2.0, 2.0, 5.0, 1.0]
+
+7:00 PM ET Edmonton Oilers @ Chicago Blackhawks · EDM -205 O/U 6.5
+  [RISK-KEEP] CHI +1.5 — away chalk ML -205 — dog PL
+  [KEEP] Spencer Knight O2.5 SOG · L7 7/7 [17.0, 23.0, 31.0, 30.0, 36.0, 32.0, 34.0]
+  [KEEP] Frederik Andersen O2.5 SOG · L7 7/7 [16.0, 26.0, 23.0, 24.0, 18.0, 13.0, 12.0]
+  [KEEP] Tristan Jarry O2.5 SOG · L7 7/7 [31.0, 27.0, 36.0, 33.0, 34.0, 18.0, 24.0]
+  [KEEP] Devon Levi O2.5 SOG · L7 7/7 [33.0, 31.0, 22.0, 26.0, 36.0, 20.0, 22.0]
+  [RISK-KEEP] Connor Bedard O1.5 SOG · L7 6/7 [2.0, 3.0, 2.0, 1.0, 4.0, 4.0, 4.0]
+  [RISK-KEEP] Leon Draisaitl O1.5 SOG · L7 6/7 [5.0, 4.0, 2.0, 4.0, 1.0, 2.0, 4.0]
+  [RISK-KEEP] Tyler Bertuzzi O1.5 SOG · L7 6/7 [2.0, 2.0, 4.0, 1.0, 3.0, 3.0, 3.0]
+  [RISK-KEEP] Patrick Kane O1.5 SOG · L7 6/7 [1.0, 3.0, 7.0, 2.0, 2.0, 3.0, 4.0]
+
+8:00 PM ET Winnipeg Jets @ Anaheim Ducks · ANA -142 O/U 6.5
+  [KEEP] Nico Daws O2.5 SOG · L7 7/7 [33.0, 30.0, 23.0, 26.0, 13.0, 21.0, 37.0]
+  [KEEP] Stuart Skinner O2.5 SOG · L7 7/7 [39.0, 16.0, 28.0, 35.0, 33.0, 27.0, 8.0]
+  [KEEP] Ville Husso O2.5 SOG · L7 7/7 [11.0, 24.0, 21.0, 10.0, 31.0, 27.0, 30.0]
+  [KEEP] Lukas Dostal O2.5 SOG · L7 7/7 [16.0, 32.0, 21.0, 27.0, 3.0, 25.0, 11.0]
+  [RISK-KEEP] Cutter Gauthier O1.5 SOG · L7 6/7 [7.0, 3.0, 4.0, 5.0, 2.0, 4.0, 1.0]
+  [RISK-KEEP] Kyle Connor O1.5 SOG · L7 7/7 [2.0, 2.0, 4.0, 3.0, 9.0, 2.0, 2.0]
+
+8:00 PM ET Buffalo Sabres @ Seattle Kraken · BUF -155 O/U 6.5
+  [KEEP] Joey Daccord O2.5 SOG · L7 7/7 [27.0, 5.0, 33.0, 28.0, 9.0, 18.0, 26.0]
+  [KEEP] Philipp Grubauer O2.5 SOG · L7 7/7 [18.0, 28.0, 23.0, 23.0, 30.0, 16.0, 14.0]
+  [KEEP] Colten Ellis O2.5 SOG · L7 7/7 [26.0, 22.0, 8.0, 26.0, 30.0, 35.0, 23.0]
+  [KEEP] Ukko-Pekka Luukkonen O2.5 SOG · L7 7/7 [35.0, 10.0, 30.0, 31.0, 37.0, 14.0, 26.0]
+  [RISK-KEEP] Jiri Kulich O1.5 SOG · L7 6/7 [1.0, 3.0, 2.0, 2.0, 5.0, 2.0, 6.0]
+  [RISK-KEEP] Jack Quinn O1.5 SOG · L7 6/7 [0.0, 2.0, 5.0, 4.0, 4.0, 3.0, 2.0]
+
+########################################################################
+NCAAM (featured board — ML/CASH3 only)
+########################################################################
+12:00 PM ET UVM @ FLA · FLA -32.5 model~90
+  [CUT] BAN FLA -32.5 — ≥20.5 cover ban
+12:00 PM ET MD @ OSU · OSU -7.5 model~90
+  [RISK-KEEP] OSU ML — model~90% short — ML
+12:00 PM ET UTM @ SC · SC -13.5 model~90
+  [RISK-KEEP] SC ML — model~90% mid/teen — ML not cover (NCAAM bar)
+1:00 PM ET FAIR @ MRMK · MRMK -7.5 model~90
+  [RISK-KEEP] MRMK ML — model~90% short — ML
+1:00 PM ET USI @ INST · INST -10.5 model~90
+  [RISK-KEEP] INST ML — model~90% mid/teen — ML not cover (NCAAM bar)
+1:00 PM ET MRST @ IONA · IONA -4.5 model~90
+  [RISK-KEEP] IONA ML — model~90% short — ML
+1:00 PM ET PRIN @ NE · PRIN -1.5 model~90
+  [RISK-KEEP] PRIN ML — model~90% short — ML
+1:00 PM ET LEM @ CLEM · CLEM -26.5 model~90
+  [CUT] BAN CLEM -26.5 — ≥20.5 cover ban
+1:00 PM ET AMER @ UCF · UCF -15.5 model~90
+  [RISK-KEEP] UCF ML — model~90% mid/teen — ML not cover (NCAAM bar)
+1:00 PM ET WAKE @ MASS · WAKE -11.5 model~90
+  [RISK-KEEP] WAKE ML — model~90% mid/teen — ML not cover (NCAAM bar)
+2:00 PM ET UNA @ CLT · CLT -15.5 model~90
+  [RISK-KEEP] CLT ML — model~90% mid/teen — ML not cover (NCAAM bar)
+2:00 PM ET RID @ NIA · NIA -5.5 model~90
+  [RISK-KEEP] NIA ML — model~90% short — ML
+2:00 PM ET UL @ TULN · TULN -4.5 model~90
+  [RISK-KEEP] TULN ML — model~90% short — ML
+2:00 PM ET NAVY @ AF · AF -6.5 model~90
+  [RISK-KEEP] AF ML — model~90% short — ML
+2:00 PM ET SEMO @ SLU · SLU -24.5 model~90
+  [CUT] BAN SLU -24.5 — ≥20.5 cover ban
+3:00 PM ET LR @ ARST · ARST -10.5 model~90
+  [RISK-KEEP] ARST ML — model~90% mid/teen — ML not cover (NCAAM bar)
+3:00 PM ET BTLR @ UNC · UNC -6.5 model~90
+  [RISK-KEEP] UNC ML — model~90% short — ML
+3:30 PM ET BRWN @ CCSU · BRWN -5.5 model~90
+  [RISK-KEEP] BRWN ML — model~90% short — ML
+4:00 PM ET NDSU @ WSU · WSU -10.5 model~90
+  [RISK-KEEP] WSU ML — model~90% mid/teen — ML not cover (NCAAM bar)
+4:00 PM ET LT @ JXST · JXST -2.5 model~80.0
+  [RISK-KEEP] JXST ML — model~80% short — ML
+4:00 PM ET MVSU @ UNT · UNT -26.5 model~90
+  [CUT] BAN UNT -26.5 — ≥20.5 cover ban
+4:00 PM ET UAPB @ TA&M · TA&M -49.5 model~90
+  [CUT] BAN TA&M -49.5 — ≥20.5 cover ban
+4:00 PM ET EKU @ AUB · AUB -30.5 model~90
+  [CUT] BAN AUB -30.5 — ≥20.5 cover ban
+4:00 PM ET MUR @ GT · MUR -7.5 model~90
+  [RISK-KEEP] MUR ML — model~90% short — ML
+4:00 PM ET PAC @ STAN · STAN -11.5 model~90
+  [RISK-KEEP] STAN ML — model~90% mid/teen — ML not cover (NCAAM bar)
+5:00 PM ET KU @ MIZ · KU -6.5 model~90
+  [RISK-KEEP] KU ML — model~90% short — ML
+7:00 PM ET NCSU @ TENN · TENN -4.5 model~90
+  [RISK-KEEP] TENN ML — model~90% short — ML
+7:00 PM ET TLSA @ MOST · TLSA -10.5 model~90
+  [RISK-KEEP] TLSA ML — model~90% mid/teen — ML not cover (NCAAM bar)
+
+########################################################################
+LIST 2 — BETTER (107)
+########################################################################
+1. [KEEP] Samuel Ersson O2.5 SOG · 7:00 PM ET · OTT @ MTL · L7 7/7 [38.0, 19.0, 17.0, 33.0, 25.0, 23.0, 22.0]
+2. [KEEP] Kyle Kuzma (MIL) O9.5 PTS · 5:00 PM ET · MIL @ UTAH · L7 7/7 [23.0, 18.0, 11.0, 13.0, 18.0, 12.0, 26.0] · season 10/12 (83%) · MIN 30.3
+3. [KEEP] Karl-Anthony Towns (NY) O9.5 PTS · 6:00 PM ET · WSH @ NY · L7 7/7 [23.0, 27.0, 19.0, 12.0, 30.0, 22.0, 16.0] · season 12/12 (100%) · MIN 32.9
+4. [KEEP] Yaroslav Askarov O2.5 SOG · 3:00 PM ET · SJ @ PIT · L7 7/7 [29.0, 8.0, 32.0, 28.0, 29.0, 28.0, 32.0]
+5. [KEEP] Keyonte George (UTAH) O12.5 PTS · 5:00 PM ET · MIL @ UTAH · L7 7/7 [19.0, 18.0, 32.0, 25.0, 14.0, 15.0, 14.0] · season 12/12 (100%) · MIN 36.0
+6. [KEEP] Linus Ullmark O2.5 SOG · 7:00 PM ET · OTT @ MTL · L7 7/7 [27.0, 21.0, 28.0, 21.0, 31.0, 35.0, 21.0]
+7. [KEEP] LAZ TT O0.5 · 9:00 AM ET · ATA @ LAZ · TT0.5 10/10 GF L5=[2.0, 2.0, 2.0, 1.0, 1.0] zerosL5=0
+8. [KEEP] Trae Young (WSH) O4.5 AST · 6:00 PM ET · WSH @ NY · L7 7/7 [10.0, 7.0, 7.0, 12.0, 11.0, 5.0, 8.0] · season 11/12 (92%) · MIN 31.7
+9. [KEEP] Donovan Mitchell (CLE) O18.5 PTS · 6:00 PM ET · ORL @ CLE · L7 7/7 [22.0, 27.0, 27.0, 30.0, 28.0, 20.0, 34.0] · season 11/12 (92%) · MIN 34.6
+10. [KEEP] Jalen Brunson (NY) O2.5 AST · 6:00 PM ET · WSH @ NY · L7 7/7 [9.0, 6.0, 3.0, 8.0, 5.0, 7.0, 5.0] · season 12/12 (100%) · MIN 35.4
+11. [KEEP] Sergei Murashov O2.5 SOG · 3:00 PM ET · SJ @ PIT · L7 7/7 [30.0, 23.0, 29.0, 34.0, 36.0, 28.0, 27.0]
+12. [KEEP] Franz Wagner (ORL) O5.5 AST · 6:00 PM ET · ORL @ CLE · L7 7/7 [6.0, 7.0, 6.0, 6.0, 6.0, 7.0, 11.0] · season 11/12 (92%) · MIN 35.1
+13. [KEEP] Austin Reaves (LAL) O16.5 PTS · 7:00 PM ET · LAL @ OKC · L7 7/7 [19.0, 18.0, 27.0, 21.0, 18.0, 43.0, 25.0] · season 11/12 (92%) · MIN 35.9
+14. [KEEP] Devon Levi O2.5 SOG · 7:00 PM ET · EDM @ CHI · L7 7/7 [33.0, 31.0, 22.0, 26.0, 36.0, 20.0, 22.0]
+15. [KEEP] Tristan da Silva (ORL) O1.5 3PT · 6:00 PM ET · ORL @ CLE · L7 7/7 [7.0, 3.0, 6.0, 4.0, 4.0, 2.0, 2.0] · season 12/12 (100%) · MIN 28.3
+16. [KEEP] Lukas Dostal O2.5 SOG · 8:00 PM ET · WPG @ ANA · L7 7/7 [16.0, 32.0, 21.0, 27.0, 3.0, 25.0, 11.0]
+17. [KEEP] James Harden (CLE) O4.5 AST · 6:00 PM ET · ORL @ CLE · L7 7/7 [9.0, 9.0, 5.0, 5.0, 6.0, 9.0, 10.0] · season 10/12 (83%) · MIN 35.6
+18. [KEEP] Wendell Carter Jr. (ORL) O5.5 REB · 6:00 PM ET · ORL @ CLE · L7 7/7 [9.0, 10.0, 7.0, 13.0, 6.0, 8.0, 8.0] · season 11/12 (92%) · MIN 33.0
+19. [KEEP] DOR TT O0.5 · 9:30 AM ET · DOR @ S04 · TT0.5 9/10 GF L5=[2.0, 1.0, 3.0, 3.0, 2.0] zerosL5=0
+20. [KEEP] BET TT O0.5 · 3:00 PM ET · BET @ ATM · TT0.5 9/10 GF L5=[2.0, 1.0, 2.0, 1.0, 1.0] zerosL5=0
+21. [KEEP] ARS TT O0.5 · 11:30 AM ET · ARS @ TOT · TT0.5 9/10 GF L5=[0.0, 2.0, 2.0, 1.0, 3.0] zerosL5=1
+22. [KEEP] Amen Thompson (HOU) O14.5 PTS · 3:30 PM ET · PHX @ HOU · L7 7/7 [18.0, 22.0, 20.0, 18.0, 20.0, 22.0, 15.0] · season 10/12 (83%) · MIN 31.7
+23. [KEEP] Fred VanVleet (HOU) O2.5 AST · 3:30 PM ET · PHX @ HOU · L7 7/7 [10.0, 3.0, 6.0, 4.0, 9.0, 6.0, 6.0] · season 11/12 (92%) · MIN 29.4
+24. [KEEP] Jordan Binnington O2.5 SOG · 5:00 PM ET · NSH @ STL · L7 7/7 [33.0, 43.0, 31.0, 37.0, 21.0, 24.0, 23.0]
+25. [KEEP] Trae Young (WSH) O9.5 PTS · 6:00 PM ET · WSH @ NY · L7 7/7 [12.0, 26.0, 19.0, 17.0, 11.0, 16.0, 11.0] · season 11/12 (92%) · MIN 31.7
+26. [KEEP] AJ Dybantsa (WSH) O14.5 PTS · 6:00 PM ET · WSH @ NY · L7 7/7 [25.0, 17.0, 16.0, 20.0, 16.0, 20.0, 23.0] · season 10/12 (83%) · MIN 36.1
+27. [KEEP] Tyler Herro (MIL) O1.5 3PT · 5:00 PM ET · MIL @ UTAH · L7 7/7 [3.0, 2.0, 2.0, 3.0, 4.0, 7.0, 4.0] · season 9/12 (75%) · MIN 35.3
+28. [KEEP] Kevin Durant (HOU) O14.5 PTS · 3:30 PM ET · PHX @ HOU · L7 7/7 [23.0, 15.0, 16.0, 20.0, 32.0, 16.0, 21.0] · season 12/12 (100%) · MIN 32.7
+29. [KEEP] Devin Booker (PHX) O12.5 PTS · 3:30 PM ET · PHX @ HOU · L7 7/7 [31.0, 13.0, 23.0, 31.0, 25.0, 22.0, 23.0] · season 12/12 (100%) · MIN 37.1
+30. [KEEP] Karl-Anthony Towns (NY) O9.5 REB · 6:00 PM ET · WSH @ NY · L7 7/7 [13.0, 11.0, 10.0, 10.0, 13.0, 12.0, 16.0] · season 12/12 (100%) · MIN 32.9
+31. [KEEP] Jalen Brunson (NY) O12.5 PTS · 6:00 PM ET · WSH @ NY · L7 7/7 [13.0, 27.0, 20.0, 27.0, 19.0, 22.0, 30.0] · season 12/12 (100%) · MIN 35.4
+32. [KEEP] Ville Husso O2.5 SOG · 8:00 PM ET · WPG @ ANA · L7 7/7 [11.0, 24.0, 21.0, 10.0, 31.0, 27.0, 30.0]
+33. [KEEP] Jacob Fowler O2.5 SOG · 7:00 PM ET · OTT @ MTL · L7 7/7 [25.0, 19.0, 21.0, 38.0, 20.0, 28.0, 26.0]
+34. [KEEP] Philipp Grubauer O2.5 SOG · 8:00 PM ET · BUF @ SEA · L7 7/7 [18.0, 28.0, 23.0, 23.0, 30.0, 16.0, 14.0]
+35. [KEEP] Jakub Dobes O2.5 SOG · 7:00 PM ET · OTT @ MTL · L7 7/7 [19.0, 22.0, 27.0, 26.0, 20.0, 19.0, 30.0]
+36. [KEEP] MIL TT O0.5 · 2:45 PM ET · PAR @ MIL · TT0.5 10/10 GF L5=[3.0, 2.0, 1.0, 2.0, 2.0] zerosL5=0
+37. [KEEP] Kyshawn George (WSH) O2.5 AST · 6:00 PM ET · WSH @ NY · L7 7/7 [7.0, 5.0, 4.0, 3.0, 4.0, 5.0, 4.0] · season 10/12 (83%) · MIN 34.6
+38. [KEEP] Karl-Anthony Towns (NY) O3.5 AST · 6:00 PM ET · WSH @ NY · L7 7/7 [7.0, 4.0, 4.0, 7.0, 5.0, 4.0, 8.0] · season 9/12 (75%) · MIN 32.9
+39. [KEEP] Kyle Kuzma (MIL) O1.5 3PT · 5:00 PM ET · MIL @ UTAH · L7 7/7 [3.0, 2.0, 3.0, 3.0, 2.0, 2.0, 2.0] · season 9/12 (75%) · MIN 30.3
+40. [KEEP] Fred VanVleet (HOU) O1.5 3PT · 3:30 PM ET · PHX @ HOU · L7 7/7 [2.0, 3.0, 3.0, 2.0, 3.0, 3.0, 2.0] · season 12/12 (100%) · MIN 29.4
+41. [KEEP] Donovan Mitchell (CLE) O2.5 AST · 6:00 PM ET · ORL @ CLE · L7 7/7 [4.0, 3.0, 9.0, 4.0, 5.0, 3.0, 3.0] · season 12/12 (100%) · MIN 34.6
+42. [KEEP] Juuse Saros O2.5 SOG · 5:00 PM ET · NSH @ STL · L7 7/7 [25.0, 11.0, 31.0, 35.0, 21.0, 25.0, 18.0]
+43. [KEEP] Walker Kessler (LAL) O9.5 PTS · 7:00 PM ET · LAL @ OKC · L7 7/7 [11.0, 10.0, 11.0, 10.0, 10.0, 15.0, 10.0] · season 12/12 (100%) · MIN 33.0
+44. [KEEP] Frederik Andersen O2.5 SOG · 7:00 PM ET · EDM @ CHI · L7 7/7 [16.0, 26.0, 23.0, 24.0, 18.0, 13.0, 12.0]
+45. [KEEP] Rui Hachimura (LAC) O12.5 PTS · 7:00 PM ET · LAC @ MIN · L7 7/7 [17.0, 19.0, 14.0, 14.0, 19.0, 19.0, 17.0] · season 10/12 (83%) · MIN 32.9
+46. [KEEP] Luka Doncic (LAL) O5.5 AST · 7:00 PM ET · LAL @ OKC · L7 7/7 [11.0, 9.0, 6.0, 8.0, 8.0, 8.0, 7.0] · season 10/12 (83%) · MIN 36.6
+47. [KEEP] Rudy Gobert (MIN) O4.5 REB · 7:00 PM ET · LAC @ MIN · L7 7/7 [12.0, 11.0, 5.0, 7.0, 6.0, 11.0, 7.0] · season 11/12 (92%) · MIN 30.9
+48. [KEEP] Tyler Herro (MIL) O2.5 AST · 5:00 PM ET · MIL @ UTAH · L7 7/7 [7.0, 6.0, 4.0, 5.0, 8.0, 7.0, 3.0] · season 10/12 (83%) · MIN 35.3
+49. [KEEP] Jabari Smith Jr. (HOU) O12.5 PTS · 3:30 PM ET · PHX @ HOU · L7 7/7 [14.0, 18.0, 17.0, 13.0, 13.0, 21.0, 17.0] · season 9/12 (75%) · MIN 29.3
+50. [KEEP] Anthony Davis (WSH) O18.5 PTS · 6:00 PM ET · WSH @ NY · L7 7/7 [19.0, 20.0, 33.0, 22.0, 36.0, 25.0, 23.0] · season 11/12 (92%) · MIN 35.4
+51. [KEEP] Joey Daccord O2.5 SOG · 8:00 PM ET · BUF @ SEA · L7 7/7 [27.0, 5.0, 33.0, 28.0, 9.0, 18.0, 26.0]
+52. [KEEP] Kyshawn George (WSH) O9.5 PTS · 6:00 PM ET · WSH @ NY · L7 7/7 [28.0, 13.0, 13.0, 24.0, 24.0, 11.0, 20.0] · season 12/12 (100%) · MIN 34.6
+53. [KEEP] SJ TT O0.5 · 6:30 PM ET · SJ @ VAN · TT0.5 9/10 GF L5=[1.0, 0.0, 1.0, 2.0, 3.0] zerosL5=1
+54. [KEEP] ATM TT O0.5 · 3:00 PM ET · BET @ ATM · TT0.5 9/10 GF L5=[3.0, 0.0, 3.0, 2.0, 2.0] zerosL5=1
+55. [KEEP] Dillon Brooks (PHX) O9.5 PTS · 3:30 PM ET · PHX @ HOU · L7 7/7 [20.0, 25.0, 13.0, 12.0, 12.0, 16.0, 18.0] · season 10/12 (83%) · MIN 29.1
+56. [KEEP] Franz Wagner (ORL) O14.5 PTS · 6:00 PM ET · ORL @ CLE · L7 7/7 [26.0, 31.0, 23.0, 20.0, 16.0, 35.0, 27.0] · season 12/12 (100%) · MIN 35.1
+57. [KEEP] Spencer Knight O2.5 SOG · 7:00 PM ET · EDM @ CHI · L7 7/7 [17.0, 23.0, 31.0, 30.0, 36.0, 32.0, 34.0]
+58. [KEEP] RMA TT O0.5 · 10:15 AM ET · RMA @ ATH · TT0.5 9/10 GF L5=[4.0, 0.0, 4.0, 4.0, 2.0] zerosL5=1
+59. [KEEP] AJ Dybantsa (WSH) O5.5 REB · 6:00 PM ET · WSH @ NY · L7 7/7 [14.0, 6.0, 6.0, 11.0, 8.0, 10.0, 12.0] · season 10/12 (83%) · MIN 36.1
+60. [KEEP] Joel Hofer O2.5 SOG · 5:00 PM ET · NSH @ STL · L7 7/7 [19.0, 28.0, 28.0, 29.0, 31.0, 33.0, 28.0]
+61. [KEEP] Stuart Skinner O2.5 SOG · 8:00 PM ET · WPG @ ANA · L7 7/7 [39.0, 16.0, 28.0, 35.0, 33.0, 27.0, 8.0]
+62. [KEEP] OG Anunoby (NY) O9.5 PTS · 6:00 PM ET · WSH @ NY · L7 7/7 [20.0, 17.0, 10.0, 15.0, 16.0, 21.0, 11.0] · season 12/12 (100%) · MIN 36.1
+63. [KEEP] Walker Kessler (LAL) O6.5 REB · 7:00 PM ET · LAL @ OKC · L7 7/7 [10.0, 12.0, 16.0, 13.0, 12.0, 7.0, 11.0] · season 12/12 (100%) · MIN 33.0
+64. [KEEP] Nico Daws O2.5 SOG · 8:00 PM ET · WPG @ ANA · L7 7/7 [33.0, 30.0, 23.0, 26.0, 13.0, 21.0, 37.0]
+65. [KEEP] Tristan Jarry O2.5 SOG · 7:00 PM ET · EDM @ CHI · L7 7/7 [31.0, 27.0, 36.0, 33.0, 34.0, 18.0, 24.0]
+66. [KEEP] VAN TT O0.5 · 6:30 PM ET · SJ @ VAN · TT0.5 9/10 GF L5=[0.0, 6.0, 4.0, 3.0, 1.0] zerosL5=1
+67. [KEEP] Alex Nedeljkovic O2.5 SOG · 3:00 PM ET · SJ @ PIT · L7 7/7 [22.0, 27.0, 30.0, 30.0, 35.0, 31.0, 34.0]
+68. [KEEP] Arturs Silovs O2.5 SOG · 3:00 PM ET · SJ @ PIT · L7 7/7 [33.0, 22.0, 16.0, 26.0, 23.0, 32.0, 24.0]
+69. [KEEP] Ukko-Pekka Luukkonen O2.5 SOG · 8:00 PM ET · BUF @ SEA · L7 7/7 [35.0, 10.0, 30.0, 31.0, 37.0, 14.0, 26.0]
+70. [KEEP] Colten Ellis O2.5 SOG · 8:00 PM ET · BUF @ SEA · L7 7/7 [26.0, 22.0, 8.0, 26.0, 30.0, 35.0, 23.0]
+71. [RISK-KEEP] CIN ML · 1:00 PM ET · CIN @ CLE · short number · ATS 5/10 · prefer ML
+72. [RISK-KEEP] TULN ML · 2:00 PM ET · UL @ TULN · model~90% short — ML
+73. [RISK-KEEP] IONA ML · 1:00 PM ET · MRST @ IONA · model~90% short — ML
+74. [RISK-KEEP] JUV TT O0.5 · 12:00 PM ET · UDI @ JUV · TT0.5 8/10 GF L5=[2.0, 2.0, 1.0, 2.0, 1.0] zerosL5=0
+75. [RISK-KEEP] CLT ML · 2:00 PM ET · UNA @ CLT · model~90% mid/teen — ML not cover (NCAAM bar)
+76. [RISK-KEEP] AF ML · 2:00 PM ET · NAVY @ AF · model~90% short — ML
+77. [RISK-KEEP] PRIN ML · 1:00 PM ET · PRIN @ NE · model~90% short — ML
+78. [RISK-KEEP] MRMK ML · 1:00 PM ET · FAIR @ MRMK · model~90% short — ML
+79. [RISK-KEEP] NEW TT O0.5 · 9:00 AM ET · SUN @ NEW · TT0.5 8/10 GF L5=[2.0, 1.0, 2.0, 2.0, 2.0] zerosL5=0
+80. [RISK-KEEP] JXST ML · 4:00 PM ET · LT @ JXST · model~80% short — ML
+81. [RISK-KEEP] OSU ML · 12:00 PM ET · MD @ OSU · model~90% short — ML
+82. [RISK-KEEP] BRWN ML · 3:30 PM ET · BRWN @ CCSU · model~90% short — ML
+83. [RISK-KEEP] STAN ML · 4:00 PM ET · PAC @ STAN · model~90% mid/teen — ML not cover (NCAAM bar)
+84. [RISK-KEEP] NIA ML · 2:00 PM ET · RID @ NIA · model~90% short — ML
+85. [RISK-KEEP] DET ML · 1:00 PM ET · DET @ ATL · short number · ATS 5/10 · prefer ML
+86. [RISK-KEEP] HOU ML · 8:20 PM ET · HOU @ PIT · short number · ATS 5/10 · prefer ML
+87. [RISK-KEEP] UNC ML · 3:00 PM ET · BTLR @ UNC · model~90% short — ML
+88. [RISK-KEEP] CLE ML · 6:00 PM ET · ORL @ CLE · short CLE -2.5 — ML
+89. [RISK-KEEP] TENN ML · 7:00 PM ET · NCSU @ TENN · model~90% short — ML
+90. [RISK-KEEP] KU ML · 5:00 PM ET · KU @ MIZ · model~90% short — ML
+91. [RISK-KEEP] TOR TT O0.5 · 6:30 AM ET · TOR @ GEN · TT0.5 8/10 GF L5=[1.0, 0.0, 2.0, 1.0, 1.0] zerosL5=1
+92. [RISK-KEEP] DEN ML · 9:00 PM ET · SAC @ DEN · big number DEN -13.5 — ML not cover
+93. [RISK-KEEP] WAKE ML · 1:00 PM ET · WAKE @ MASS · model~90% mid/teen — ML not cover (NCAAM bar)
+94. [RISK-KEEP] CHI ML · 1:00 PM ET · JAX @ CHI · short number · ATS 7/10 · prefer ML
+95. [RISK-KEEP] WSU ML · 4:00 PM ET · NDSU @ WSU · model~90% mid/teen — ML not cover (NCAAM bar)
+96. [RISK-KEEP] UTAH ML · 5:00 PM ET · MIL @ UTAH · short UTAH -3.5 — ML
+97. [RISK-KEEP] MUR ML · 4:00 PM ET · MUR @ GT · model~90% short — ML
+98. [RISK-KEEP] TLSA ML · 7:00 PM ET · TLSA @ MOST · model~90% mid/teen — ML not cover (NCAAM bar)
+99. [RISK-KEEP] SC ML · 12:00 PM ET · UTM @ SC · model~90% mid/teen — ML not cover (NCAAM bar)
+100. [RISK-KEEP] HOU ML · 3:30 PM ET · PHX @ HOU · big number HOU -9.5 — ML not cover
+101. [RISK-KEEP] ARST ML · 3:00 PM ET · LR @ ARST · model~90% mid/teen — ML not cover (NCAAM bar)
+102. [RISK-KEEP] ATA TT O0.5 · 9:00 AM ET · ATA @ LAZ · TT0.5 8/10 GF L5=[0.0, 1.0, 1.0, 1.0, 2.0] zerosL5=1
+103. [RISK-KEEP] INST ML · 1:00 PM ET · USI @ INST · model~90% mid/teen — ML not cover (NCAAM bar)
+104. [RISK-KEEP] NY ML · 6:00 PM ET · WSH @ NY · big number NY -10.5 — ML not cover
+105. [RISK-KEEP] UCF ML · 1:00 PM ET · AMER @ UCF · model~90% mid/teen — ML not cover (NCAAM bar)
+106. [RISK-KEEP] LAL ML · 7:00 PM ET · LAL @ OKC · short LAL -2.5 — ML
+107. [RISK-KEEP] CHI +1.5 · 7:00 PM ET · EDM @ CHI · away chalk ML -205 — dog PL
+
+########################################################################
+LIST 1 — DIFFICULT (84)
+########################################################################
+1. [KEEP] Luka Doncic (LAL) O24.5 PTS · 7:00 PM ET · LAL @ OKC · L7 7/7 [45.0, 26.0, 38.0, 31.0, 28.0, 25.0, 29.0] · season 12/12 (100%) · MIN 36.6
+2. [KEEP] Tyler Herro (MIL) O16.5 PTS · 5:00 PM ET · MIL @ UTAH · L7 7/7 [19.0, 19.0, 20.0, 28.0, 32.0, 50.0, 19.0] · season 9/12 (75%) · MIN 35.3
+3. [RISK-KEEP] Jarrett Allen (CLE) O4.5 REB · 6:00 PM ET · ORL @ CLE · L7 6/7 [12.0, 12.0, 11.0, 5.0, 4.0, 8.0, 9.0] · season 10/12 (83%) · MIN 31.3
+4. [RISK-KEEP] Cormac Ryan (MIL) O9.5 PTS · 5:00 PM ET · MIL @ UTAH · L7 7/7 [22.0, 28.0, 16.0, 14.0, 21.0, 11.0, 25.0] · season 8/11 (73%) · MIN 33.0
+5. [RISK-KEEP] Darryn Peterson (UTAH) O12.5 PTS · 5:00 PM ET · MIL @ UTAH · L7 6/7 [22.0, 19.0, 19.0, 20.0, 13.0, 6.0, 20.0] · season 10/12 (83%) · MIN 32.9
+6. [RISK-KEEP] Leon Draisaitl O1.5 SOG · 7:00 PM ET · EDM @ CHI · L7 6/7 [5.0, 4.0, 2.0, 4.0, 1.0, 2.0, 4.0]
+7. [RISK-KEEP] Jiri Kulich O1.5 SOG · 8:00 PM ET · BUF @ SEA · L7 6/7 [1.0, 3.0, 2.0, 2.0, 5.0, 2.0, 6.0]
+8. [RISK-KEEP] Rui Hachimura (LAC) O1.5 3PT · 7:00 PM ET · LAC @ MIN · L7 6/7 [3.0, 3.0, 4.0, 1.0, 2.0, 4.0, 2.0] · season 9/12 (75%) · MIN 32.9
+9. [RISK-KEEP] Ryan Rollins (MIL) O2.5 AST · 5:00 PM ET · MIL @ UTAH · L7 6/7 [6.0, 8.0, 6.0, 6.0, 3.0, 3.0, 1.0] · season 9/12 (75%) · MIN 29.1
+10. [RISK-KEEP] Dylan Larkin O1.5 SOG · 7:00 PM ET · OTT @ MTL · L7 6/7 [3.0, 0.0, 2.0, 2.0, 4.0, 3.0, 4.0]
+11. [RISK-KEEP] Jaden McDaniels (MIN) O4.5 REB · 7:00 PM ET · LAC @ MIN · L7 6/7 [12.0, 7.0, 3.0, 8.0, 10.0, 10.0, 5.0] · season 10/12 (83%) · MIN 33.1
+12. [RISK-KEEP] Josh Hart (NY) O4.5 REB · 6:00 PM ET · WSH @ NY · L7 6/7 [5.0, 9.0, 7.0, 11.0, 8.0, 6.0, 4.0] · season 10/12 (83%) · MIN 33.7
+13. [RISK-KEEP] Kyle Connor O1.5 SOG · 8:00 PM ET · WPG @ ANA · L7 7/7 [2.0, 2.0, 4.0, 3.0, 9.0, 2.0, 2.0]
+14. [RISK-KEEP] Justus Annunen O1.5 SOG · 5:00 PM ET · NSH @ STL · L7 7/7 [34.0, 2.0, 20.0, 29.0, 33.0, 26.0, 21.0]
+15. [RISK-KEEP] James Harden (CLE) O1.5 3PT · 6:00 PM ET · ORL @ CLE · L7 6/7 [4.0, 2.0, 1.0, 3.0, 7.0, 3.0, 2.0] · season 10/12 (83%) · MIN 35.6
+16. [RISK-KEEP] Alperen Sengun (HOU) O3.5 AST · 3:30 PM ET · PHX @ HOU · L7 6/7 [8.0, 8.0, 4.0, 11.0, 7.0, 10.0, 1.0] · season 10/12 (83%) · MIN 31.3
+17. [RISK-KEEP] Devin Booker (PHX) O1.5 3PT · 3:30 PM ET · PHX @ HOU · L7 6/7 [3.0, 2.0, 2.0, 5.0, 2.0, 2.0, 1.0] · season 9/12 (75%) · MIN 37.1
+18. [RISK-KEEP] Shane Pinto O1.5 SOG · 7:00 PM ET · OTT @ MTL · L7 6/7 [3.0, 2.0, 1.0, 3.0, 3.0, 2.0, 4.0]
+19. [RISK-KEEP] Dylan Holloway O1.5 SOG · 5:00 PM ET · NSH @ STL · L7 6/7 [5.0, 2.0, 0.0, 4.0, 3.0, 2.0, 2.0]
+20. [RISK-KEEP] Desmond Bane (ORL) O14.5 PTS · 6:00 PM ET · ORL @ CLE · L7 6/7 [22.0, 27.0, 7.0, 21.0, 17.0, 21.0, 15.0] · season 11/12 (92%) · MIN 33.6
+21. [RISK-KEEP] Darryn Peterson (UTAH) O2.5 AST · 5:00 PM ET · MIL @ UTAH · L7 6/7 [3.0, 4.0, 2.0, 3.0, 5.0, 5.0, 8.0] · season 9/12 (75%) · MIN 32.9
+22. [RISK-KEEP] Anthony Davis (WSH) O6.5 REB · 6:00 PM ET · WSH @ NY · L7 6/7 [14.0, 10.0, 13.0, 7.0, 11.0, 14.0, 4.0] · season 11/12 (92%) · MIN 35.4
+23. [RISK-KEEP] Landry Shamet (NY) O1.5 3PT · 6:00 PM ET · WSH @ NY · L7 6/7 [2.0, 2.0, 2.0, 1.0, 3.0, 3.0, 6.0] · season 10/12 (83%) · MIN 31.4
+24. [RISK-KEEP] Jack Quinn O1.5 SOG · 8:00 PM ET · BUF @ SEA · L7 6/7 [0.0, 2.0, 5.0, 4.0, 4.0, 3.0, 2.0]
+25. [RISK-KEEP] Jonathan Kuminga (MIN) O12.5 PTS · 7:00 PM ET · LAC @ MIN · L7 6/7 [16.0, 20.0, 14.0, 19.0, 7.0, 15.0, 16.0] · season 9/12 (75%) · MIN 33.7
+26. [RISK-KEEP] Brice Sensabaugh (UTAH) O9.5 PTS · 5:00 PM ET · MIL @ UTAH · L7 6/7 [12.0, 18.0, 12.0, 12.0, 6.0, 10.0, 18.0] · season 9/12 (75%) · MIN 24.0
+27. [RISK-KEEP] Kel'el Ware (MIL) O4.5 REB · 5:00 PM ET · MIL @ UTAH · L7 6/7 [13.0, 11.0, 13.0, 7.0, 14.0, 3.0, 8.0] · season 10/12 (83%) · MIN 25.3
+28. [RISK-KEEP] Devin Booker (PHX) O2.5 AST · 3:30 PM ET · PHX @ HOU · L7 6/7 [4.0, 6.0, 2.0, 5.0, 5.0, 8.0, 3.0] · season 11/12 (92%) · MIN 37.1
+29. [RISK-KEEP] Patrick Kane O1.5 SOG · 7:00 PM ET · EDM @ CHI · L7 6/7 [1.0, 3.0, 7.0, 2.0, 2.0, 3.0, 4.0]
+30. [RISK-KEEP] Ben Kindel O1.5 SOG · 3:00 PM ET · SJ @ PIT · L7 6/7 [3.0, 5.0, 2.0, 4.0, 5.0, 4.0, 1.0]
+31. [RISK-KEEP] Connor Bedard O1.5 SOG · 7:00 PM ET · EDM @ CHI · L7 6/7 [2.0, 3.0, 2.0, 1.0, 4.0, 4.0, 4.0]
+32. [RISK-KEEP] Darius Garland (LAC) O9.5 PTS · 7:00 PM ET · LAC @ MIN · L7 6/7 [8.0, 28.0, 10.0, 19.0, 12.0, 26.0, 16.0] · season 11/12 (92%) · MIN 30.6
+33. [RISK-KEEP] Desmond Bane (ORL) O2.5 3PT · 6:00 PM ET · ORL @ CLE · L7 6/7 [7.0, 4.0, 1.0, 4.0, 3.0, 7.0, 5.0] · season 11/12 (92%) · MIN 33.6
+34. [RISK-KEEP] Macklin Celebrini O1.5 SOG · 3:00 PM ET · SJ @ PIT · L7 6/7 [3.0, 2.0, 5.0, 6.0, 4.0, 2.0, 1.0]
+35. [RISK-KEEP] Tyler Bertuzzi O1.5 SOG · 7:00 PM ET · EDM @ CHI · L7 6/7 [2.0, 2.0, 4.0, 1.0, 3.0, 3.0, 3.0]
+36. [RISK-KEEP] Filip Forsberg O1.5 SOG · 5:00 PM ET · NSH @ STL · L7 6/7 [5.0, 2.0, 1.0, 2.0, 3.0, 3.0, 3.0]
+37. [RISK-KEEP] Jaden McDaniels (MIN) O9.5 PTS · 7:00 PM ET · LAC @ MIN · L7 6/7 [11.0, 17.0, 6.0, 13.0, 32.0, 34.0, 25.0] · season 11/12 (92%) · MIN 33.1
+38. [RISK-KEEP] Miles Bridges (PHX) O4.5 REB · 3:30 PM ET · PHX @ HOU · L7 6/7 [4.0, 6.0, 7.0, 5.0, 8.0, 11.0, 9.0] · season 9/12 (75%) · MIN 29.4
+39. [RISK-KEEP] Alperen Sengun (HOU) O18.5 PTS · 3:30 PM ET · PHX @ HOU · L7 6/7 [19.0, 27.0, 21.0, 23.0, 20.0, 28.0, 7.0] · season 11/12 (92%) · MIN 31.3
+40. [RISK-KEEP] Terrence Shannon Jr. (MIN) O9.5 PTS · 7:00 PM ET · LAC @ MIN · L7 6/7 [21.0, 17.0, 12.0, 14.0, 8.0, 17.0, 15.0] · season 10/12 (83%) · MIN 27.0
+41. [RISK-KEEP] Franz Wagner (ORL) O4.5 REB · 6:00 PM ET · ORL @ CLE · L7 6/7 [12.0, 6.0, 4.0, 9.0, 8.0, 5.0, 8.0] · season 11/12 (92%) · MIN 35.1
+42. [RISK-KEEP] Luka Doncic (LAL) O1.5 3PT · 7:00 PM ET · LAL @ OKC · L7 6/7 [7.0, 2.0, 6.0, 1.0, 3.0, 2.0, 2.0] · season 11/12 (92%) · MIN 36.6
+43. [RISK-KEEP] Kris Letang O1.5 SOG · 3:00 PM ET · SJ @ PIT · L7 6/7 [3.0, 3.0, 3.0, 3.0, 3.0, 1.0, 3.0]
+44. [RISK-KEEP] Lane Hutson O1.5 SOG · 7:00 PM ET · OTT @ MTL · L7 6/7 [2.0, 2.0, 4.0, 2.0, 2.0, 5.0, 1.0]
+45. [RISK-KEEP] Ayo Dosunmu (MIN) O9.5 PTS · 7:00 PM ET · LAC @ MIN · L7 6/7 [10.0, 6.0, 34.0, 27.0, 16.0, 23.0, 19.0] · season 9/12 (75%) · MIN 34.3
+46. [RISK-KEEP] Alperen Sengun (HOU) O6.5 REB · 3:30 PM ET · PHX @ HOU · L7 6/7 [10.0, 3.0, 7.0, 11.0, 8.0, 11.0, 7.0] · season 11/12 (92%) · MIN 31.3
+47. [RISK-KEEP] Cutter Gauthier O1.5 SOG · 8:00 PM ET · WPG @ ANA · L7 6/7 [7.0, 3.0, 4.0, 5.0, 2.0, 4.0, 1.0]
+48. [RISK-KEEP] Darius Garland (LAC) O3.5 AST · 7:00 PM ET · LAC @ MIN · L7 6/7 [8.0, 7.0, 8.0, 9.0, 4.0, 8.0, 2.0] · season 11/12 (92%) · MIN 30.6
+49. [RISK-KEEP] Brayden Burries (MIL) O4.5 REB · 5:00 PM ET · MIL @ UTAH · L7 6/7 [9.0, 5.0, 7.0, 6.0, 3.0, 10.0, 8.0] · season 9/12 (75%) · MIN 25.1
+50. [RISK-KEEP] Cormac Ryan (MIL) O1.5 3PT · 5:00 PM ET · MIL @ UTAH · L7 7/7 [3.0, 5.0, 3.0, 3.0, 3.0, 2.0, 4.0] · season 8/11 (73%) · MIN 33.0
+51. [RISK-KEEP] Keyonte George (UTAH) O2.5 AST · 5:00 PM ET · MIL @ UTAH · L7 6/7 [3.0, 5.0, 5.0, 4.0, 2.0, 7.0, 6.0] · season 11/12 (92%) · MIN 36.0
+52. [RISK-KEEP] Miles Bridges (PHX) O12.5 PTS · 3:30 PM ET · PHX @ HOU · L7 6/7 [13.0, 18.0, 14.0, 13.0, 2.0, 14.0, 18.0] · season 9/12 (75%) · MIN 29.4
+53. [RISK-KEEP] James Harden (CLE) O12.5 PTS · 6:00 PM ET · ORL @ CLE · L7 6/7 [19.0, 20.0, 28.0, 21.0, 51.0, 14.0, 9.0] · season 9/12 (75%) · MIN 35.6
+54. [RISK-KEEP] Ace Bailey (UTAH) O4.5 REB · 5:00 PM ET · MIL @ UTAH · L7 6/7 [8.0, 6.0, 6.0, 3.0, 5.0, 5.0, 7.0] · season 9/12 (75%) · MIN 31.4
+55. [LEAN] NE +8.5 · 4:25 PM ET · BUF @ NE · dog number live · not primary
+56. [CUT] BAN FLA -32.5 · 12:00 PM ET · UVM @ FLA · ≥20.5 cover ban
+57. [CUT] BAN SLU -24.5 · 2:00 PM ET · SEMO @ SLU · ≥20.5 cover ban
+58. [LEAN] MIN ML · 7:00 PM ET · LAC @ MIN · MIN -7.5 mid — ML lean
+59. [LEAN] DEN ML · 4:05 PM ET · MIA @ DEN · mega chalk ML not spine
+60. [CUT] BAN CLEM -26.5 · 1:00 PM ET · LEM @ CLEM · ≥20.5 cover ban
+61. [LEAN] PHX +9.5 · 3:30 PM ET · PHX @ HOU · dog alt
+62. [CUT] BAN TA&M -49.5 · 4:00 PM ET · UAPB @ TA&M · ≥20.5 cover ban
+63. [LEAN] HOU -1.5 · 8:20 PM ET · HOU @ PIT · short spread cover 5/10 — RISK
+64. [LEAN] MIA +16.5 · 4:05 PM ET · MIA @ DEN · BAN cover spine ≥15.5 chalk (DEN -16.5) — dog PL only / skip fav cover
+65. [LEAN] WSH +10.5 · 6:00 PM ET · WSH @ NY · dog alt
+66. [LEAN] PHI -3.5 · 4:05 PM ET · PHI @ ARI · short spread cover 1/10 — RISK
+67. [LEAN] GB ML · 1:00 PM ET · GB @ NO · short number · ATS 4/10 · prefer ML
+68. [CUT] BAN AUB -30.5 · 4:00 PM ET · EKU @ AUB · ≥20.5 cover ban
+69. [LEAN] SF ML · 1:00 PM ET · SF @ NYG · mid/teen chalk — ML over cover · ATS 4/10 vs 7.5
+70. [LEAN] WSH -3.5 · 1:00 PM ET · WSH @ TEN · short spread cover 2/10 — RISK
+71. [LEAN] LAZ TT O1.5 · 9:00 AM ET · ATA @ LAZ · TT1.5 8/10 L5=[2.0, 2.0, 2.0, 1.0, 1.0]
+72. [LEAN] CIN TT O0.5 · 12:00 PM ET · CIN @ CLT · TT0.5 8/10 GF L5=[4.0, 1.0, 0.0, 0.0, 2.0] zerosL5=2
+73. [LEAN] CLT TT O0.5 · 12:00 PM ET · CIN @ CLT · TT0.5 8/10 GF L5=[6.0, 0.0, 3.0, 0.0, 1.0] zerosL5=2
+74. [CUT] BAN UNT -26.5 · 4:00 PM ET · MVSU @ UNT · ≥20.5 cover ban
+75. [LEAN] CHI -3 · 1:00 PM ET · JAX @ CHI · short spread cover 7/10 — RISK
+76. [LEAN] FUL TT O0.5 · 9:00 AM ET · FUL @ EVE · TT0.5 8/10 GF L5=[1.0, 0.0, 2.0, 0.0, 2.0] zerosL5=2
+77. [LEAN] TB ML · 1:00 PM ET · LAC @ TB · short number · ATS 3/10 · prefer ML
+78. [LEAN] PHI ML · 4:05 PM ET · PHI @ ARI · short number · ATS 1/10 · prefer ML
+79. [LEAN] WSH ML · 1:00 PM ET · WSH @ TEN · short number · ATS 2/10 · prefer ML
+80. [LEAN] MIL TT O1.5 · 2:45 PM ET · PAR @ MIL · TT1.5 8/10 L5=[3.0, 2.0, 1.0, 2.0, 2.0]
+81. [LEAN] BUF ML · 4:25 PM ET · BUF @ NE · mid/teen chalk — ML over cover · ATS 5/10 vs 8.5
+82. [LEAN] NYG +7.5 · 1:00 PM ET · SF @ NYG · dog number live · not primary
+83. [LEAN] SAC +13.5 · 9:00 PM ET · SAC @ DEN · dog alt
+84. [LEAN] MIN ML · 4:25 PM ET · CAR @ MIN · short number · ATS 3/10 · prefer ML
+
+========================================================================
+STAND OUTS / TICKETS (no bench darts)
+========================================================================
+SOCCER CASH3 (cleanest TT — blank hygiene):
+  · [KEEP] LAZ TT O0.5 · 9:00 AM ET · ATA @ LAZ · TT0.5 10/10 GF L5=[2.0, 2.0, 2.0, 1.0, 1.0] zerosL5=0
+  · [KEEP] DOR TT O0.5 · 9:30 AM ET · DOR @ S04 · TT0.5 9/10 GF L5=[2.0, 1.0, 3.0, 3.0, 2.0] zerosL5=0
+  · [KEEP] BET TT O0.5 · 3:00 PM ET · BET @ ATM · TT0.5 9/10 GF L5=[2.0, 1.0, 2.0, 1.0, 1.0] zerosL5=0
+NFL CASH3:
+  · [RISK-KEEP] CIN ML · 1:00 PM ET · CIN @ CLE · short number · ATS 5/10 · prefer ML
+  · [RISK-KEEP] PRIN ML · 1:00 PM ET · PRIN @ NE · model~90% short — ML
+  · [RISK-KEEP] DET ML · 1:00 PM ET · DET @ ATL · short number · ATS 5/10 · prefer ML
+NBA CASH3:
+  · [KEEP] Kyle Kuzma (MIL) O9.5 PTS · 5:00 PM ET · MIL @ UTAH · L7 7/7 [23.0, 18.0, 11.0, 13.0, 18.0, 12.0, 26.0] · season 10/12 (83%) · MIN 30.3
+  · [KEEP] Karl-Anthony Towns (NY) O9.5 PTS · 6:00 PM ET · WSH @ NY · L7 7/7 [23.0, 27.0, 19.0, 12.0, 30.0, 22.0, 16.0] · season 12/12 (100%) · MIN 32.9
+  · [KEEP] Keyonte George (UTAH) O12.5 PTS · 5:00 PM ET · MIL @ UTAH · L7 7/7 [19.0, 18.0, 32.0, 25.0, 14.0, 15.0, 14.0] · season 12/12 (100%) · MIN 36.0
+NHL: max 1 form ML + dog PLs; SOG≤2 on separate ticket
+NCAAM: CASH3 MLs only — no ≥20.5
+
+CUT: DEN -16.5 cover · any ≥20.5 · Reed-class bench REB · 3rd SOG · BOU-class TT spine · second form ML
+
+
+========== MULTI-SPORT TIGHT ADD ==========
+See SUNDAY-MULTISPORT-HUNT-20261206.txt + CLEAN rebuild
+Ligue1 added · NHL CHI +1.5 · cut goalie SOG · OUT scripts Paolo/Ant/Chet

@@ -1,0 +1,519 @@
+THURSDAY FULL QUANT — 20261210 · 10:37 AM ET
+FROM SCRATCH · Gate PASS · NBA 13 · NHL 11 · NCAAM 19 · NFL TNF · UEL
+quant_score = 100*clear7 + 12*cush − 35*by1 − 20*cliff − 25*hook + 18*queta − 30*smash + 2*edge
+Locks: max 3 · soccer A=TT O0.5 zeros0 · overs edge≥+8 · Queta/by-1→C · SOG≠A · PTS>A+R
+SCORED 3337 · A=204 B=4 C=318 D=88 E=127 CUT=2596
+
+========================================================================
+SOCCER (UEL first — AM window)
+========================================================================
+
+12:45 PM ET UEL TSG Hoffenheim @ Anderlecht (TSG@AND) · AND +155 O/U3.5 · STATUS_SCHEDULED
+  A L5 [3.0, 1.0, 3.0, 2.0, 0.0] · H L5 [3.0, 2.0, 3.0, 0.0, 1.0]
+  [E sc=45] TSG TT O0.5 · clr4/5 cush+1.3 by1=20% cliff=20% Q=0 H=0 S=0 sc=45 zL5=1 L5=[3.0, 1.0, 3.0, 2.0, 0.0]
+  [E sc=45] TSG TT O1.5 · clr3/5 cush+0.3 by1=20% cliff=20% Q=0 H=0 S=0 sc=45 zL5=1 L5=[3.0, 1.0, 3.0, 2.0, 0.0]
+  [E sc=45] AND TT O0.5 · clr4/5 cush+1.3 by1=20% cliff=20% Q=0 H=0 S=0 sc=45 zL5=1 L5=[3.0, 2.0, 3.0, 0.0, 1.0]
+  [E sc=45] AND TT O1.5 · clr3/5 cush+0.3 by1=20% cliff=20% Q=0 H=0 S=0 sc=45 zL5=1 L5=[3.0, 2.0, 3.0, 0.0, 1.0]
+
+12:45 PM ET UEL NEC Nijmegen @ Ararat-Armenia (NEC@ARA) · NEC -215 O/U3.5 · STATUS_SCHEDULED
+  A L5 [3.0, 3.0, 4.0, 1.0, 0.0] · H L5 [0.0, 2.0, 0.0, 1.0, 1.0]
+  [E sc=49] NEC TT O0.5 · clr4/5 cush+1.7 by1=20% cliff=20% Q=0 H=0 S=0 sc=49 zL5=1 L5=[3.0, 3.0, 4.0, 1.0, 0.0]
+  [E sc=49] NEC TT O1.5 · clr3/5 cush+0.7 by1=20% cliff=20% Q=0 H=0 S=0 sc=49 zL5=1 L5=[3.0, 3.0, 4.0, 1.0, 0.0]
+
+12:45 PM ET UEL SK Sturm Graz @ AZ Alkmaar (STG@AZ) · AZ -225 O/U3.5 · STATUS_SCHEDULED
+  A L5 [1.0, 2.0, 1.0, 0.0, 0.0] · H L5 [4.0, 1.0, 4.0, 2.0, 0.0]
+  [E sc=49] AZ TT O0.5 · clr4/5 cush+1.7 by1=20% cliff=20% Q=0 H=0 S=0 sc=49 zL5=1 L5=[4.0, 1.0, 4.0, 2.0, 0.0]
+  [E sc=49] AZ TT O1.5 · clr3/5 cush+0.7 by1=20% cliff=20% Q=0 H=0 S=0 sc=49 zL5=1 L5=[4.0, 1.0, 4.0, 2.0, 0.0]
+
+12:45 PM ET UEL Juventus @ Hapoel Be'er (JUV@HBE) · JUV -400 O/U3.5 · STATUS_SCHEDULED
+  A L5 [4.0, 2.0, 2.0, 2.0, 5.0] · H L5 [1.0, 0.0, 0.0, 1.0, 0.0]
+  [A sc=142] JUV TT O0.5 · clr5/5 cush+2.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=142 zL5=0 L5=[4.0, 2.0, 2.0, 2.0, 5.0]
+  [C sc=110] JUV TT O1.5 · clr5/5 cush+1.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=110 zL5=0 L5=[4.0, 2.0, 2.0, 2.0, 5.0]
+
+12:45 PM ET UEL Crystal Palace @ Jagiellonia Bialystok (CRY@JAG) · CRY -145 O/U2.5 · STATUS_SCHEDULED
+  A L5 [2.0, 1.0, 2.0, 2.0, 4.0] · H L5 [1.0, 0.0, 0.0, 3.0, 1.0]
+  [A sc=132] CRY TT O0.5 · clr5/5 cush+1.7 by1=0% cliff=0% Q=0 H=0 S=0 sc=132 zL5=0 L5=[2.0, 1.0, 2.0, 2.0, 4.0]
+  [C sc=73] CRY TT O1.5 · clr4/5 cush+0.7 by1=20% cliff=0% Q=0 H=0 S=0 sc=73 zL5=0 L5=[2.0, 1.0, 2.0, 2.0, 4.0]
+
+12:45 PM ET UEL Celta Vigo @ Marseille (CEL@OLM) · OLM +135 O/U2.5 · STATUS_SCHEDULED
+  A L5 [1.0, 1.0, 2.0, 1.0, 0.0] · H L5 [1.0, 1.0, 0.0, 0.0, 1.0]
+
+12:45 PM ET UEL Olympiacos @ NK Celje (OLY@NKC) · OLY -200 O/U2.5 · STATUS_SCHEDULED
+  A L5 [2.0, 0.0, 1.0, 1.0, 2.0] · H L5 [0.0, 3.0, 2.0, 0.0, 0.0]
+
+12:45 PM ET UEL Celtic @ Omonia Nicosia (CEL@OMON) · CEL +120 O/U2.5 · STATUS_SCHEDULED
+  A L5 [2.0, 3.0, 1.0, 1.0, 1.0] · H L5 [1.0, 1.0, 1.0, 3.0, 1.0]
+  [A sc=125] CEL TT O0.5 · clr5/5 cush+1.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=125 zL5=0 L5=[2.0, 3.0, 1.0, 1.0, 1.0]
+  [A sc=123] OMON TT O0.5 · clr5/5 cush+0.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=123 zL5=0 L5=[1.0, 1.0, 1.0, 3.0, 1.0]
+
+12:45 PM ET UEL Dinamo Zagreb @ Stade Rennais (DZG@REN) · REN -130 O/U3.5 · STATUS_SCHEDULED
+  A L5 [0.0, 2.0, 2.0, 1.0, 0.0] · H L5 [1.0, 0.0, 2.0, 2.0, 0.0]
+
+3:00 PM ET UEL Sunderland @ AC Milan (SUN@MIL) · MIL -115 O/U2.5 · STATUS_SCHEDULED
+  A L5 [1.0, 0.0, 1.0, 2.0, 1.0] · H L5 [4.0, 0.0, 0.0, 4.0, 0.0]
+
+3:00 PM ET UEL Viktoria Plzen @ AFC Bournemouth (PLZ@BOU) · BOU -330 O/U3.5 · STATUS_SCHEDULED
+  A L5 [4.0, 1.0, 1.0, 1.0, 0.0] · H L5 [2.0, 3.0, 3.0, 3.0, 2.0]
+  [A sc=137] BOU TT O0.5 · clr5/5 cush+2.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=137 zL5=0 L5=[2.0, 3.0, 3.0, 3.0, 2.0]
+  [C sc=105] BOU TT O1.5 · clr5/5 cush+1.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=105 zL5=0 L5=[2.0, 3.0, 3.0, 3.0, 2.0]
+
+3:00 PM ET UEL Besiktas @ Bayer Leverkusen (BES@B04) · B04 -245 O/U3.5 · STATUS_SCHEDULED
+  A L5 [2.0, 2.0, 2.0, 3.0, 4.0] · H L5 [2.0, 0.0, 2.0, 4.0, 2.0]
+  [A sc=137] BES TT O0.5 · clr5/5 cush+2.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=137 zL5=0 L5=[2.0, 2.0, 2.0, 3.0, 4.0]
+  [C sc=105] BES TT O1.5 · clr5/5 cush+1.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=105 zL5=0 L5=[2.0, 2.0, 2.0, 3.0, 4.0]
+  [C sc=74] B04 TT O1.5 · clr4/5 cush+0.5 by1=0% cliff=20% Q=0 H=0 S=0 sc=74 zL5=1 L5=[2.0, 0.0, 2.0, 4.0, 2.0]
+  [E sc=47] B04 TT O0.5 · clr4/5 cush+1.5 by1=20% cliff=20% Q=0 H=0 S=0 sc=47 zL5=1 L5=[2.0, 0.0, 2.0, 4.0, 2.0]
+
+3:00 PM ET UEL OFI Crete @ Benfica (OFI@SLB) · SLB -1000 O/U3.5 · STATUS_SCHEDULED
+  A L5 [1.0, 2.0, 0.0, 1.0, 2.0] · H L5 [0.0, 3.0, 4.0, 4.0, 2.0]
+  [C sc=81] SLB TT O1.5 · clr4/5 cush+1.1 by1=0% cliff=20% Q=0 H=0 S=0 sc=81 zL5=1 L5=[0.0, 3.0, 4.0, 4.0, 2.0]
+  [D sc=54] SLB TT O0.5 · clr4/5 cush+2.1 by1=20% cliff=20% Q=0 H=0 S=0 sc=54 zL5=1 L5=[0.0, 3.0, 4.0, 4.0, 2.0]
+
+3:00 PM ET UEL Ferencvaros @ Lech Poznan (FER@LECH) · FER +145 O/U2.5 · STATUS_SCHEDULED
+  A L5 [0.0, 2.0, 4.0, 2.0, 3.0] · H L5 [2.0, 1.0, 1.0, 0.0, 0.0]
+  [C sc=76] FER TT O1.5 · clr4/5 cush+0.7 by1=0% cliff=20% Q=0 H=0 S=0 sc=76 zL5=1 L5=[0.0, 2.0, 4.0, 2.0, 3.0]
+  [E sc=49] FER TT O0.5 · clr4/5 cush+1.7 by1=20% cliff=20% Q=0 H=0 S=0 sc=49 zL5=1 L5=[0.0, 2.0, 4.0, 2.0, 3.0]
+
+3:00 PM ET UEL Lillestrom @ Levski Sofia (LSK@LEV) · LEV -130 O/U2.5 · STATUS_SCHEDULED
+  A L5 [0.0, 0.0, 0.0, 1.0, 1.0] · H L5 [0.0, 1.0, 2.0, 1.0, 0.0]
+
+3:00 PM ET UEL Union St.-Gilloise @ Lyon (USG@LYON) · LYON +135 O/U2.5 · STATUS_SCHEDULED
+  A L5 [2.0, 2.0, 4.0, 1.0, 3.0] · H L5 [0.0, 1.0, 0.0, 3.0, 2.0]
+  [A sc=135] USG TT O0.5 · clr5/5 cush+1.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=135 zL5=0 L5=[2.0, 2.0, 4.0, 1.0, 3.0]
+  [C sc=76] USG TT O1.5 · clr4/5 cush+0.9 by1=20% cliff=0% Q=0 H=0 S=0 sc=76 zL5=0 L5=[2.0, 2.0, 4.0, 1.0, 3.0]
+
+3:00 PM ET UEL Sparta Prague @ RB Salzburg (SPP@SLZ) · SLZ -105 O/U3.5 · STATUS_SCHEDULED
+  A L5 [2.0, 1.0, 0.0, 1.0, 4.0] · H L5 [2.0, 0.0, 2.0, 0.0, 1.0]
+  [E sc=42] SPP TT O0.5 · clr4/5 cush+1.1 by1=20% cliff=20% Q=0 H=0 S=0 sc=42 zL5=1 L5=[2.0, 1.0, 0.0, 1.0, 4.0]
+
+3:00 PM ET UEL Torreense @ Real Sociedad (TOR@RSO) · RSO -700 O/U3.5 · STATUS_SCHEDULED
+  A L5 [1.0, 3.0, 1.0, 1.0, 2.0] · H L5 [1.0, 1.0, 6.0, 1.0, 1.0]
+  [A sc=130] RSO TT O0.5 · clr5/5 cush+1.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=130 zL5=0 L5=[1.0, 1.0, 6.0, 1.0, 1.0]
+  [A sc=125] TOR TT O0.5 · clr5/5 cush+1.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=125 zL5=0 L5=[1.0, 3.0, 1.0, 1.0, 2.0]
+
+========================================================================
+NBA — PF+PF + posted props (no skips on sheeted)
+========================================================================
+
+7:00 PM ET NY@CHA · NY -4.5 O/U208.5 · STATUS_SCHEDULED
+  OUT: Jordan Clarkson, Kon Knueppel
+  [INFO sc=0] OUT Kon Knueppel · out
+  [INFO sc=0] OUT Jordan Clarkson · out
+  [C sc=226] OVER 208.5 · NY@CHA (PF+PF=215.8 edge+7.3) · clr6/7 cush+10.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=226 edge+7.3
+  [C sc=239] Jalen Brunson (NY) O9.5 PTS · NY@CHA · clr7/7 cush+14.1 by1=0% cliff=0% Q=0 H=0 S=1 sc=239 · L7=[37.0, 13.0, 27.0, 20.0, 27.0, 19.0, 22.0]
+  [C sc=166] Brandon Miller (CHA) O9.5 PTS · NY@CHA · clr6/7 cush+9.4 by1=0% cliff=10% Q=0 H=0 S=1 sc=166 · L7=[18.0, 12.0, 24.0, 4.0, 35.0, 20.0, 19.0]
+  [C Q sc=157] Josh Hart (NY) O4.5 REB · NY@CHA · clr7/7 cush+3.2 by1=0% cliff=0% Q=1 H=0 S=0 sc=157 · L7=[8.0, 5.0, 9.0, 7.0, 11.0, 8.0, 6.0]
+  [C sc=157] Karl-Anthony Towns (NY) O4.5 REB · NY@CHA · clr7/7 cush+7.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=157 · L7=[13.0, 13.0, 11.0, 10.0, 10.0, 13.0, 12.0]
+  [C sc=157] Moussa Diabate (CHA) O4.5 REB · NY@CHA · clr7/7 cush+7.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=157 · L7=[11.0, 9.0, 7.0, 14.0, 10.0, 15.0, 16.0]
+  [C sc=145] OG Anunoby (NY) O9.5 PTS · NY@CHA · clr7/7 cush+6.2 by1=0% cliff=0% Q=0 H=0 S=1 sc=145 · L7=[20.0, 17.0, 10.0, 15.0, 16.0, 21.0, 11.0]
+  [C sc=122] Jalen Brunson (NY) O2.5 AST · NY@CHA · clr7/7 cush+3.9 by1=0% cliff=0% Q=0 H=1 S=0 sc=122 · L7=[7.0, 9.0, 6.0, 3.0, 8.0, 5.0, 7.0]
+  [A sc=105] Moussa Diabate (CHA) O9.5 PTS · NY@CHA · clr5/7 cush+2.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=105 · L7=[19.0, 10.0, 7.0, 14.0, 10.0, 21.0, 5.0]
+  [A sc=103] Grayson Allen (CHA) O11.5 PTS · NY@CHA [posted] · clr5/7 cush+3.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=103 · L7=[13.0, 10.0, 11.0, 16.0, 12.0, 14.0, 27.0]
+  [A sc=103] Coby White (CHA) O19.5 PTS · NY@CHA [posted] · clr5/7 cush+2.9 by1=0% cliff=20% Q=0 H=0 S=0 sc=103 · L7=[20.0, 25.0, 32.0, 37.0, 11.0, 21.0, 11.0]
+
+7:00 PM ET CHI@ORL · ORL -8.5 O/U221.5 · STATUS_SCHEDULED
+  OUT: Caleb Wilson, Izaiyah Nelson, Jonathan Isaac, Noah Penda, Paolo Banchero
+  [INFO sc=0] OUT Izaiyah Nelson · out
+  [INFO sc=0] OUT Noah Penda · out
+  [INFO sc=0] OUT Jonathan Isaac · out
+  [INFO sc=0] OUT Paolo Banchero · out
+  [INFO sc=0] OUT Caleb Wilson · out
+  [CUT sc=29] OVER 221.5 · CHI@ORL (PF+PF=222.5 edge+1.0) · clr3/7 cush-1.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=29 edge+1.0
+  [C sc=278] Franz Wagner (ORL) O9.5 PTS · CHI@ORL · clr7/7 cush+17.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=278 · L7=[37.0, 26.0, 31.0, 23.0, 20.0, 16.0, 35.0]
+  [A sc=136] Buddy Hield (CHI) O9.5 PTS · CHI@ORL · clr5/7 cush+6.5 by1=14% cliff=40% Q=0 H=0 S=0 sc=136 · L7=[11.0, 17.0, 6.0, 19.0, 9.0, 17.0, 33.0]
+  [C Q sc=132] Franz Wagner (ORL) O4.5 REB · CHI@ORL · clr6/7 cush+2.8 by1=14% cliff=0% Q=1 H=0 S=0 sc=132 · L7=[7.0, 12.0, 6.0, 4.0, 9.0, 8.0, 5.0]
+  [C Q sc=128] Franz Wagner (ORL) O3.5 AST · CHI@ORL · clr7/7 cush+2.9 by1=0% cliff=0% Q=1 H=1 S=0 sc=128 · L7=[7.0, 6.0, 7.0, 6.0, 6.0, 6.0, 7.0]
+  [A sc=120] Norman Powell (CHI) O16.5 PTS · CHI@ORL [posted] · clr5/7 cush+4.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=120 · L7=[16.0, 17.0, 27.0, 24.0, 33.0, 12.0, 18.0]
+  [A sc=119] Tristan da Silva (ORL) O11.5 PTS · CHI@ORL [posted] · clr5/7 cush+3.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=119 · L7=[14.0, 23.0, 9.0, 22.0, 16.0, 18.0, 6.0]
+  [C Q sc=117] Buddy Hield (CHI) O1.5 3PT · CHI@ORL · clr7/7 cush+2.6 by1=0% cliff=40% Q=1 H=1 S=0 sc=117 · L7=[3.0, 5.0, 2.0, 5.0, 3.0, 4.0, 7.0]
+  [A sc=116] Tre Jones (CHI) O9.5 PTS · CHI@ORL · clr6/7 cush+3.8 by1=14% cliff=50% Q=0 H=0 S=0 sc=116 · L7=[10.0, 13.0, 16.0, 19.0, 10.0, 16.0, 9.0]
+  [A sc=105] Desmond Bane (ORL) O2.5 3PT · CHI@ORL · clr6/7 cush+1.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=105 · L7=[3.0, 7.0, 4.0, 1.0, 4.0, 3.0, 7.0]
+  [A sc=102] Tristan da Silva (ORL) O2.5 3PT · CHI@ORL [posted] · clr6/7 cush+1.8 by1=14% cliff=0% Q=0 H=0 S=0 sc=102 · L7=[4.0, 7.0, 3.0, 6.0, 4.0, 4.0, 2.0]
+
+7:00 PM ET IND@WSH · IND -4.5 O/U233.5 · STATUS_SCHEDULED
+  OUT: Ben Sheppard, Jamir Watkins, Johnny Furphy, Justin Champagnie, Quenton Jackson, Tristan Vukcevic
+  [INFO sc=0] OUT Tristan Vukcevic · out
+  [INFO sc=0] OUT Justin Champagnie · out
+  [INFO sc=0] OUT Jamir Watkins · out
+  [INFO sc=0] OUT Johnny Furphy · out
+  [INFO sc=0] OUT Quenton Jackson · out
+  [INFO sc=0] OUT Ben Sheppard · out
+  [CUT sc=-46] UNDER 233.5 · IND@WSH (PF+PF=226.3 edge-7.2) · clr3/7 cush-8.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=-46 edge+7.2
+  [C sc=220] Pascal Siakam (IND) O9.5 PTS · IND@WSH · clr7/7 cush+12.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=220 · L7=[22.0, 24.0, 38.0, 14.0, 11.0, 20.0, 25.0]
+  [A sc=155] Tyrese Haliburton (IND) O15.5 PTS · IND@WSH [posted] · clr5/6 cush+6.5 by1=0% cliff=33% Q=0 H=0 S=0 sc=155 · L7=[33.0, 12.0, 22.0, 24.0, 18.0, 23.0]
+  [C Q sc=139] Kelly Oubre Jr. (IND) O12.5 PTS · IND@WSH [posted] · clr6/7 cush+3.1 by1=0% cliff=10% Q=1 H=0 S=0 sc=139 · L7=[16.0, 14.0, 17.0, 19.0, 8.0, 20.0, 15.0]
+  [A sc=136] Anthony Davis (WSH) O7.5 REB · IND@WSH [posted] · clr6/7 cush+4.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=136 · L7=[16.0, 14.0, 10.0, 13.0, 7.0, 11.0, 14.0]
+  [C Q sc=127] Ivica Zubac (IND) O10.5 REB · IND@WSH [posted] · clr6/7 cush+2.1 by1=0% cliff=10% Q=1 H=0 S=0 sc=127 · L7=[12.0, 4.0, 11.0, 16.0, 16.0, 15.0, 14.0]
+  [C sc=122] Tyrese Haliburton (IND) O3.5 AST · IND@WSH · clr6/6 cush+4.5 by1=0% cliff=33% Q=0 H=1 S=0 sc=122 · L7=[4.0, 6.0, 9.0, 10.0, 7.0, 12.0]
+  [C Q sc=120] Kyshawn George (WSH) O2.5 AST · IND@WSH · clr7/7 cush+2.2 by1=0% cliff=0% Q=1 H=1 S=0 sc=120 · L7=[5.0, 7.0, 5.0, 4.0, 3.0, 4.0, 5.0]
+  [A sc=97] Kyshawn George (WSH) O15.5 PTS · IND@WSH [posted] · clr4/7 cush+3.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=97 · L7=[19.0, 28.0, 13.0, 13.0, 24.0, 24.0, 11.0]
+  [A sc=92] Anthony Davis (WSH) O24.5 PTS · IND@WSH [posted] · clr4/7 cush+2.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=92 · L7=[37.0, 19.0, 20.0, 33.0, 22.0, 36.0, 25.0]
+  [C sc=91] AJ Dybantsa (WSH) O6.5 REB · IND@WSH [posted] · clr5/7 cush+2.5 by1=29% cliff=0% Q=0 H=0 S=0 sc=91 · L7=[8.0, 14.0, 6.0, 6.0, 11.0, 8.0, 10.0]
+
+7:00 PM ET DET@PHI · PHI -4.5 O/U213.5 · STATUS_SCHEDULED
+  OUT: Ariel Hukporti, Cade Cunningham, Dean Wade, Jalen Duren, Javonte Green, Jaylen Brown, Paul Reed, Taurean Prince
+  [INFO sc=0] OUT Dean Wade · out
+  [INFO sc=0] OUT Jaylen Brown · out
+  [INFO sc=0] OUT Ariel Hukporti · out
+  [INFO sc=0] OUT Jalen Duren · out
+  [INFO sc=0] OUT Javonte Green · out
+  [INFO sc=0] OUT Paul Reed · out
+  [INFO sc=0] OUT Cade Cunningham · out
+  [INFO sc=0] OUT Taurean Prince · out
+  [CUT sc=31] OVER 213.5 · DET@PHI (PF+PF=219.0 edge+5.5) · clr4/7 cush-3.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=31 edge+5.5
+  [C sc=232] Joel Embiid (PHI) O9.5 PTS · DET@PHI · clr7/7 cush+13.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=232 · L7=[24.0, 14.0, 14.0, 26.0, 26.0, 37.0, 20.0]
+  [C sc=218] Tyrese Maxey (PHI) O9.5 PTS · DET@PHI · clr7/7 cush+12.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=218 · L7=[15.0, 26.0, 29.0, 17.0, 14.0, 30.0, 22.0]
+  [C Q sc=138] Isaiah Joe (DET) O16.5 PTS · DET@PHI [posted] · clr6/7 cush+3.4 by1=0% cliff=30% Q=1 H=0 S=0 sc=138 · L7=[21.0, 15.0, 18.0, 23.0, 22.0, 21.0, 19.0]
+  [C Q sc=137] Ausar Thompson (DET) O9.5 PTS · DET@PHI · clr6/7 cush+2.8 by1=0% cliff=0% Q=1 H=0 S=0 sc=137 · L7=[18.0, 11.0, 10.0, 11.0, 12.0, 6.0, 18.0]
+  [C sc=134] LeBron James (PHI) O17.5 PTS · DET@PHI [posted] · clr7/7 cush+5.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=134 · L7=[28.0, 20.0, 21.0, 25.0, 23.0, 21.0, 22.0]
+  [C Q sc=131] Duncan Robinson (DET) O9.5 PTS · DET@PHI · clr6/7 cush+2.6 by1=0% cliff=20% Q=1 H=0 S=0 sc=131 · L7=[10.0, 12.0, 6.0, 10.0, 13.0, 22.0, 12.0]
+  [A sc=131] Joel Embiid (PHI) O4.5 REB · DET@PHI · clr6/7 cush+4.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=131 · L7=[7.0, 11.0, 11.0, 17.0, 6.0, 5.0, 4.0]
+  [A sc=130] John Collins (DET) O9.5 PTS · DET@PHI · clr5/7 cush+5.1 by1=0% cliff=10% Q=0 H=0 S=0 sc=130 · L7=[14.0, 8.0, 33.0, 5.0, 12.0, 12.0, 18.0]
+  [C Q sc=123] VJ Edgecombe (PHI) O3.5 AST · DET@PHI [posted] · clr7/7 cush+2.5 by1=0% cliff=0% Q=1 H=1 S=0 sc=123 · L7=[6.0, 4.0, 6.0, 7.0, 7.0, 5.0, 7.0]
+  [C sc=120] LeBron James (PHI) O2.5 AST · DET@PHI · clr7/7 cush+3.8 by1=0% cliff=0% Q=0 H=1 S=0 sc=120 · L7=[4.0, 7.0, 6.0, 12.0, 3.0, 6.0, 6.0]
+
+7:30 PM ET NO@BKN · BKN -1.5 O/U231.5 · STATUS_SCHEDULED
+  OUT: Moritz Wagner, Nolan Traore
+  [INFO sc=0] OUT Moritz Wagner · out
+  [INFO sc=0] OUT Nolan Traore · out
+  [CUT sc=-69] UNDER 231.5 · NO@BKN (PF+PF=224.0 edge-7.5) · clr2/7 cush-9.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=-69 edge+7.5
+  [CUT sc=31] BKN ML (spread -1.5) W4/10 · NO@BKN · clr4/7 cush+0.1 by1=43% cliff=60% Q=0 H=0 S=0 sc=31
+  [C sc=201] Michael Porter Jr. (BKN) O9.5 PTS · NO@BKN · clr7/7 cush+10.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=201 · L7=[21.0, 35.0, 24.0, 23.0, 17.0, 12.0, 11.0]
+  [A sc=151] Jalen Green (NO) O9.5 PTS · NO@BKN · clr6/7 cush+5.8 by1=0% cliff=20% Q=0 H=0 S=0 sc=151 · L7=[19.0, 13.0, 15.0, 5.0, 16.0, 25.0, 14.0]
+  [A sc=143] Yves Missi (NO) O4.5 REB · NO@BKN · clr7/7 cush+4.2 by1=0% cliff=40% Q=0 H=0 S=0 sc=143 · L7=[5.0, 9.0, 5.0, 12.0, 8.0, 14.0, 8.0]
+  [C sc=141] Jordan Poole (NO) O9.5 PTS · NO@BKN · clr6/7 cush+7.8 by1=0% cliff=40% Q=0 H=0 S=1 sc=141 · L7=[13.0, 6.0, 10.0, 23.0, 16.0, 28.0, 25.0]
+  [C sc=135] Jeremiah Fears (NO) O9.5 PTS · NO@BKN · clr6/7 cush+6.6 by1=0% cliff=0% Q=0 H=0 S=1 sc=135 · L7=[14.0, 20.0, 21.0, 11.0, 11.0, 7.0, 29.0]
+  [A sc=131] Zion Williamson (NO) O21.5 PTS · NO@BKN [posted] · clr6/7 cush+3.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=131 · L7=[29.0, 18.0, 34.0, 25.0, 25.0, 22.0, 24.0]
+  [C Q sc=129] Michael Porter Jr. (BKN) O4.5 REB · NO@BKN · clr6/7 cush+2.1 by1=0% cliff=0% Q=1 H=0 S=0 sc=129 · L7=[6.0, 6.0, 8.0, 7.0, 2.0, 11.0, 6.0]
+  [C sc=119] Jeremiah Fears (NO) O2.5 AST · NO@BKN · clr7/7 cush+3.6 by1=0% cliff=0% Q=0 H=1 S=0 sc=119 · L7=[3.0, 10.0, 6.0, 5.0, 4.0, 11.0, 4.0]
+  [C Q sc=105] Michael Porter Jr. (BKN) O1.5 3PT · NO@BKN · clr6/7 cush+2.2 by1=0% cliff=0% Q=1 H=1 S=0 sc=105 · L7=[5.0, 6.0, 6.0, 4.0, 3.0, 2.0, 0.0]
+  [A sc=101] Day'Ron Sharpe (BKN) O4.5 REB · NO@BKN · clr5/7 cush+3.1 by1=14% cliff=10% Q=0 H=0 S=0 sc=101 · L7=[9.0, 3.0, 6.0, 12.0, 4.0, 14.0, 5.0]
+
+7:30 PM ET CLE@MIA · MIA -1.5 O/U235.5 · STATUS_SCHEDULED
+  OUT: Craig Porter Jr., Evan Mobley, Nae'Qwan Tomlin, Norchad Omier
+  [INFO sc=0] OUT Craig Porter Jr. · out
+  [INFO sc=0] OUT Evan Mobley · out
+  [INFO sc=0] OUT Norchad Omier · out
+  [INFO sc=0] OUT Nae'Qwan Tomlin · out
+  [CUT sc=-67] OVER 235.5 · CLE@MIA (PF+PF=236.0 edge+0.5) · clr3/7 cush-9.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=-67 edge+0.5
+  [B sc=60] MIA ML (spread -1.5) W8/10 · CLE@MIA · clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [C sc=287] Giannis Antetokounmpo (MIA) O9.5 PTS · CLE@MIA · clr7/7 cush+18.1 by1=0% cliff=0% Q=0 H=0 S=1 sc=287 · L7=[29.0, 27.0, 36.0, 22.0, 32.0, 27.0, 20.0]
+  [C sc=173] Bam Adebayo (MIA) O9.5 PTS · CLE@MIA · clr6/7 cush+9.9 by1=0% cliff=10% Q=0 H=0 S=1 sc=173 · L7=[20.0, 23.0, 8.0, 19.0, 25.0, 17.0, 24.0]
+  [C Q sc=146] James Harden (CLE) O4.5 AST · CLE@MIA · clr7/7 cush+2.4 by1=0% cliff=0% Q=1 H=0 S=0 sc=146 · L7=[5.0, 9.0, 9.0, 5.0, 5.0, 6.0, 9.0]
+  [A sc=132] James Harden (CLE) O18.5 PTS · CLE@MIA [posted] · clr5/7 cush+5.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=132 · L7=[12.0, 19.0, 20.0, 28.0, 21.0, 51.0, 14.0]
+  [A sc=131] Jarrett Allen (CLE) O4.5 REB · CLE@MIA · clr6/7 cush+4.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=131 · L7=[9.0, 12.0, 12.0, 11.0, 5.0, 4.0, 8.0]
+  [C Q sc=125] Donovan Mitchell (CLE) O2.5 AST · CLE@MIA · clr7/7 cush+2.6 by1=0% cliff=0% Q=1 H=1 S=0 sc=125 · L7=[8.0, 4.0, 3.0, 9.0, 4.0, 5.0, 3.0]
+  [C Q sc=121] Giannis Antetokounmpo (MIA) O2.5 AST · CLE@MIA · clr7/7 cush+2.4 by1=0% cliff=0% Q=1 H=1 S=0 sc=121 · L7=[3.0, 5.0, 4.0, 3.0, 4.0, 9.0, 6.0]
+  [A sc=88] Bam Adebayo (MIA) O7.5 REB · CLE@MIA [posted] · clr5/7 cush+1.9 by1=14% cliff=10% Q=0 H=0 S=0 sc=88 · L7=[1.0, 13.0, 10.0, 9.0, 7.0, 11.0, 15.0]
+  [A sc=84] Giannis Antetokounmpo (MIA) O12.5 REB · CLE@MIA [posted] · clr5/7 cush+1.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=84 · L7=[13.0, 9.0, 9.0, 23.0, 14.0, 14.0, 13.0]
+  [A sc=83] Donovan Mitchell (CLE) O25.5 PTS · CLE@MIA [posted] · clr5/7 cush+0.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=83 · L7=[31.0, 22.0, 27.0, 27.0, 30.0, 28.0, 20.0]
+
+8:00 PM ET TOR@MIL · TOR -6.5 O/U227.5 · STATUS_SCHEDULED
+  OUT: Kawhi Leonard, Myles Turner, RJ Barrett, Trayce Jackson-Davis
+  [INFO sc=0] OUT Myles Turner · out
+  [INFO sc=0] OUT RJ Barrett · out
+  [INFO sc=0] OUT Kawhi Leonard · out
+  [INFO sc=0] OUT Trayce Jackson-Davis · out
+  [CUT sc=14] UNDER 227.5 · TOR@MIL (PF+PF=226.5 edge-1.0) · clr2/7 cush-1.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=14 edge+1.0
+
+8:00 PM ET POR@DAL · DAL -1.5 O/U226.5 · STATUS_SCHEDULED
+  OUT: Damian Lillard, Dereck Lively II, Jrue Holiday, Sergio de Larrea, Shaedon Sharpe, Tarik Biberovic, Vit Krejci, Yang Hansen
+  [INFO sc=0] OUT Dereck Lively II · out
+  [INFO sc=0] OUT Tarik Biberovic · out
+  [INFO sc=0] OUT Sergio de Larrea · out
+  [INFO sc=0] OUT Jrue Holiday · out
+  [INFO sc=0] OUT Damian Lillard · out
+  [INFO sc=0] OUT Yang Hansen · out
+  [INFO sc=0] OUT Vit Krejci · out
+  [INFO sc=0] OUT Shaedon Sharpe · out
+  [CUT sc=10] UNDER 226.5 · POR@DAL (PF+PF=221.2 edge-5.3) · clr3/7 cush-3.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=10 edge+5.3
+  [CUT sc=33] DAL ML (spread -1.5) W5/10 · POR@DAL · clr4/7 cush+0.1 by1=43% cliff=50% Q=0 H=0 S=0 sc=33
+
+9:00 PM ET OKC@PHX · OKC -3.5 O/U220.5 · STATUS_SCHEDULED
+  OUT: Cason Wallace, Chet Holmgren, Jalen Williams, Jaylin Williams, Mark Williams, Thomas Sorber
+  [INFO sc=0] OUT Mark Williams · out
+  [INFO sc=0] OUT Jaylin Williams · out
+  [INFO sc=0] OUT Jalen Williams · out
+  [INFO sc=0] OUT Thomas Sorber · out
+  [INFO sc=0] OUT Cason Wallace · out
+  [INFO sc=0] OUT Chet Holmgren · out
+  [C sc=70] OVER 220.5 · OKC@PHX (PF+PF=226.3 edge+5.8) · clr4/7 cush+0.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=70 edge+5.8
+  [CUT sc=-34] OKC ML (spread -3.5) W3/10 · OKC@PHX · clr1/7 cush-0.4 by1=86% cliff=70% Q=0 H=0 S=0 sc=-34
+
+10:00 PM ET DEN@GS · GS -1.5 O/U231.5 · STATUS_SCHEDULED
+  OUT: Jimmy Butler III, Kristaps Porzingis, Moses Moody, Spencer Jones
+  [INFO sc=0] OUT Kristaps Porzingis · out
+  [INFO sc=0] OUT Moses Moody · out
+  [INFO sc=0] OUT Jimmy Butler III · out
+  [INFO sc=0] OUT Spencer Jones · out
+  [CUT sc=-79] UNDER 231.5 · DEN@GS (PF+PF=215.4 edge-16.1) · clr3/7 cush-11.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=-79 edge+16.1
+  [CUT sc=31] GS ML (spread -1.5) W4/10 · DEN@GS · clr4/7 cush+0.1 by1=43% cliff=60% Q=0 H=0 S=0 sc=31
+
+10:00 PM ET UTAH@LAL · LAL -6.5 O/U222.5 · STATUS_SCHEDULED
+  OUT: Jaren Jackson Jr., Josh Green, Lauri Markkanen, Luka Doncic, Svi Mykhailiuk
+  [INFO sc=0] OUT Luka Doncic · out
+  [INFO sc=0] OUT Lauri Markkanen · out
+  [INFO sc=0] OUT Svi Mykhailiuk · out
+  [INFO sc=0] OUT Jaren Jackson Jr. · out
+  [INFO sc=0] OUT Josh Green · out
+  [CUT sc=20] OVER 222.5 · UTAH@LAL (PF+PF=223.9 edge+1.4) · clr2/7 cush-0.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=20 edge+1.4
+
+10:00 PM ET MIN@SAC · MIN -9.5 O/U215.5 · STATUS_SCHEDULED
+  OUT: Ben Simmons, Donte DiVincenzo, Jaylen Clark, LaMelo Ball, Zach LaVine
+  [INFO sc=0] OUT Zach LaVine · out
+  [INFO sc=0] OUT Ben Simmons · out
+  [INFO sc=0] OUT Jaylen Clark · out
+  [INFO sc=0] OUT LaMelo Ball · out
+  [INFO sc=0] OUT Donte DiVincenzo · out
+  [C sc=131] OVER 215.5 · MIN@SAC (PF+PF=216.5 edge+1.0) · clr5/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=131 edge+1.0
+  [CUT sc=0] BAN MIN -9.5 cover — prefer ML · DEN-class cover
+
+10:30 PM ET HOU@LAC · HOU -9.5 O/U220.5 · STATUS_SCHEDULED
+  OUT: Bradley Beal, Jordan Miller, Yanic Konan Niederhauser
+  [INFO sc=0] OUT Yanic Konan Niederhauser · out
+  [INFO sc=0] OUT Bradley Beal · out
+  [INFO sc=0] OUT Jordan Miller · out
+  [C sc=119] OVER 220.5 · HOU@LAC (PF+PF=227.0 edge+6.5) · clr4/7 cush+4.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=119 edge+6.5
+  [CUT sc=0] BAN HOU -9.5 cover — prefer ML · DEN-class cover
+
+========================================================================
+NHL — dog PL + posted SOG
+========================================================================
+
+7:00 PM ET EDM@BUF · EDM -118 O/U6.5
+  [C sc=74] Jack Quinn (BUF) O2.5 SOG [posted] · clr5/7 cush+0.8 by1=14% cliff=10% Q=0 H=0 S=0 sc=74 · L7=[5.0, 0.0, 2.0, 5.0, 4.0, 4.0, 3.0]
+  [D sc=55] Zach Benson (BUF) O2.5 SOG [posted] · clr4/7 cush+0.6 by1=29% cliff=0% Q=0 H=0 S=0 sc=55 · L7=[7.0, 3.0, 2.0, 1.0, 4.0, 3.0, 2.0]
+  [C sc=116] Connor McDavid (EDM) O1.5 SOG · clr7/7 cush+1.5 by1=0% cliff=10% Q=0 H=0 S=0 sc=116 · L7=[2.0, 4.0, 5.0, 2.0, 2.0, 2.0, 4.0]
+  [C sc=99] Leon Draisaitl (EDM) O1.5 SOG · clr6/7 cush+1.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=99 · L7=[2.0, 3.0, 5.0, 4.0, 2.0, 4.0, 1.0]
+  [C sc=93] Jiri Kulich (BUF) O1.5 SOG · clr6/7 cush+1.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=93 · L7=[4.0, 1.0, 3.0, 2.0, 2.0, 5.0, 2.0]
+  [E sc=50] Mattias Ekholm (EDM) O2.5 SOG · clr4/7 cush-0.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=50 · L7=[3.0, 2.0, 3.0, 3.0, 3.0, 1.0, 1.0]
+  [E sc=47] Vasily Podkolzin (EDM) O1.5 SOG · clr5/7 cush+0.6 by1=14% cliff=10% Q=0 H=1 S=0 sc=47 · L7=[3.0, 3.0, 3.0, 1.0, 3.0, 0.0, 2.0]
+  [E sc=47] Evan Bouchard (EDM) O1.5 SOG · clr5/7 cush+0.6 by1=14% cliff=10% Q=0 H=1 S=0 sc=47 · L7=[3.0, 2.0, 0.0, 1.0, 4.0, 2.0, 3.0]
+
+7:00 PM ET ANA@MTL · MTL -162 O/U6.5
+  [C sc=74] Nick Suzuki (MTL) O2.5 SOG [posted] · clr5/7 cush+0.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=74 · L7=[3.0, 6.0, 3.0, 1.0, 3.0, 4.0, 2.0]
+  [C sc=56] Dylan Larkin (MTL) O2.5 SOG [posted] · clr4/7 cush+0.9 by1=29% cliff=10% Q=0 H=0 S=0 sc=56 · L7=[6.0, 7.0, 3.0, 0.0, 2.0, 2.0, 4.0]
+  [C sc=143] Cutter Gauthier (ANA) O1.5 SOG · clr7/7 cush+2.1 by1=0% cliff=0% Q=1 H=0 S=0 sc=143 · L7=[2.0, 2.0, 7.0, 3.0, 4.0, 5.0, 2.0]
+  [C sc=79] Noah Dobson (MTL) O1.5 SOG · clr5/7 cush+1.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=79 · L7=[4.0, 1.0, 4.0, 2.0, 4.0, 4.0, 0.0]
+  [C sc=79] Juraj Slafkovsky (MTL) O1.5 SOG · clr5/7 cush+1.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=79 · L7=[7.0, 5.0, 1.0, 2.0, 0.0, 3.0, 2.0]
+  [D sc=55] Ivan Demidov (MTL) O2.5 SOG · clr3/5 cush-0.1 by1=0% cliff=20% Q=0 H=0 S=0 sc=55 · L7=[0.0, 4.0, 4.0, 3.0, 1.0]
+
+7:00 PM ET VGK@OTT · OTT -130 O/U5.5
+  [C sc=99] Jack Eichel (VGK) O2.5 SOG [posted] · clr6/7 cush+1.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=99 · L7=[5.0, 1.0, 4.0, 4.0, 4.0, 3.0, 4.0]
+  [C sc=69] Shane Pinto (OTT) O1.5 SOG [posted] · clr6/7 cush+1.1 by1=14% cliff=0% Q=0 H=1 S=0 sc=69 · L7=[3.0, 3.0, 3.0, 2.0, 1.0, 3.0, 3.0]
+  [D sc=62] Drake Batherson (OTT) O1.5 SOG [posted] · clr6/7 cush+0.5 by1=14% cliff=0% Q=0 H=1 S=0 sc=62 · L7=[1.0, 2.0, 2.0, 3.0, 2.0, 2.0, 2.0]
+  [E sc=40] Dylan Cozens (OTT) O2.5 SOG [posted] · clr4/7 cush-0.5 by1=14% cliff=30% Q=0 H=0 S=0 sc=40 · L7=[3.0, 3.0, 2.0, 0.0, 3.0, 3.0, 0.0]
+  [E sc=45] Tomas Hertl (VGK) O1.5 SOG · clr5/7 cush+0.5 by1=14% cliff=10% Q=0 H=1 S=0 sc=45 · L7=[2.0, 2.0, 0.0, 3.0, 2.0, 4.0, 1.0]
+  [E sc=40] Tim Stutzle (OTT) O1.5 SOG · clr5/7 cush+0.2 by1=14% cliff=20% Q=0 H=1 S=0 sc=40 · L7=[3.0, 0.0, 2.0, 2.0, 2.0, 1.0, 2.0]
+
+7:00 PM ET BOS@TB · TB -155 O/U5.5
+  [E sc=46] Morgan Geekie (BOS) O1.5 SOG [posted] · clr5/7 cush+0.9 by1=29% cliff=10% Q=0 H=1 S=0 sc=46 · L7=[1.0, 3.0, 1.0, 4.0, 3.0, 2.0, 3.0]
+  [E sc=40] John Carlson (TB) O2.5 SOG [posted] · clr3/7 cush+0.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=40 · L7=[4.0, 4.0, 1.0, 1.0, 1.0, 2.0, 6.0]
+  [C sc=84] Brandon Hagel (TB) O1.5 SOG · clr5/7 cush+1.6 by1=14% cliff=10% Q=0 H=0 S=0 sc=84 · L7=[1.0, 3.0, 4.0, 6.0, 5.0, 3.0, 0.0]
+  [C sc=69] James Hagens (BOS) O2.5 SOG · clr5/7 cush-0.1 by1=0% cliff=10% Q=0 H=0 S=0 sc=69 · L7=[3.0, 3.0, 1.0, 3.0, 4.0, 3.0, 0.0]
+  [C sc=65] Jake Guentzel (TB) O1.5 SOG · clr6/7 cush+0.8 by1=14% cliff=0% Q=0 H=1 S=0 sc=65 · L7=[3.0, 3.0, 2.0, 3.0, 2.0, 2.0, 1.0]
+  [C sc=55] Nikita Kucherov (TB) O1.5 SOG · clr5/7 cush+1.1 by1=0% cliff=20% Q=0 H=1 S=0 sc=55 · L7=[0.0, 2.0, 3.0, 4.0, 0.0, 3.0, 6.0]
+  [E sc=45] Zemgus Girgensons (TB) O1.5 SOG · clr5/7 cush+0.5 by1=14% cliff=10% Q=0 H=1 S=0 sc=45 · L7=[3.0, 1.0, 2.0, 2.0, 2.0, 4.0, 0.0]
+  [E sc=43] Tanner Jeannot (BOS) O1.5 SOG · clr5/7 cush+0.5 by1=14% cliff=20% Q=0 H=1 S=0 sc=43 · L7=[4.0, 0.0, 2.0, 2.0, 3.0, 1.0, 2.0]
+
+7:00 PM ET PIT@FLA · FLA -185 O/U6.5
+  [B sc=58] PIT +1.5 vs FLA (chalk -185) · clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58 cover7/10
+  [C sc=97] Evgeni Malkin (PIT) O1.5 SOG [posted] · clr6/7 cush+1.5 by1=14% cliff=10% Q=0 H=0 S=0 sc=97 · L7=[3.0, 3.0, 2.0, 1.0, 3.0, 6.0, 3.0]
+  [C sc=58] Carter Verhaeghe (FLA) O2.5 SOG [posted] · clr4/7 cush+0.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=58 · L7=[4.0, 3.0, 0.0, 5.0, 1.0, 5.0, 1.0]
+  [E sc=49] Brady Tkachuk (FLA) O2.5 SOG [posted] · clr4/7 cush+0.4 by1=29% cliff=10% Q=0 H=0 S=0 sc=49 · L7=[4.0, 2.0, 3.0, 4.0, 5.0, 2.0, 0.0]
+  [C sc=100] Ben Kindel (PIT) O1.5 SOG · clr6/7 cush+1.6 by1=14% cliff=0% Q=0 H=0 S=0 sc=100 · L7=[1.0, 2.0, 3.0, 5.0, 2.0, 4.0, 5.0]
+  [C sc=97] Brad Marchand (FLA) O1.5 SOG · clr6/7 cush+1.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=97 · L7=[3.0, 3.0, 3.0, 1.0, 2.0, 2.0, 6.0]
+  [C sc=65] Matthew Tkachuk (FLA) O1.5 SOG · clr6/7 cush+0.5 by1=0% cliff=10% Q=0 H=1 S=0 sc=65 · L7=[3.0, 2.0, 2.0, 2.0, 0.0, 3.0, 2.0]
+  [C sc=60] Egor Chinakhov (PIT) O1.5 SOG · clr4/7 cush+1.2 by1=29% cliff=10% Q=0 H=0 S=0 sc=60 · L7=[5.0, 0.0, 4.0, 3.0, 5.0, 1.0, 1.0]
+  [E sc=44] Sam Bennett (FLA) O1.5 SOG · clr5/7 cush+0.8 by1=29% cliff=10% Q=0 H=1 S=0 sc=44 · L7=[3.0, 2.0, 2.0, 3.0, 1.0, 4.0, 1.0]
+
+7:00 PM ET CGY@NYI · NYI -175 O/U6.5
+  [C sc=56] Joel Farabee (CGY) O2.5 SOG [posted] · clr4/7 cush+0.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=56 · L7=[3.0, 4.0, 4.0, 2.0, 1.0, 5.0, 1.0]
+  [C sc=93] Matt Coronato (CGY) O1.5 SOG · clr6/7 cush+1.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=93 · L7=[3.0, 1.0, 2.0, 2.0, 4.0, 5.0, 2.0]
+  [C sc=70] Mikael Backlund (CGY) O1.5 SOG · clr6/7 cush+1.1 by1=0% cliff=20% Q=0 H=1 S=0 sc=70 · L7=[3.0, 4.0, 4.0, 0.0, 3.0, 2.0, 2.0]
+  [C sc=66] Mathew Barzal (NYI) O1.5 SOG · clr6/7 cush+0.6 by1=0% cliff=10% Q=0 H=1 S=0 sc=66 · L7=[2.0, 2.0, 0.0, 3.0, 3.0, 2.0, 3.0]
+  [E sc=50] Jonathan Huberdeau (CGY) O1.5 SOG · clr5/7 cush+0.9 by1=0% cliff=40% Q=0 H=1 S=0 sc=50 · L7=[3.0, 0.0, 0.0, 4.0, 5.0, 3.0, 2.0]
+  [E sc=47] Tony DeAngelo (NYI) O1.5 SOG · clr5/7 cush+0.8 by1=14% cliff=20% Q=0 H=1 S=0 sc=47 · L7=[3.0, 2.0, 2.0, 4.0, 1.0, 0.0, 4.0]
+  [E sc=44] Bo Horvat (NYI) O1.5 SOG · clr5/7 cush+0.8 by1=29% cliff=10% Q=0 H=1 S=0 sc=44 · L7=[3.0, 1.0, 2.0, 1.0, 3.0, 4.0, 2.0]
+
+7:00 PM ET MIN@CBJ · MIN -148 O/U5.5
+  [C sc=65] Charlie Coyle (CBJ) O1.5 SOG [posted] · clr6/7 cush+0.8 by1=14% cliff=0% Q=0 H=1 S=0 sc=65 · L7=[3.0, 2.0, 4.0, 2.0, 1.0, 2.0, 2.0]
+  [E sc=49] Joel Eriksson Ek (MIN) O2.5 SOG [posted] · clr4/7 cush+0.4 by1=29% cliff=10% Q=0 H=0 S=0 sc=49 · L7=[0.0, 2.0, 2.0, 3.0, 3.0, 5.0, 5.0]
+  [E sc=45] Brock Faber (MIN) O1.5 SOG [posted] · clr5/7 cush+0.5 by1=14% cliff=10% Q=0 H=1 S=0 sc=45 · L7=[5.0, 2.0, 2.0, 0.0, 1.0, 2.0, 2.0]
+  [D sc=53] Blake Coleman (MIN) O2.5 SOG · clr4/7 cush-0.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=53 · L7=[1.0, 0.0, 1.0, 3.0, 3.0, 4.0, 4.0]
+  [E sc=45] Valeri Nichushkin (CBJ) O2.5 SOG · clr4/7 cush-0.6 by1=0% cliff=20% Q=0 H=0 S=0 sc=45 · L7=[0.0, 3.0, 1.0, 3.0, 3.0, 3.0, 0.0]
+  [E sc=41] Kent Johnson (CBJ) O1.5 SOG · clr5/7 cush+0.4 by1=29% cliff=0% Q=0 H=1 S=0 sc=41 · L7=[1.0, 2.0, 2.0, 2.0, 1.0, 3.0, 2.0]
+  [E sc=40] Adam Fantilli (CBJ) O1.5 SOG · clr5/7 cush+0.2 by1=14% cliff=20% Q=0 H=1 S=0 sc=40 · L7=[2.0, 2.0, 3.0, 0.0, 2.0, 2.0, 1.0]
+
+7:00 PM ET CHI@WPG · WPG -230 O/U6.5
+  [B sc=14] CHI +1.5 vs WPG (chalk -230) · clr3/7 cush-0.1 by1=57% cliff=40% Q=0 H=0 S=0 sc=14 cover6/10
+  [C sc=99] Tyler Bertuzzi (CHI) O1.5 SOG [posted] · clr6/7 cush+1.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=99 · L7=[5.0, 4.0, 2.0, 2.0, 4.0, 1.0, 3.0]
+  [E sc=40] Kyle Connor (WPG) O3.5 SOG [posted] · clr3/7 cush+0.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=40 · L7=[2.0, 4.0, 2.0, 2.0, 4.0, 3.0, 9.0]
+  [C sc=98] Patrick Kane (CHI) O1.5 SOG · clr6/7 cush+1.6 by1=14% cliff=10% Q=0 H=0 S=0 sc=98 · L7=[1.0, 3.0, 7.0, 2.0, 2.0, 3.0, 4.0]
+  [C sc=97] Connor Bedard (CHI) O1.5 SOG · clr6/7 cush+1.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=97 · L7=[2.0, 3.0, 2.0, 1.0, 4.0, 4.0, 4.0]
+  [C sc=81] Morgan Barron (WPG) O1.5 SOG · clr5/7 cush+1.6 by1=29% cliff=0% Q=0 H=0 S=0 sc=81 · L7=[2.0, 1.0, 4.0, 3.0, 1.0, 6.0, 5.0]
+  [C sc=65] Mark Scheifele (WPG) O1.5 SOG · clr6/7 cush+0.5 by1=0% cliff=10% Q=0 H=1 S=0 sc=65 · L7=[2.0, 0.0, 2.0, 3.0, 3.0, 2.0, 2.0]
+
+9:00 PM ET STL@UTA · UTAH -142 O/U6.5
+  [D sc=59] Jake Neighbours (STL) O1.5 SOG [posted] · clr6/7 cush+0.4 by1=0% cliff=30% Q=0 H=1 S=0 sc=59 · L7=[2.0, 3.0, 2.0, 2.0, 2.0, 2.0, 0.0]
+  [D sc=53] Jimmy Snuggerud (STL) O2.5 SOG [posted] · clr4/7 cush+0.2 by1=14% cliff=10% Q=0 H=0 S=0 sc=53 · L7=[3.0, 1.0, 5.0, 3.0, 1.0, 2.0, 4.0]
+  [D sc=51] Dylan Guenther (UTA) O2.5 SOG [posted] · clr4/7 cush+0.1 by1=14% cliff=10% Q=0 H=0 S=0 sc=51 · L7=[1.0, 4.0, 4.0, 3.0, 1.0, 2.0, 3.0]
+  [C sc=79] Anders Lee (UTA) O1.5 SOG · clr5/7 cush+1.5 by1=29% cliff=0% Q=0 H=0 S=0 sc=79 · L7=[3.0, 1.0, 2.0, 1.0, 5.0, 4.0, 5.0]
+  [C sc=65] Nick Schmaltz (UTA) O2.5 SOG · clr5/7 cush-0.2 by1=0% cliff=20% Q=0 H=0 S=0 sc=65 · L7=[0.0, 1.0, 3.0, 3.0, 3.0, 3.0, 3.0]
+  [E sc=45] Vincent Trocheck (UTA) O1.5 SOG · clr5/7 cush+0.5 by1=14% cliff=10% Q=0 H=1 S=0 sc=45 · L7=[1.0, 0.0, 3.0, 2.0, 4.0, 2.0, 2.0]
+
+9:00 PM ET NSH@VAN · NSH -285 O/U6.5
+  [CUT sc=-36] VAN +1.5 vs NSH (chalk -285) · clr1/7 cush-0.4 by1=86% cliff=80% Q=0 H=0 S=0 sc=-36 cover2/10
+  [E sc=47] Marco Rossi (VAN) O1.5 SOG [posted] · clr5/7 cush+0.4 by1=0% cliff=20% Q=0 H=1 S=0 sc=47 · L7=[2.0, 0.0, 3.0, 0.0, 3.0, 2.0, 3.0]
+  [E sc=40] Jonathan Marchessault (NSH) O2.5 SOG [posted] · clr3/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=40 · L7=[4.0, 5.0, 1.0, 7.0, 1.0, 2.0, 0.0]
+  [C sc=104] Roman Josi (NSH) O1.5 SOG · clr6/7 cush+1.9 by1=14% cliff=0% Q=0 H=0 S=0 sc=104 · L7=[4.0, 8.0, 2.0, 2.0, 5.0, 2.0, 1.0]
+  [C sc=95] Mavrik Bourque (NSH) O1.5 SOG · clr6/7 cush+1.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=95 · L7=[4.0, 2.0, 1.0, 2.0, 3.0, 4.0, 4.0]
+  [C sc=72] Liam Ohgren (VAN) O1.5 SOG · clr6/7 cush+1.1 by1=0% cliff=10% Q=0 H=1 S=0 sc=72 · L7=[2.0, 2.0, 4.0, 0.0, 5.0, 2.0, 3.0]
+  [E sc=47] Steven Stamkos (NSH) O1.5 SOG · clr5/7 cush+0.6 by1=14% cliff=10% Q=0 H=1 S=0 sc=47 · L7=[3.0, 2.0, 1.0, 4.0, 3.0, 2.0, 0.0]
+  [E sc=45] Brock Boeser (VAN) O1.5 SOG · clr5/7 cush+0.5 by1=14% cliff=10% Q=0 H=1 S=0 sc=45 · L7=[2.0, 2.0, 3.0, 3.0, 1.0, 3.0, 0.0]
+
+9:30 PM ET WSH@SEA · WSH -180 O/U6.5
+  [B sc=58] SEA +1.5 vs WSH (chalk -180) · clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58 cover7/10
+  [C sc=97] Matty Beniers (SEA) O1.5 SOG [posted] · clr6/7 cush+1.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=97 · L7=[2.0, 2.0, 3.0, 1.0, 5.0, 2.0, 5.0]
+  [D sc=51] Cole Hutson (WSH) O2.5 SOG [posted] · clr4/7 cush+0.4 by1=29% cliff=0% Q=0 H=0 S=0 sc=51 · L7=[4.0, 1.0, 3.0, 2.0, 2.0, 4.0, 4.0]
+  [E sc=50] Ryan Leonard (WSH) O2.5 SOG [posted] · clr4/7 cush+0.6 by1=43% cliff=0% Q=0 H=0 S=0 sc=50 · L7=[2.0, 2.0, 5.0, 2.0, 3.0, 3.0, 5.0]
+  [C sc=113] Boone Jenner (WSH) O1.5 SOG · clr7/7 cush+1.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=113 · L7=[2.0, 3.0, 3.0, 2.0, 3.0, 2.0, 4.0]
+  [E sc=44] Alex Tuch (WSH) O1.5 SOG · clr5/7 cush+0.4 by1=14% cliff=10% Q=0 H=1 S=0 sc=44 · L7=[2.0, 2.0, 4.0, 0.0, 1.0, 2.0, 2.0]
+
+========================================================================
+NCAAM
+========================================================================
+
+7:00 PM ET ISU@IOWA · ISU -1.5 O/U131.5
+  [A sc=417] OVER 131.5 · ISU@IOWA (PF+PF=157.1 edge+25.6) · clr7/7 cush+23.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=417 edge+25.6
+  [C sc=57] ISU ML (spread -1.5) W6/10 · ISU@IOWA · clr5/7 cush+0.2 by1=29% cliff=33% Q=0 H=0 S=0 sc=57
+
+7:00 PM ET LBSU@ILST · ILST -14.5 O/U139.5
+  [A sc=353] OVER 139.5 · LBSU@ILST (PF+PF=155.4 edge+15.9) · clr6/7 cush+19.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=353 edge+15.9
+
+8:00 PM ET UNCA@STMN · STMN -11.5 O/U151.5
+  [A sc=269] OVER 151.5 · UNCA@STMN (PF+PF=167.4 edge+15.9) · clr6/7 cush+12.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=269 edge+15.9
+
+7:30 PM ET USM@MCN · MCN -11.5 O/U150.5
+  [C sc=251] OVER 150.5 · USM@MCN (PF+PF=162.8 edge+12.3) · clr4/7 cush+14.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=251 edge+12.3
+
+7:00 PM ET BRY@FOR · FOR -13.5 O/U139.5
+  [C sc=209] OVER 139.5 · BRY@FOR (PF+PF=145.3 edge+5.8) · clr5/7 cush+10.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=209 edge+5.8
+
+7:00 PM ET UVM@MRMK · MRMK -4.5 O/U126.5
+  [C sc=137] OVER 126.5 · UVM@MRMK (PF+PF=135.8 edge+9.3) · clr4/7 cush+5.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=137 edge+9.3
+
+8:00 PM ET LUC@HOW · LUC -1.5 O/U144.5
+  [C sc=129] OVER 144.5 · LUC@HOW (PF+PF=150.4 edge+5.9) · clr3/7 cush+6.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=129 edge+5.9
+  [CUT sc=13] LUC ML (spread -1.5) W5/10 · LUC@HOW · clr3/7 cush-0.1 by1=57% cliff=44% Q=0 H=0 S=0 sc=13
+
+9:00 PM ET CSUF@IDST · CSUF -1.5 O/U166.5
+  [C sc=122] UNDER 166.5 · CSUF@IDST (PF+PF=165.4 edge-1.1) · clr4/7 cush+5.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=122 edge+1.1
+  [C sc=56] CSUF ML (spread -1.5) W5/10 · CSUF@IDST · clr5/7 cush+0.2 by1=29% cliff=38% Q=0 H=0 S=0 sc=56
+
+10:00 PM ET SELA@CAL · CAL -20.5 O/U143.5
+  [C sc=100] OVER 143.5 · SELA@CAL (PF+PF=148.4 edge+4.9) · clr4/7 cush+2.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=100 edge+4.9
+  [CUT sc=0] BAN CAL -20.5 cover · ≥20.5
+
+4:00 PM ET LAM@PORT · LAM -1.5 O/U161.5
+  [C sc=100] OVER 161.5 · LAM@PORT (PF+PF=180.0 edge+18.5) · clr3/7 cush+3.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=100 edge+18.5
+  [C sc=57] LAM ML (spread -1.5) W6/10 · LAM@PORT · clr5/7 cush+0.2 by1=29% cliff=33% Q=0 H=0 S=0 sc=57
+
+7:00 PM ET UMES@VT · VT -34.5 O/U132.5
+  [C sc=88] OVER 132.5 · UMES@VT (PF+PF=139.6 edge+7.1) · clr4/7 cush+1.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=88 edge+7.1
+  [CUT sc=0] BAN VT -34.5 cover · ≥20.5
+
+8:00 PM ET NICH@RICE · RICE -11.5 O/U147.5
+  [C sc=80] OVER 147.5 · NICH@RICE (PF+PF=152.8 edge+5.3) · clr3/7 cush+2.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=80 edge+5.3
+
+7:00 PM ET W&M@DEL · W&M -2.5 O/U155.5
+  [C sc=65] OVER 155.5 · W&M@DEL (PF+PF=160.2 edge+4.7) · clr3/7 cush+1.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=65 edge+4.7
+  [C sc=56] W&M ML (spread -2.5) W6/10 · W&M@DEL · clr5/7 cush+0.2 by1=29% cliff=40% Q=0 H=0 S=0 sc=56
+
+7:00 PM ET MSM@COPP · MSM -1.5 O/U135.5
+  [CUT sc=29] UNDER 135.5 · MSM@COPP (PF+PF=132.5 edge-3.0) · clr2/7 cush-0.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=29 edge+3.0
+  [CUT sc=-12] MSM ML (spread -1.5) W3/10 · MSM@COPP · clr2/7 cush-0.2 by1=71% cliff=67% Q=0 H=0 S=0 sc=-12
+
+8:00 PM ET AF@APSU · APSU -7.5 O/U167.5
+  [CUT sc=-112] UNDER 167.5 · AF@APSU (PF+PF=160.3 edge-7.2) · clr2/7 cush-12.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=-112 edge+7.2
+
+========================================================================
+NFL TNF
+========================================================================
+
+8:15 PM ET MIN@NE · MIN -4.5 O/U39.5
+  [C sc=115] OVER 39.5 · MIN@NE TNF (PF+PF=44.8 edge+5.3) · clr4/7 cush+4.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=115 edge+5.3
+
+========================================================================
+TOP GLOBAL A / B / C
+========================================================================
+
+--- A ---
+  [417] OVER 131.5 · ISU@IOWA (PF+PF=157.1 edge+25.6) · clr7/7 cush+23.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=417 edge+25.6
+  [353] OVER 139.5 · LBSU@ILST (PF+PF=155.4 edge+15.9) · clr6/7 cush+19.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=353 edge+15.9
+  [269] OVER 151.5 · UNCA@STMN (PF+PF=167.4 edge+15.9) · clr6/7 cush+12.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=269 edge+15.9
+  [187] Coby White (CHA) O12.5 PTS · NY@CHA · clr5/7 cush+9.9 by1=0% cliff=20% Q=0 H=0 S=0 sc=187
+  [185] Tyrese Haliburton (IND) O12.5 PTS · IND@WSH · clr5/6 cush+9.5 by1=17% cliff=33% Q=0 H=0 S=0 sc=185
+  [175] James Harden (CLE) O14.5 PTS · CLE@MIA · clr5/7 cush+9.1 by1=14% cliff=0% Q=0 H=0 S=0 sc=175
+  [167] Tyrese Haliburton (IND) O14.5 PTS · IND@WSH · clr5/6 cush+7.5 by1=0% cliff=33% Q=0 H=0 S=0 sc=167
+  [163] Coby White (CHA) O14.5 PTS · NY@CHA · clr5/7 cush+7.9 by1=0% cliff=20% Q=0 H=0 S=0 sc=163
+  [162] Michael Porter Jr. (BKN) O12.5 PTS · NO@BKN · clr5/7 cush+7.9 by1=14% cliff=0% Q=0 H=0 S=0 sc=162
+  [156] Pascal Siakam (IND) O14.5 PTS · IND@WSH · clr5/7 cush+7.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=156
+  [156] Trey Murphy III (NO) O12.5 PTS · NO@BKN · clr5/7 cush+7.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=156
+  [156] James Harden (CLE) O16.5 PTS · CLE@MIA · clr5/7 cush+7.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=156
+  [156] Trae Young (WSH) O4.5 AST · IND@WSH · clr7/7 cush+4.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=156
+  [155] Tyrese Haliburton (IND) O15.5 PTS · IND@WSH [posted] · clr5/6 cush+6.5 by1=0% cliff=33% Q=0 H=0 S=0 sc=155
+  [154] AJ Dybantsa (WSH) O4.5 REB · IND@WSH · clr7/7 cush+4.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=154
+  [152] LeBron James (PHI) O18.5 PTS · DET@PHI · clr7/7 cush+4.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=152
+  [152] Donovan Mitchell (CLE) O20.5 PTS · CLE@MIA · clr6/7 cush+5.9 by1=14% cliff=0% Q=0 H=0 S=0 sc=152
+  [151] Jalen Green (NO) O9.5 PTS · NO@BKN · clr6/7 cush+5.8 by1=0% cliff=20% Q=0 H=0 S=0 sc=151
+  [151] Karl-Anthony Towns (NY) O7.5 REB · NY@CHA · clr7/7 cush+4.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=151
+  [150] Karl-Anthony Towns (NY) O16.5 PTS · NY@CHA · clr6/7 cush+5.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=150
+  [150] Anthony Davis (WSH) O20.5 PTS · IND@WSH · clr5/7 cush+6.9 by1=14% cliff=0% Q=0 H=0 S=0 sc=150
+  [149] Joel Embiid (PHI) O16.5 PTS · DET@PHI · clr5/7 cush+6.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=149
+  [149] Wendell Carter Jr. (ORL) O4.5 REB · CHI@ORL · clr7/7 cush+4.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=149
+  [147] VJ Edgecombe (PHI) O9.5 PTS · DET@PHI · clr6/7 cush+5.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=147
+  [147] Julius Randle (BKN) O18.5 PTS · NO@BKN · clr6/7 cush+5.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=147
+  [147] Jalen Brunson (NY) O18.5 PTS · NY@CHA · clr6/7 cush+5.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=147
+  [145] Ivica Zubac (IND) O7.5 REB · IND@WSH · clr6/7 cush+5.1 by1=0% cliff=10% Q=0 H=0 S=0 sc=145
+  [143] Desmond Bane (ORL) O14.5 PTS · CHI@ORL · clr6/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=143
+  [143] Zion Williamson (NO) O20.5 PTS · NO@BKN · clr6/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=143
+  [143] Bam Adebayo (MIA) O14.5 PTS · CLE@MIA · clr6/7 cush+4.9 by1=0% cliff=10% Q=0 H=0 S=0 sc=143
+
+--- B ---
+  [60] MIA ML (spread -1.5) W8/10 · CLE@MIA · clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  [58] PIT +1.5 vs FLA (chalk -185) · clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+  [58] SEA +1.5 vs WSH (chalk -180) · clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+  [14] CHI +1.5 vs WPG (chalk -230) · clr3/7 cush-0.1 by1=57% cliff=40% Q=0 H=0 S=0 sc=14
+
+--- C ---
+  [287] Giannis Antetokounmpo (MIA) O9.5 PTS · CLE@MIA · clr7/7 cush+18.1 by1=0% cliff=0% Q=0 H=0 S=1 sc=287
+  [285] Anthony Davis (WSH) O9.5 PTS · IND@WSH · clr7/7 cush+17.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=285
+  [278] Franz Wagner (ORL) O9.5 PTS · CHI@ORL · clr7/7 cush+17.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=278
+  [273] Donovan Mitchell (CLE) O9.5 PTS · CLE@MIA · clr7/7 cush+16.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=273
+  [259] Zion Williamson (NO) O9.5 PTS · NO@BKN · clr7/7 cush+15.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=259
+  [251] OVER 150.5 · USM@MCN (PF+PF=162.8 edge+12.3) · clr4/7 cush+14.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=251 edge+12.3
+  [251] Giannis Antetokounmpo (MIA) O12.5 PTS · CLE@MIA · clr7/7 cush+15.1 by1=0% cliff=0% Q=0 H=0 S=1 sc=251
+  [249] Anthony Davis (WSH) O12.5 PTS · IND@WSH · clr7/7 cush+14.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=249
+  [244] Julius Randle (BKN) O9.5 PTS · NO@BKN · clr7/7 cush+14.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=244
+  [242] Franz Wagner (ORL) O12.5 PTS · CHI@ORL · clr7/7 cush+14.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=242
+  [239] Jalen Brunson (NY) O9.5 PTS · NY@CHA · clr7/7 cush+14.1 by1=0% cliff=0% Q=0 H=0 S=1 sc=239
+  [239] James Harden (CLE) O9.5 PTS · CLE@MIA · clr7/7 cush+14.1 by1=0% cliff=0% Q=0 H=0 S=1 sc=239
+  [237] Donovan Mitchell (CLE) O12.5 PTS · CLE@MIA · clr7/7 cush+13.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=237
+  [232] Joel Embiid (PHI) O9.5 PTS · DET@PHI · clr7/7 cush+13.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=232
+  [230] LeBron James (PHI) O9.5 PTS · DET@PHI · clr7/7 cush+13.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=230
+  [227] Giannis Antetokounmpo (MIA) O14.5 PTS · CLE@MIA · clr7/7 cush+13.1 by1=0% cliff=0% Q=0 H=0 S=1 sc=227
+  [226] OVER 208.5 · NY@CHA (PF+PF=215.8 edge+7.3) · clr6/7 cush+10.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=226 edge+7.3
+  [225] Anthony Davis (WSH) O14.5 PTS · IND@WSH · clr7/7 cush+12.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=225
+  [223] Zion Williamson (NO) O12.5 PTS · NO@BKN · clr7/7 cush+12.8 by1=0% cliff=0% Q=0 H=0 S=1 sc=223
+  [221] Coby White (CHA) O9.5 PTS · NY@CHA · clr7/7 cush+12.9 by1=0% cliff=20% Q=0 H=0 S=1 sc=221
+  [220] Pascal Siakam (IND) O9.5 PTS · IND@WSH · clr7/7 cush+12.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=220
+  [218] Karl-Anthony Towns (NY) O9.5 PTS · NY@CHA · clr7/7 cush+12.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=218
+  [218] Franz Wagner (ORL) O14.5 PTS · CHI@ORL · clr7/7 cush+12.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=218
+  [218] Tyrese Maxey (PHI) O9.5 PTS · DET@PHI · clr7/7 cush+12.4 by1=0% cliff=0% Q=0 H=0 S=1 sc=218
+  [213] Tyrese Haliburton (IND) O9.5 PTS · IND@WSH · clr6/6 cush+12.5 by1=0% cliff=33% Q=0 H=0 S=1 sc=213
+  [213] Donovan Mitchell (CLE) O14.5 PTS · CLE@MIA · clr7/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=213
+  [209] OVER 139.5 · BRY@FOR (PF+PF=145.3 edge+5.8) · clr5/7 cush+10.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=209 edge+5.8
+  [208] Norman Powell (CHI) O9.5 PTS · CHI@ORL · clr7/7 cush+11.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=208
+  [208] Julius Randle (BKN) O12.5 PTS · NO@BKN · clr7/7 cush+11.5 by1=0% cliff=0% Q=0 H=0 S=1 sc=208
+  [203] Jalen Brunson (NY) O12.5 PTS · NY@CHA · clr7/7 cush+11.1 by1=0% cliff=0% Q=0 H=0 S=1 sc=203

@@ -1,0 +1,125 @@
+14-PICK THOROUGH STATS · 20261208 · 1:33 PM ET
+Construction note first: 14 legs ~231x = BAN under PLACE (max 3 / SOG≤2 / split families)
+
+================================================================
+NHL SOG
+================================================================
+
+Seth Jarvis O2.5 SOG · NYR@CAR
+  sheet=Seth Jarvis team=CAR id=4697396
+  L5  [3.0, 2.0, 4.0, 5.0, 4.0] · 4/5 · avg3.6
+  L7  [3.0, 2.0, 4.0, 5.0, 4.0, 3.0, 2.0] · 5/7 · avg3.3 → RISK
+  L10 [3.0, 2.0, 4.0, 5.0, 4.0, 3.0, 2.0, 1.0, 2.0, 1.0] · 5/10 · avg2.7
+  alt O1.5: L7 7/7 avg3.3 — prefer O1.5
+  miss prints ≤2.5: [2.0, 2.0]
+
+Taylor Hall O1.5 SOG · listed NYR@CAR
+  sheet=Taylor Hall team=CAR id=5428
+  L5  [4.0, 3.0, 3.0, 2.0, 0.0] · 4/5 · avg2.4
+  L7  [4.0, 3.0, 3.0, 2.0, 0.0, 4.0, 2.0] · 6/7 · avg2.6 → CLEAR6
+  L10 [4.0, 3.0, 3.0, 2.0, 0.0, 4.0, 2.0, 1.0, 3.0, 3.0] · 8/10 · avg2.5
+  miss prints ≤1.5: [0.0]
+
+Cale Makar O2.5 SOG · COL@STL
+  NO GATE SHEET — trying scoreboard roster skim N/A
+  → DATA GAP · default CUT from 14 until sheeted
+
+Morgan Geekie O1.5 SOG · BOS@FLA
+  sheet=Morgan Geekie team=BOS id=4268466
+  L5  [3.0, 1.0, 4.0, 3.0, 2.0] · 4/5 · avg2.6
+  L7  [3.0, 1.0, 4.0, 3.0, 2.0, 3.0, 2.0] · 6/7 · avg2.6 → CLEAR6
+  L10 [3.0, 1.0, 4.0, 3.0, 2.0, 3.0, 2.0, 3.0, 0.0, 0.0] · 7/10 · avg2.1
+  miss prints ≤1.5: [1.0]
+
+Leon Draisaitl O2.5 SOG · EDM@MIN
+  sheet=Leon Draisaitl team=EDM id=3114727
+  L5  [3.0, 5.0, 4.0, 2.0, 4.0] · 4/5 · avg3.6
+  L7  [3.0, 5.0, 4.0, 2.0, 4.0, 1.0, 2.0] · 4/7 · avg3.0 → CUT
+  L10 [3.0, 5.0, 4.0, 2.0, 4.0, 1.0, 2.0, 4.0, 5.0, 2.0] · 6/10 · avg3.2
+  alt O1.5: L7 6/7 avg3.0 — prefer O1.5
+  miss prints ≤2.5: [2.0, 1.0, 2.0]
+
+Cale Makar — fetch recent via COL schedule boxes
+  ESPN scrape empty → treat as DATA GAP / no spine
+
+================================================================
+NBA PTS
+================================================================
+
+Neemias Queta O9.5 PTS · BOS@ATL
+  sheet=Neemias Queta team=BOS id=4397424
+  L5  [10.0, 12.0, 12.0, 12.0, 11.0] · 5/5 avg11.4
+  L7  [10.0, 12.0, 12.0, 12.0, 11.0, 21.0, 6.0] · 6/7 avg12.0 min25 cliff<22:3 → CLEAR6
+  L10 [10.0, 12.0, 12.0, 12.0, 11.0, 21.0, 6.0, 15.0, 17.0, 8.0] · 8/10 avg12.4
+  miss prints ≤9.5: [6.0]
+
+Sam Hauser O5.5 PTS · BOS@ATL
+  sheet=Sam Hauser team=BOS id=4065804
+  L5  [2.0, 9.0, 6.0, 8.0, 8.0] · 4/5 avg6.6
+  L7  [2.0, 9.0, 6.0, 8.0, 8.0, 4.0, 3.0] · 4/7 avg5.7 min21 cliff<22:3 → CUT
+  L10 [2.0, 9.0, 6.0, 8.0, 8.0, 4.0, 3.0, 14.0, 9.0, 12.0] · 7/10 avg7.5
+  miss prints ≤5.5: [2.0, 4.0, 3.0]
+
+Taylor Hendricks O7.5 PTS · listed SA@MEM — verify team
+  sheet=Taylor Hendricks team=MEM id=4684806
+  L5  [8.0, 12.0, 13.0, 14.0, 7.0] · 4/5 avg10.8
+  L7  [8.0, 12.0, 13.0, 14.0, 7.0, 5.0, 3.0] · 4/7 avg8.9 min22 cliff<22:2 → CUT
+  L10 [8.0, 12.0, 13.0, 14.0, 7.0, 5.0, 3.0, 5.0, 11.0, 18.0] · 6/10 avg9.6
+  miss prints ≤7.5: [7.0, 5.0, 3.0]
+
+================================================================
+NFL ANYTIME TD O0.5 (Sunday — not tonight)
+================================================================
+
+Saquon Barkley O0.5 ATD · PHI · Sunday
+  last 10 games TD counts [2, 0, 1, 1, 1, 1, 0, 0, 0, 0] · scored 5/10 · avg0.60
+  → RISK coin (5/10) — CUT from multi
+
+Bucky Irving O0.5 ATD · TB · Sunday
+  last 10 games TD counts [1, 2, 1, 2, 1, 2, 0, 2, 0, 0] · scored 7/10 · avg1.10
+  → RISK-KEEP as Sunday single (7/10) — NOT on tonight 14
+
+Blake Corum O0.5 ATD · LAR · Sunday
+  last 10 games TD counts [0, 1, 1, 1, 1, 1, 1, 1, 0, 0] · scored 7/10 · avg0.70
+  → RISK-KEEP as Sunday single (7/10) — NOT on tonight 14
+
+Christian McCaffrey O0.5 ATD · SF · Sunday
+  last 10 games TD counts [1, 1, 1, 3, 2, 1, 2, 1, 1, 1] · scored 10/10 · avg1.40
+  → RISK-KEEP as Sunday single (10/10) — NOT on tonight 14
+
+James Cook O0.5 ATD · BUF · Sunday
+  last 10 games TD counts [1, 1, 1, 1, 1, 1, 1, 2, 1, 1] · scored 10/10 · avg1.10
+  → RISK-KEEP as Sunday single (10/10) — NOT on tonight 14
+
+================================================================
+SOCCER / KEEPER
+================================================================
+
+Dennis Seimen O2.5 Saves · Lille vs Stuttgart · WEDNESDAY
+  Not on today's slate · future leg · no tonight settle
+  Goalie SF / saves = banned family on PRIMARY (HARD_RULES)
+  → CUT from tonight ticket
+
+################################################################
+LEG-BY-LEG VERDICT
+################################################################
+  1 Seth Jarvis O2.5 SOG: CUT climb — O1.5 was the floor; O2.5 misses 2s
+  2 Taylor Hall O1.5 SOG: RISK — check L7; SOG add only
+  3 Cale Makar O2.5 SOG: grade above — often climb
+  4 Saquon ATD: Sunday RISK — not tonight
+  5 Bucky ATD: Sunday — role TD not floor
+  6 Blake Corum ATD: CUT — CMC game script / committee
+  7 Queta O9.5 PTS: RISK6 — one 6 kill; min cliff
+  8 Hauser O5.5 PTS: CUT 4/7
+  9 Geekie O1.5 SOG: RISK6 — SOG2 only
+  10 Draisaitl O2.5 SOG: CUT 4/7
+  11 Hendricks O7.5 PTS: CUT 4/7 + team/role risk
+  12 Seimen O2.5 Saves: CUT — Wed + goalie saves ban
+  13 CMC ATD: Sunday BEST of ATD group — still not tonight 14
+  14 James Cook ATD: Sunday RISK
+
+KEEP FROM THIS LIST IF FORCED (max 2 SOG + 0 NBA soft + 0 Sunday on tonight):
+  · none as A PRIMARY · at most Geekie O1.5 OR Hall O1.5 as SOG2 alone
+  · Queta only if you insist NBA longshot — not with Hauser
+
+REBUILD TONIGHT: soccer 4-pick + NBA overs/Wemby/JJ CASH3
