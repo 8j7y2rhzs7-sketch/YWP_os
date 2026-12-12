@@ -94,3 +94,14 @@ Opponent D + pace + who carries the total + own-game totals vs number
 
 === CUT ===
   · UNDER 144.5 UAPB@EIU (posted market 141.5)
+
+=== USER SLIP WEED — 4 NCAAM overs (UDX) — ~10:55 AM ET ===
+1. SBU@TEM O141.5 — KEEP (better than our 143.5; edge +20; TEM pace/soft D)
+2. ETSU@JXST O133.5 — KEEP (better than 134.5; edge +13.2; L7 7/7)
+3. IDHO@SDST O141.5 — KEEP-lean / weakest (better than 145.5; IDHO L5 135/130 + pair 133)
+4. MIZ@NEB O148.5 — KEEP (better than 150.5; edge +23.8; both real scorers)
+
+SLIP: CUT as 4-leg (max 3 hard rule)
+CASH3: SBU@TEM O141.5 · MIZ@NEB O148.5 · ETSU@JXST O133.5
+ALT3:  SBU@TEM O141.5 · MIZ@NEB O148.5 · IDHO@SDST O141.5
+DROP:  IDHO first (cold L5 + 133 pair) OR ETSU if you want more juice/scorer identity
