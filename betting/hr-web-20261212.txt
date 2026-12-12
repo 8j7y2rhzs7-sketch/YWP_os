@@ -1,0 +1,55 @@
+HARD ROCK board (web mirrors) — 2026-12-12
+NO API KEY. Sources: agentbets (HR game lines) + dynatyze (props citing Hard Rock).
+Verify before bet — mirrors lag. Soft alts / SGP / live = screenshot only.
+
+=== HR GAME LINES (confirmed hardrockbet) ===
+
+-- NBA --
+  Milwaukee Bucks @ Memphis Grizzlies | Dec 12, 5:10 PM EST | ML +300/★ | spr -375 | tot -8.5 (-105)
+
+-- NCAAB --
+  Georgia Tech Yellow Jackets @ Florida Gators | Dec 12, 12:00 PM EST | ML —/— | spr -24.5 (-115) | tot 156.5 (-110 / -110)
+  Old Dominion Monarchs @ George Mason Patriots | Dec 12, 12:30 PM EST | ML +450/-650 | spr ★ | tot -10.5 (-110)
+
+-- NCAAF --
+  Army Black Knights @ Navy Midshipmen | Dec 12, 3:00 PM EST | ML +125/-155 | spr -2.5 (-130) | tot 39.5 (-110 / -110)
+  Kennesaw State Owls @ Tulsa Golden Hurricane | Dec 15, 5:30 PM EST | ML +220/-275 | spr -6.5 (-115) | tot 52.5 (-110 / -110)
+  North Texas Mean Green @ Buffalo Bulls | Dec 15, 9:00 PM EST | ML -450/+325 | spr +11.5 (-110) | tot 57.5 (-115 / -105)
+  South Alabama Jaguars @ Fresno State Bulldogs | Dec 16, 7:30 PM EST | ML +170/-210 | spr -5.5 (+100) | tot 55.5 (-110 / -110)
+  UConn Huskies @ Florida Atlantic Owls | Dec 18, 11:00 AM EST | ML -150/+120 | spr +2.5 (+100) | tot 65.5 (-110 / -110)
+  Cincinnati Bearcats @ Alabama Crimson Tide | Dec 18, 2:30 PM EST | ML +375/-525 | spr -13.5 (-110) | tot 54.5 (-110 / -110)
+  Indiana Hoosiers @ BYU Cougars | Dec 18, 8:00 PM EST | ML +100/-125 | spr -1.5 (-110) | tot 43.5 (-110 / -110)
+  Iowa Hawkeyes @ Tennessee Volunteers | Dec 19, 12:00 PM EST | ML +170/-220 | spr -3.5 (-120) | tot 36.5 (-110 / -110)
+  Boise State Broncos @ Texas Longhorns | Dec 19, 3:30 PM EST | ML +900/-2000 | spr -20.5 (-110) | tot 51.5 (-110 / -105)
+  Texas Tech Red Raiders @ Miami Hurricanes | Dec 19, 7:30 PM EST | ML +230/-300 | spr -6.5 (-120) | tot 64.5 (-105 / -110)
+  Appalachian State Mountaineers @ Middle Tennessee Blue Raiders | Dec 21, 11:00 AM EST | ML -180/+145 | spr +3.5 (-110) | tot 52.5 (-110 / -110)
+  Western Michigan Broncos @ Texas State Bobcats | Dec 21, 2:30 PM EST | ML +325/-450 | spr -10.5 (-120) | tot 55.5 (-110 / -110)
+  Delaware Blue Hens @ Miami (OH) RedHawks | Dec 22, 1:30 PM EST | ML -145/+115 | spr +2.5 (-105) | tot 55.5 (-110 / -110)
+  Toledo Rockets @ Georgia Southern Eagles | Dec 22, 5:00 PM EST | ML +230/-300 | spr -7.5 (-110) | tot 51.5 (+100 / -120)
+  Arizona State Sun Devils @ Washington Huskies | Dec 22, 8:30 PM EST | ML +150/-185 | spr ★ | tot -4.5 (-105)
+
+-- NFL --
+  Atlanta Falcons @ Cleveland Browns | Dec 13, 1:00 PM EST | ML +150/-180 | spr -3 (-120) | tot 35.5 (-110 / -110)
+  Tampa Bay Buccaneers @ Baltimore Ravens | Dec 13, 1:00 PM EST | ML +115/-135 | spr -2.5 (-110) | tot 43 (-110 / -110)
+  New Orleans Saints @ Carolina Panthers | Dec 13, 1:00 PM EST | ML +210/-260 | spr -5.5 (-115) | tot 45.5 (-110 / -110)
+  Chicago Bears @ Miami Dolphins | Dec 13, 1:00 PM EST | ML -2000/+1000 | spr +15.5 (-110) | tot 40.5 (-115 / -105)
+  Kansas City Chiefs @ Cincinnati Bengals | Dec 13, 1:00 PM EST | ML -145/+125 | spr +2.5 (-105) | tot 47.5 (-110 / -110)
+  Denver Broncos @ New York Jets | Dec 13, 1:00 PM EST | ML -165/+140 | spr +3 (-110) | tot 43 (-115 / -105)
+  Tennessee Titans @ Detroit Lions | Dec 13, 1:00 PM EST | ML +400/-575 | spr -9.5 (-110) | tot 53.5 (-115 / -105)
+  Houston Texans @ Washington Commanders | Dec 13, 1:00 PM EST | ML -160/★ | spr +135 | tot +3 (-115)
+
+-- NHL --
+  New Jersey Devils @ Boston Bruins | Dec 12, 1:10 PM EST | ML -160/+135 | spr +1.5 (-185) | tot 6.5 (+100 / -120)
+  Montréal Canadiens @ Columbus Blue Jackets | Dec 12, 1:10 PM EST | ML -120/+100 | spr +1.5 (-250) | tot 5.5 (-145 / +115)
+  Winnipeg Jets @ Minnesota Wild | Dec 12, 3:40 PM EST | ML +165/-200 | spr -1.5 (+115) | tot 6.5 (+100 / -120)
+  Pittsburgh Penguins @ Tampa Bay Lightning | Dec 12, 3:40 PM EST | ML +120/-140 | spr -1.5 (+160) | tot 6.5 (+100 / -120)
+  Anaheim Ducks @ Buffalo Sabres | Dec 12, 7:10 PM EST | ML +105/-125 | spr -1.5 (+160) | tot 6.5 (-145 / +115)
+  Utah Mammoth @ Chicago Blackhawks | Dec 12, 7:10 PM EST | ML -200/★ | spr +165 | tot +1.5 (-145)
+
+=== HR-CITED PLAYER PROPS (dynatyze best-price = Hard Rock) ===
+  Stephen Curry Points 25.5 · HR under -105 Hard Rock Bet · GSW @ CLE
+  Evan Mobley Points 13.5 · HR under -105 Hard Rock Bet · GSW @ CLE
+
+=== PROPS ON OTHER BOOKS ONLY (NOT HR-confirmed — do not bet as HR) ===
+  38 props mirrored without Hard Rock as best price.
+  Use for research; HR number needs app/API/screenshot.

@@ -1,11 +1,8 @@
 SATURDAY CLEAN — 20261212
-Gate PASS 780/780 · both-side O/U · max 3
-
-A: MID TT O0.5 + STK TT O0.5 (+ FCA)
-A: UNDER 233.5 GS@CLE alone
-B: WPG +1.5 vs MIN
-C SOG2: Gauthier O1.5 + Gritsyuk O1.5
-C: da Silva O10.5 PTS · Allen O9.5 PTS (singles)
-ALT A totals: U228.5 ATL@POR · U236.5 DEN@UTAH
-
-BAN: same-game dual PRIMARY · fat tickets · CHI/DET/VAN +1.5 · SOG as A · edge<+8 as A
+A SOCCER: BAR TT O0.5 · WHU TT O0.5 · SOU TT O0.5 · MNC TT O0.5 · FCA TT O0.5
+A NBA: James Harden (CLE) O18.5 PTS · Coby White (CHA) O19.5 PTS · LeBron James (PHI) O17.5 PTS · Bones Hyland (MIN) O13.5 PTS · Tristan da Silva (ORL) O10.5 PTS
+B NHL PL: WPG +1.5 · STL +1.5 · DET +1.5
+C SOG2: Connor Brown (NJ) O1.5 SOG [posted] · Evgeni Malkin (PIT) O1.5 SOG [posted]
+C QUETA: Cedric Coward (MEM) U6.5 AST · Grayson Allen (CHA) O9.5 PTS · Grayson Allen (CHA) U16.5 PTS
+T1: OVER 153.5 · MIA@TEX (PF+PF=181.7 edge+28.2) + Cedric Coward (MEM) U6.5 AST · MIL@MEM + Grayson Allen (CHA) O9.5 PTS · CHA@WSH
+BAN: fat tickets · blank TT · O1.5 as A · ≥20.5 cover

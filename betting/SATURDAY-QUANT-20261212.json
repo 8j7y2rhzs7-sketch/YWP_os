@@ -1,14 +1,14 @@
 {
   "stamp": "20261212",
-  "generated_et": "3:11 AM ET",
-  "n_scored": 3423,
+  "generated_et": "12:55 PM ET",
+  "n_scored": 3411,
   "tiers": {
-    "A": 421,
-    "B": 17,
-    "C": 1939,
-    "D": 203,
-    "E": 208,
-    "CUT": 635
+    "A": 414,
+    "B": 16,
+    "C": 1938,
+    "D": 205,
+    "E": 205,
+    "CUT": 633
   },
   "tickets": [
     {
@@ -79,70 +79,68 @@
     },
     {
       "legs": [
-        "OVER 146.5 \u00b7 MINN@SMU (PF+PF=164.1 edge+17.6)",
-        "Pavel Buchnevich (STL) U3.5 SOG",
+        "OVER 144.5 \u00b7 MINN@SMU (PF+PF=164.1 edge+19.6)",
+        "James Harden (CLE) O18.5 PTS \u00b7 GS@CLE [posted]",
+        "Coby White (CHA) O19.5 PTS \u00b7 CHA@WSH [posted]"
+      ],
+      "tiers": [
+        "A",
+        "A",
+        "A"
+      ],
+      "scores": [
+        296.43,
+        156.86,
+        136.0
+      ],
+      "risk": {
+        "legs": 3,
+        "fat": false,
+        "by1_mean": 0.048,
+        "hook_n": 0,
+        "queta_n": 0,
+        "joint_clear_proxy": 0.487,
+        "kelly_u": 1.07,
+        "ok": true,
+        "ban_reason": ""
+      },
+      "bucket": "A",
+      "families": [
+        "ncaam_ou",
+        "ncaam_prop"
+      ]
+    },
+    {
+      "legs": [
+        "UNDER 236.5 \u00b7 DEN@UTAH (PF+PF=226.5 edge-10.0)",
+        "LeBron James (PHI) O17.5 PTS \u00b7 ORL@PHI [posted]",
         "Bones Hyland (MIN) O13.5 PTS \u00b7 MIN@PHX [posted]"
       ],
       "tiers": [
         "A",
-        "C",
+        "A",
         "A"
       ],
       "scores": [
-        277.43,
-        147.14,
+        263.86,
+        132.86,
         131.71
       ],
       "risk": {
         "legs": 3,
         "fat": false,
-        "by1_mean": 0.0,
+        "by1_mean": 0.048,
         "hook_n": 0,
-        "queta_n": 1,
-        "joint_clear_proxy": 0.612,
-        "kelly_u": 1.35,
+        "queta_n": 0,
+        "joint_clear_proxy": 0.487,
+        "kelly_u": 1.07,
         "ok": true,
         "ban_reason": ""
       },
       "bucket": "A",
       "families": [
         "ncaam_ou",
-        "ncaam_prop",
-        "nhl_sog"
-      ]
-    },
-    {
-      "legs": [
-        "UNDER 228.5 \u00b7 ATL@POR (PF+PF=218.7 edge-9.8)",
-        "Brett Howden (VGK) U3.5 SOG",
-        "Tristan da Silva (ORL) O10.5 PTS \u00b7 ORL@PHI [posted]"
-      ],
-      "tiers": [
-        "A",
-        "C",
-        "A"
-      ],
-      "scores": [
-        265.03,
-        146.86,
-        128.86
-      ],
-      "risk": {
-        "legs": 3,
-        "fat": false,
-        "by1_mean": 0.0,
-        "hook_n": 0,
-        "queta_n": 1,
-        "joint_clear_proxy": 0.51,
-        "kelly_u": 1.12,
-        "ok": true,
-        "ban_reason": ""
-      },
-      "bucket": "A",
-      "families": [
-        "ncaam_ou",
-        "ncaam_prop",
-        "nhl_sog"
+        "ncaam_prop"
       ]
     },
     {
@@ -179,39 +177,6 @@
     },
     {
       "legs": [
-        "Kailer Yamamoto (UTA) U3.5 SOG",
-        "James Harden (CLE) O19.5 PTS \u00b7 GS@CLE [posted]",
-        "Kyshawn George (WSH) O15.5 PTS \u00b7 CHA@WSH [posted]"
-      ],
-      "tiers": [
-        "C",
-        "A",
-        "A"
-      ],
-      "scores": [
-        146.86,
-        125.57,
-        122.0
-      ],
-      "risk": {
-        "legs": 3,
-        "fat": false,
-        "by1_mean": 0.048,
-        "hook_n": 0,
-        "queta_n": 1,
-        "joint_clear_proxy": 0.473,
-        "kelly_u": 1.04,
-        "ok": true,
-        "ban_reason": ""
-      },
-      "bucket": "C",
-      "families": [
-        "ncaam_prop",
-        "nhl_sog"
-      ]
-    },
-    {
-      "legs": [
         "MNC TT O0.5 \u00b7 EPL CHE@MNC 12:30 PM ET",
         "FCA TT O0.5 \u00b7 Bundesliga FCA@DOR 9:30 AM ET",
         "MID TT O0.5 \u00b7 CHAMP MID@PNE 7:30 AM ET"
@@ -244,9 +209,9 @@
     },
     {
       "legs": [
-        "Stephen Curry (GS) O24.5 PTS \u00b7 GS@CLE [posted]",
-        "Karl-Anthony Towns (NY) O19.5 PTS \u00b7 NY@MIA [posted]",
-        "WPG +1.5 vs MIN (chalk -198)"
+        "Tristan da Silva (ORL) O10.5 PTS \u00b7 ORL@PHI [posted]",
+        "Kyshawn George (WSH) O15.5 PTS \u00b7 CHA@WSH [posted]",
+        "WPG +1.5 vs MIN (chalk -205)"
       ],
       "tiers": [
         "A",
@@ -254,18 +219,18 @@
         "B"
       ],
       "scores": [
-        119.71,
-        113.57,
+        128.86,
+        122.0,
         106.0
       ],
       "risk": {
         "legs": 3,
         "fat": false,
-        "by1_mean": 0.048,
+        "by1_mean": 0.0,
         "hook_n": 0,
         "queta_n": 0,
-        "joint_clear_proxy": 0.473,
-        "kelly_u": 1.04,
+        "joint_clear_proxy": 0.51,
+        "kelly_u": 1.12,
         "ok": true,
         "ban_reason": ""
       },
@@ -273,6 +238,39 @@
       "families": [
         "ncaam_prop",
         "nhl_pl"
+      ]
+    },
+    {
+      "legs": [
+        "Connor Brown (NJ) O1.5 SOG [posted]",
+        "STL +1.5 vs DAL (chalk -192)",
+        "DET +1.5 vs FLA (chalk -205)"
+      ],
+      "tiers": [
+        "C",
+        "B",
+        "C"
+      ],
+      "scores": [
+        101.71,
+        60.0,
+        12.0
+      ],
+      "risk": {
+        "legs": 3,
+        "fat": false,
+        "by1_mean": 0.286,
+        "hook_n": 0,
+        "queta_n": 0,
+        "joint_clear_proxy": 0.161,
+        "kelly_u": 0.35,
+        "ok": true,
+        "ban_reason": ""
+      },
+      "bucket": "C",
+      "families": [
+        "nhl_pl",
+        "nhl_sog"
       ]
     }
   ],
@@ -305,46 +303,20 @@
         "edge": 28.19999999999999
       },
       {
-        "pick": "UNDER 144.5 \u00b7 UAPB@EIU (PF+PF=124.6 edge-19.9)",
-        "market": "UNDER",
-        "line": 144.5,
-        "score": 406.86,
-        "clear7": 1.0,
-        "cush": 23.07,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=U clr7/7 cush+23.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=407 edge+19.9",
-        "vals_l7": [
-          96.0,
-          121.0,
-          133.0,
-          129.0,
-          122.0,
-          113.0,
-          136.0
-        ],
-        "edge": 19.900000000000006
-      },
-      {
-        "pick": "OVER 143.5 \u00b7 SBU@TEM (PF+PF=161.5 edge+18.0)",
+        "pick": "OVER 141.5 \u00b7 SBU@TEM (PF+PF=161.5 edge+20.0)",
         "market": "OVER",
-        "line": 143.5,
-        "score": 392.57,
+        "line": 141.5,
+        "score": 411.57,
         "clear7": 0.857,
-        "cush": 23.07,
-        "by1": 0.0,
+        "cush": 25.07,
+        "by1": 0.143,
         "cliff": 0.0,
         "queta": false,
         "smash": false,
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr6/7 cush+23.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=393 edge+18.0",
+        "why": "side=O clr6/7 cush+25.1 by1=14% cliff=0% Q=0 H=0 S=0 sc=412 edge+20.0",
         "vals_l7": [
           165.0,
           163.0,
@@ -354,7 +326,33 @@
           165.0,
           232.0
         ],
-        "edge": 18.0
+        "edge": 20.0
+      },
+      {
+        "pick": "OVER 139.5 \u00b7 HALL@RUTG (PF+PF=159.6 edge+20.1)",
+        "market": "OVER",
+        "line": 139.5,
+        "score": 375.43,
+        "clear7": 0.857,
+        "cush": 21.64,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr6/7 cush+21.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=375 edge+20.1",
+        "vals_l7": [
+          148.0,
+          147.0,
+          187.0,
+          162.0,
+          198.0,
+          133.0,
+          153.0
+        ],
+        "edge": 20.111111111111114
       },
       {
         "pick": "OVER 134.5 \u00b7 ETSU@JXST (PF+PF=146.7 edge+12.2)",
@@ -383,38 +381,12 @@
         "edge": 12.199999999999989
       },
       {
-        "pick": "OVER 136.5 \u00b7 GW@BC (PF+PF=154.5 edge+18.0)",
-        "market": "OVER",
-        "line": 136.5,
-        "score": 370.86,
-        "clear7": 1.0,
-        "cush": 20.07,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=O clr7/7 cush+20.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=371 edge+18.0",
-        "vals_l7": [
-          168.0,
-          155.0,
-          153.0,
-          150.0,
-          139.0,
-          163.0,
-          168.0
-        ],
-        "edge": 18.0
-      },
-      {
-        "pick": "OVER 140.5 \u00b7 HALL@RUTG (PF+PF=159.6 edge+19.1)",
-        "market": "OVER",
+        "pick": "UNDER 140.5 \u00b7 UAPB@EIU (PF+PF=124.6 edge-15.9)",
+        "market": "UNDER",
         "line": 140.5,
-        "score": 363.43,
-        "clear7": 0.857,
-        "cush": 20.64,
+        "score": 358.86,
+        "clear7": 1.0,
+        "cush": 19.07,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -422,25 +394,25 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr6/7 cush+20.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=363 edge+19.1",
+        "why": "side=U clr7/7 cush+19.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=359 edge+15.9",
         "vals_l7": [
-          148.0,
-          147.0,
-          187.0,
-          162.0,
-          198.0,
+          96.0,
+          121.0,
           133.0,
-          153.0
+          129.0,
+          122.0,
+          113.0,
+          136.0
         ],
-        "edge": 19.111111111111114
+        "edge": 15.900000000000006
       },
       {
-        "pick": "OVER 126.5 \u00b7 ODU@GMU (PF+PF=146.6 edge+20.1)",
+        "pick": "OVER 149.5 \u00b7 MIZ@NEB (PF+PF=172.3 edge+22.8)",
         "market": "OVER",
-        "line": 126.5,
-        "score": 322.29,
+        "line": 149.5,
+        "score": 318.86,
         "clear7": 0.857,
-        "cush": 17.21,
+        "cush": 16.93,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -448,33 +420,7 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr6/7 cush+17.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=322 edge+20.1",
-        "vals_l7": [
-          132.0,
-          163.0,
-          138.0,
-          164.0,
-          136.0,
-          114.0,
-          159.0
-        ],
-        "edge": 20.099999999999994
-      },
-      {
-        "pick": "OVER 150.5 \u00b7 MIZ@NEB (PF+PF=172.3 edge+21.8)",
-        "market": "OVER",
-        "line": 150.5,
-        "score": 306.86,
-        "clear7": 0.857,
-        "cush": 15.93,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=O clr6/7 cush+15.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=307 edge+21.8",
+        "why": "side=O clr6/7 cush+16.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=319 edge+22.8",
         "vals_l7": [
           171.0,
           175.0,
@@ -484,7 +430,33 @@
           139.0,
           162.0
         ],
-        "edge": 21.80000000000001
+        "edge": 22.80000000000001
+      },
+      {
+        "pick": "OVER 144.5 \u00b7 IDHO@SDST (PF+PF=160.0 edge+15.5)",
+        "market": "OVER",
+        "line": 144.5,
+        "score": 315.43,
+        "clear7": 0.857,
+        "cush": 16.64,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr6/7 cush+16.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=315 edge+15.5",
+        "vals_l7": [
+          181.0,
+          155.0,
+          183.0,
+          133.0,
+          153.0,
+          146.0,
+          177.0
+        ],
+        "edge": 15.5
       },
       {
         "pick": "OVER 141.5 \u00b7 LAS@STBK (PF+PF=155.5 edge+14.0)",
@@ -513,12 +485,12 @@
         "edge": 14.0
       },
       {
-        "pick": "OVER 145.5 \u00b7 IDHO@SDST (PF+PF=160.0 edge+14.5)",
+        "pick": "OVER 149.5 \u00b7 SAM@PRES (PF+PF=163.9 edge+14.4)",
         "market": "OVER",
-        "line": 145.5,
-        "score": 303.43,
-        "clear7": 0.857,
-        "cush": 15.64,
+        "line": 149.5,
+        "score": 306.57,
+        "clear7": 0.714,
+        "cush": 17.93,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -526,17 +498,17 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr6/7 cush+15.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=303 edge+14.5",
+        "why": "side=O clr5/7 cush+17.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=307 edge+14.4",
         "vals_l7": [
-          181.0,
-          155.0,
-          183.0,
-          133.0,
-          153.0,
-          146.0,
-          177.0
+          154.0,
+          143.0,
+          203.0,
+          166.0,
+          178.0,
+          145.0,
+          183.0
         ],
-        "edge": 14.5
+        "edge": 14.377777777777766
       },
       {
         "pick": "UNDER 233.5 \u00b7 GS@CLE (PF+PF=219.5 edge-14.0)",
@@ -591,30 +563,30 @@
         "edge": 20.388888888888886
       },
       {
-        "pick": "OVER 139.5 \u00b7 SFA@LT (PF+PF=155.1 edge+15.6)",
+        "pick": "OVER 144.5 \u00b7 MINN@SMU (PF+PF=164.1 edge+19.6)",
         "market": "OVER",
-        "line": 139.5,
-        "score": 293.71,
-        "clear7": 1.0,
-        "cush": 13.64,
-        "by1": 0.0,
+        "line": 144.5,
+        "score": 296.43,
+        "clear7": 0.714,
+        "cush": 17.5,
+        "by1": 0.143,
         "cliff": 0.0,
         "queta": false,
         "smash": false,
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr7/7 cush+13.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=294 edge+15.6",
+        "why": "side=O clr5/7 cush+17.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=296 edge+19.6",
         "vals_l7": [
-          146.0,
-          160.0,
-          155.0,
-          147.0,
-          146.0,
-          147.0,
-          171.0
+          167.0,
+          200.0,
+          144.0,
+          163.0,
+          152.0,
+          128.0,
+          180.0
         ],
-        "edge": 15.599999999999994
+        "edge": 19.600000000000023
       },
       {
         "pick": "OVER 134.5 \u00b7 YALE@UCSB (PF+PF=153.8 edge+19.3)",
@@ -643,12 +615,12 @@
         "edge": 19.26666666666665
       },
       {
-        "pick": "OVER 154.5 \u00b7 VCU@FAU (PF+PF=166.8 edge+12.3)",
+        "pick": "OVER 140.5 \u00b7 SFA@LT (PF+PF=155.1 edge+14.6)",
         "market": "OVER",
-        "line": 154.5,
-        "score": 288.57,
+        "line": 140.5,
+        "score": 281.71,
         "clear7": 1.0,
-        "cush": 13.21,
+        "cush": 12.64,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -656,25 +628,25 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr7/7 cush+13.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=289 edge+12.3",
+        "why": "side=O clr7/7 cush+12.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=282 edge+14.6",
         "vals_l7": [
-          165.0,
-          169.0,
-          161.0,
-          156.0,
-          177.0,
-          165.0,
-          181.0
+          146.0,
+          160.0,
+          155.0,
+          147.0,
+          146.0,
+          147.0,
+          171.0
         ],
-        "edge": 12.300000000000011
+        "edge": 14.599999999999994
       },
       {
-        "pick": "OVER 167.5 \u00b7 ARST@STMN (PF+PF=177.1 edge+9.6)",
+        "pick": "OVER 133.5 \u00b7 MERC@SYR (PF+PF=151.3 edge+17.8)",
         "market": "OVER",
-        "line": 167.5,
-        "score": 285.49,
-        "clear7": 0.857,
-        "cush": 14.21,
+        "line": 133.5,
+        "score": 274.0,
+        "clear7": 0.714,
+        "cush": 15.21,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -682,25 +654,25 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr6/7 cush+14.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=285 edge+9.6",
+        "why": "side=O clr5/7 cush+15.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=274 edge+17.8",
         "vals_l7": [
-          198.0,
-          181.0,
-          173.0,
-          168.0,
-          224.0,
-          158.0,
+          136.0,
+          130.0,
+          169.0,
+          179.0,
+          120.0,
+          137.0,
           170.0
         ],
-        "edge": 9.600000000000023
+        "edge": 17.833333333333314
       },
       {
-        "pick": "OVER 151.5 \u00b7 SAM@PRES (PF+PF=163.9 edge+12.4)",
+        "pick": "OVER 144.5 \u00b7 SF@FRES (PF+PF=157.4 edge+12.9)",
         "market": "OVER",
-        "line": 151.5,
-        "score": 282.57,
+        "line": 144.5,
+        "score": 268.86,
         "clear7": 0.714,
-        "cush": 15.93,
+        "cush": 14.79,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -708,95 +680,17 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr5/7 cush+15.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=283 edge+12.4",
+        "why": "side=O clr5/7 cush+14.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=269 edge+12.9",
         "vals_l7": [
-          154.0,
-          143.0,
-          203.0,
-          166.0,
-          178.0,
-          145.0,
-          183.0
-        ],
-        "edge": 12.377777777777766
-      },
-      {
-        "pick": "OVER 146.5 \u00b7 MINN@SMU (PF+PF=164.1 edge+17.6)",
-        "market": "OVER",
-        "line": 146.5,
-        "score": 277.43,
-        "clear7": 0.714,
-        "cush": 15.5,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=O clr5/7 cush+15.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=277 edge+17.6",
-        "vals_l7": [
-          167.0,
-          200.0,
-          144.0,
           163.0,
-          152.0,
-          128.0,
-          180.0
+          142.0,
+          154.0,
+          156.0,
+          134.0,
+          166.0,
+          200.0
         ],
-        "edge": 17.600000000000023
-      },
-      {
-        "pick": "OVER 174.5 \u00b7 TNTC@ARIZ (PF+PF=184.4 edge+9.9)",
-        "market": "OVER",
-        "line": 174.5,
-        "score": 268.94,
-        "clear7": 0.857,
-        "cush": 12.79,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=O clr6/7 cush+12.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=269 edge+9.9",
-        "vals_l7": [
-          178.0,
-          182.0,
-          220.0,
-          179.0,
-          165.0,
-          205.0,
-          182.0
-        ],
-        "edge": 9.900000000000006
-      },
-      {
-        "pick": "UNDER 228.5 \u00b7 ATL@POR (PF+PF=218.7 edge-9.8)",
-        "market": "UNDER",
-        "line": 228.5,
-        "score": 265.03,
-        "clear7": 0.714,
-        "cush": 14.5,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=U clr5/7 cush+14.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=265 edge+9.8",
-        "vals_l7": [
-          223.0,
-          203.0,
-          244.0,
-          204.0,
-          237.0,
-          195.0,
-          192.0
-        ],
-        "edge": 9.800000000000011
+        "edge": 12.900000000000006
       },
       {
         "pick": "UNDER 236.5 \u00b7 DEN@UTAH (PF+PF=226.5 edge-10.0)",
@@ -825,58 +719,6 @@
         "edge": 10.0
       },
       {
-        "pick": "OVER 134.5 \u00b7 MERC@SYR (PF+PF=151.3 edge+16.8)",
-        "market": "OVER",
-        "line": 134.5,
-        "score": 262.0,
-        "clear7": 0.714,
-        "cush": 14.21,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=O clr5/7 cush+14.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=262 edge+16.8",
-        "vals_l7": [
-          136.0,
-          130.0,
-          169.0,
-          179.0,
-          120.0,
-          137.0,
-          170.0
-        ],
-        "edge": 16.833333333333314
-      },
-      {
-        "pick": "OVER 157.5 \u00b7 UCF@IU (PF+PF=171.1 edge+13.6)",
-        "market": "OVER",
-        "line": 157.5,
-        "score": 260.57,
-        "clear7": 0.857,
-        "cush": 12.07,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=O clr6/7 cush+12.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=261 edge+13.6",
-        "vals_l7": [
-          165.0,
-          173.0,
-          156.0,
-          166.0,
-          165.0,
-          185.0,
-          177.0
-        ],
-        "edge": 13.600000000000023
-      },
-      {
         "pick": "OVER 156.5 \u00b7 M-OH@HPU (PF+PF=166.5 edge+10.0)",
         "market": "OVER",
         "line": 156.5,
@@ -901,32 +743,6 @@
           199.0
         ],
         "edge": 10.0
-      },
-      {
-        "pick": "OVER 145.5 \u00b7 SF@FRES (PF+PF=157.4 edge+11.9)",
-        "market": "OVER",
-        "line": 145.5,
-        "score": 256.86,
-        "clear7": 0.714,
-        "cush": 13.79,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=O clr5/7 cush+13.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=257 edge+11.9",
-        "vals_l7": [
-          163.0,
-          142.0,
-          154.0,
-          156.0,
-          134.0,
-          166.0,
-          200.0
-        ],
-        "edge": 11.900000000000006
       },
       {
         "pick": "OVER 172.5 \u00b7 WIN@USU (PF+PF=183.2 edge+10.7)",
@@ -955,12 +771,12 @@
         "edge": 10.699999999999989
       },
       {
-        "pick": "OVER 159.5 \u00b7 GONZ@CREI (PF+PF=171.7 edge+12.2)",
+        "pick": "OVER 175.5 \u00b7 TNTC@ARIZ (PF+PF=184.4 edge+8.9)",
         "market": "OVER",
-        "line": 159.5,
-        "score": 250.0,
-        "clear7": 0.714,
-        "cush": 13.21,
+        "line": 175.5,
+        "score": 254.94,
+        "clear7": 0.857,
+        "cush": 11.79,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -968,7 +784,85 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr5/7 cush+13.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=250 edge+12.2",
+        "why": "side=O clr6/7 cush+11.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=255 edge+8.9",
+        "vals_l7": [
+          178.0,
+          182.0,
+          220.0,
+          179.0,
+          165.0,
+          205.0,
+          182.0
+        ],
+        "edge": 8.900000000000006
+      },
+      {
+        "pick": "OVER 156.5 \u00b7 FAU@VCU (PF+PF=166.8 edge+10.3)",
+        "market": "OVER",
+        "line": 156.5,
+        "score": 245.29,
+        "clear7": 0.857,
+        "cush": 11.21,
+        "by1": 0.143,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr6/7 cush+11.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=245 edge+10.3",
+        "vals_l7": [
+          165.0,
+          169.0,
+          161.0,
+          156.0,
+          177.0,
+          165.0,
+          181.0
+        ],
+        "edge": 10.300000000000011
+      },
+      {
+        "pick": "OVER 168.5 \u00b7 ARST@STMN (PF+PF=177.1 edge+8.6)",
+        "market": "OVER",
+        "line": 168.5,
+        "score": 242.2,
+        "clear7": 0.714,
+        "cush": 13.21,
+        "by1": 0.143,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr5/7 cush+13.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=242 edge+8.6",
+        "vals_l7": [
+          198.0,
+          181.0,
+          173.0,
+          168.0,
+          224.0,
+          158.0,
+          170.0
+        ],
+        "edge": 8.600000000000023
+      },
+      {
+        "pick": "OVER 160.5 \u00b7 GONZ@CREI (PF+PF=171.7 edge+11.2)",
+        "market": "OVER",
+        "line": 160.5,
+        "score": 238.0,
+        "clear7": 0.714,
+        "cush": 12.21,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr5/7 cush+12.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=238 edge+11.2",
         "vals_l7": [
           144.0,
           189.0,
@@ -978,7 +872,7 @@
           150.0,
           161.0
         ],
-        "edge": 12.199999999999989
+        "edge": 11.199999999999989
       },
       {
         "pick": "OVER 149.5 \u00b7 OSU@ND (PF+PF=165.7 edge+16.2)",
@@ -1007,30 +901,30 @@
         "edge": 16.19999999999999
       },
       {
-        "pick": "OVER 128.5 \u00b7 COLG@IONA (PF+PF=138.3 edge+9.8)",
+        "pick": "OVER 147.5 \u00b7 OKST@OU (PF+PF=162.5 edge+15.0)",
         "market": "OVER",
-        "line": 128.5,
-        "score": 234.17,
+        "line": 147.5,
+        "score": 233.0,
         "clear7": 0.714,
-        "cush": 11.93,
-        "by1": 0.0,
+        "cush": 12.21,
+        "by1": 0.143,
         "cliff": 0.0,
         "queta": false,
         "smash": false,
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr5/7 cush+11.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=234 edge+9.8",
+        "why": "side=O clr5/7 cush+12.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=233 edge+15.0",
         "vals_l7": [
-          168.0,
-          154.0,
-          137.0,
-          109.0,
-          133.0,
-          168.0,
-          114.0
+          173.0,
+          157.0,
+          174.0,
+          163.0,
+          147.0,
+          131.0,
+          173.0
         ],
-        "edge": 9.800000000000011
+        "edge": 15.0
       },
       {
         "pick": "OVER 133.5 \u00b7 MRMK@MSU (PF+PF=147.1 edge+13.6)",
@@ -1085,12 +979,12 @@
         "edge": 16.80000000000001
       },
       {
-        "pick": "OVER 175.5 \u00b7 PSU@ILL (PF+PF=187.4 edge+11.9)",
+        "pick": "OVER 143.5 \u00b7 CLEM@TCU (PF+PF=163.4 edge+19.9)",
         "market": "OVER",
-        "line": 175.5,
-        "score": 228.0,
+        "line": 143.5,
+        "score": 229.71,
         "clear7": 0.857,
-        "cush": 9.36,
+        "cush": 9.5,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -1098,33 +992,7 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr6/7 cush+9.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=228 edge+11.9",
-        "vals_l7": [
-          180.0,
-          185.0,
-          195.0,
-          203.0,
-          184.0,
-          187.0,
-          160.0
-        ],
-        "edge": 11.899999999999977
-      },
-      {
-        "pick": "OVER 144.5 \u00b7 CLEM@TCU (PF+PF=163.4 edge+18.9)",
-        "market": "OVER",
-        "line": 144.5,
-        "score": 217.71,
-        "clear7": 0.857,
-        "cush": 8.5,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=O clr6/7 cush+8.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=218 edge+18.9",
+        "why": "side=O clr6/7 cush+9.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=230 edge+19.9",
         "vals_l7": [
           154.0,
           179.0,
@@ -1134,15 +1002,15 @@
           127.0,
           152.0
         ],
-        "edge": 18.900000000000006
+        "edge": 19.900000000000006
       },
       {
-        "pick": "OVER 149.5 \u00b7 OKST@OU (PF+PF=162.5 edge+13.0)",
+        "pick": "OVER 170.5 \u00b7 FSU@TA&M (PF+PF=184.3 edge+13.8)",
         "market": "OVER",
-        "line": 149.5,
-        "score": 214.0,
-        "clear7": 0.714,
-        "cush": 10.21,
+        "line": 170.5,
+        "score": 226.29,
+        "clear7": 0.857,
+        "cush": 9.21,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -1150,25 +1018,25 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr5/7 cush+10.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=214 edge+13.0",
+        "why": "side=O clr6/7 cush+9.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=226 edge+13.8",
         "vals_l7": [
-          173.0,
-          157.0,
-          174.0,
-          163.0,
-          147.0,
-          131.0,
-          173.0
+          172.0,
+          186.0,
+          184.0,
+          180.0,
+          171.0,
+          150.0,
+          215.0
         ],
-        "edge": 13.0
+        "edge": 13.800000000000011
       },
       {
-        "pick": "UNDER 133.5 \u00b7 NORF@HAMP (PF+PF=124.4 edge-9.1)",
+        "pick": "UNDER 134.5 \u00b7 NORF@HAMP (PF+PF=124.4 edge-10.1)",
         "market": "UNDER",
-        "line": 133.5,
-        "score": 201.91,
+        "line": 134.5,
+        "score": 215.71,
         "clear7": 0.714,
-        "cush": 9.36,
+        "cush": 10.36,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -1176,7 +1044,7 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=U clr5/7 cush+9.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=202 edge+9.1",
+        "why": "side=U clr5/7 cush+10.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=216 edge+10.1",
         "vals_l7": [
           136.0,
           108.0,
@@ -1186,15 +1054,15 @@
           132.0,
           156.0
         ],
-        "edge": 9.099999999999994
+        "edge": 10.099999999999994
       },
       {
-        "pick": "OVER 161.5 \u00b7 UNCW@GASO (PF+PF=170.2 edge+8.7)",
+        "pick": "OVER 177.5 \u00b7 PSU@ILL (PF+PF=187.4 edge+9.9)",
         "market": "OVER",
-        "line": 161.5,
-        "score": 197.69,
-        "clear7": 0.714,
-        "cush": 9.07,
+        "line": 177.5,
+        "score": 203.8,
+        "clear7": 0.857,
+        "cush": 7.36,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -1202,17 +1070,17 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr5/7 cush+9.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=198 edge+8.7",
+        "why": "side=O clr6/7 cush+7.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=204 edge+9.9",
         "vals_l7": [
-          200.0,
-          173.0,
-          153.0,
-          152.0,
-          164.0,
-          189.0,
-          163.0
+          180.0,
+          185.0,
+          195.0,
+          203.0,
+          184.0,
+          187.0,
+          160.0
         ],
-        "edge": 8.699999999999989
+        "edge": 9.899999999999977
       },
       {
         "pick": "OVER 147.5 \u00b7 DEP@SLU (PF+PF=164.2 edge+16.7)",
@@ -1267,38 +1135,12 @@
         "edge": 11.400000000000006
       },
       {
-        "pick": "OVER 171.5 \u00b7 FSU@TA&M (PF+PF=184.3 edge+12.8)",
+        "pick": "OVER 221.5 \u00b7 NY@MIA (PF+PF=229.5 edge+8.0)",
         "market": "OVER",
-        "line": 171.5,
-        "score": 185.0,
-        "clear7": 0.714,
-        "cush": 8.21,
-        "by1": 0.143,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "A",
-        "unit": 1.25,
-        "why": "side=O clr5/7 cush+8.2 by1=14% cliff=0% Q=0 H=0 S=0 sc=185 edge+12.8",
-        "vals_l7": [
-          172.0,
-          186.0,
-          184.0,
-          180.0,
-          171.0,
-          150.0,
-          215.0
-        ],
-        "edge": 12.800000000000011
-      },
-      {
-        "pick": "OVER 147.5 \u00b7 CARK@COLO (PF+PF=159.2 edge+11.7)",
-        "market": "OVER",
-        "line": 147.5,
-        "score": 181.43,
-        "clear7": 0.714,
-        "cush": 7.5,
+        "line": 221.5,
+        "score": 188.0,
+        "clear7": 0.857,
+        "cush": 6.36,
         "by1": 0.0,
         "cliff": 0.0,
         "queta": false,
@@ -1306,7 +1148,59 @@
         "hook": false,
         "tier": "A",
         "unit": 1.25,
-        "why": "side=O clr5/7 cush+7.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=181 edge+11.7",
+        "why": "side=O clr6/7 cush+6.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=188 edge+8.0",
+        "vals_l7": [
+          225.0,
+          213.0,
+          232.0,
+          222.0,
+          228.0,
+          222.0,
+          253.0
+        ],
+        "edge": 8.0
+      },
+      {
+        "pick": "OVER 140.5 \u00b7 UVU@PAC (PF+PF=151.0 edge+10.5)",
+        "market": "OVER",
+        "line": 140.5,
+        "score": 171.14,
+        "clear7": 0.714,
+        "cush": 6.64,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr5/7 cush+6.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=171 edge+10.5",
+        "vals_l7": [
+          169.0,
+          153.0,
+          154.0,
+          143.0,
+          144.0,
+          132.0,
+          135.0
+        ],
+        "edge": 10.47777777777776
+      },
+      {
+        "pick": "OVER 148.5 \u00b7 CARK@COLO (PF+PF=159.2 edge+10.7)",
+        "market": "OVER",
+        "line": 148.5,
+        "score": 169.43,
+        "clear7": 0.714,
+        "cush": 6.5,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr5/7 cush+6.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=169 edge+10.7",
         "vals_l7": [
           149.0,
           119.0,
@@ -1316,12 +1210,116 @@
           126.0,
           192.0
         ],
-        "edge": 11.711111111111109
+        "edge": 10.711111111111109
+      },
+      {
+        "pick": "Jaden McDaniels (MIN) O9.5 PTS \u00b7 MIN@PHX",
+        "market": "PTS",
+        "line": 9.5,
+        "score": 163.14,
+        "clear7": 0.714,
+        "cush": 7.64,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr5/7 cush+7.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=163",
+        "vals_l7": [
+          34.0,
+          32.0,
+          13.0,
+          6.0,
+          17.0,
+          11.0,
+          7.0
+        ],
+        "edge": null
+      },
+      {
+        "pick": "OVER 154.5 \u00b7 USF@DAY (PF+PF=163.5 edge+9.0)",
+        "market": "OVER",
+        "line": 154.5,
+        "score": 160.57,
+        "clear7": 0.714,
+        "cush": 5.93,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr5/7 cush+5.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=161 edge+9.0",
+        "vals_l7": [
+          145.0,
+          186.0,
+          125.0,
+          155.0,
+          165.0,
+          181.0,
+          166.0
+        ],
+        "edge": 9.0
+      },
+      {
+        "pick": "BAR TT O0.5 \u00b7 LaLiga BAR@MCF 12:30 PM ET",
+        "market": "TT O0.5",
+        "line": 0.5,
+        "score": 159.14,
+        "clear7": 1.0,
+        "cush": 3.93,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr7/7 cush+3.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=159 zL5=0",
+        "vals_l7": [
+          3.0,
+          7.0,
+          4.0,
+          5.0,
+          5.0,
+          2.0,
+          5.0
+        ],
+        "edge": null
+      },
+      {
+        "pick": "Tyler Herro (MIL) O18.5 PTS \u00b7 MIL@MEM",
+        "market": "PTS",
+        "line": 18.5,
+        "score": 157.43,
+        "clear7": 1.0,
+        "cush": 4.79,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "A",
+        "unit": 1.25,
+        "why": "side=O clr7/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=157",
+        "vals_l7": [
+          32.0,
+          28.0,
+          20.0,
+          19.0,
+          19.0,
+          20.0,
+          25.0
+        ],
+        "edge": null
       }
     ],
     "B": [
       {
-        "pick": "WPG +1.5 vs MIN (chalk -198)",
+        "pick": "WPG +1.5 vs MIN (chalk -205)",
         "market": "PL +1.5",
         "line": 0.5,
         "score": 106.0,
@@ -1373,7 +1371,7 @@
         "edge": null
       },
       {
-        "pick": "STBK ML (spread -3.5) W8/10 \u00b7 LAS@STBK",
+        "pick": "STBK ML (spread -2.5) W8/10 \u00b7 LAS@STBK",
         "market": "ML",
         "line": 0.5,
         "score": 102.0,
@@ -1477,7 +1475,7 @@
         "edge": null
       },
       {
-        "pick": "SBU ML (spread -2.5) W8/10 \u00b7 SBU@TEM",
+        "pick": "SBU ML (spread -1.5) W8/10 \u00b7 SBU@TEM",
         "market": "ML",
         "line": 0.5,
         "score": 81.0,
@@ -1555,7 +1553,7 @@
         "edge": null
       },
       {
-        "pick": "STL +1.5 vs DAL (chalk -185)",
+        "pick": "STL +1.5 vs DAL (chalk -192)",
         "market": "PL +1.5",
         "line": 0.5,
         "score": 60.0,
@@ -1581,59 +1579,7 @@
         "edge": null
       },
       {
-        "pick": "BC ML (spread -3.5) W8/10 \u00b7 GW@BC",
-        "market": "ML",
-        "line": 0.5,
-        "score": 60.0,
-        "clear7": 0.714,
-        "cush": 0.21,
-        "by1": 0.286,
-        "cliff": 0.2,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "B",
-        "unit": 0.85,
-        "why": "side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60",
-        "vals_l7": [
-          1.0,
-          1.0,
-          1.0,
-          0.0,
-          0.0,
-          1.0,
-          1.0
-        ],
-        "edge": null
-      },
-      {
-        "pick": "GTWN ML (spread -1.5) W8/10 \u00b7 UNC@GTWN",
-        "market": "ML",
-        "line": 0.5,
-        "score": 60.0,
-        "clear7": 0.714,
-        "cush": 0.21,
-        "by1": 0.286,
-        "cliff": 0.2,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "B",
-        "unit": 0.85,
-        "why": "side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60",
-        "vals_l7": [
-          1.0,
-          1.0,
-          1.0,
-          0.0,
-          0.0,
-          1.0,
-          1.0
-        ],
-        "edge": null
-      },
-      {
-        "pick": "MIN ML (spread -2.5) W7/10 \u00b7 MIN@PHX",
+        "pick": "MIN ML (spread -1.5) W7/10 \u00b7 MIN@PHX",
         "market": "ML",
         "line": 0.5,
         "score": 58.0,
@@ -1685,6 +1631,32 @@
         "edge": null
       },
       {
+        "pick": "ND ML (spread -1.5) W7/10 \u00b7 OSU@ND",
+        "market": "ML",
+        "line": 0.5,
+        "score": 58.0,
+        "clear7": 0.714,
+        "cush": 0.21,
+        "by1": 0.286,
+        "cliff": 0.3,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "B",
+        "unit": 0.85,
+        "why": "side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58",
+        "vals_l7": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "edge": null
+      },
+      {
         "pick": "LOU ML (spread -2.5) W7/10 \u00b7 LOU@UK",
         "market": "ML",
         "line": 0.5,
@@ -1711,7 +1683,7 @@
         "edge": null
       },
       {
-        "pick": "FRES ML (spread -2.5) W7/10 \u00b7 SF@FRES",
+        "pick": "FRES ML (spread -1.5) W7/10 \u00b7 SF@FRES",
         "market": "ML",
         "line": 0.5,
         "score": 58.0,
@@ -1737,7 +1709,7 @@
         "edge": null
       },
       {
-        "pick": "GONZ ML (spread -1.5) W7/10 \u00b7 GONZ@CREI",
+        "pick": "CREI ML (spread -1.5) W7/10 \u00b7 GONZ@CREI",
         "market": "ML",
         "line": 0.5,
         "score": 58.0,
@@ -1755,10 +1727,10 @@
           1.0,
           1.0,
           1.0,
-          0.0,
+          1.0,
           1.0,
           0.0,
-          1.0
+          0.0
         ],
         "edge": null
       }
@@ -1869,32 +1841,6 @@
         "edge": null
       },
       {
-        "pick": "OVER 157.5 \u00b7 WGA@VAN (PF+PF=166.3 edge+8.8)",
-        "market": "OVER",
-        "line": 157.5,
-        "score": 263.31,
-        "clear7": 0.714,
-        "cush": 15.36,
-        "by1": 0.286,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "C",
-        "unit": 0.5,
-        "why": "side=O clr5/7 cush+15.4 by1=29% cliff=0% Q=0 H=0 S=0 sc=263 edge+8.8",
-        "vals_l7": [
-          157.0,
-          181.0,
-          187.0,
-          157.0,
-          183.0,
-          166.0,
-          179.0
-        ],
-        "edge": 8.800000000000011
-      },
-      {
         "pick": "UNDER 226.5 \u00b7 MIL@MEM (PF+PF=218.8 edge-7.7)",
         "market": "UNDER",
         "line": 226.5,
@@ -1919,6 +1865,32 @@
           210.0
         ],
         "edge": 7.699999999999989
+      },
+      {
+        "pick": "OVER 158.5 \u00b7 WGA@VAN (PF+PF=166.3 edge+7.8)",
+        "market": "OVER",
+        "line": 158.5,
+        "score": 259.31,
+        "clear7": 0.714,
+        "cush": 14.36,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "C",
+        "unit": 0.35,
+        "why": "side=O clr5/7 cush+14.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=259 edge+7.8",
+        "vals_l7": [
+          157.0,
+          181.0,
+          187.0,
+          157.0,
+          183.0,
+          166.0,
+          179.0
+        ],
+        "edge": 7.800000000000011
       },
       {
         "pick": "Franz Wagner (ORL) O9.5 PTS \u00b7 ORL@PHI",
@@ -2311,6 +2283,84 @@
         "edge": null
       },
       {
+        "pick": "UNDER 171.5 \u00b7 SIE@UALB (PF+PF=157.3 edge-14.2)",
+        "market": "UNDER",
+        "line": 171.5,
+        "score": 223.71,
+        "clear7": 0.571,
+        "cush": 12.21,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "C",
+        "unit": 0.4,
+        "why": "side=U clr4/7 cush+12.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=224 edge+14.2",
+        "vals_l7": [
+          137.0,
+          174.0,
+          173.0,
+          142.0,
+          142.0,
+          185.0,
+          162.0
+        ],
+        "edge": 14.199999999999989
+      },
+      {
+        "pick": "UNDER 225.5 \u00b7 ATL@POR (PF+PF=218.7 edge-6.8)",
+        "market": "UNDER",
+        "line": 225.5,
+        "score": 223.03,
+        "clear7": 0.714,
+        "cush": 11.5,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "C",
+        "unit": 0.35,
+        "why": "side=U clr5/7 cush+11.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=223 edge+6.8",
+        "vals_l7": [
+          223.0,
+          203.0,
+          244.0,
+          204.0,
+          237.0,
+          195.0,
+          192.0
+        ],
+        "edge": 6.800000000000011
+      },
+      {
+        "pick": "OVER 152.5 \u00b7 SMC@UNM (PF+PF=169.6 edge+17.1)",
+        "market": "OVER",
+        "line": 152.5,
+        "score": 222.0,
+        "clear7": 0.571,
+        "cush": 12.07,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "C",
+        "unit": 0.4,
+        "why": "side=O clr4/7 cush+12.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=222 edge+17.1",
+        "vals_l7": [
+          189.0,
+          188.0,
+          170.0,
+          133.0,
+          181.0,
+          142.0,
+          149.0
+        ],
+        "edge": 17.05000000000001
+      },
+      {
         "pick": "Joel Embiid (PHI) O9.5 PTS \u00b7 ORL@PHI",
         "market": "PTS",
         "line": 9.5,
@@ -2465,32 +2515,6 @@
           20.0
         ],
         "edge": null
-      },
-      {
-        "pick": "OVER 138.5 \u00b7 UPST@DAV (PF+PF=149.1 edge+10.6)",
-        "market": "OVER",
-        "line": 138.5,
-        "score": 208.29,
-        "clear7": 0.571,
-        "cush": 10.93,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "C",
-        "unit": 0.4,
-        "why": "side=O clr4/7 cush+10.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=208 edge+10.6",
-        "vals_l7": [
-          130.0,
-          145.0,
-          128.0,
-          165.0,
-          156.0,
-          186.0,
-          136.0
-        ],
-        "edge": 10.600000000000023
       },
       {
         "pick": "Anthony Davis (WSH) O14.5 PTS \u00b7 CHA@WSH",
@@ -2649,6 +2673,32 @@
         "edge": null
       },
       {
+        "pick": "OVER 139.5 \u00b7 UPST@DAV (PF+PF=149.1 edge+9.6)",
+        "market": "OVER",
+        "line": 139.5,
+        "score": 195.49,
+        "clear7": 0.571,
+        "cush": 9.93,
+        "by1": 0.0,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "C",
+        "unit": 0.4,
+        "why": "side=O clr4/7 cush+9.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=195 edge+9.6",
+        "vals_l7": [
+          130.0,
+          145.0,
+          128.0,
+          165.0,
+          156.0,
+          186.0,
+          136.0
+        ],
+        "edge": 9.600000000000023
+      },
+      {
         "pick": "Franz Wagner (ORL) O14.5 PTS \u00b7 ORL@PHI",
         "market": "PTS",
         "line": 14.5,
@@ -2725,84 +2775,6 @@
           17.0
         ],
         "edge": null
-      },
-      {
-        "pick": "Coby White (CHA) O12.5 PTS \u00b7 CHA@WSH",
-        "market": "PTS",
-        "line": 12.5,
-        "score": 190.0,
-        "clear7": 0.857,
-        "cush": 11.36,
-        "by1": 0.0,
-        "cliff": 0.1,
-        "queta": false,
-        "smash": true,
-        "hook": false,
-        "tier": "C",
-        "unit": 0.5,
-        "why": "side=O clr6/7 cush+11.4 by1=0% cliff=10% Q=0 H=0 S=1 sc=190",
-        "vals_l7": [
-          21.0,
-          11.0,
-          37.0,
-          32.0,
-          25.0,
-          20.0,
-          21.0
-        ],
-        "edge": null
-      },
-      {
-        "pick": "Donovan Mitchell (CLE) O16.5 PTS \u00b7 GS@CLE",
-        "market": "PTS",
-        "line": 16.5,
-        "score": 189.14,
-        "clear7": 1.0,
-        "cush": 9.93,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": true,
-        "hook": false,
-        "tier": "C",
-        "unit": 0.5,
-        "why": "side=O clr7/7 cush+9.9 by1=0% cliff=0% Q=0 H=0 S=1 sc=189",
-        "vals_l7": [
-          28.0,
-          30.0,
-          27.0,
-          27.0,
-          22.0,
-          31.0,
-          20.0
-        ],
-        "edge": null
-      },
-      {
-        "pick": "OVER 145.5 \u00b7 PFW@BUF (PF+PF=153.5 edge+8.0)",
-        "market": "OVER",
-        "line": 145.5,
-        "score": 187.1,
-        "clear7": 0.571,
-        "cush": 9.5,
-        "by1": 0.0,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "C",
-        "unit": 0.35,
-        "why": "side=O clr4/7 cush+9.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=187 edge+8.0",
-        "vals_l7": [
-          185.0,
-          178.0,
-          149.0,
-          185.0,
-          127.0,
-          131.0,
-          130.0
-        ],
-        "edge": 7.97777777777776
       }
     ],
     "D": [
@@ -2829,6 +2801,32 @@
           9.0,
           11.0,
           9.0
+        ],
+        "edge": null
+      },
+      {
+        "pick": "Drake Batherson (OTT) O1.5 SOG [posted]",
+        "market": "SOG",
+        "line": 1.5,
+        "score": 61.71,
+        "clear7": 0.857,
+        "cush": 0.5,
+        "by1": 0.143,
+        "cliff": 0.0,
+        "queta": false,
+        "smash": false,
+        "hook": true,
+        "tier": "D",
+        "unit": 0.3,
+        "why": "side=O clr6/7 cush+0.5 by1=14% cliff=0% Q=0 H=1 S=0 sc=62",
+        "vals_l7": [
+          2.0,
+          2.0,
+          3.0,
+          2.0,
+          2.0,
+          1.0,
+          2.0
         ],
         "edge": null
       },
@@ -3197,7 +3195,7 @@
         "edge": null
       },
       {
-        "pick": "Jonathan Kuminga (MIN) O14.5 PTS \u00b7 MIN@PHX",
+        "pick": "Jonathan Kuminga (MIN) O14.5 PTS \u00b7 MIN@PHX [posted]",
         "market": "PTS",
         "line": 14.5,
         "score": 59.86,
@@ -3819,32 +3817,6 @@
           2.0
         ],
         "edge": null
-      },
-      {
-        "pick": "Jaden McDaniels (MIN) O7.5 REB \u00b7 MIN@PHX",
-        "market": "REB",
-        "line": 7.5,
-        "score": 56.43,
-        "clear7": 0.571,
-        "cush": 0.36,
-        "by1": 0.143,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "D",
-        "unit": 0.3,
-        "why": "side=O clr4/7 cush+0.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=56",
-        "vals_l7": [
-          10.0,
-          10.0,
-          8.0,
-          3.0,
-          7.0,
-          12.0,
-          5.0
-        ],
-        "edge": null
       }
     ],
     "E": [
@@ -3901,7 +3873,7 @@
         "edge": null
       },
       {
-        "pick": "Jake Guentzel (TB) O2.5 SOG",
+        "pick": "Jake Guentzel (TB) O2.5 SOG [posted]",
         "market": "SOG",
         "line": 2.5,
         "score": 49.86,
@@ -3978,32 +3950,6 @@
         "edge": null
       },
       {
-        "pick": "Tyler Herro (MIL) U3.5 3PT \u00b7 MIL@MEM [posted]",
-        "market": "U 3PT",
-        "line": 3.5,
-        "score": 49.71,
-        "clear7": 0.571,
-        "cush": 0.21,
-        "by1": 0.286,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "E",
-        "unit": 0.25,
-        "why": "side=U clr4/7 cush+0.2 by1=29% cliff=0% Q=0 H=0 S=0 sc=50",
-        "vals_l7": [
-          4.0,
-          3.0,
-          2.0,
-          2.0,
-          3.0,
-          4.0,
-          5.0
-        ],
-        "edge": null
-      },
-      {
         "pick": "Naz Reid (CHA) U2.5 3PT \u00b7 CHA@WSH [posted]",
         "market": "U 3PT",
         "line": 2.5,
@@ -4030,7 +3976,7 @@
         "edge": null
       },
       {
-        "pick": "Kyshawn George (WSH) U4.5 AST \u00b7 CHA@WSH",
+        "pick": "Kyshawn George (WSH) U4.5 AST \u00b7 CHA@WSH [posted]",
         "market": "U AST",
         "line": 4.5,
         "score": 49.71,
@@ -4082,7 +4028,7 @@
         "edge": null
       },
       {
-        "pick": "Kyle Connor (WPG) U3.5 SOG",
+        "pick": "Kyle Connor (WPG) U3.5 SOG [posted]",
         "market": "U SOG",
         "line": 3.5,
         "score": 49.71,
@@ -4212,7 +4158,7 @@
         "edge": null
       },
       {
-        "pick": "Jack Eichel (VGK) O3.5 SOG",
+        "pick": "Jack Eichel (VGK) O3.5 SOG [posted]",
         "market": "SOG",
         "line": 3.5,
         "score": 49.57,
@@ -4238,7 +4184,7 @@
         "edge": null
       },
       {
-        "pick": "Shane Pinto (OTT) O2.5 SOG",
+        "pick": "Shane Pinto (OTT) O2.5 SOG [posted]",
         "market": "SOG",
         "line": 2.5,
         "score": 49.57,
@@ -4316,7 +4262,7 @@
         "edge": null
       },
       {
-        "pick": "Donovan Mitchell (CLE) U1.5 STL \u00b7 GS@CLE",
+        "pick": "Donovan Mitchell (CLE) U1.5 STL \u00b7 GS@CLE [posted]",
         "market": "U STL",
         "line": 1.5,
         "score": 49.43,
@@ -4758,58 +4704,6 @@
         "edge": null
       },
       {
-        "pick": "UNDER 157.5 \u00b7 UAB@WKU (PF+PF=158.4 edge+0.9)",
-        "market": "UNDER",
-        "line": 157.5,
-        "score": 48.91,
-        "clear7": 0.429,
-        "cush": 1.07,
-        "by1": 0.143,
-        "cliff": 0.0,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "E",
-        "unit": 0.25,
-        "why": "side=U clr3/7 cush+1.1 by1=14% cliff=0% Q=0 H=0 S=0 sc=49 edge-0.9",
-        "vals_l7": [
-          172.0,
-          145.0,
-          146.0,
-          188.0,
-          159.0,
-          158.0,
-          127.0
-        ],
-        "edge": -0.9000000000000057
-      },
-      {
-        "pick": "Brayden Burries (MIL) U11.5 PTS \u00b7 MIL@MEM [posted]",
-        "market": "U PTS",
-        "line": 11.5,
-        "score": 48.86,
-        "clear7": 0.571,
-        "cush": -0.36,
-        "by1": 0.0,
-        "cliff": 0.2,
-        "queta": false,
-        "smash": false,
-        "hook": false,
-        "tier": "E",
-        "unit": 0.25,
-        "why": "side=U clr4/7 cush-0.4 by1=0% cliff=20% Q=0 H=0 S=0 sc=49",
-        "vals_l7": [
-          3.0,
-          23.0,
-          20.0,
-          7.0,
-          10.0,
-          7.0,
-          13.0
-        ],
-        "edge": null
-      },
-      {
         "pick": "Josh Doan (BUF) O1.5 SOG",
         "market": "SOG",
         "line": 1.5,
@@ -4884,6 +4778,84 @@
           2.0,
           2.0,
           1.0
+        ],
+        "edge": null
+      },
+      {
+        "pick": "Ryan O'Reilly (NSH) U2.5 SOG",
+        "market": "U SOG",
+        "line": 2.5,
+        "score": 48.86,
+        "clear7": 0.571,
+        "cush": 0.64,
+        "by1": 0.286,
+        "cliff": 0.3,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "E",
+        "unit": 0.25,
+        "why": "side=U clr4/7 cush+0.6 by1=29% cliff=30% Q=0 H=0 S=0 sc=49",
+        "vals_l7": [
+          0.0,
+          3.0,
+          0.0,
+          4.0,
+          1.0,
+          2.0,
+          3.0
+        ],
+        "edge": null
+      },
+      {
+        "pick": "Dominick Barlow (PHI) U0.5 3PT \u00b7 ORL@PHI [posted]",
+        "market": "U 3PT",
+        "line": 0.5,
+        "score": 48.57,
+        "clear7": 0.857,
+        "cush": 0.36,
+        "by1": 0.143,
+        "cliff": 0.571,
+        "queta": false,
+        "smash": false,
+        "hook": true,
+        "tier": "E",
+        "unit": 0.25,
+        "why": "side=U clr6/7 cush+0.4 by1=14% cliff=57% Q=0 H=1 S=0 sc=49",
+        "vals_l7": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "edge": null
+      },
+      {
+        "pick": "Trey Lyles (MIN) O6.5 REB \u00b7 MIN@PHX",
+        "market": "REB",
+        "line": 6.5,
+        "score": 48.43,
+        "clear7": 0.571,
+        "cush": 0.36,
+        "by1": 0.143,
+        "cliff": 0.4,
+        "queta": false,
+        "smash": false,
+        "hook": false,
+        "tier": "E",
+        "unit": 0.25,
+        "why": "side=O clr4/7 cush+0.4 by1=14% cliff=40% Q=0 H=0 S=0 sc=48",
+        "vals_l7": [
+          10.0,
+          3.0,
+          6.0,
+          9.0,
+          3.0,
+          10.0,
+          7.0
         ],
         "edge": null
       }
