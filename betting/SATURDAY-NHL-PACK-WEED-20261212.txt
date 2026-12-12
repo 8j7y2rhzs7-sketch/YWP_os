@@ -40,3 +40,17 @@ DO NOT ADD:
   whole NBA5 or whole NCAAM3 onto the hockey 2
 
 MIXED CASH3: WPG +1.5 · Gauthier O1.5 · Allen O9.5 PTS
+
+=== UPDATE — Gauthier O1.5 NOT ON BOOK (starts O2.5) ===
+Gauthier O2.5: L7 only 5/7 (misses on 2,2) — CUT / not worth juice
+
+NEW BEST2 (no Gauthier):
+  WPG +1.5 · Allen O9.5 PTS     ← cleanest if SOG 1.5s missing
+  OR WPG +1.5 · Draisaitl O1.5  ← if book has 1.5
+  OR WPG +1.5 · Gritsyuk O1.5   ← if book has 1.5
+
+CASH3: WPG +1.5 · Allen O9.5 · U228.5 ATL@POR
+ALT3:  WPG +1.5 · Allen O9.5 · MIA ML
+ALT3:  WPG +1.5 · Draisaitl O1.5 · Allen O9.5
+
+BAN: Gauthier O2.5 as spine · forcing bad SOG lines
