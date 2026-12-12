@@ -1,0 +1,96 @@
+NCAAM TOTALS HARD WEED — user pack — 20261212
+Opponent D + pace + who carries the total + own-game totals vs number
+
+=== KEEP (4) ===
+[KEEP] OVER 143.5 SBU@TEM (posted 142.5)
+  PF+PF 161.5 edge +18 · L7 pair 6/7
+  TEM PF82.8/PA76.5 SOFT · L5 totals [142,171,158,182,196] — paces up (FGA L3 72)
+  SBU PF78.7/PA68.6 · more controlled but clears enough
+  Who does what: Temple is the total engine; Bonaventure rides along
+
+[KEEP] OVER 150.5 MIZ@NEB (posted 149.5)
+  PF+PF 172.3 edge +21.8 · L7 6/7
+  MIZ PF85.3 · NEB PF87.0 — both real P4 scorers, not cupcake-only
+  L5: MIZ[155,145,158,135,161] NEB[150,173,160,151,167]
+  One soft pair print 139 — still KEEP
+
+[KEEP] OVER 145.5 IDHO@SDST (posted 144.5)
+  PF+PF 160.0 edge +14.5 · L7 6/7
+  IDHO PF79.4/PA74.0 · SDST PF80.6/PA71.5 — neither is a total killer
+  L5 both side mid/high · FGA ~56/57 fair pace
+
+[KEEP] OVER 134.5 ETSU@JXST (posted 134.5)
+  PF+PF 146.7 edge +12.2 · L7 7/7
+  ETSU PF78.2 is the scorer · JXST PF68.5 drag but number is low enough
+  JXST L5 totals [159,131,147,132,129] — mixed; ETSU L5 hot [143,158,174,138,170]
+  Slight humility = still KEEP at 134.5 (not 140+)
+
+=== RISK-KEEP (6) ===
+[RISK-KEEP] OVER 153.5 MIA@TEX (posted 153.5)
+  PF+PF 181.7 edge +28 looks insane — BOTH PA ~63 are cupcake-inflated
+  TEX pace slow FGA L3 only 52 vs MIA 67 — mismatch
+  TEX L5 totals [158,175,149,141,124] — last two cooled hard (141,124)
+  MIA still smokes mid-majors; vs TEX defense this may not be 180
+  KEEP only if you accept cupcake-edge risk — I demote
+
+[RISK-KEEP] OVER 136.5 GW@BC (posted 136.5)
+  PF+PF 154.5 edge +18 · L7 7/7 on paper
+  BC own TOT 134.3 · O4/U6 vs 136.5 — BC games live under this number
+  BC L5 [148,129,129,134,138] · FGA 53 grind · PA62.0 stingy
+  GW can score (PF82) but opponent is a total suppressor
+  Who wins the total fight: BC pace/D vs GW offense → RISK
+
+[RISK-KEEP] OVER 140.5 HALL@RUTG (posted 139.5)
+  PF+PF 159.6 edge +19.1 · L7 6/7
+  HALL own TOT 134.7 · O4/U6 vs 140.5 — HALL profile unders
+  HALL L5 wild [168,100,181,129,103] — two absolute freezes at 100/103
+  RUTG is the engine PF85.1 TOT158 · must carry the over alone if HALL freezes
+  Demote: HALL variance / stingy PA60.2
+
+[RISK-KEEP] OVER 126.5 ODU@GMU (posted 125.5)
+  PF+PF 146.6 edge +20 · L7 6/7 — number is tiny
+  BOTH stingy PA (~60) AND slow (FGA 48/53) — classic grind pair
+  ODU L5 [150,130,131,120,125] — two sits at/under 126
+  GMU L5 [135,151,117,121,157] — 117/121 kills
+  Low number helps but pace/D says hook risk → RISK
+
+[RISK-KEEP] OVER 148.5 KU@CONN (posted 148.5)
+  PF+PF 168.9 edge +20.4 · L7 only 5/7
+  P4 grind: both PA ~65 stingy · CONN TOT146.7 own O5/U4
+  KU L5 has 115 · CONN L5 has 136/140
+  Who does what: half-court elite D pairs suppress threes/pace
+  Edge from cupcake PA inflation too — RISK not spine
+
+[RISK-KEEP] OVER 141.5 LAS@STBK (posted 141.5)
+  PF+PF 155.5 edge +14 · L7 only 5/7
+  STBK is a TOTAL KILLER: TOT132.4 · PA56.7 · O4/U6 vs 141.5
+  STBK L5 [132,143,109,115,140] — three ugly unders
+  LAS can score (PF80 TOT153) but needs STBK to cooperate
+  Opponent profile says CUT-lean → RISK max
+
+=== CUT (1) ===
+[CUT] UNDER 144.5 UAPB@EIU (posted market 141.5)
+  PF+PF 124.6 edge +19 is a TRAP method here
+  UAPB PF55 but PA102.7 — their games total 157.7 because they get crushed
+  Own games vs 144.5: UAPB O7/U3 · EIU O8/U2 — games usually OVER this number
+  L5: UAPB[136,158,175,162,170] EIU[149,140,131,150,151] — mostly overs
+  When two bad teams meet, low score is possible — but tape of own totals fights the under
+  Market already 141.5 (not 144.5) — if you insist, take posted U141.5 only as RISK, not 144.5 board
+  PASS2: CUT the 144.5 under from this pack
+
+=== LIST2 FROM THIS PACK ===
+  · OVER 143.5 SBU@TEM (posted 142.5)
+  · OVER 150.5 MIZ@NEB (posted 149.5)
+  · OVER 145.5 IDHO@SDST (posted 144.5)
+  · OVER 134.5 ETSU@JXST (posted 134.5)
+
+=== LIST1 RISK ===
+  · OVER 153.5 MIA@TEX (posted 153.5)
+  · OVER 136.5 GW@BC (posted 136.5)
+  · OVER 140.5 HALL@RUTG (posted 139.5)
+  · OVER 126.5 ODU@GMU (posted 125.5)
+  · OVER 148.5 KU@CONN (posted 148.5)
+  · OVER 141.5 LAS@STBK (posted 141.5)
+
+=== CUT ===
+  · UNDER 144.5 UAPB@EIU (posted market 141.5)
