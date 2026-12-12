@@ -1,35 +1,49 @@
-NBA ALLOW-RATE PARLAYS — 20261212 · max 3 · from opp D board
+NBA ALLOW PARLAYS — mixed totals + player props — 20261212 · max 3
 
-ALLOW MAP → PLAY:
-  CHA REB 39.4 STINGY → Trae U5.5 REB
-  ATL PTS 104.7 STINGY → UNDER 228.5 ATL@POR
-  MEM PTS 101.9 STINGY → UNDER lean MIL@MEM (RISK) / not spine
-  ORL REB 38.7 STINGY → NO Embiid O REB spine
-  CLE PTS 121 SOFT → does NOT flip U233.5 (Butler OUT + PF+PF still A)
-  WSH AST 30.1 SOFT → CHA facilitators (Allen is PTS floor instead)
-  PHX REB 44.8 SOFT → MIN glass (KAT not in that game; skip force)
+HOW TO READ THE ALLOW BOARD INTO LEGS:
+  STINGY PTS (ATL 104.7, MEM 101.9, MIN 107, ORL 105.6)
+    → game UNDER · opponent player PTS unders · NOT opponent PTS overs
+  STINGY REB (CHA 39.4, ORL 38.7)
+    → opponent REB unders (Trae U5.5 vs CHA) · NOT glass overs into that D
+  SOFT PTS (CLE 121, MIL 118.9, DEN 119)
+    → opponent player PTS overs (Podz/Curry vs CLE) · can skip game under on that card
+  SOFT REB (PHX 44.8)
+    → opponent REB overs
+  SOFT AST (WSH 30.1, CLE 29.7, GS 29)
+    → opponent AST overs (not required tonight)
 
-BEST CASH3 (use this):
-  1. UNDER 233.5 GS@CLE
-  2. Trae Young U5.5 REB (vs CHA STINGY REB)
-  3. UNDER 228.5 ATL@POR (ATL STINGY PTS + POR outs)
+RULE: max 3 · no two PRIMARY from same NBA game
+  (so U233.5 GS@CLE cannot sit with Curry/Podz on same ticket)
 
-ALT CASH3 (glass + under):
-  1. UNDER 233.5 GS@CLE
-  2. Trae Young U5.5 REB
-  3. Moussa Diabate O6.5 REB   ← different game than GS@CLE; NOT with Trae as dual if you need WSH/CHA only one — wait same game CHA@WSH
-  FIX: cannot stack Trae + Diabate as dual PRIMARY same game
-  ALT3 fixed:
-  1. UNDER 233.5 GS@CLE
-  2. Trae U5.5 REB
-  3. Giannis O6.5 REB · NY@MIA
+========== PLAY THESE ==========
 
-ALT CASH3 (one prop + ML):
-  1. UNDER 228.5 ATL@POR
-  2. Trae U5.5 REB
+CASH3 A — BEST MIX (total + score + glass)
+  1. UNDER 228.5 ATL@POR     ← ATL PTS 104.7 STINGY + outs
+  2. Grayson Allen O9.5 PTS  ← CHA scoring floor vs WSH mid
+  3. Giannis O6.5 REB        ← glass vs NY mid REB
+
+CASH3 B — soft-D scoring attack (use CLE soft, no GS under)
+  1. Brandin Podziemski O15.5 PTS · GS@CLE   ← vs CLE PTS 121 SOFT · L7 5/7 avg18
+  2. Trae Young U5.5 REB                     ← vs CHA REB 39.4 STINGY
+  3. UNDER 228.5 ATL@POR
+
+CASH3 C — score + under + ML
+  1. Grayson Allen O9.5 PTS
+  2. UNDER 233.5 GS@CLE
   3. MIA ML
 
-BAN:
-  Trae + Diabate/Allen same ticket as dual PRIMARY
-  Embiid O4.5 REB vs ORL STINGY
-  stacking U233.5 with GS props
+CASH3 D — two scorers + under (diff games)
+  1. Allen O9.5 PTS · CHA@WSH
+  2. Podz O15.5 PTS · GS@CLE     ← CLE soft
+  3. UNDER 228.5 ATL@POR
+  (no GS under — Podz is the GS leg)
+
+ALT adds (singles / swap legs):
+  Diabate O6.5 REB · KAT O4.5 REB · Curry O24.5 PTS vs CLE soft (main, not floor)
+  UNDER 236.5 DEN@UTAH
+
+BAN on these cards:
+  U233.5 + any GS prop same ticket
+  Trae + Allen/Diabate same ticket
+  Embiid REB vs ORL STINGY
+  MEM player PTS overs (Spencer/Coward soft clears) even into MIL soft
