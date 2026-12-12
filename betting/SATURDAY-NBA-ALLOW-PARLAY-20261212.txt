@@ -1,0 +1,35 @@
+NBA ALLOW-RATE PARLAYS — 20261212 · max 3 · from opp D board
+
+ALLOW MAP → PLAY:
+  CHA REB 39.4 STINGY → Trae U5.5 REB
+  ATL PTS 104.7 STINGY → UNDER 228.5 ATL@POR
+  MEM PTS 101.9 STINGY → UNDER lean MIL@MEM (RISK) / not spine
+  ORL REB 38.7 STINGY → NO Embiid O REB spine
+  CLE PTS 121 SOFT → does NOT flip U233.5 (Butler OUT + PF+PF still A)
+  WSH AST 30.1 SOFT → CHA facilitators (Allen is PTS floor instead)
+  PHX REB 44.8 SOFT → MIN glass (KAT not in that game; skip force)
+
+BEST CASH3 (use this):
+  1. UNDER 233.5 GS@CLE
+  2. Trae Young U5.5 REB (vs CHA STINGY REB)
+  3. UNDER 228.5 ATL@POR (ATL STINGY PTS + POR outs)
+
+ALT CASH3 (glass + under):
+  1. UNDER 233.5 GS@CLE
+  2. Trae Young U5.5 REB
+  3. Moussa Diabate O6.5 REB   ← different game than GS@CLE; NOT with Trae as dual if you need WSH/CHA only one — wait same game CHA@WSH
+  FIX: cannot stack Trae + Diabate as dual PRIMARY same game
+  ALT3 fixed:
+  1. UNDER 233.5 GS@CLE
+  2. Trae U5.5 REB
+  3. Giannis O6.5 REB · NY@MIA
+
+ALT CASH3 (one prop + ML):
+  1. UNDER 228.5 ATL@POR
+  2. Trae U5.5 REB
+  3. MIA ML
+
+BAN:
+  Trae + Diabate/Allen same ticket as dual PRIMARY
+  Embiid O4.5 REB vs ORL STINGY
+  stacking U233.5 with GS props
