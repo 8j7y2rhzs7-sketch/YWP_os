@@ -20,3 +20,23 @@ CASH3: WPG +1.5 · Gauthier O1.5 · Draisaitl O1.5
 ALT3:  WPG +1.5 · Gauthier O1.5 · Gritsyuk O1.5
 BEST2: WPG +1.5 · Gauthier O1.5
 BAN: 3 SOG on one ticket · SOG as A spine alone · CHI/DET/VAN +1.5
+
+=== ADD-ON TO BEST2 HOCKEY (WPG +1.5 · Gauthier O1.5) — max 3 ===
+From user slips (NCAAM3 KEEP + NBA5):
+
+BEST ADD (1 only): Grayson Allen O9.5 PTS
+  clean floor 7/7 · different sport · no script fight with hockey
+
+ALT ADD: UNDER 228.5 ATL@POR
+  strongest NBA under · ATL STINGY + outs
+
+ALT ADD: OVER 148.5 MIZ@NEB  (or SBU@TEM O141.5)
+  best NCAAM over identity from the locked CASH3
+
+DO NOT ADD:
+  Podz with anything if you also want GS under later
+  GS U234.5 + Podz (same game)
+  2nd/3rd extra — would make 4+ legs
+  whole NBA5 or whole NCAAM3 onto the hockey 2
+
+MIXED CASH3: WPG +1.5 · Gauthier O1.5 · Allen O9.5 PTS
