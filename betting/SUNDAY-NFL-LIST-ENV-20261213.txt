@@ -1,0 +1,42 @@
+SLIP LIST × TOTALS/ML ENVIRONMENT · 20261213 · 7:12 AM ET
+Same cliff method as stop-#4, but scored with board totals + ML script.
+
+BOARD (ESPN/DK close)
+  LAR@SF   SF -5.5 · SF ML -242 · OU 46.5
+  LAC@LV   LV -3   · LV ML -171 · OU 43.5
+  BUF@GB   BUF -2.5· BUF ML -145 · OU 50.5
+  ATL@CLE  CLE -3  · CLE ML -170 · OU 36.5   ← dog total
+  DEN@NYJ  DEN -3  · DEN ML -161 · OU 43.5
+
+LEG × ENV
+#  LEG                    GAME ENV                         VERDICT
+1  Kittle O49.5 REC       SF chalk home · mid 46.5 total   PASS — volume alive; TE floor OK
+2  Jeanty U42.5 RUSH      LV home chalk vs LAC 1-11 · 43.5 CAUTION — chalk script can inflate
+                                                             carries; still L7 U6/7 but env
+                                                             is the softest of top 4
+3  Cook O0.5 ATD          BUF slight fav · OU 50.5 HIGH    PASS — best ATD board on list
+4  CMC O0.5 ATD           same SF as Kittle · 46.5         PASS — chalk TD share; CORRELATED
+                                                             with #1 (same offense)
+----- SAFE STOP (#4) — last leg before env cliff -----
+5  Fannin O29.5 REC       CLE · OU 36.5 DOG TOTAL           FAIL env — soft smash + low total
+6  Concepcion O29.5 REC   CLE · OU 36.5 DOG TOTAL           FAIL env — same death total
+7  Skattebo O29.5 RUSH    NYG@SEA SEA -9.5 · OU 39.5      FAIL — dog + low total + blowout risk
+8  Hubbard O2.5 REC       NO@CAR · 45.5                    WEAK — mid total, not a cliff pick
+9  Irving ATD             TB@BAL · 43.5 doggish            WEAK ATD env
+10 Nix O0.5 Pass TD       DEN@NYJ · 43.5 short chalk       OK floor · not top-band
+11+ Corum/Odunze/Walker…  mixed                            STOP already passed
+
+CLIFF READ (same method you used)
+  Stats cliff: after #4 (KEEP band + CMC 7/7)
+  Env cliff:   after #4 — #5/#6 CLE sit under the lowest total on the slate (36.5)
+  Correlation: #1+#4 both SF → stacking is the only “extra” risk inside the safe band
+
+SAFE STOP NUMBER: still 4
+  Ideal 3 if you hate SF correlation: Kittle · Jeanty · Cook (drop CMC)
+  Do NOT stretch to 5–6 — totals kill the CLE smash floors
+
+ALT BOARD KEEPS (from PLACE A — not on your slip)
+  SF TT O16.5 · DET TT O16.5 · CHI TT O20.5
+  Herbert U204.5 · Nix O199.5 · Burrow O268.5
+  O39.5 NYG@SEA
+  ML note: prefer CHI ML / DET ML over huge covers (-16.5 / -9.5)
