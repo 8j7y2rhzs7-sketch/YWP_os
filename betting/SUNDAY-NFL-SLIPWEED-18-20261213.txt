@@ -1,0 +1,40 @@
+SUNDAY NFL SLIP WEED — 18-pick ~2908x · 20261213
+Source: user screenshots · Gate PASS · PLACE max 3 · sides ≠ props
+
+========== VERDICT ==========
+BAN whole slip as fat SGPMAX (18 legs / ~2908x).
+Do not place. Rebuild ≤3 from PLACE A or salvage floors only.
+
+========== LEG GRADES (visible 17/18) ==========
+CUT  Bryce Young O1.5 Pass TD · L7 4/7 · BAN pass-TD spine
+CUT  Brock Purdy O1.5 Pass TD · L7 4/7 · BAN pass-TD spine
+CUT  Jared Goff O2.5 Rush Yds · noise floor / not identity
+CUT  Kenneth Walker III O0.5 ATD · not on SEA roster 2026 · wrong KC@CIN header
+CUT  Jonah Coleman O2.5 REC · no NYJ log / not rostered
+CUT  Jonah Coleman O0.5 ATD · duplicate dead leg
+CUT  Harold Fannin Jr. O29.5 REC · L7 4/7 only
+CUT  KC Concepcion O29.5 REC · CLE roster but thin / not PLACE A
+
+RISK floor  Bucky Irving O0.5 ATD · active · ATD variance (not A)
+RISK floor  Christian McCaffrey O0.5 ATD · active · ATD variance
+RISK floor  Blake Corum O0.5 ATD · active · ATD variance
+RISK floor  Saquon Barkley O0.5 ATD · active · ATD variance
+RISK        Chuba Hubbard O2.5 REC · L7 5/7 cush+1.7 thin
+RISK smash  George Kittle O29.5 REC · L7 6/7 avg58 cush+28.5 (dead juice floor)
+RISK smash  Rome Odunze O39.5 REC · L7 6/7 avg74 cush+34 (floor not A)
+RISK smash  Ashton Jeanty O24.5 REC · L7 6/7 avg60 cush+36 (smash · was RISK on card)
+KEEP floor  Cam Skattebo O29.5 RUSH · L7/L10 clear overs · NYG RB
+
+========== REBUILD (max 3 · props only) ==========
+If forced to keep slip DNA (C HUNT only · not A identity):
+  1) Cam Skattebo O29.5 RUSH YDS
+  2) Rome Odunze O39.5 REC YDS
+  3) George Kittle O29.5 REC YDS
+ALT swap: Ashton Jeanty O24.5 REC for Kittle
+
+========== TRUE A TAP (preferred) ==========
+A1 SIDES: SF TT O16.5 · DET TT O16.5 · CHI TT O20.5
+A2 PROPS: Bo Nix O199.5 PASS YDS · Joe Burrow O268.5 PASS YDS · Justin Herbert U204.5 PASS YDS
+A3 TOTALS: O39.5 NYG@SEA
+
+BAN: 18-leg · Pass TD O1.5 spine · ATD pile · sides+props same A slip · tip OUT

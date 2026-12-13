@@ -1,0 +1,267 @@
+YWP OS — NFL SUNDAY 20261213 · 3:18 AM ET
+Protocol: DAILY-CONSTRUCTION · PLACE-SYSTEM · AIN 7-point · HARD GATE
+GATE: PASS date=20261213 sheets=597/597 (NFL via ESPN+posted; sheet sport bags nhl/nba/ncaam)
+Slate: 13 NFL · posted props 290 · injury tags 799
+Locks: max 3 · sides ≠ props · ML over ≥9.5/10.5 cover · both-side O/U · no 12-leg SGPMAX
+
+========================================================================
+BY GAME — sides / totals / posted props
+========================================================================
+
+1:00 PM ET KC@CIN · KC -2.5 O/U48.5 · Sun, December 13th at 1:00 PM EST
+  FORM: KC W7/10 PF23.4 · CIN W6/10 PF27.4 · PF+PF=50.8
+  [CUT] O48.5 · PF+PF=50.8 edge+2.3 joint L7 4/7 cush+2.5 [38.0, 67.0, 69.0, 73.0, 54.0, 29.0, 27.0]
+  [RISK] CIN +2.5 · dog cover~8/10 · chalk KC W7/10 · dog L7diff[22.0, 7.0, 17.0, 20.0, -2.0, 10.0, -17.0]
+  [RISK] CIN TT O16.5 · L7 6/7 [35.0, 43.0, 34.0, 38.0, 20.0, 19.0, 10.0] avg28.4 cush+11.9
+  [RISK] Joe Burrow O268.5 PASS YDS · L7 6/7 [292.0, 462.0, 271.0, 409.0, 300.0, 141.0, 306.0] avg311.6 cush+43.1 by1=0% · posted
+  [KEEP] Samaje Perine U33.5 RUSH YDS · L7 5/7 [16.0, 10.0, 43.0, 14.0, 26.0, 64.0, 17.0] avg27.1 cush+6.4 by1=0% · posted
+  [RISK] Emmett Johnson O10.5 RUSH YDS · L7 6/7 [17.0, 6.0, 15.0, 34.0, 101.0, 105.0, 72.0] avg50.0 cush+39.5 by1=0% · posted
+
+1:00 PM ET ATL@CLE · CLE -3 O/U36.5 · Sun, December 13th at 1:00 PM EST
+  FORM: ATL W3/10 PF21.1 · CLE W6/10 PF19.5 · PF+PF=40.6
+  [CUT] O36.5 · PF+PF=40.6 edge+4.1 joint L7 4/7 cush-1.8 [36.0, 56.0, 6.0, 39.0, 40.0, 27.0, 39.0]
+  [CUT] ATL +3.0 · dog cover~3/10 · chalk CLE W6/10 · dog L7diff[-8.0, 9.0, -16.0, -17.0, -22.0, -14.0, -8.0]
+  [KEEP] Bijan Robinson U89.5 RUSH YDS · L7 5/7 [61.0, 63.0, 76.0, 100.0, 71.0, 151.0, 18.0] avg77.1 cush+12.4 by1=0% · posted
+  [BAN tip] Quinshon Judkins · ESPN status=Out — skip prop
+  [KEEP] Drake London O55.5 REC YDS · L7 6/7 [62.0, 66.0, 8.0, 68.0, 109.0, 108.0, 88.0] avg72.7 cush+17.2 by1=0% · posted
+  [KEEP] Denzel Boston U49.5 REC YDS · L7 6/7 [46.0, 15.0, 27.0, 37.0, 98.0, 16.0, 19.0] avg36.9 cush+12.6 by1=0% · posted
+  [BAN tip] Quinshon Judkins · ESPN status=Out — skip prop
+  [BAN tip] Quinshon Judkins · ESPN status=Out — skip prop
+
+1:00 PM ET TEN@DET · DET -9.5 O/U53.5 · Sun, December 13th at 1:00 PM EST
+  FORM: TEN W2/10 PF21.4 · DET W8/10 PF28.1 · PF+PF=49.5
+  [CUT] U53.5 · PF+PF=49.5 edge-4.0 joint L7 3/7 cush+1.4 [46.0, 43.0, 55.0, 58.0, 61.0, 55.0, 47.0]
+  [BAN cover] DET -9.5 — prefer DET ML (cover tax) · chalk W8/10
+  [CUT] TEN +9.5 · dog cover~6/10 · chalk DET W8/10 · dog L7diff[6.0, -3.0, -7.0, -17.0, -21.0, -17.0, 7.0]
+  [RISK] TEN TT O20.5 · L7 6/7 [26.0, 24.0, 36.0, 23.0, 30.0, 20.0, 27.0] avg26.6 cush+6.1
+  [KEEP] DET TT O16.5 · L7 7/7 [20.0, 19.0, 19.0, 35.0, 31.0, 35.0, 20.0] avg25.6 cush+9.1
+  [RISK] Jahmyr Gibbs O89.5 RUSH YDS · L7 5/7 [116.0, 153.0, 74.0, 153.0, 98.0, 205.0, 34.0] avg119.0 cush+29.5 by1=0% · posted · Q-tag Questionable
+  [RISK] Tony Pollard O64.5 RUSH YDS · L7 6/7 [76.0, 129.0, 117.0, 33.0, 110.0, 75.0, 105.0] avg92.1 cush+27.6 by1=0% · posted
+  [KEEP] Sam LaPorta U42.5 REC YDS · L7 5/7 [18.0, 33.0, 32.0, 16.0, 62.0, 44.0, 23.0] avg32.6 cush+9.9 by1=0% · posted
+  [RISK] Tony Pollard U17.5 REC YDS · L7 5/7 [0.0, 0.0, 26.0, 66.0, 0.0, 17.0, 2.0] avg15.9 cush+1.6 by1=14% · posted
+  [KEEP] Carnell Tate U6.5 REC · L7 6/7 [0.0, 1.0, 6.0, 0.0, 2.0, 8.0, 6.0] avg3.3 cush+3.2 by1=29% · posted
+  [RISK] Tony Pollard U3.5 REC · L7 5/7 [0.0, 3.0, 0.0, 8.0, 0.0, 5.0, 1.0] avg2.4 cush+1.1 by1=14% · posted
+
+1:00 PM ET CHI@MIA · CHI -16.5 O/U39.5 · Sun, December 13th at 1:00 PM EST
+  FORM: CHI W9/10 PF26.6 · MIA W1/10 PF15.3 · PF+PF=41.9
+  [CUT] O39.5 · PF+PF=41.9 edge+2.4 joint L7 5/7 cush+5.9 [59.0, 49.0, 43.0, 49.0, 30.0, 51.0, 37.0]
+  [BAN cover] CHI -16.5 — prefer CHI ML (cover tax) · chalk W9/10
+  [CUT] MIA +16.5 · dog cover~5/10 · chalk CHI W9/10 · dog L7diff[3.0, -5.0, -10.0, -2.0, -17.0, -11.0, -31.0]
+  [KEEP] CHI TT O20.5 · L7 7/7 [31.0, 30.0, 34.0, 27.0, 21.0, 39.0, 27.0] avg29.9 cush+9.4
+  [BAN tip] Malik Willis · ESPN status=Injured Reserve — skip prop
+  [BAN tip] Malik Willis · ESPN status=Injured Reserve — skip prop
+  [RISK] Rome Odunze O51.5 REC YDS · L7 5/7 [39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0] avg73.7 cush+22.2 by1=0% · posted
+  [RISK] Rome Odunze O3.5 REC · L7 6/7 [3.0, 4.0, 4.0, 4.0, 4.0, 6.0, 5.0] avg4.3 cush+0.8 by1=71% · posted
+
+1:00 PM ET DEN@NYJ · DEN -3 O/U43.5 · Sun, December 13th at 1:00 PM EST
+  FORM: DEN W8/10 PF25.2 · NYJ W3/10 PF20.4 · PF+PF=45.6
+  [CUT] O43.5 · PF+PF=45.6 edge+2.1 joint L7 4/7 cush+4.5 [36.0, 55.0, 61.0, 38.0, 50.0, 32.0, 64.0]
+  [CUT] NYJ +3.0 · dog cover~4/10 · chalk DEN W8/10 · dog L7diff[-7.0, -3.0, -5.0, -23.0, -19.0, 3.0, 11.0]
+  [RISK] DEN ML · hot chalk W8/10 short number
+  [RISK] DEN TT O16.5 · L7 6/7 [17.0, 30.0, 28.0, 26.0, 38.0, 5.0, 41.0] avg26.4 cush+9.9
+  [KEEP] Bo Nix O199.5 PASS YDS · L7 5/7 [107.0, 222.0, 222.0, 237.0, 225.0, 169.0, 258.0] avg205.7 cush+6.2 by1=0% · posted
+  [RISK] Braelon Allen O41.5 RUSH YDS · L7 5/7 [78.0, 104.0, 147.0, 33.0, 40.0, 75.0, 54.0] avg75.9 cush+34.4 by1=0% · posted
+  [RISK] Garrett Wilson U4.5 REC · L7 5/7 [7.0, 4.0, 2.0, 6.0, 0.0, 3.0, 0.0] avg3.1 cush+1.4 by1=14% · posted
+
+1:00 PM ET IND@PHI · PHI -2.5 O/U42.5 · Sun, December 13th at 1:00 PM EST
+  FORM: IND W3/10 PF18.8 · PHI W2/10 PF19.6 · PF+PF=38.4
+  [CUT] U42.5 · PF+PF=38.4 edge-4.1 joint L7 5/7 cush+4.1 [34.0, 31.0, 17.0, 34.0, 43.0, 42.0, 68.0]
+  [CUT] IND +2.5 · dog cover~3/10 · chalk PHI W2/10 · dog L7diff[-6.0, -6.0, -35.0, -4.0, 2.0, -23.0, -4.0]
+  [KEEP] Darius Cooper U27.5 REC YDS · L7 5/7 [9.0, 17.0, 19.0, 25.0, 59.0, 14.0, 30.0] avg24.7 cush+2.8 by1=0% · posted
+  [RISK] Jonathan Taylor U2.5 REC · L7 6/7 [0.0, 2.0, 0.0, 0.0, 0.0, 4.0, 1.0] avg1.0 cush+1.5 by1=14% · posted
+
+1:00 PM ET HOU@WSH · HOU -3 O/U45.5 · Sun, December 13th at 1:00 PM EST
+  FORM: HOU W5/10 PF25.8 · WSH W5/10 PF22.3 · PF+PF=48.1
+  [CUT] O45.5 · PF+PF=48.1 edge+2.6 joint L7 6/7 cush+2.4 [51.0, 48.0, 57.0, 48.0, 48.0, 53.0, 30.0]
+  [RISK] WSH +3.0 · dog cover~6/10 · chalk HOU W5/10 · dog L7diff[-6.0, 17.0, -7.0, 3.0, 2.0, 10.0, -7.0]
+  [RISK] HOU TT O20.5 · L7 6/7 [34.0, 21.0, 44.0, 24.0, 26.0, 26.0, 10.0] avg26.4 cush+5.9
+  [RISK] WSH TT O16.5 · L7 6/7 [17.0, 27.0, 13.0, 24.0, 22.0, 27.0, 20.0] avg21.4 cush+4.9
+  [KEEP] Woody Marks O47.5 RUSH YDS · L7 5/7 [62.0, 56.0, 66.0, 70.0, 50.0, 13.0, 45.0] avg51.7 cush+4.2 by1=0% · posted
+  [BAN tip] David Montgomery · ESPN status=Injured Reserve — skip prop
+  [BAN tip] David Montgomery · ESPN status=Injured Reserve — skip prop
+  [BAN tip] David Montgomery · ESPN status=Injured Reserve — skip prop
+
+1:00 PM ET NO@CAR · CAR -5.5 O/U45.5 · Sun, December 13th at 1:00 PM EST
+  FORM: NO W2/10 PF19.0 · CAR W5/10 PF23.8 · PF+PF=42.8
+  [CUT] U45.5 · PF+PF=42.8 edge-2.7 joint L7 4/7 cush+4.2 [47.0, 29.0, 44.0, 37.0, 48.0, 47.0, 37.0]
+  [CUT] NO +5.5 · dog cover~4/10 · chalk CAR W5/10 · dog L7diff[7.0, -6.0, 1.0, -3.0, -8.0, -10.0, -13.0]
+  [RISK] CAR TT O16.5 · L7 6/7 [13.0, 19.0, 21.0, 20.0, 35.0, 38.0, 17.0] avg23.3 cush+6.8
+  [RISK] Jalen Coker U49.5 REC YDS · L7 6/7 [18.0, 9.0, 29.0, 0.0, 47.0, 10.0] avg18.8 cush+30.7 by1=0% · posted
+  [KEEP] Chuba Hubbard O21.5 REC YDS · L7 5/7 [7.0, 1.0, 27.0, 38.0, 80.0, 22.0, 41.0] avg30.9 cush+9.4 by1=14% · posted
+  [RISK] Tetairoa McMillan U5.5 REC · L7 5/7 [4.0, 6.0, 4.0, 3.0, 6.0, 0.0, 5.0] avg4.0 cush+1.5 by1=43% · posted
+  [RISK] Jalen Coker U3.5 REC · L7 5/7 [1.0, 0.0, 4.0, 0.0, 4.0, 1.0, 1.0] avg1.6 cush+1.9 by1=29% · posted
+
+1:00 PM ET TB@BAL · BAL -2.5 O/U43.5 · Sun, December 13th at 1:00 PM EST
+  FORM: TB W4/10 PF21.7 · BAL W3/10 PF20.7 · PF+PF=42.4
+  [CUT] U43.5 · PF+PF=42.4 edge-1.1 joint L7 5/7 cush+3.2 [29.0, 56.0, 26.0, 34.0, 41.0, 53.0, 43.0]
+  [RISK] TB +2.5 · dog cover~6/10 · chalk BAL W3/10 · dog L7diff[-7.0, 30.0, 16.0, -3.0, -10.0, -18.0, 8.0]
+  [RISK] TB TT O16.5 · L7 6/7 [19.0, 43.0, 16.0, 24.0, 21.0, 20.0, 20.0] avg23.3 cush+6.8
+  [RISK] Derrick Henry U59.5 RUSH YDS · L7 5/7 [58.0, 45.0, 53.0, 57.0, 10.0, 94.0, 83.0] avg57.1 cush+2.4 by1=0% · posted
+
+4:05 PM ET LAC@LV · LV -3 O/U43.5 · Sun, December 13th at 4:05 PM EST
+  FORM: LAC W1/10 PF16.2 · LV W3/10 PF23.8 · PF+PF=40.0
+  [CUT] U43.5 · PF+PF=40.0 edge-3.5 joint L7 6/7 cush+5.6 [36.0, 30.0, 60.0, 40.0, 37.0, 34.0, 28.0]
+  [CUT] LAC +3.0 · dog cover~2/10 · chalk LV W3/10 · dog L7diff[-16.0, -15.0, -22.0, 3.0, -3.0, -25.0, -8.0]
+  [RISK] LV TT O13.5 · L7 6/7 [30.0, 21.0, 38.0, 17.0, 13.0, 24.0, 16.0] avg22.7 cush+9.2
+  [KEEP] Justin Herbert U204.5 PASS YDS · L7 6/7 [121.0, 204.0, 257.0, 193.0, 129.0, 131.0, 189.0] avg174.9 cush+29.6 by1=14% · posted
+  [KEEP] Ashton Jeanty U42.5 RUSH YDS · L7 6/7 [22.0, 15.0, 9.0, 25.0, 18.0, 79.0, 42.0] avg30.0 cush+12.5 by1=14% · posted
+  [RISK] Brock Bowers O64.5 REC YDS · L7 5/7 [116.0, 86.0, 70.0, 73.0, 92.0, 18.0] avg75.8 cush+11.3 by1=0% · posted · Q-tag Questionable
+  [RISK] Ashton Jeanty O25.5 REC YDS · L7 7/7 [50.0, 36.0, 61.0, 64.0, 46.0, 90.0, 66.0] avg59.0 cush+33.5 by1=0% · posted
+  [KEEP] Ladd McConkey U4.5 REC · L7 6/7 [4.0, 0.0, 1.0, 4.0, 0.0, 2.0, 6.0] avg2.4 cush+2.1 by1=29% · posted
+
+4:25 PM ET LAR@SF · SF -5.5 O/U46.5 · Sun, December 13th at 4:25 PM EST
+  FORM: LAR W6/10 PF24.9 · SF W9/10 PF30.7 · PF+PF=55.6
+  [RISK] O46.5 · PF+PF=55.6 edge+9.1 joint L7 4/7 cush+7.8 [39.0, 55.0, 62.0, 66.0, 69.0, 46.0, 43.0]
+  [RISK] LAR +5.5 · dog cover~9/10 · chalk SF W9/10 · dog L7diff[-2.0, 14.0, 15.0, 7.0, 28.0, 13.0, -7.0]
+  [RISK] LAR TT O13.5 · L7 6/7 [16.0, 35.0, 24.0, 20.0, 34.0, 26.0, 10.0] avg23.6 cush+10.1
+  [KEEP] SF TT O16.5 · L7 7/7 [23.0, 20.0, 38.0, 46.0, 35.0, 20.0, 33.0] avg30.7 cush+14.2
+  [KEEP] Brock Purdy O254.5 PASS YDS · L7 5/7 [189.0, 264.0, 288.0, 232.0, 389.0, 255.0, 308.0] avg275.0 cush+20.5 by1=14% · posted
+  [RISK] Kyren Williams O24.5 RUSH YDS · L7 5/7 [50.0, 99.0, 56.0, 45.0, 23.0, 46.0, 14.0] avg47.6 cush+23.1 by1=0% · posted
+  [KEEP] George Kittle O49.5 REC YDS · L7 5/7 [24.0, 69.0, 58.0, 74.0, 34.0, 55.0, 58.0] avg53.1 cush+3.6 by1=0% · posted
+
+4:25 PM ET NYG@SEA · SEA -9.5 O/U39.5 · Sun, December 13th at 4:25 PM EST
+  FORM: NYG W6/10 PF24.9 · SEA W5/10 PF23.2 · PF+PF=48.1
+  [KEEP] O39.5 · PF+PF=48.1 edge+8.6 joint L7 5/7 cush+5.6 [41.0, 47.0, 36.0, 38.0, 44.0, 51.0, 59.0]
+  [BAN cover] SEA -9.5 — prefer SEA ML (cover tax) · chalk W5/10
+  [KEEP] NYG +9.5 · dog cover~9/10 · chalk SEA W5/10 · dog L7diff[-7.0, 6.0, 8.0, -3.0, 5.0, 4.0, -10.0]
+  [RISK] NYG TT O20.5 · L7 6/7 [27.0, 27.0, 19.0, 21.0, 23.0, 34.0, 23.0] avg24.9 cush+4.4
+  [RISK] SEA TT O16.5 · L7 6/7 [14.0, 20.0, 17.0, 17.0, 21.0, 17.0, 36.0] avg20.3 cush+3.8
+  [KEEP] Sam Darnold U217.5 PASS YDS · L7 5/7 [168.0, 195.0, 278.0, 257.0, 188.0, 211.0, 137.0] avg204.9 cush+12.6 by1=0% · posted
+  [RISK] J.J. McCarthy O189.5 PASS YDS · L7 5/7 [243.0, 252.0, 127.0, 293.0, 173.0, 268.0, 238.0] avg227.7 cush+38.2 by1=0% · posted · LOW TOTAL 39.5 risk
+  [KEEP] Isaiah Likely O49.5 REC YDS · L7 5/7 [66.0, 94.0, 99.0, 12.0, 53.0, 35.0, 57.0] avg59.4 cush+9.9 by1=0% · posted
+  [RISK] Malachi Fields O24.5 REC YDS · L7 5/7 [19.0, 83.0, 40.0, 62.0, 25.0, 140.0, 24.0] avg56.1 cush+31.6 by1=29% · posted
+
+8:20 PM ET BUF@GB · BUF -2.5 O/U50.5 · Sun, December 13th at 8:20 PM EST
+  FORM: BUF W8/10 PF27.3 · GB W6/10 PF23.0 · PF+PF=50.3
+  [CUT] U50.5 · PF+PF=50.3 edge-0.2 joint L7 3/7 cush-0.1 [56.0, 53.0, 50.0, 76.0, 36.0, 26.0, 57.0]
+  [RISK] GB +2.5 · dog cover~7/10 · chalk BUF W8/10 · dog L7diff[10.0, -3.0, 8.0, 18.0, -20.0, -13.0, 13.0]
+  [RISK] BUF ML · hot chalk W8/10 short number
+  [RISK] BUF TT O20.5 · L7 6/7 [33.0, 36.0, 23.0, 31.0, 26.0, 13.0, 24.0] avg26.6 cush+6.1
+  [KEEP] Jordan Love O267.5 PASS YDS · L7 5/7 [276.0, 274.0, 288.0, 372.0, 220.0, 198.0, 344.0] avg281.7 cush+14.2 by1=0% · posted
+  [RISK] DJ Moore U4.5 REC · L7 6/7 [1.0, 0.0, 3.0, 4.0, 8.0, 2.0, 4.0] avg3.1 cush+1.4 by1=29% · posted
+
+========================================================================
+RANKED SIDES / TT
+========================================================================
+1. [KEEP] SF TT O16.5 · LAR@SF · L7 7/7 [23.0, 20.0, 38.0, 46.0, 35.0, 20.0, 33.0] avg30.7 cush+14.2
+   AIN: Form✓ · Pace✓ · Market✓
+2. [KEEP] DET TT O16.5 · TEN@DET · L7 7/7 [20.0, 19.0, 19.0, 35.0, 31.0, 35.0, 20.0] avg25.6 cush+9.1
+   AIN: Form✓ · Pace✓ · Market✓
+3. [KEEP] CHI TT O20.5 · CHI@MIA · L7 7/7 [31.0, 30.0, 34.0, 27.0, 21.0, 39.0, 27.0] avg29.9 cush+9.4
+   AIN: Form✓ · Pace✓ · Market✓
+4. [RISK] CIN TT O16.5 · KC@CIN · L7 6/7 [35.0, 43.0, 34.0, 38.0, 20.0, 19.0, 10.0] avg28.4 cush+11.9
+   AIN: Form✓ · Pace✓ · Market✓
+5. [RISK] LAR TT O13.5 · LAR@SF · L7 6/7 [16.0, 35.0, 24.0, 20.0, 34.0, 26.0, 10.0] avg23.6 cush+10.1
+   AIN: Form✓ · Pace✓ · Market✓
+6. [RISK] DEN TT O16.5 · DEN@NYJ · L7 6/7 [17.0, 30.0, 28.0, 26.0, 38.0, 5.0, 41.0] avg26.4 cush+9.9
+   AIN: Form✓ · Pace✓ · Market✓
+7. [RISK] LV TT O13.5 · LAC@LV · L7 6/7 [30.0, 21.0, 38.0, 17.0, 13.0, 24.0, 16.0] avg22.7 cush+9.2
+   AIN: Form✓ · Pace✓ · Market✓
+8. [RISK] CAR TT O16.5 · NO@CAR · L7 6/7 [13.0, 19.0, 21.0, 20.0, 35.0, 38.0, 17.0] avg23.3 cush+6.8
+   AIN: Form✓ · Pace✓ · Market✓
+9. [RISK] TB TT O16.5 · TB@BAL · L7 6/7 [19.0, 43.0, 16.0, 24.0, 21.0, 20.0, 20.0] avg23.3 cush+6.8
+   AIN: Form✓ · Pace✓ · Market✓
+10. [RISK] BUF TT O20.5 · BUF@GB · L7 6/7 [33.0, 36.0, 23.0, 31.0, 26.0, 13.0, 24.0] avg26.6 cush+6.1
+   AIN: Form✓ · Pace✓ · Market✓
+11. [RISK] TEN TT O20.5 · TEN@DET · L7 6/7 [26.0, 24.0, 36.0, 23.0, 30.0, 20.0, 27.0] avg26.6 cush+6.1
+   AIN: Form✓ · Pace✓ · Market✓
+12. [RISK] HOU TT O20.5 · HOU@WSH · L7 6/7 [34.0, 21.0, 44.0, 24.0, 26.0, 26.0, 10.0] avg26.4 cush+5.9
+   AIN: Form✓ · Pace✓ · Market✓
+13. [RISK] WSH TT O16.5 · HOU@WSH · L7 6/7 [17.0, 27.0, 13.0, 24.0, 22.0, 27.0, 20.0] avg21.4 cush+4.9
+   AIN: Form✓ · Pace✓ · Market✓
+14. [RISK] NYG TT O20.5 · NYG@SEA · L7 6/7 [27.0, 27.0, 19.0, 21.0, 23.0, 34.0, 23.0] avg24.9 cush+4.4
+   AIN: Form✓ · Pace✓ · Market✓
+15. [RISK] SEA TT O16.5 · NYG@SEA · L7 6/7 [14.0, 20.0, 17.0, 17.0, 21.0, 17.0, 36.0] avg20.3 cush+3.8
+   AIN: Form✓ · Pace✓ · Market~
+16. [KEEP] NYG +9.5 · NYG@SEA · dog cover 9/10 · chalk W5/10 · SEA -9.5
+   AIN: Matchup✓ · Form✓ · H2H~ · Market✓
+17. [RISK] CHI ML (not -16.5) · CHI@MIA · huge cover BAN · chalk W9/10 L7diff[8.0, 6.0, 17.0, 3.0, 8.0, 4.0, 18.0]
+   AIN: Matchup~ · Form✓ · Situational✓ · Market✓ (ML>cover)
+18. [RISK] LAR +5.5 · LAR@SF · dog cover 9/10 · chalk W9/10 · SF -5.5
+   AIN: Matchup✓ · Form✓ · H2H~ · Market✓
+19. [RISK] CIN +2.5 · KC@CIN · dog cover 8/10 · chalk W7/10 · KC -2.5
+   AIN: Matchup✓ · Form✓ · H2H~ · Market✓
+20. [RISK] DET ML (not -9.5) · TEN@DET · huge cover BAN · chalk W8/10 L7diff[3.0, 4.0, 10.0, 25.0, 10.0, -4.0, 8.0]
+   AIN: Matchup~ · Form✓ · Situational✓ · Market✓ (ML>cover)
+
+========================================================================
+RANKED TOTALS
+========================================================================
+1. [KEEP] O39.5 NYG@SEA · PF+PF=48.1 edge+8.6 joint L7 5/7 cush+5.6 [41.0, 47.0, 36.0, 38.0, 44.0, 51.0, 59.0]
+   AIN: Matchup✓ · Form✓ · Pace✓ · Market✓
+2. [RISK] O46.5 LAR@SF · PF+PF=55.6 edge+9.1 joint L7 4/7 cush+7.8 [39.0, 55.0, 62.0, 66.0, 69.0, 46.0, 43.0]
+   AIN: Matchup✓ · Form~ · Pace✓ · Market✓
+
+========================================================================
+RANKED PROPS (posted)
+========================================================================
+1. [RISK] Joe Burrow O268.5 PASS YDS · KC@CIN · L7 6/7 [292.0, 462.0, 271.0, 409.0, 300.0, 141.0, 306.0] avg311.6 cush+43.1 by1=0% · posted
+   AIN: Form✓ · Market✓ · Injury✓ · Script✓
+2. [RISK] Ashton Jeanty O25.5 REC YDS · LAC@LV · L7 7/7 [50.0, 36.0, 61.0, 64.0, 46.0, 90.0, 66.0] avg59.0 cush+33.5 by1=0% · posted
+   AIN: Form✓ · Market✓ · Injury✓ · Script✓
+3. [RISK] Emmett Johnson O10.5 RUSH YDS · KC@CIN · L7 6/7 [17.0, 6.0, 15.0, 34.0, 101.0, 105.0, 72.0] avg50.0 cush+39.5 by1=0% · posted
+   AIN: Form✓ · Market✓ · Injury✓ · Script✓
+4. [RISK] Jalen Coker U49.5 REC YDS · NO@CAR · L7 6/7 [18.0, 9.0, 29.0, 0.0, 47.0, 10.0] avg18.8 cush+30.7 by1=0% · posted
+   AIN: Form✓ · Market✓ · Injury✓ · Script✓
+5. [KEEP] Justin Herbert U204.5 PASS YDS · LAC@LV · L7 6/7 [121.0, 204.0, 257.0, 193.0, 129.0, 131.0, 189.0] avg174.9 cush+29.6 by1=14% · posted
+   AIN: Form✓ · Market✓ · Injury✓ · Script✓
+6. [RISK] J.J. McCarthy O189.5 PASS YDS · NYG@SEA · L7 5/7 [243.0, 252.0, 127.0, 293.0, 173.0, 268.0, 238.0] avg227.7 cush+38.2 by1=0% · posted · LOW TOTAL 39.5 risk
+   AIN: Form~ · Market✓ · Injury✓ · Script~
+7. [RISK] Tony Pollard O64.5 RUSH YDS · TEN@DET · L7 6/7 [76.0, 129.0, 117.0, 33.0, 110.0, 75.0, 105.0] avg92.1 cush+27.6 by1=0% · posted
+   AIN: Form✓ · Market✓ · Injury✓ · Script✓
+8. [RISK] Braelon Allen O41.5 RUSH YDS · DEN@NYJ · L7 5/7 [78.0, 104.0, 147.0, 33.0, 40.0, 75.0, 54.0] avg75.9 cush+34.4 by1=0% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+9. [RISK] Malachi Fields O24.5 REC YDS · NYG@SEA · L7 5/7 [19.0, 83.0, 40.0, 62.0, 25.0, 140.0, 24.0] avg56.1 cush+31.6 by1=29% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+10. [RISK] Jahmyr Gibbs O89.5 RUSH YDS · TEN@DET · L7 5/7 [116.0, 153.0, 74.0, 153.0, 98.0, 205.0, 34.0] avg119.0 cush+29.5 by1=0% · posted · Q-tag Questionable
+   AIN: Form~ · Market✓ · Injury~ · Script~
+11. [KEEP] Drake London O55.5 REC YDS · ATL@CLE · L7 6/7 [62.0, 66.0, 8.0, 68.0, 109.0, 108.0, 88.0] avg72.7 cush+17.2 by1=0% · posted
+   AIN: Form✓ · Market✓ · Injury✓ · Script✓
+12. [RISK] Kyren Williams O24.5 RUSH YDS · LAR@SF · L7 5/7 [50.0, 99.0, 56.0, 45.0, 23.0, 46.0, 14.0] avg47.6 cush+23.1 by1=0% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+13. [RISK] Rome Odunze O51.5 REC YDS · CHI@MIA · L7 5/7 [39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0] avg73.7 cush+22.2 by1=0% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+14. [KEEP] Denzel Boston U49.5 REC YDS · ATL@CLE · L7 6/7 [46.0, 15.0, 27.0, 37.0, 98.0, 16.0, 19.0] avg36.9 cush+12.6 by1=0% · posted
+   AIN: Form✓ · Market✓ · Injury✓ · Script✓
+15. [KEEP] Ashton Jeanty U42.5 RUSH YDS · LAC@LV · L7 6/7 [22.0, 15.0, 9.0, 25.0, 18.0, 79.0, 42.0] avg30.0 cush+12.5 by1=14% · posted
+   AIN: Form✓ · Market✓ · Injury✓ · Script✓
+16. [KEEP] Brock Purdy O254.5 PASS YDS · LAR@SF · L7 5/7 [189.0, 264.0, 288.0, 232.0, 389.0, 255.0, 308.0] avg275.0 cush+20.5 by1=14% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+17. [KEEP] Jordan Love O267.5 PASS YDS · BUF@GB · L7 5/7 [276.0, 274.0, 288.0, 372.0, 220.0, 198.0, 344.0] avg281.7 cush+14.2 by1=0% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+18. [KEEP] Sam Darnold U217.5 PASS YDS · NYG@SEA · L7 5/7 [168.0, 195.0, 278.0, 257.0, 188.0, 211.0, 137.0] avg204.9 cush+12.6 by1=0% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+19. [KEEP] Bijan Robinson U89.5 RUSH YDS · ATL@CLE · L7 5/7 [61.0, 63.0, 76.0, 100.0, 71.0, 151.0, 18.0] avg77.1 cush+12.4 by1=0% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+20. [KEEP] Carnell Tate U6.5 REC · TEN@DET · L7 6/7 [0.0, 1.0, 6.0, 0.0, 2.0, 8.0, 6.0] avg3.3 cush+3.2 by1=29% · posted
+   AIN: Form✓ · Market✓ · Injury✓ · Script✓
+21. [RISK] Brock Bowers O64.5 REC YDS · LAC@LV · L7 5/7 [116.0, 86.0, 70.0, 73.0, 92.0, 18.0] avg75.8 cush+11.3 by1=0% · posted · Q-tag Questionable
+   AIN: Form~ · Market✓ · Injury~ · Script~
+22. [KEEP] Sam LaPorta U42.5 REC YDS · TEN@DET · L7 5/7 [18.0, 33.0, 32.0, 16.0, 62.0, 44.0, 23.0] avg32.6 cush+9.9 by1=0% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+23. [KEEP] Isaiah Likely O49.5 REC YDS · NYG@SEA · L7 5/7 [66.0, 94.0, 99.0, 12.0, 53.0, 35.0, 57.0] avg59.4 cush+9.9 by1=0% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+24. [KEEP] Ladd McConkey U4.5 REC · LAC@LV · L7 6/7 [4.0, 0.0, 1.0, 4.0, 0.0, 2.0, 6.0] avg2.4 cush+2.1 by1=29% · posted
+   AIN: Form✓ · Market~ · Injury✓ · Script✓
+25. [KEEP] Chuba Hubbard O21.5 REC YDS · NO@CAR · L7 5/7 [7.0, 1.0, 27.0, 38.0, 80.0, 22.0, 41.0] avg30.9 cush+9.4 by1=14% · posted
+   AIN: Form~ · Market✓ · Injury✓ · Script✓
+
+========================================================================
+PLACE CARD
+========================================================================
+A PRIMARY 40% — sides OR props OR totals (separate tickets · max 3)
+A1 SIDES: SF TT O16.5 · DET TT O16.5 · CHI TT O20.5
+A2 PROPS: Bo Nix O199.5 PASS YDS · Joe Burrow O268.5 PASS YDS · Justin Herbert U204.5 PASS YDS
+A3 TOTALS: O39.5 NYG@SEA
+B STRUCTURAL 25% — RISK / dog cover / secondary KEEP
+B1 SIDES: NYG +9.5 · CIN TT O16.5 · DEN TT O16.5
+B2 PROPS: Drake London O55.5 REC YDS · Brock Purdy O254.5 PASS YDS · Jordan Love O267.5 PASS YDS
+B3 TOTALS: O46.5 LAR@SF
+C HUNT 20% — climbs only · not identity
+C1 SIDES: LV TT O13.5 · CAR TT O16.5 · TB TT O16.5
+C2 PROPS: Jalen Coker U49.5 REC YDS · J.J. McCarthy O189.5 PASS YDS · Tony Pollard O64.5 RUSH YDS
+RESEARCH KEEP: Joe Burrow O268.5 PASS YDS [RISK] · Bo Nix O199.5 PASS YDS [KEEP]
+
+BAN: 4+ legs · SGPMAX · sides+props same PRIMARY wallet · DEN-class ≥12.5 cover as spine
+     Pass TD O1.5 as A · Shedeur-class zeros · smash floors as lone A · tip OUT
+Win day = separate ≤3-leg tickets · sides ≠ props.
