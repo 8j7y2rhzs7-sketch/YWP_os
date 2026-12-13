@@ -82,17 +82,20 @@ Visible 17/18 legs (1 pick off-screen in screenshots). Best→worst.
    last3: 2026-11-22 vs BAL: 2.0; 2026-12-01 vs TB: 2.0; 2026-12-06 vs MIN: 2.0
    note: BAN pass-TD spine
 
-15. [CUT] Kenneth Walker III O0.5 ATD
-   NO 2026 DATA · NOT ON 2026 SEA ROSTER · wrong KC@CIN header
-   note: NOT ON 2026 SEA ROSTER · wrong KC@CIN header
+15. [RISK — ROSTER FIXED] Kenneth Walker III O0.5 ATD
+   TEAM: KC RB #9 (NOT SEA) · Active · slip KC@CIN header was CORRECT
+   L7 O5/7 avg1.4 TDs vals=[2,2,2,0,0,3,1] · last 1 TD vs LAR 12/4
+   CHANGE: posted RUSH O82.5 / REC 2.5 also available
 
-16. [CUT] Jonah Coleman O2.5 REC
-   NO 2026 DATA · NOT ON 2026 NFL ROSTER
-   note: NOT ON 2026 NFL ROSTER
+16. [RISK — ROSTER FIXED] Jonah Coleman O2.5 REC
+   TEAM: DEN RB #20 (NOT NYJ) · Active · slip DEN@NYJ header was CORRECT
+   L7 O5/7 avg3.7 vals=[3,2,4,4,4,8,1] · last 1 vs MIA 12/6
+   note: thin last game
 
-17. [CUT] Jonah Coleman O0.5 ATD
-   NO 2026 DATA · duplicate · not rostered
-   note: duplicate · not rostered
+17. [RISK — ROSTER FIXED] Jonah Coleman O0.5 ATD
+   TEAM: DEN RB #20 · Active
+   L7 O5/7 avg1.0 vals=[1,0,1,1,3,0,1]
+   note: duplicate market vs his REC leg — don't stack both on same A ticket
 
 ================================================================
 KEEP (after CHANGE to posted lines)
@@ -114,18 +117,21 @@ CUT
   · Jared Goff O2.5 Rush Yds · noise floor
   · Brock Purdy O1.5 Pass TDs · BAN pass-TD spine
   · Bryce Young O1.5 Pass TDs · BAN pass-TD spine / L7 4/7
-  · Kenneth Walker III O0.5 ATD · NOT ON 2026 SEA ROSTER
-  · Jonah Coleman O2.5 REC · NOT ON 2026 NFL ROSTER
-  · Jonah Coleman O0.5 ATD · duplicate · not rostered
+RISK reopened (roster fix)
+  · Kenneth Walker III O0.5 ATD · KC Active · L7 5/7
+  · Jonah Coleman O2.5 REC · DEN Active · L7 5/7
+  · Jonah Coleman O0.5 ATD · DEN Active · L7 5/7
 CHANGES
   · Kittle O29.5 → O49.5 posted KEEP
   · Jeanty O24.5 REC → U42.5 RUSH posted KEEP
   · Odunze O39.5 → O51.5 posted (still smash RISK)
   · Hubbard O2.5 REC → book posts 3.5
   · Purdy O1.5 Pass TD → O254.5 PASS YDS if anything
+  · Walker: was false CUT (SEA) → KC roster RISK
+  · Coleman: was false CUT (missing) → DEN roster RISK
 
 REBUILD CASH3 (from slip after CHANGES):
   1) George Kittle O49.5 REC YDS [KEEP]
   2) Ashton Jeanty U42.5 RUSH YDS [KEEP]
-  3) Christian McCaffrey O0.5 ATD [RISK]  or  Cam Skattebo O29.5 RUSH [RISK]
+  3) Christian McCaffrey O0.5 ATD [RISK]  or  Walker O0.5 ATD [RISK]
 Preferred A (leave slip): Herbert U204.5 · Nix O199.5 · SF/DET/CHI TT
