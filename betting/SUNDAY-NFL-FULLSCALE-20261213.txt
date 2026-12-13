@@ -1,0 +1,303 @@
+YWP OS — NFL SUNDAY FULL-SCALE STAT BACKING · 20261213 · 6:39 AM ET
+Sources: ESPN schedule/boxscores + Betravon posted mains · Gate PASS
+Windows: L5 / L7 / L10 · both-side O/U · injury tag · role (carries/targets)
+
+========================================================================
+1) MATCHUP / FORM CONTEXT (A + key games)
+========================================================================
+
+1:00 PM ET DEN@NYJ · DEN -3 O/U43.5 · Sun, December 13th at 1:00 PM EST
+  DEN: W8/10 PF25.2 PA20.3 L7PF[17.0, 30.0, 28.0, 26.0, 38.0, 5.0, 41.0]
+  NYJ: W3/10 PF20.4 PA26.0 L7PF[19.0, 25.0, 33.0, 12.0, 12.0, 27.0, 23.0]
+  PF+PF=45.6 vs O/U43.5 edge=+2.1
+  Joint L7 team-PF sum (not H2H): [36.0, 55.0, 61.0, 38.0, 50.0, 32.0, 64.0] O-hits 4/7 avg48.0
+
+1:00 PM ET KC@CIN · KC -2.5 O/U48.5 · Sun, December 13th at 1:00 PM EST
+  KC: W7/10 PF23.4 PA14.6 L7PF[3.0, 24.0, 35.0, 35.0, 34.0, 10.0, 17.0]
+  CIN: W6/10 PF27.4 PA21.8 L7PF[35.0, 43.0, 34.0, 38.0, 20.0, 19.0, 10.0]
+  PF+PF=50.8 vs O/U48.5 edge=+2.3
+  Joint L7 team-PF sum (not H2H): [38.0, 67.0, 69.0, 73.0, 54.0, 29.0, 27.0] O-hits 4/7 avg51.0
+
+4:05 PM ET LAC@LV · LV -3 O/U43.5 · Sun, December 13th at 4:05 PM EST
+  LAC: W1/10 PF16.2 PA26.9 L7PF[6.0, 9.0, 22.0, 23.0, 24.0, 10.0, 12.0]
+  LV: W3/10 PF23.8 PA31.3 L7PF[30.0, 21.0, 38.0, 17.0, 13.0, 24.0, 16.0]
+  PF+PF=40.0 vs O/U43.5 edge=-3.5
+  Joint L7 team-PF sum (not H2H): [36.0, 30.0, 60.0, 40.0, 37.0, 34.0, 28.0] O-hits 1/7 avg37.9
+
+1:00 PM ET CHI@MIA · CHI -16.5 O/U39.5 · Sun, December 13th at 1:00 PM EST
+  CHI: W9/10 PF26.6 PA19.5 L7PF[31.0, 30.0, 34.0, 27.0, 21.0, 39.0, 27.0]
+  MIA: W1/10 PF15.3 PA25.2 L7PF[28.0, 19.0, 9.0, 22.0, 9.0, 12.0, 10.0]
+  PF+PF=41.9 vs O/U39.5 edge=+2.4
+  Joint L7 team-PF sum (not H2H): [59.0, 49.0, 43.0, 49.0, 30.0, 51.0, 37.0] O-hits 5/7 avg45.4
+
+1:00 PM ET TEN@DET · DET -9.5 O/U53.5 · Sun, December 13th at 1:00 PM EST
+  TEN: W2/10 PF21.4 PA30.0 L7PF[26.0, 24.0, 36.0, 23.0, 30.0, 20.0, 27.0]
+  DET: W8/10 PF28.1 PA20.0 L7PF[20.0, 19.0, 19.0, 35.0, 31.0, 35.0, 20.0]
+  PF+PF=49.5 vs O/U53.5 edge=-4.0
+  Joint L7 team-PF sum (not H2H): [46.0, 43.0, 55.0, 58.0, 61.0, 55.0, 47.0] O-hits 4/7 avg52.1
+
+4:25 PM ET LAR@SF · SF -5.5 O/U46.5 · Sun, December 13th at 4:25 PM EST
+  LAR: W6/10 PF24.9 PA18.4 L7PF[16.0, 35.0, 24.0, 20.0, 34.0, 26.0, 10.0]
+  SF: W9/10 PF30.7 PA22.6 L7PF[23.0, 20.0, 38.0, 46.0, 35.0, 20.0, 33.0]
+  PF+PF=55.6 vs O/U46.5 edge=+9.1
+  Joint L7 team-PF sum (not H2H): [39.0, 55.0, 62.0, 66.0, 69.0, 46.0, 43.0] O-hits 4/7 avg54.3
+
+4:25 PM ET NYG@SEA · SEA -9.5 O/U39.5 · Sun, December 13th at 4:25 PM EST
+  NYG: W6/10 PF24.9 PA22.9 L7PF[27.0, 27.0, 19.0, 21.0, 23.0, 34.0, 23.0]
+  SEA: W5/10 PF23.2 PA18.8 L7PF[14.0, 20.0, 17.0, 17.0, 21.0, 17.0, 36.0]
+  PF+PF=48.1 vs O/U39.5 edge=+8.6
+  Joint L7 team-PF sum (not H2H): [41.0, 47.0, 36.0, 38.0, 44.0, 51.0, 59.0] O-hits 5/7 avg45.1
+
+1:00 PM ET ATL@CLE · CLE -3 O/U36.5 · Sun, December 13th at 1:00 PM EST
+  ATL: W3/10 PF21.1 PA25.2 L7PF[23.0, 29.0, 0.0, 17.0, 13.0, 14.0, 12.0]
+  CLE: W6/10 PF19.5 PA19.3 L7PF[13.0, 27.0, 6.0, 22.0, 27.0, 13.0, 27.0]
+  PF+PF=40.6 vs O/U36.5 edge=+4.1
+  Joint L7 team-PF sum (not H2H): [36.0, 56.0, 6.0, 39.0, 40.0, 27.0, 39.0] O-hits 4/7 avg34.7
+
+1:00 PM ET NO@CAR · CAR -5.5 O/U45.5 · Sun, December 13th at 1:00 PM EST
+  NO: W2/10 PF19.0 PA26.1 L7PF[34.0, 10.0, 23.0, 17.0, 13.0, 9.0, 20.0]
+  CAR: W5/10 PF23.8 PA25.7 L7PF[13.0, 19.0, 21.0, 20.0, 35.0, 38.0, 17.0]
+  PF+PF=42.8 vs O/U45.5 edge=-2.7
+  Joint L7 team-PF sum (not H2H): [47.0, 29.0, 44.0, 37.0, 48.0, 47.0, 37.0] O-hits 3/7 avg41.3
+
+========================================================================
+2) TEAM TOTALS — actual PF distributions
+========================================================================
+
+[A1] SF TT O16.5
+  L10 PF: [36.0, 24.0, 32.0, 23.0, 20.0, 38.0, 46.0, 35.0, 20.0, 33.0]
+  L5: O5/5 U0/5 avg34.4 med35.0 cushO+17.9 min20.0 max46.0 by1=0%
+  L7: O7/7 U0/7 avg30.7 med33.0 cushO+14.2 min20.0 max46.0 by1=0%
+  L10: O10/10 U0/10 avg30.7 med32.5 cushO+14.2 min20.0 max46.0 by1=0%
+  Form W9/10 · last3 PF [35.0, 20.0, 33.0] vs ['MIN', 'SEA', 'NYG']
+
+[A1] DET TT O16.5
+  L10 PF: [31.0, 26.0, 45.0, 20.0, 19.0, 19.0, 35.0, 31.0, 35.0, 20.0]
+  L5: O5/5 U0/5 avg28.0 med31.0 cushO+11.5 min19.0 max35.0 by1=0%
+  L7: O7/7 U0/7 avg25.6 med20.0 cushO+9.1 min19.0 max35.0 by1=0%
+  L10: O10/10 U0/10 avg28.1 med28.5 cushO+11.6 min19.0 max45.0 by1=0%
+  Form W8/10 · last3 PF [31.0, 35.0, 20.0] vs ['TB', 'CHI', 'ATL']
+
+[A1] CHI TT O20.5
+  L10 PF: [27.0, 23.0, 7.0, 31.0, 30.0, 34.0, 27.0, 21.0, 39.0, 27.0]
+  L5: O5/5 U0/5 avg29.6 med27.0 cushO+9.1 min21.0 max39.0 by1=20%
+  L7: O7/7 U0/7 avg29.9 med30.0 cushO+9.4 min21.0 max39.0 by1=14%
+  L10: O9/10 U1/10 avg26.6 med27.0 cushO+6.1 min7.0 max39.0 by1=10%
+  Form W9/10 · last3 PF [21.0, 39.0, 27.0] vs ['NO', 'DET', 'JAX']
+
+[B1] CIN TT O16.5
+  L10 PF: [27.0, 17.0, 31.0, 35.0, 43.0, 34.0, 38.0, 20.0, 19.0, 10.0]
+  L5: O4/5 U1/5 avg24.2 med20.0 cushO+7.7 min10.0 max38.0 by1=0%
+  L7: O6/7 U1/7 avg28.4 med34.0 cushO+11.9 min10.0 max43.0 by1=0%
+  L10: O9/10 U1/10 avg27.4 med29.0 cushO+10.9 min10.0 max43.0 by1=10%
+  Form W6/10 · last3 PF [20.0, 19.0, 10.0] vs ['WSH', 'NO', 'CLE']
+
+[B1] DEN TT O16.5
+  L10 PF: [30.0, 14.0, 23.0, 17.0, 30.0, 28.0, 26.0, 38.0, 5.0, 41.0]
+  L5: O4/5 U1/5 avg27.6 med28.0 cushO+11.1 min5.0 max41.0 by1=0%
+  L7: O6/7 U1/7 avg26.4 med28.0 cushO+9.9 min5.0 max41.0 by1=14%
+  L10: O8/10 U2/10 avg25.2 med27.0 cushO+8.7 min5.0 max41.0 by1=10%
+  Form W8/10 · last3 PF [38.0, 5.0, 41.0] vs ['LV', 'PIT', 'MIA']
+
+[C1] LV TT O13.5
+  L10 PF: [35.0, 27.0, 17.0, 30.0, 21.0, 38.0, 17.0, 13.0, 24.0, 16.0]
+  L5: O4/5 U1/5 avg21.6 med17.0 cushO+8.1 min13.0 max38.0 by1=20%
+  L7: O6/7 U1/7 avg22.7 med21.0 cushO+9.2 min13.0 max38.0 by1=14%
+  L10: O9/10 U1/10 avg23.8 med22.5 cushO+10.3 min13.0 max38.0 by1=10%
+  Form W3/10 · last3 PF [13.0, 24.0, 16.0] vs ['SEA', 'DEN', 'CLE']
+
+[C1] CAR TT O16.5
+  L10 PF: [18.0, 32.0, 25.0, 13.0, 19.0, 21.0, 20.0, 35.0, 38.0, 17.0]
+  L5: O5/5 U0/5 avg26.2 med21.0 cushO+9.7 min17.0 max38.0 by1=20%
+  L7: O6/7 U1/7 avg23.3 med20.0 cushO+6.8 min13.0 max38.0 by1=14%
+  L10: O9/10 U1/10 avg23.8 med20.5 cushO+7.3 min13.0 max38.0 by1=10%
+  Form W5/10 · last3 PF [35.0, 38.0, 17.0] vs ['BAL', 'TB', 'MIN']
+
+[C1] TB TT O16.5
+  L10 PF: [16.0, 14.0, 24.0, 19.0, 43.0, 16.0, 24.0, 21.0, 20.0, 20.0]
+  L5: O4/5 U1/5 avg20.2 med20.0 cushO+3.7 min16.0 max24.0 by1=20%
+  L7: O6/7 U1/7 avg23.3 med20.0 cushO+6.8 min16.0 max43.0 by1=14%
+  L10: O7/10 U3/10 avg21.7 med20.0 cushO+5.2 min14.0 max43.0 by1=20%
+  Form W4/10 · last3 PF [21.0, 20.0, 20.0] vs ['DET', 'CAR', 'LAC']
+
+========================================================================
+3) PLAYER PROPS — L5/L7/L10 both-side
+========================================================================
+
+[A2] Bo Nix (DEN) O199.5 PASS YDS · ESPN Active
+  L5: O4/5 U1/5 avg222.2 med225.0 cushO+22.7/cushU-22.7 range[169-258] by1=0% vals=[222.0, 237.0, 225.0, 169.0, 258.0]
+  L7: O5/7 U2/7 avg205.7 med222.0 cushO+6.2/cushU-6.2 range[107-258] by1=0% vals=[107.0, 222.0, 222.0, 237.0, 225.0, 169.0, 258.0]
+  L10: O6/10 U4/10 avg196.3 med218.0 cushO-3.2/cushU+3.2 range[107-258] by1=0% vals=[186.0, 214.0, 123.0, 107.0, 222.0, 222.0, 237.0, 225.0, 169.0, 258.0]
+  ROLE: rush_car_L5=3.4 tgt_L5=0.0 opps_L7=['SEA', 'ARI', 'KC', 'CAR', 'LV', 'PIT', 'MIA']
+  VERDICT: KEEP-thin · L7 O 5/7 cush+6.2 rel3%
+
+[A2] Joe Burrow (CIN) O268.5 PASS YDS · ESPN Active
+  L5: O4/5 U1/5 avg285.4 med300.0 cushO+16.9/cushU-16.9 range[141-409] by1=0% vals=[271.0, 409.0, 300.0, 141.0, 306.0]
+  L7: O6/7 U1/7 avg311.6 med300.0 cushO+43.1/cushU-43.1 range[141-462] by1=0% vals=[292.0, 462.0, 271.0, 409.0, 300.0, 141.0, 306.0]
+  L10: O8/10 U2/10 avg308.1 med296.0 cushO+39.6/cushU-39.6 range[141-462] by1=0% vals=[282.0, 428.0, 190.0, 292.0, 462.0, 271.0, 409.0, 300.0, 141.0, 306.0]
+  ROLE: rush_car_L5=3.0 tgt_L5=0.0 opps_L7=['BAL', 'TEN', 'ATL', 'PIT', 'WSH', 'NO', 'CLE']
+  VERDICT: RISK-smash · L7 O 6/7 cush+43.1 rel16%
+
+[A2] Justin Herbert (LAC) U204.5 PASS YDS · ESPN Active
+  L5: O1/5 U4/5 avg179.8 med189.0 cushO-24.7/cushU+24.7 range[129-257] by1=0% vals=[257.0, 193.0, 129.0, 131.0, 189.0]
+  L7: O1/7 U6/7 avg174.9 med189.0 cushO-29.6/cushU+29.6 range[121-257] by1=14% vals=[121.0, 204.0, 257.0, 193.0, 129.0, 131.0, 189.0]
+  L10: O2/9 U7/9 avg182.1 med189.0 cushO-22.4/cushU+22.4 range[121-257] by1=11% vals=[226.0, 189.0, 121.0, 204.0, 257.0, 193.0, 129.0, 131.0, 189.0]
+  ROLE: rush_car_L5=4.6 tgt_L5=0.0 opps_L7=['DEN', 'KC', 'LAR', 'HOU', 'BAL', 'NYJ', 'TB']
+  VERDICT: KEEP · L7 U 6/7 cush+29.6 rel14%
+
+[B2] Drake London (ATL) O55.5 REC YDS · ESPN —
+  L5: O4/5 U1/5 avg76.2 med88.0 cushO+20.7/cushU-20.7 range[8-109] by1=0% vals=[8.0, 68.0, 109.0, 108.0, 88.0]
+  L7: O6/7 U1/7 avg72.7 med68.0 cushO+17.2/cushU-17.2 range[8-109] by1=0% vals=[62.0, 66.0, 8.0, 68.0, 109.0, 108.0, 88.0]
+  L10: O9/10 U1/10 avg91.7 med92.0 cushO+36.2/cushU-36.2 range[8-194] by1=0% vals=[194.0, 96.0, 118.0, 62.0, 66.0, 8.0, 68.0, 109.0, 108.0, 88.0]
+  ROLE: rush_car_L5=0.0 tgt_L5=8.8 opps_L7=['CHI', 'SF', 'TB', 'CIN', 'KC', 'MIN', 'DET']
+  VERDICT: KEEP · L7 O 6/7 cush+17.2 rel31%
+
+[B2] Brock Purdy (SF) O254.5 PASS YDS · ESPN —
+  L5: O4/5 U1/5 avg294.4 med288.0 cushO+39.9/cushU-39.9 range[232-389] by1=20% vals=[288.0, 232.0, 389.0, 255.0, 308.0]
+  L7: O5/7 U2/7 avg275.0 med264.0 cushO+20.5/cushU-20.5 range[189-389] by1=14% vals=[189.0, 264.0, 288.0, 232.0, 389.0, 255.0, 308.0]
+  L10: O6/9 U3/9 avg271.1 med264.0 cushO+16.6/cushU-16.6 range[189-389] by1=11% vals=[297.0, 218.0, 189.0, 264.0, 288.0, 232.0, 389.0, 255.0, 308.0]
+  ROLE: rush_car_L5=4.2 tgt_L5=0.0 opps_L7=['SEA', 'WSH', 'ATL', 'LV', 'DAL', 'MIN', 'NYG']
+  VERDICT: KEEP-thin · L7 O 5/7 cush+20.5 rel8%
+
+[B2] Jordan Love (GB) O267.5 PASS YDS · ESPN Active
+  L5: O3/5 U2/5 avg284.4 med288.0 cushO+16.9/cushU-16.9 range[198-372] by1=0% vals=[288.0, 372.0, 220.0, 198.0, 344.0]
+  L7: O5/7 U2/7 avg281.7 med276.0 cushO+14.2/cushU-14.2 range[198-372] by1=0% vals=[276.0, 274.0, 288.0, 372.0, 220.0, 198.0, 344.0]
+  L10: O7/10 U3/10 avg284.8 med282.0 cushO+17.3/cushU-17.3 range[197-372] by1=0% vals=[312.0, 197.0, 367.0, 276.0, 274.0, 288.0, 372.0, 220.0, 198.0, 344.0]
+  ROLE: rush_car_L5=1.6 tgt_L5=0.0 opps_L7=['DAL', 'DET', 'CAR', 'NE', 'MIN', 'LAR', 'NO']
+  VERDICT: KEEP-thin · L7 O 5/7 cush+14.2 rel5%
+
+[SALVAGE] Cam Skattebo (NYG) O29.5 RUSH YDS · ESPN Active
+  L5: O5/5 U0/5 avg69.6 med59.0 cushO+40.1/cushU-40.1 range[34-124] by1=0% vals=[59.0, 124.0, 78.0, 34.0, 53.0]
+  L7: O7/7 U0/7 avg66.6 med59.0 cushO+37.1/cushU-37.1 range[34-124] by1=0% vals=[60.0, 58.0, 59.0, 124.0, 78.0, 34.0, 53.0]
+  L10: O7/7 U0/7 avg66.6 med59.0 cushO+37.1/cushU-37.1 range[34-124] by1=0% vals=[60.0, 58.0, 59.0, 124.0, 78.0, 34.0, 53.0]
+  ROLE: rush_car_L5=15.0 tgt_L5=1.8 opps_L7=['TEN', 'ARI', 'WSH', 'HOU', 'WSH', 'JAX', 'IND']
+  VERDICT: RISK-smash · L7 O 7/7 cush+37.1 rel126%
+
+[SALVAGE] Rome Odunze (CHI) O39.5 REC YDS · ESPN Active
+  L5: O5/5 U0/5 avg81.6 med87.0 cushO+42.1/cushU-42.1 range[45-129] by1=0% vals=[87.0, 60.0, 45.0, 87.0, 129.0]
+  L7: O6/7 U1/7 avg73.7 med69.0 cushO+34.2/cushU-34.2 range[39-129] by1=14% vals=[39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0]
+  L10: O8/9 U1/9 avg72.7 med69.0 cushO+33.2/cushU-33.2 range[39-129] by1=11% vals=[44.0, 94.0, 39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0]
+  ROLE: rush_car_L5=0.0 tgt_L5=6.6 opps_L7=['ATL', 'NE', 'SEA', 'TB', 'NO', 'DET', 'JAX']
+  VERDICT: RISK-smash · L7 O 6/7 cush+34.2 rel87%
+
+[SALVAGE] George Kittle (SF) O29.5 REC YDS · ESPN Active
+  L5: O5/5 U0/5 avg55.8 med58.0 cushO+26.3/cushU-26.3 range[34-74] by1=0% vals=[58.0, 74.0, 34.0, 55.0, 58.0]
+  L7: O6/7 U1/7 avg53.1 med58.0 cushO+23.6/cushU-23.6 range[24-74] by1=0% vals=[24.0, 69.0, 58.0, 74.0, 34.0, 55.0, 58.0]
+  L10: O8/9 U1/9 avg58.2 med58.0 cushO+28.7/cushU-28.7 range[24-82] by1=0% vals=[82.0, 70.0, 24.0, 69.0, 58.0, 74.0, 34.0, 55.0, 58.0]
+  ROLE: rush_car_L5=0.0 tgt_L5=6.4 opps_L7=['WSH', 'ATL', 'LV', 'DAL', 'MIN', 'SEA', 'NYG']
+  VERDICT: RISK-smash · L7 O 6/7 cush+23.6 rel80%
+
+[SALVAGE] Ashton Jeanty (LV) O24.5 REC YDS · ESPN Active
+  L5: O5/5 U0/5 avg65.4 med64.0 cushO+40.9/cushU-40.9 range[46-90] by1=0% vals=[61.0, 64.0, 46.0, 90.0, 66.0]
+  L7: O7/7 U0/7 avg59.0 med61.0 cushO+34.5/cushU-34.5 range[36-90] by1=0% vals=[50.0, 36.0, 61.0, 64.0, 46.0, 90.0, 66.0]
+  L10: O9/9 U0/9 avg57.6 med61.0 cushO+33.1/cushU-33.1 range[36-90] by1=0% vals=[37.0, 68.0, 50.0, 36.0, 61.0, 64.0, 46.0, 90.0, 66.0]
+  ROLE: rush_car_L5=8.6 tgt_L5=5.2 opps_L7=['BUF', 'LAR', 'NYJ', 'SF', 'SEA', 'DEN', 'CLE']
+  VERDICT: RISK-smash · L7 O 7/7 cush+34.5 rel141%
+
+[CARD] Ashton Jeanty (LV) U42.5 RUSH YDS · ESPN Active
+  L5: O1/5 U4/5 avg34.6 med25.0 cushO-7.9/cushU+7.9 range[9-79] by1=20% vals=[9.0, 25.0, 18.0, 79.0, 42.0]
+  L7: O1/7 U6/7 avg30.0 med22.0 cushO-12.5/cushU+12.5 range[9-79] by1=14% vals=[22.0, 15.0, 9.0, 25.0, 18.0, 79.0, 42.0]
+  L10: O3/10 U7/10 avg35.1 med26.0 cushO-7.4/cushU+7.4 range[9-79] by1=10% vals=[56.0, 58.0, 27.0, 22.0, 15.0, 9.0, 25.0, 18.0, 79.0, 42.0]
+  ROLE: rush_car_L5=8.6 tgt_L5=5.2 opps_L7=['BUF', 'LAR', 'NYJ', 'SF', 'SEA', 'DEN', 'CLE']
+  VERDICT: KEEP · L7 U 6/7 cush+12.5 rel29%
+
+[SLIP] Chuba Hubbard (CAR) O2.5 REC · ESPN Active
+  L5: O4/5 U1/5 avg4.2 med4.0 cushO+1.7/cushU-1.7 range[1-7] by1=0% vals=[7.0, 1.0, 5.0, 4.0, 4.0]
+  L7: O5/7 U2/7 avg3.7 med4.0 cushO+1.2/cushU-1.2 range[1-7] by1=0% vals=[1.0, 4.0, 7.0, 1.0, 5.0, 4.0, 4.0]
+  L10: O6/9 U3/9 avg3.4 med4.0 cushO+0.9/cushU-0.9 range[1-7] by1=0% vals=[4.0, 1.0, 1.0, 4.0, 7.0, 1.0, 5.0, 4.0, 4.0]
+  ROLE: rush_car_L5=21.2 tgt_L5=5.8 opps_L7=['TB', 'GB', 'DEN', 'NO', 'BAL', 'TB', 'MIN']
+  VERDICT: RISK · L7 O 5/7 cush+1.2 rel49%
+
+[SLIP-CUT] Bryce Young (CAR) O1.5 PASS TD · ESPN Active
+  L5: O4/5 U1/5 avg1.8 med2.0 cushO+0.3/cushU-0.3 range[0-3] by1=60% vals=[3.0, 0.0, 2.0, 2.0, 2.0]
+  L7: O4/7 U3/7 avg1.6 med2.0 cushO+0.1/cushU-0.1 range[0-3] by1=71% vals=[1.0, 1.0, 3.0, 0.0, 2.0, 2.0, 2.0]
+  L10: O6/10 U4/10 avg1.6 med2.0 cushO+0.1/cushU-0.1 range[0-3] by1=80% vals=[1.0, 2.0, 2.0, 1.0, 1.0, 3.0, 0.0, 2.0, 2.0, 2.0]
+  ROLE: rush_car_L5=1.6 tgt_L5=0.0 opps_L7=['TB', 'GB', 'DEN', 'NO', 'BAL', 'TB', 'MIN']
+  VERDICT: CUT · L7 O 4/7 cush+0.1 rel5%
+
+[SLIP-CUT] Brock Purdy (SF) O1.5 PASS TD · ESPN —
+  L5: O4/5 U1/5 avg2.6 med3.0 cushO+1.1/cushU-1.1 range[1-4] by1=40% vals=[1.0, 2.0, 3.0, 3.0, 4.0]
+  L7: O5/7 U2/7 avg2.3 med2.0 cushO+0.8/cushU-0.8 range[1-4] by1=57% vals=[2.0, 1.0, 1.0, 2.0, 3.0, 3.0, 4.0]
+  L10: O7/9 U2/9 avg2.4 med2.0 cushO+0.9/cushU-0.9 range[1-4] by1=56% vals=[4.0, 2.0, 2.0, 1.0, 1.0, 2.0, 3.0, 3.0, 4.0]
+  ROLE: rush_car_L5=4.2 tgt_L5=0.0 opps_L7=['SEA', 'WSH', 'ATL', 'LV', 'DAL', 'MIN', 'NYG']
+  VERDICT: RISK · L7 O 5/7 cush+0.8 rel52%
+
+[CARD] Denzel Boston (CLE) U49.5 REC YDS · ESPN Active
+  L5: O1/5 U4/5 avg39.4 med27.0 cushO-10.1/cushU+10.1 range[16-98] by1=0% vals=[27.0, 37.0, 98.0, 16.0, 19.0]
+  L7: O1/7 U6/7 avg36.9 med27.0 cushO-12.6/cushU+12.6 range[15-98] by1=0% vals=[46.0, 15.0, 27.0, 37.0, 98.0, 16.0, 19.0]
+  L10: O2/9 U7/9 avg43.1 med37.0 cushO-6.4/cushU+6.4 range[15-98] by1=0% vals=[41.0, 89.0, 46.0, 15.0, 27.0, 37.0, 98.0, 16.0, 19.0]
+  ROLE: rush_car_L5=0.0 tgt_L5=6.0 opps_L7=['NYJ', 'BAL', 'TEN', 'PIT', 'NO', 'HOU', 'CIN']
+  VERDICT: KEEP · L7 U 6/7 cush+12.6 rel26%
+
+[CARD] Sam Darnold (SEA) U217.5 PASS YDS · ESPN Active
+  L5: O2/5 U3/5 avg214.2 med211.0 cushO-3.3/cushU+3.3 range[137-278] by1=0% vals=[278.0, 257.0, 188.0, 211.0, 137.0]
+  L7: O2/7 U5/7 avg204.9 med195.0 cushO-12.6/cushU+12.6 range[137-278] by1=0% vals=[168.0, 195.0, 278.0, 257.0, 188.0, 211.0, 137.0]
+  L10: O3/8 U5/8 avg226.6 med203.0 cushO+9.1/cushU-9.1 range[137-379] by1=0% vals=[379.0, 168.0, 195.0, 278.0, 257.0, 188.0, 211.0, 137.0]
+  ROLE: rush_car_L5=1.8 tgt_L5=0.0 opps_L7=['LAC', 'SF', 'DEN', 'KC', 'CHI', 'SF', 'DAL']
+  VERDICT: KEEP-thin · L7 U 5/7 cush+12.6 rel6%
+
+========================================================================
+4) GAME TOTAL DEEP — NYG@SEA O39.5 + LAR@SF O46.5
+========================================================================
+
+[A3] NYG@SEA O/U39.5 posted=39.5
+  NYG L7 PF [27.0, 27.0, 19.0, 21.0, 23.0, 34.0, 23.0] avg24.9 · L7 gameTOT [61.0, 48.0, 30.0, 45.0, 41.0, 64.0, 56.0] avg49.3
+  SEA L7 PF [14.0, 20.0, 17.0, 17.0, 21.0, 17.0, 36.0] avg20.3 · L7 gameTOT [31.0, 23.0, 51.0, 20.0, 34.0, 37.0, 46.0] avg34.6
+  Synthetic PF+PF L7 [41.0, 47.0, 36.0, 38.0, 44.0, 51.0, 59.0] O5/7 avg45.1 cush+5.6
+  Season PF means 24.9+23.2=48.1 edge vs 39.5:+8.6
+
+[B3] LAR@SF O/U46.5 posted=46.5
+  LAR L7 PF [16.0, 35.0, 24.0, 20.0, 34.0, 26.0, 10.0] avg23.6 · L7 gameTOT [34.0, 56.0, 33.0, 33.0, 40.0, 39.0, 27.0] avg37.4
+  SF L7 PF [23.0, 20.0, 38.0, 46.0, 35.0, 20.0, 33.0] avg30.7 · L7 gameTOT [40.0, 49.0, 55.0, 86.0, 45.0, 37.0, 56.0] avg52.6
+  Synthetic PF+PF L7 [39.0, 55.0, 62.0, 66.0, 69.0, 46.0, 43.0] O4/7 avg54.3 cush+7.8
+  Season PF means 24.9+30.7=55.6 edge vs 46.5:+9.1
+
+========================================================================
+5) SIDE — NYG +9.5 cover tape
+========================================================================
+  NYG L10 diff [5.0, 12.0, 0.0, -7.0, 6.0, 8.0, -3.0, 5.0, 4.0, -10.0] · cover vs +9.5: 9/10
+  SEA L10 diff [-2.0, 7.0, -3.0, -3.0, 17.0, -17.0, 14.0, 8.0, -3.0, 26.0] W5/10 — chalk not hot enough for -9.5 tax
+  NYG last7 opp ['NO', 'HOU', 'PHI', 'WSH', 'JAX', 'IND', 'SF'] diffs [-7.0, 6.0, 8.0, -3.0, 5.0, 4.0, -10.0]
+
+========================================================================
+6) POSTED LINE CONFIRM (Betravon)
+========================================================================
+  Bo Nix DEN vs NYJ · PASS_YD 199.5 · passing-yards
+  Joe Burrow CIN vs KC · PASS_YD 268.5 · passing-yards
+  Justin Herbert LAC vs LV · PASS_YD 204.5 · passing-yards
+  Drake London ATL vs CLE · REC_YD 55.5 · receiving-yards
+  Drake London ATL vs CLE · REC 4.5 · receptions
+  Brock Purdy SF vs LAR · PASS_YD 254.5 · passing-yards
+  Jordan Love GB vs BUF · PASS_YD 267.5 · passing-yards
+  George Kittle SF vs LAR · REC_YD 49.5 · receiving-yards
+  George Kittle SF vs LAR · REC 3.5 · receptions
+  Rome Odunze CHI vs MIA · REC_YD 51.5 · receiving-yards
+  Rome Odunze CHI vs MIA · REC 3.5 · receptions
+  Ashton Jeanty LV vs LAC · REC_YD 25.5 · receiving-yards
+  Ashton Jeanty LV vs LAC · REC 3.5 · receptions
+  Chuba Hubbard CAR vs NO · REC_YD 21.5 · receiving-yards
+  Chuba Hubbard CAR vs NO · REC 3.5 · receptions
+
+========================================================================
+7) AIN 7-POINT (A PRIMARY only)
+========================================================================
+  Bo Nix O199.5: Matchup✓ NYJ soft · Form✓ L7 5/7 · Situational✓ DEN favored · Injury✓ Active · Pace~ · H2H~ · Market✓ posted 199.5
+  Joe Burrow O268.5: Matchup✓ · Form✓ L7 6/7 avg311 · Situational✓ home · Injury✓ Active (ankle/ribs cleared) · Pace✓ · H2H~ · Market~ smash-floor RISK tag but user KEEP lane
+  Justin Herbert U204.5: Matchup✓ LV · Form✓ L7 6/7 avg175 · Situational✓ LAC cold W1/10 · Injury✓ Active · Pace✓ low · H2H~ · Market✓ cush+29.6
+  SF TT O16.5: Matchup✓ · Form✓ L7 7/7 avg30.7 · Situational✓ home fav · Injury~ Deebo Q · Pace✓ · H2H~ · Market✓ cush+14
+  DET TT O16.5: Matchup✓ TEN · Form✓ L7 7/7 avg25.6 · Situational✓ big fav · Injury~ Gibbs Q · Pace✓ · H2H~ · Market✓
+  CHI TT O20.5: Matchup✓ MIA · Form✓ L7 7/7 avg29.9 · Situational✓ -16.5 script · Injury✓ Caleb Active / Swift Q · Pace✓ · H2H~ · Market✓
+  O39.5 NYG@SEA: Matchup✓ · Form✓ PF+PF 48.1 · Situational✓ · Injury~ SEA OL outs · Pace✓ · H2H~ · Market✓ edge+8.6
+
+========================================================================
+8) FINAL RANKED CONFIDENCE (stat-backed)
+========================================================================
+  1. SF TT O16.5 — L7 7/7 PF floor
+  2. DET TT O16.5 — L7 7/7 PF floor
+  3. CHI TT O20.5 — L7 7/7 · huge spread script
+  4. Justin Herbert U204.5 — L7 6/7 avg174.9 vs 204.5
+  5. Bo Nix O199.5 — L7 5/7 · user KEEP · posted
+  6. O39.5 NYG@SEA — PF+PF edge +8.6
+  7. Joe Burrow O268.5 — L7 6/7 avg311 but smash-floor RISK
+  8. Cam Skattebo O29.5 RUSH — salvage floor from 18-slip
+  BAN: 18-leg SGPMAX · Pass TD O1.5 spines · Walker/Coleman dead legs
