@@ -1,0 +1,35 @@
+HARD ROCK board (web mirrors) — 2026-12-13
+NO API KEY. Sources: agentbets (HR game lines) + dynatyze (props citing Hard Rock).
+Verify before bet — mirrors lag. Soft alts / SGP / live = screenshot only.
+
+=== HR GAME LINES (confirmed hardrockbet) ===
+
+-- NBA --
+  Boston Celtics @ Brooklyn Nets | Dec 13, 3:10 PM EST | ML -350/+260 | spr +8.5 (-105) | tot 212.5 (-110 / -110)
+  Toronto Raptors @ Oklahoma City Thunder | Dec 13, 3:40 PM EST | ML +155/-185 | spr -4.5 (-110) | tot 223.5 (-115 / -105)
+  Detroit Pistons @ Indiana Pacers | Dec 13, 5:10 PM EST | ML -105/-115 | spr -1.5 (-105) | tot 218.5 (-110 / -110)
+  Houston Rockets @ Chicago Bulls | Dec 13, 6:10 PM EST | ML -450/+350 | spr +10.5 (-110) | tot 225.5 (-115 / -105)
+  Los Angeles Clippers @ San Antonio Spurs | Dec 13, 7:10 PM EST | ML +200/-240 | spr -7.5 (-110) | tot 221.5 (-115 / -105)
+  New Orleans Pelicans @ Sacramento Kings | Dec 13, 9:10 PM EST | ML -165/+140 | spr +3.5 (-110) | tot 230.5 (-115 / -105)
+
+-- NCAAB --
+  Alcorn St Braves @ Florida Gulf Coast Eagles | Dec 13, 12:00 PM EST | ML +1200/-3000 | spr ★ | tot -18.5 (-110)
+
+-- NCAAF --
+  Kennesaw State Owls @ Tulsa Golden Hurricane | Dec 15, 5:30 PM EST | ML +220/★ | spr -275 | tot -6.5 (-115)
+
+-- NFL --
+  Atlanta Falcons @ Cleveland Browns | Dec 13, 1:00 PM EST | ML +150/-180 | spr -3 (-120) | tot 36 (-110 / -110)
+  Tampa Bay Buccaneers @ Baltimore Ravens | Dec 13, 1:00 PM EST | ML +115/-135 | spr -2.5 (-110) | tot 43 (-110 / -110)
+  New Orleans Saints @ Carolina Panthers | Dec 13, 1:00 PM EST | ML +220/★ | spr -260 | tot -5.5 (-115)
+
+-- NHL --
+  Boston Bruins @ Carolina Hurricanes | Dec 13, 1:10 PM EST | ML +300/-400 | spr -2.5 (+105) | tot 6.5 (+100 / -120)
+  Columbus Blue Jackets @ New York Rangers | Dec 13, 6:10 PM EST | ML +115/-135 | spr ★ | tot -1.5 (+160)
+
+=== HR-CITED PLAYER PROPS (dynatyze best-price = Hard Rock) ===
+  Rui Hachimura Threes 1.5 · HR under +125 Hard Rock Bet · LAC @ SAS
+
+=== PROPS ON OTHER BOOKS ONLY (NOT HR-confirmed — do not bet as HR) ===
+  39 props mirrored without Hard Rock as best price.
+  Use for research; HR number needs app/API/screenshot.
