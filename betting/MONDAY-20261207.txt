@@ -1,0 +1,259 @@
+MONDAY 2026-12-07 — FULL RUN (every game · props · no skips)
+Gate PASS sheets 544/544 · DAILY-CONSTRUCTION · confirm HR posted
+Generated 1:27 AM ET
+
+========== SOCCER ==========
+
+--- LaLiga 3:00 PM ET MCF @ SEV ---
+  [LEAN/CUT] MCF TT O0.5 — 6/10 L5=[1.0, 0.0, 0.0, 1.0, 0.0] zerosL5=3
+  [KEEP] SEV TT O0.5 — 10/10 L5=[1.0, 1.0, 1.0, 3.0, 2.0] zerosL5=0
+
+--- SerieA 12:30 PM ET SAS @ VEN ---
+  [KEEP] SAS TT O0.5 — 9/10 L5=[1.0, 3.0, 2.0, 2.0, 1.0] zerosL5=0
+  [LEAN/CUT] VEN TT O0.5 — 4/10 L5=[0.0, 2.0, 2.0, 0.0, 0.0] zerosL5=3
+
+--- SerieA 2:45 PM ET CAG @ FIO ---
+  [LEAN/CUT] CAG TT O0.5 — 7/10 L5=[1.0, 2.0, 1.0, 0.0, 1.0] zerosL5=1
+  [CUT] FIO TT O0.5 — 8/10 L5=[1.0, 4.0, 1.0, 0.0, 0.0] zerosL5=2
+
+========== NBA (every game · every KEEP/RISK prop) ==========
+
+--- 7:00 PM ET MIA @ IND · IND -1.5 O/U 236.5 ---
+OUT: Ben Sheppard, Johnny Furphy, Quenton Jackson
+[RISK-KEEP] IND ML — short IND -1.5
+[CUT Reed-class] Simone Fontecchio (MIA) avg_min12.3 cliff11
+[CUT Reed-class] Nikola Jovic (MIA) avg_min11.6 cliff11
+[CUT Reed-class] Myron Gardner (MIA) avg_min12.3 cliff10
+[CUT Reed-class] Vladislav Goldin (MIA) avg_min2.1 cliff9
+[CUT Reed-class] Tim Hardaway Jr. (MIA) avg_min10.0 cliff11
+[CUT Reed-class] Nick Richards (MIA) avg_min2.0 cliff7
+[CUT Reed-class] Dru Smith (MIA) avg_min8.1 cliff7
+[CUT Reed-class] Ryan Conwell (MIA) avg_min23.7 cliff4
+[CUT Reed-class] Kobe Brown (IND) avg_min13.1 cliff8
+[CUT Reed-class] Bobby Portis (MIA) avg_min16.7 cliff11
+[CUT Reed-class] T.J. McConnell (IND) avg_min15.6 cliff9
+[CUT Reed-class] Jay Huff (IND) avg_min12.1 cliff10
+[CUT Reed-class] Larry Nance Jr. (IND) avg_min9.6 cliff12
+[CUT Reed-class] Jarace Walker (IND) avg_min11.7 cliff11
+[CUT Reed-class] Jalen Slawson (IND) avg_min15.1 cliff12
+[CUT Reed-class] Braden Smith (IND) avg_min18.3 cliff8
+[CUT Reed-class] Obi Toppin (IND) avg_min20.4 cliff8
+[KEEP] Giannis Antetokounmpo (id 3032977) O18.5 PTS — MIA vs IND — L7 7/7 [29.0, 27.0, 36.0, 22.0, 32.0, 27.0, 20.0] seas 12/12 (100%) | L7avg min32.4 PTS27.6 REB13.6 AST4.9 STL1.0 BLK1.1 TO2.7
+[KEEP] Davion Mitchell (id 4278053) O9.5 PTS — MIA vs IND — L7 7/7 [16.0, 16.0, 14.0, 12.0, 20.0, 14.0, 24.0] seas 12/12 (100%) | L7avg min36.7 PTS16.6 REB2.3 AST8.3 STL1.0 BLK0.4 TO3.3
+[KEEP] Pascal Siakam (id 3149673) O9.5 PTS — IND vs MIA — L7 7/7 [24.0, 38.0, 14.0, 11.0, 20.0, 25.0, 21.0] seas 12/12 (100%) | L7avg min31.3 PTS21.9 REB5.4 AST2.9 STL0.6 BLK0.1 TO1.4
+[KEEP] Giannis Antetokounmpo (id 3032977) O8.5 REB — MIA vs IND — L7 7/7 [13.0, 9.0, 9.0, 23.0, 14.0, 14.0, 13.0] seas 12/12 (100%) | L7avg min32.4 PTS27.6 REB13.6 AST4.9 STL1.0 BLK1.1 TO2.7
+[KEEP] Andrew Nembhard (id 4395712) O2.5 AST — IND vs MIA — L7 7/7 [12.0, 5.0, 9.0, 3.0, 6.0, 8.0, 8.0] seas 12/12 (100%) | L7avg min31.7 PTS11.6 REB2.3 AST7.3 STL1.1 BLK0.3 TO2.7
+[KEEP] Davion Mitchell (id 4278053) O2.5 AST — MIA vs IND — L7 7/7 [12.0, 9.0, 9.0, 9.0, 10.0, 3.0, 6.0] seas 12/12 (100%) | L7avg min36.7 PTS16.6 REB2.3 AST8.3 STL1.0 BLK0.4 TO3.3
+[KEEP] Giannis Antetokounmpo (id 3032977) O2.5 AST — MIA vs IND — L7 7/7 [3.0, 5.0, 4.0, 3.0, 4.0, 9.0, 6.0] seas 11/12 (92%) | L7avg min32.4 PTS27.6 REB13.6 AST4.9 STL1.0 BLK1.1 TO2.7
+[RISK-KEEP] Bam Adebayo (id 4066261) O9.5 PTS — MIA vs IND — L7 6/7 [23.0, 8.0, 19.0, 25.0, 17.0, 24.0, 26.0] seas 10/12 (83%) | L7avg min35.4 PTS20.3 REB9.9 AST4.9 STL1.3 BLK0.6 TO1.6
+[RISK-KEEP] Kelly Oubre Jr. (id 3133603) O9.5 PTS — IND vs MIA — L7 6/7 [14.0, 17.0, 19.0, 8.0, 20.0, 15.0, 17.0] seas 11/12 (92%) | L7avg min26.7 PTS15.7 REB4.1 AST0.9 STL1.3 BLK1.0 TO0.6
+[RISK-KEEP] Bam Adebayo (id 4066261) O4.5 REB — MIA vs IND — L7 6/7 [13.0, 10.0, 9.0, 7.0, 11.0, 15.0, 4.0] seas 10/12 (83%) | L7avg min35.4 PTS20.3 REB9.9 AST4.9 STL1.3 BLK0.6 TO1.6
+[RISK-KEEP] Ivica Zubac (id 4017837) O4.5 REB — IND vs MIA — L7 6/7 [4.0, 11.0, 16.0, 16.0, 15.0, 14.0, 10.0] seas 9/12 (75%) | L7avg min27.3 PTS11.6 REB12.3 AST1.9 STL0.1 BLK0.4 TO2.0
+[RISK-KEEP] Klay Thompson (id 6475) O1.5 3PT — MIA vs IND — L7 6/7 [3.0, 7.0, 3.0, 2.0, 1.0, 3.0, 4.0] seas 11/12 (92%) | L7avg min26.4 PTS13.9 REB2.7 AST2.3 STL0.7 BLK0.6 TO0.7
+[LEAN] Tyrese Haliburton (id 4396993) O9.5 PTS — IND vs MIA — L7 5/5 [12.0, 22.0, 24.0, 18.0, 23.0] seas 5/5 (100%) | L7avg min29.6 PTS19.8 REB4.0 AST8.8 STL1.0 BLK0.6 TO1.8
+[LEAN] Tyrese Haliburton (id 4396993) O2.5 AST — IND vs MIA — L7 5/5 [6.0, 9.0, 10.0, 7.0, 12.0] seas 5/5 (100%) | L7avg min29.6 PTS19.8 REB4.0 AST8.8 STL1.0 BLK0.6 TO1.8
+
+--- 7:30 PM ET CHA @ TOR · TOR -6.5 O/U 209.5 ---
+OUT: Kawhi Leonard, Kon Knueppel, RJ Barrett, Trayce Jackson-Davis
+[LEAN] TOR ML — mid TOR -6.5
+[CUT Reed-class] Christian Anderson (CHA) avg_min21.4 cliff7
+[CUT Reed-class] Liam McNeeley (CHA) avg_min8.9 cliff10
+[CUT Reed-class] Royce O'Neale (CHA) avg_min19.9 cliff6
+[CUT Reed-class] Hannes Steinbach (CHA) avg_min11.4 cliff7
+[CUT Reed-class] Grant Williams (CHA) avg_min21.3 cliff3
+[CUT Reed-class] Kyle Anderson (TOR) avg_min8.3 cliff11
+[CUT Reed-class] Ryan Kalkbrenner (CHA) avg_min16.9 cliff10
+[CUT Reed-class] Tidjane Salaun (CHA) avg_min10.0 cliff11
+[CUT Reed-class] Jaden Bradley (TOR) avg_min6.4 cliff10
+[CUT Reed-class] Jamison Battle (TOR) avg_min23.6 cliff5
+[CUT Reed-class] Kevin McCullar Jr. (TOR) avg_min6.7 cliff11
+[CUT Reed-class] Malachi Smith (TOR) avg_min6.4 cliff5
+[CUT Reed-class] Alijah Martin (TOR) avg_min13.3 cliff10
+[CUT Reed-class] Jamal Shead (TOR) avg_min22.7 cliff5
+[KEEP] Scottie Barnes (id 4433134) O18.5 PTS — TOR vs CHA — L7 7/7 [39.0, 41.0, 34.0, 31.0, 29.0, 20.0, 30.0] seas 11/12 (92%) | L7avg min36.7 PTS32.0 REB5.4 AST5.3 STL1.0 BLK1.9 TO1.9
+[KEEP] Immanuel Quickley (id 4395724) O12.5 PTS — TOR vs CHA — L7 7/7 [15.0, 18.0, 24.0, 13.0, 18.0, 24.0, 14.0] seas 11/12 (92%) | L7avg min33.9 PTS18.0 REB3.4 AST9.3 STL0.4 BLK0.0 TO1.9
+[KEEP] Jakob Poeltl (id 3134908) O6.5 REB — TOR vs CHA — L7 7/7 [10.0, 8.0, 7.0, 9.0, 10.0, 9.0, 9.0] seas 9/12 (75%) | L7avg min29.9 PTS11.9 REB8.9 AST3.3 STL1.3 BLK1.1 TO2.1
+[KEEP] Moussa Diabate (id 4433249) O6.5 REB — CHA vs TOR — L7 7/7 [9.0, 7.0, 14.0, 10.0, 15.0, 16.0, 12.0] seas 11/12 (92%) | L7avg min32.6 PTS11.3 REB11.9 AST2.9 STL1.0 BLK1.0 TO1.9
+[KEEP] Immanuel Quickley (id 4395724) O4.5 AST — TOR vs CHA — L7 7/7 [9.0, 14.0, 14.0, 6.0, 10.0, 5.0, 7.0] seas 10/12 (83%) | L7avg min33.9 PTS18.0 REB3.4 AST9.3 STL0.4 BLK0.0 TO1.9
+[KEEP] Immanuel Quickley (id 4395724) O1.5 3PT — TOR vs CHA — L7 7/7 [3.0, 3.0, 4.0, 2.0, 3.0, 4.0, 2.0] seas 10/12 (83%) | L7avg min33.9 PTS18.0 REB3.4 AST9.3 STL0.4 BLK0.0 TO1.9
+[RISK-KEEP] Brandon Miller (id 4433287) O9.5 PTS — CHA vs TOR — L7 6/7 [12.0, 24.0, 4.0, 35.0, 20.0, 19.0, 28.0] seas 9/12 (75%) | L7avg min33.4 PTS20.3 REB3.3 AST3.6 STL0.7 BLK0.7 TO3.3
+[RISK-KEEP] Coby White (id 4395651) O9.5 PTS — CHA vs TOR — L7 7/7 [25.0, 32.0, 37.0, 11.0, 21.0, 11.0, 19.0] seas 10/12 (83%) | L7avg min28.1 PTS22.3 REB3.3 AST4.4 STL1.3 BLK0.6 TO2.1
+[RISK-KEEP] Grayson Allen (id 3135045) O9.5 PTS — CHA vs TOR — L7 6/7 [10.0, 11.0, 16.0, 12.0, 14.0, 27.0, 0.0] seas 9/12 (75%) | L7avg min27.7 PTS12.9 REB4.0 AST3.9 STL0.9 BLK0.0 TO2.1
+[RISK-KEEP] Naz Reid (id 4396971) O9.5 PTS — CHA vs TOR — L7 6/7 [9.0, 16.0, 27.0, 18.0, 24.0, 12.0, 23.0] seas 11/12 (92%) | L7avg min36.1 PTS18.4 REB7.4 AST2.7 STL1.0 BLK0.7 TO2.3
+[RISK-KEEP] Brandon Miller (id 4433287) O2.5 AST — CHA vs TOR — L7 6/7 [3.0, 6.0, 3.0, 1.0, 5.0, 3.0, 4.0] seas 9/12 (75%) | L7avg min33.4 PTS20.3 REB3.3 AST3.6 STL0.7 BLK0.7 TO3.3
+[RISK-KEEP] Dennis Schroder (id 3032979) O2.5 AST — CHA vs TOR — L7 6/7 [4.0, 1.0, 7.0, 8.0, 5.0, 5.0, 5.0] seas 8/9 (89%) | L7avg min30.7 PTS9.9 REB3.4 AST5.0 STL1.0 BLK0.0 TO3.1
+[RISK-KEEP] Scottie Barnes (id 4433134) O2.5 AST — TOR vs CHA — L7 6/7 [9.0, 4.0, 5.0, 8.0, 5.0, 2.0, 4.0] seas 11/12 (92%) | L7avg min36.7 PTS32.0 REB5.4 AST5.3 STL1.0 BLK1.9 TO1.9
+[RISK-KEEP] Grayson Allen (id 3135045) O1.5 3PT — CHA vs TOR — L7 6/7 [2.0, 3.0, 2.0, 2.0, 4.0, 6.0, 0.0] seas 10/12 (83%) | L7avg min27.7 PTS12.9 REB4.0 AST3.9 STL0.9 BLK0.0 TO2.1
+[LEAN] Grayson Allen (id 3135045) O2.5 AST — CHA vs TOR — L7 6/7 [3.0, 3.0, 2.0, 4.0, 6.0, 6.0, 3.0] seas 8/12 (67%) | L7avg min27.7 PTS12.9 REB4.0 AST3.9 STL0.9 BLK0.0 TO2.1
+[LEAN] Brandon Miller (id 4433287) O1.5 3PT — CHA vs TOR — L7 6/7 [2.0, 2.0, 0.0, 4.0, 4.0, 5.0, 5.0] seas 8/12 (67%) | L7avg min33.4 PTS20.3 REB3.3 AST3.6 STL0.7 BLK0.7 TO3.3
+
+--- 8:00 PM ET BKN @ CHI · CHI -3.5 O/U 230.5 ---
+OUT: Caleb Wilson, Moritz Wagner, Nolan Traore, Norman Powell
+[RISK-KEEP] CHI ML — short CHI -3.5
+[CUT Reed-class] Egor Demin (BKN) avg_min21.1 cliff5
+[CUT Reed-class] Terance Mann (BKN) avg_min9.4 cliff10
+[CUT Reed-class] Keon Ellis (BKN) avg_min19.0 cliff7
+[CUT Reed-class] Drake Powell (BKN) avg_min7.2 cliff5
+[CUT Reed-class] Grant Nelson (BKN) avg_min15.3 cliff6
+[CUT Reed-class] Chaney Johnson (BKN) avg_min9.9 cliff9
+[CUT Reed-class] Josh Minott (BKN) avg_min6.0 cliff10
+[CUT Reed-class] Zach Collins (CHI) avg_min13.7 cliff11
+[CUT Reed-class] Nic Claxton (CHI) avg_min22.1 cliff6
+[CUT Reed-class] Jordan Hawkins (CHI) avg_min17.9 cliff10
+[CUT Reed-class] Noa Essengue (CHI) avg_min13.7 cliff11
+[CUT Reed-class] Leonard Miller (CHI) avg_min9.1 cliff11
+[CUT Reed-class] Jaylin Sellers (CHI) avg_min9.9 cliff6
+[CUT Reed-class] Tre Jones (CHI) avg_min22.7 cliff6
+[CUT Reed-class] Dailyn Swain (CHI) avg_min7.0 cliff6
+[CUT Reed-class] Patrick Williams (CHI) avg_min18.3 cliff7
+[KEEP] Julius Randle (id 3064514) O16.5 PTS — BKN vs CHI — L7 7/7 [18.0, 20.0, 28.0, 21.0, 28.0, 29.0, 27.0] seas 11/12 (92%) | L7avg min35.9 PTS24.4 REB6.1 AST4.6 STL0.9 BLK0.0 TO3.3
+[KEEP] Michael Porter Jr. (id 4278104) O9.5 PTS — BKN vs CHI — L7 7/7 [35.0, 24.0, 23.0, 17.0, 12.0, 11.0, 16.0] seas 11/12 (92%) | L7avg min35.1 PTS19.7 REB6.3 AST3.0 STL1.0 BLK0.0 TO2.9
+[KEEP] Josh Giddey (id 4871145) O4.5 AST — CHI vs BKN — L7 7/7 [5.0, 12.0, 7.0, 11.0, 22.0, 7.0, 9.0] seas 12/12 (100%) | L7avg min29.3 PTS11.0 REB8.3 AST10.4 STL0.4 BLK0.7 TO3.0
+[KEEP] Julius Randle (id 3064514) O2.5 AST — BKN vs CHI — L7 7/7 [7.0, 4.0, 3.0, 5.0, 3.0, 4.0, 6.0] seas 11/12 (92%) | L7avg min35.9 PTS24.4 REB6.1 AST4.6 STL0.9 BLK0.0 TO3.3
+[RISK-KEEP] Jalen Smith (id 4397189) O9.5 PTS — CHI vs BKN — L7 6/7 [13.0, 26.0, 9.0, 11.0, 26.0, 14.0, 17.0] seas 10/12 (83%) | L7avg min27.9 PTS16.6 REB7.1 AST3.1 STL0.9 BLK0.9 TO2.0
+[RISK-KEEP] Matas Buzelis (id 4711294) O9.5 PTS — CHI vs BKN — L7 6/7 [16.0, 26.0, 22.0, 24.0, 15.0, 21.0, 9.0] seas 11/12 (92%) | L7avg min31.6 PTS19.0 REB5.3 AST1.4 STL0.3 BLK0.9 TO1.0
+[RISK-KEEP] Matas Buzelis (id 4711294) O4.5 REB — CHI vs BKN — L7 6/7 [4.0, 5.0, 7.0, 5.0, 6.0, 5.0, 5.0] seas 9/12 (75%) | L7avg min31.6 PTS19.0 REB5.3 AST1.4 STL0.3 BLK0.9 TO1.0
+[RISK-KEEP] Jalen Smith (id 4397189) O2.5 AST — CHI vs BKN — L7 6/7 [4.0, 4.0, 3.0, 4.0, 1.0, 3.0, 3.0] seas 9/12 (75%) | L7avg min27.9 PTS16.6 REB7.1 AST3.1 STL0.9 BLK0.9 TO2.0
+[RISK-KEEP] Buddy Hield (id 2990984) O1.5 3PT — CHI vs BKN — L7 7/7 [5.0, 2.0, 5.0, 3.0, 4.0, 7.0, 4.0] seas 11/12 (92%) | L7avg min28.0 PTS16.6 REB5.0 AST2.7 STL0.9 BLK0.1 TO1.4
+[RISK-KEEP] Michael Porter Jr. (id 4278104) O1.5 3PT — BKN vs CHI — L7 6/7 [6.0, 6.0, 4.0, 3.0, 2.0, 0.0, 3.0] seas 10/12 (83%) | L7avg min35.1 PTS19.7 REB6.3 AST3.0 STL1.0 BLK0.0 TO2.9
+[LEAN] Julius Randle (id 3064514) O4.5 REB — BKN vs CHI — L7 6/7 [5.0, 5.0, 6.0, 5.0, 9.0, 4.0, 9.0] seas 7/12 (58%) | L7avg min35.9 PTS24.4 REB6.1 AST4.6 STL0.9 BLK0.0 TO3.3
+[LEAN] Jalen Smith (id 4397189) O1.5 3PT — CHI vs BKN — L7 6/7 [2.0, 6.0, 2.0, 1.0, 6.0, 2.0, 3.0] seas 8/12 (67%) | L7avg min27.9 PTS16.6 REB7.1 AST3.1 STL0.9 BLK0.9 TO2.0
+
+--- 8:00 PM ET GS @ NO · GS -3.5 O/U 230.5 ---
+OUT: Jimmy Butler III, Kristaps Porzingis, Moses Moody, Stephen Curry
+[RISK-KEEP] GS ML — short GS -3.5
+[CUT Reed-class] Charles Bassey (GS) avg_min23.3 cliff5
+[CUT Reed-class] Al Horford (GS) avg_min16.3 cliff12
+[CUT Reed-class] LJ Cryer (GS) avg_min15.7 cliff10
+[CUT Reed-class] Graham Ike (GS) avg_min8.1 cliff11
+[CUT Reed-class] Malevy Leons (GS) avg_min7.0 cliff11
+[CUT Reed-class] Will Richard (GS) avg_min18.7 cliff7
+[CUT Reed-class] Gary Payton II (GS) avg_min16.1 cliff11
+[CUT Reed-class] Georges Niang (GS) avg_min14.9 cliff11
+[CUT Reed-class] Brandon Williams (GS) avg_min14.0 cliff10
+[CUT Reed-class] Gui Santos (GS) avg_min19.6 cliff8
+[CUT Reed-class] AJ Johnson (NO) avg_min6.1 cliff7
+[CUT Reed-class] DeAndre Jordan (NO) avg_min16.2 cliff5
+[CUT Reed-class] Jaron Pierre Jr. (NO) avg_min14.1 cliff5
+[CUT Reed-class] Bryce McGowens (NO) avg_min18.0 cliff8
+[CUT Reed-class] Karlo Matkovic (NO) avg_min11.4 cliff11
+[CUT Reed-class] Yves Missi (NO) avg_min22.4 cliff4
+[CUT Reed-class] Jordan Poole (NO) avg_min22.3 cliff5
+[CUT Reed-class] Julian Reese (NO) avg_min5.2 cliff6
+[CUT Reed-class] Bennedict Mathurin (NO) avg_min12.0 cliff11
+[CUT Reed-class] Trendon Watford (NO) avg_min19.7 cliff8
+[CUT Reed-class] Derik Queen (NO) avg_min22.9 cliff8
+[KEEP] Zion Williamson (id 4395628) O14.5 PTS — NO vs GS — L7 7/7 [18.0, 34.0, 25.0, 25.0, 22.0, 24.0, 16.0] seas 11/12 (92%) | L7avg min34.0 PTS23.4 REB6.7 AST3.6 STL1.1 BLK0.9 TO2.3
+[KEEP] Brandin Podziemski (id 4709138) O9.5 PTS — GS vs NO — L7 7/7 [21.0, 24.0, 16.0, 13.0, 18.0, 15.0, 10.0] seas 11/12 (92%) | L7avg min33.7 PTS16.7 REB3.4 AST3.6 STL0.7 BLK0.3 TO2.0
+[KEEP] Yaxel Lendeborg (id 5175737) O9.5 PTS — GS vs NO — L7 7/7 [22.0, 26.0, 18.0, 15.0, 12.0, 11.0, 13.0] seas 11/12 (92%) | L7avg min32.9 PTS16.7 REB7.4 AST3.9 STL1.3 BLK0.7 TO3.0
+[KEEP] Yaxel Lendeborg (id 5175737) O4.5 REB — GS vs NO — L7 7/7 [8.0, 8.0, 7.0, 8.0, 8.0, 8.0, 5.0] seas 12/12 (100%) | L7avg min32.9 PTS16.7 REB7.4 AST3.9 STL1.3 BLK0.7 TO3.0
+[KEEP] Jeremiah Fears (id 5144091) O3.5 AST — NO vs GS — L7 7/7 [10.0, 6.0, 5.0, 4.0, 11.0, 4.0, 5.0] seas 12/12 (100%) | L7avg min35.4 PTS17.3 REB4.4 AST6.4 STL2.4 BLK0.3 TO3.3
+[RISK-KEEP] Jalen Green (id 4437244) O9.5 PTS — NO vs GS — L7 6/7 [13.0, 15.0, 5.0, 16.0, 25.0, 14.0, 18.0] seas 9/12 (75%) | L7avg min28.6 PTS15.1 REB4.0 AST3.1 STL0.9 BLK0.3 TO1.7
+[RISK-KEEP] Jeremiah Fears (id 5144091) O9.5 PTS — NO vs GS — L7 6/7 [20.0, 21.0, 11.0, 11.0, 7.0, 29.0, 22.0] seas 11/12 (92%) | L7avg min35.4 PTS17.3 REB4.4 AST6.4 STL2.4 BLK0.3 TO3.3
+[RISK-KEEP] Trey Murphy III (id 4397688) O9.5 PTS — NO vs GS — L7 6/7 [21.0, 30.0, 25.0, 9.0, 17.0, 26.0, 10.0] seas 10/12 (83%) | L7avg min33.1 PTS19.7 REB5.3 AST2.4 STL2.1 BLK0.3 TO1.7
+[RISK-KEEP] Zion Williamson (id 4395628) O4.5 REB — NO vs GS — L7 6/7 [5.0, 12.0, 7.0, 4.0, 6.0, 7.0, 6.0] seas 9/12 (75%) | L7avg min34.0 PTS23.4 REB6.7 AST3.6 STL1.1 BLK0.9 TO2.3
+[RISK-KEEP] De'Anthony Melton (id 4066436) O2.5 AST — GS vs NO — L7 6/7 [3.0, 9.0, 3.0, 7.0, 7.0, 5.0, 2.0] seas 9/12 (75%) | L7avg min25.6 PTS9.7 REB3.4 AST5.1 STL2.0 BLK0.7 TO2.7
+
+========== NHL ==========
+
+--- 1:00 PM ET COL @ NYI · COL -148 O/U 6.5 ---
+[RISK-KEEP] COL ML — form W8/10 ML -148 — ONE form ML max
+[RISK-KEEP] Martin Necas (COL) O1.5 SOG — 6/7 [5.0, 5.0, 3.0, 2.0, 3.0, 1.0, 2.0] avg3.0
+[RISK-KEEP] Brock Nelson (COL) O1.5 SOG — 6/7 [0.0, 5.0, 3.0, 4.0, 2.0, 5.0, 2.0] avg3.0
+[RISK-KEEP] Artturi Lehkonen (COL) O1.5 SOG — 7/7 [2.0, 2.0, 3.0, 4.0, 5.0, 2.0, 2.0] avg2.9
+[RISK-KEEP] Cale Makar (COL) O1.5 SOG — 7/7 [4.0, 2.0, 4.0, 4.0, 3.0, 4.0, 2.0] avg3.3
+[CUT goalie] Ilya Sorokin SF avg26.4
+[CUT goalie] Semyon Varlamov SF avg26.7
+[CUT goalie] Mackenzie Blackwood SF avg26.6
+[CUT goalie] Scott Wedgewood SF avg25.3
+
+--- 7:00 PM ET CBJ @ TB · TB -155 O/U 5.5 ---
+[CUT goalie] Jet Greaves SF avg27.3
+[RISK-KEEP] Zach Werenski (CBJ) O1.5 SOG — 6/7 [1.0, 2.0, 5.0, 3.0, 2.0, 6.0, 4.0] avg3.3
+[CUT goalie] Dennis Hildeby SF avg25.3
+[CUT goalie] Cam Talbot SF avg27.6
+[CUT goalie] Andrei Vasilevskiy SF avg22.0
+
+--- 7:00 PM ET NJ @ NYR · NJ -155 O/U 6.5 ---
+[LEAN] NJ ML form W8/10 ML -155 — CAP form ML
+[RISK-KEEP] Jack Hughes (NJ) O1.5 SOG — 6/7 [5.0, 2.0, 4.0, 7.0, 3.0, 5.0, 0.0] avg3.7
+[RISK-KEEP] Arseny Gritsyuk (NJ) O1.5 SOG — 6/7 [4.0, 3.0, 5.0, 3.0, 4.0, 0.0, 4.0] avg3.3
+[RISK-KEEP] Pavel Dorofeyev (NYR) O1.5 SOG — 6/7 [2.0, 4.0, 3.0, 6.0, 3.0, 4.0, 1.0] avg3.3
+[RISK-KEEP] Dougie Hamilton (NJ) O1.5 SOG — 6/7 [4.0, 1.0, 2.0, 2.0, 2.0, 3.0, 4.0] avg2.6
+[CUT goalie] Jake Allen SF avg26.0
+[CUT goalie] Connor Hellebuyck SF avg22.9
+[CUT goalie] Joonas Korpisalo SF avg31.0
+[CUT goalie] Igor Shesterkin SF avg21.8
+[CUT goalie] Dylan Garand SF avg25.7
+[CUT goalie] Arvid Soderblom SF avg26.6
+
+--- 9:00 PM ET WSH @ VAN · WSH -285 O/U 6.5 ---
+[RISK-KEEP] VAN +1.5 — away chalk ML -285 dog PL
+[RISK-KEEP] Boone Jenner (WSH) O1.5 SOG — 7/7 [3.0, 3.0, 2.0, 3.0, 2.0, 4.0, 2.0] avg2.7
+[RISK-KEEP] Ryan Leonard (WSH) O1.5 SOG — 7/7 [2.0, 5.0, 2.0, 3.0, 3.0, 5.0, 2.0] avg3.1
+[RISK-KEEP] Liam Ohgren (VAN) O1.5 SOG — 6/7 [2.0, 4.0, 0.0, 5.0, 2.0, 3.0, 3.0] avg2.7
+[RISK-KEEP] Cole Hutson (WSH) O1.5 SOG — 6/7 [1.0, 3.0, 2.0, 2.0, 4.0, 4.0, 3.0] avg2.7
+[CUT goalie] Charlie Lindgren SF avg22.3
+[CUT goalie] Logan Thompson SF avg22.6
+[CUT goalie] Kevin Lankinen SF avg26.0
+[CUT goalie] Leevi Merilainen SF avg30.9
+[CUT goalie] Thatcher Demko SF avg26.0
+
+========== NFL ==========
+
+--- 8:15 PM ET DAL @ SEA · SEA -6.5 O/U 51.5 ---
+OUT: SEA: Anthony Bradford, SEA: Jarran Reed, SEA: Abraham Lucas, SEA: Jadarian Price, DAL: LT Overton, DAL: Jonathan Mingo, DAL: Jake Ferguson
+[RISK-KEEP] SEA ML — short SEA -6.5
+[KEEP] DAL · CeeDee Lamb O2.5 REC — L7 7/7 [9.0, 5.0, 7.0, 10.0, 7.0, 11.0, 7.0]
+[KEEP] DAL · CeeDee Lamb O29.5 REC YDS — L7 7/7 [70.0, 74.0, 58.0, 195.0, 72.0, 132.0, 134.0]
+[KEEP] DAL · CeeDee Lamb O3.5 REC — L7 7/7 [9.0, 5.0, 7.0, 10.0, 7.0, 11.0, 7.0]
+[KEEP] DAL · CeeDee Lamb O39.5 REC YDS — L7 7/7 [70.0, 74.0, 58.0, 195.0, 72.0, 132.0, 134.0]
+[KEEP] DAL · CeeDee Lamb O4.5 REC — L7 7/7 [9.0, 5.0, 7.0, 10.0, 7.0, 11.0, 7.0]
+[KEEP] DAL · CeeDee Lamb O49.5 REC YDS — L7 7/7 [70.0, 74.0, 58.0, 195.0, 72.0, 132.0, 134.0]
+[KEEP] DAL · Dak Prescott O0.5 PASS TD — L7 7/7 [1.0, 3.0, 1.0, 2.0, 5.0, 4.0, 2.0]
+[KEEP] DAL · George Pickens O29.5 REC YDS — L7 7/7 [130.0, 73.0, 57.0, 48.0, 145.0, 102.0, 67.0]
+[KEEP] DAL · George Pickens O39.5 REC YDS — L7 7/7 [130.0, 73.0, 57.0, 48.0, 145.0, 102.0, 67.0]
+[KEEP] DAL · Javonte Williams O39.5 RUSH YDS — L7 7/7 [41.0, 155.0, 56.0, 101.0, 63.0, 67.0, 101.0]
+[KEEP] DAL · Javonte Williams O9.5 RUSH ATT — L7 7/7 [11.0, 25.0, 24.0, 20.0, 16.0, 18.0, 29.0]
+[RISK-KEEP] DAL · Dak Prescott O199.5 PASS YDS — L7 6/7 [258.0, 212.0, 195.0, 335.0, 343.0, 325.0, 291.0]
+[RISK-KEEP] DAL · George Pickens O2.5 REC — L7 6/7 [9.0, 6.0, 4.0, 2.0, 11.0, 7.0, 5.0]
+[RISK-KEEP] DAL · George Pickens O3.5 REC — L7 6/7 [9.0, 6.0, 4.0, 2.0, 11.0, 7.0, 5.0]
+[RISK-KEEP] DAL · George Pickens O49.5 REC YDS — L7 6/7 [130.0, 73.0, 57.0, 48.0, 145.0, 102.0, 67.0]
+[RISK-KEEP] DAL · Javonte Williams O11.5 RUSH ATT — L7 6/7 [11.0, 25.0, 24.0, 20.0, 16.0, 18.0, 29.0]
+[RISK-KEEP] DAL · Javonte Williams O14.5 RUSH ATT — L7 6/7 [11.0, 25.0, 24.0, 20.0, 16.0, 18.0, 29.0]
+[RISK-KEEP] DAL · Javonte Williams O49.5 RUSH YDS — L7 6/7 [41.0, 155.0, 56.0, 101.0, 63.0, 67.0, 101.0]
+[RISK-KEEP] DAL · Ryan Flournoy O29.5 REC YDS — L7 6/7 [90.0, 40.0, 70.0, 38.0, 53.0, 71.0, 11.0]
+[KEEP] SEA · Jaxon Smith-Njigba O2.5 REC — L7 7/7 [5.0, 12.0, 9.0, 6.0, 7.0, 8.0, 7.0]
+[KEEP] SEA · Jaxon Smith-Njigba O29.5 REC YDS — L7 7/7 [102.0, 134.0, 150.0, 118.0, 51.0, 171.0, 138.0]
+[KEEP] SEA · Jaxon Smith-Njigba O3.5 REC — L7 7/7 [5.0, 12.0, 9.0, 6.0, 7.0, 8.0, 7.0]
+[KEEP] SEA · Jaxon Smith-Njigba O39.5 REC YDS — L7 7/7 [102.0, 134.0, 150.0, 118.0, 51.0, 171.0, 138.0]
+[KEEP] SEA · Jaxon Smith-Njigba O4.5 REC — L7 7/7 [5.0, 12.0, 9.0, 6.0, 7.0, 8.0, 7.0]
+[KEEP] SEA · Jaxon Smith-Njigba O49.5 REC YDS — L7 7/7 [102.0, 134.0, 150.0, 118.0, 51.0, 171.0, 138.0]
+[RISK-KEEP] SEA · Sam Darnold O0.5 PASS TD — L6 5/6 [2.0, 1.0, 0.0, 1.0, 2.0, 2.0]
+
+========== NCAAM (ML only · BAN ≥20.5 cover) ==========
+[SKIP no odds] 11:00 AM ET SOVA @ WCU
+[SKIP no odds] 6:00 PM ET CTDM @ VMI
+[SKIP no odds] 6:00 PM ET YUNY @ ARMY
+[RISK-KEEP] IOWA ML — short IOWA -3.5 · 7:00 PM ET IU@IOWA
+[RISK-KEEP] PENN ML — short PENN -4.5 · 7:00 PM ET PENN@LAF
+[RISK-KEEP] LAM ML — mid LAM -11.5 · 7:00 PM ET ETAM@LAM
+[BAN cover] 7:00 PM ET HALL -24.5 · NJIT@HALL — ML only if played · not spine
+[LEAN] HALL ML — mega chalk
+[RISK-KEEP] HCU ML — short HCU -1.5 · 7:00 PM ET HCU@SELA
+[BAN cover] 7:00 PM ET VCU -31.5 · NCCU@VCU — ML only if played · not spine
+[LEAN] VCU ML — mega chalk
+[RISK-KEEP] MERC ML — short MERC -2.5 · 7:00 PM ET MERC@COPP
+[SKIP no odds] 7:00 PM ET WNWL @ CHSO
+[RISK-KEEP] FOR ML — mid/teen FOR -14.5 · ML not cover · 7:00 PM ET FDU@FOR
+[BAN cover] 7:00 PM ET MSST -26.5 · AAMU@MSST — ML only if played · not spine
+[LEAN] MSST ML — mega chalk
+[SKIP no odds] 7:30 PM ET WLCH @ TNTC
+[RISK-KEEP] AMCC ML — short AMCC -3.5 · 7:30 PM ET AMCC@NOLA
+[RISK-KEEP] MCN ML — mid/teen MCN -18.5 · ML not cover · 7:30 PM ET UIW@MCN
+[RISK-KEEP] LMU ML — mid LMU -8.5 · 7:30 PM ET FGCU@LMU
+[BAN cover] 8:00 PM ET MISS -21.5 · W&M@MISS — ML only if played · not spine
+[LEAN] MISS ML — mega chalk
+[SKIP no odds] 9:00 PM ET WCBC @ MTST
+[BAN cover] 9:00 PM ET OU -25.5 · ALST@OU — ML only if played · not spine
+[LEAN] OU ML — mega chalk

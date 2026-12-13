@@ -1,0 +1,44 @@
+MONDAY 2026-12-07 — CLEAN TAPS (confirm HR · OUT board before lock)
+Gate PASS · PLACE law · max 3 A/B/C · SOG2 alone
+
+========== WAVE 1 — AM SOCCER PRIMARY ==========
+A1 (2-leg — only 2 zeros0 TT on slate)
+  SAS TT O0.5 · SEV TT O0.5
+  CUT blanks: MCF · VEN · FIO · CAG
+
+========== WAVE 2 — NHL 1PM ==========
+C5 COL ML (ONE form ML) — COL @ NYI
+C4 SOG2: Makar O1.5 · Necas O1.5  (or Lehkonen · Nelson)
+
+========== WAVE 3 — NBA 7–8PM ==========
+A2 CASH3: Giannis O18.5 · Scottie O18.5 · Randle O16.5
+A3 CASH3: Mitchell O2.5 AST · Quickley O4.5 AST · Giddey O4.5 AST
+B1 TOR OUT: Scottie O18.5 · Quickley O12.5 · Poeltl O6.5
+B2 GS OUT: Zion O14.5 · Podz O9.5 · GS ML
+C1: Giannis O8.5 REB · Bam O4.5 REB · Siakam O9.5
+
+========== WAVE 4 — NHL EVENING ==========
+B4 VAN +1.5 (WSH -285)
+C4b SOG2: Hughes O1.5 · Werenski O1.5  (or Jenner · Leonard)
+NO goalie · no 3rd SOG · form ML already used on COL → NJ form LEAN only
+
+========== WAVE 5 — NFL 8:15 DAL@SEA ==========
+A4: CeeDee O4.5 REC · CeeDee O49.5 YDS · JSN O4.5 REC
+B3: CeeDee O3.5 · Pickens O39.5 YDS · Dak O0.5 PASS TD
+C3: SEA ML · Javonte O39.5 · Dak O199.5
+SIDES ≠ PROPS separate
+
+========== WAVE 6 — NCAAM E SINGLES ==========
+IOWA ML · PENN ML · MERC ML · HCU ML · AMCC ML (short)
+BAN cover: HALL-24.5 · VCU-31.5 · MSST-26.5 · MISS-21.5 · OU-25.5
+
+========== DONE CHECK ==========
+[x] Gate PASS
+[x] Every game graded (soccer/NBA/NHL/NFL/NCAAM)
+[x] PLACE A–E shipped
+[x] Soccer blanks off PRIMARY
+[x] SOG2 ≤2 separate
+[x] One form ML max (COL)
+[x] Reed-class / goalie / ≥20.5 cover BAN
+[ ] Confirm HR posted floors before tap
+[ ] Tip check OUT board at lock

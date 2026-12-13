@@ -1,0 +1,56 @@
+NHL PACK WEED — WPG + SOG3 — 20261212
+
+1. WPG +1.5 vs MIN (-198) — KEEP B BEST
+   cover proxy 10/10 · WPG never lost by ≥2 in L10
+   MIN only W4/10 · MIN wins by ≥2 only 2/10
+   juice on heavy chalk dog PL
+
+2. Gauthier O1.5 SOG vs BUF — KEEP C BEST SOG
+   L7 7/7 avg 3.7 · L10 9/10 · 0 blanks · vs BUF GA 3.1 / tot~7.0
+
+3. Draisaitl O1.5 SOG vs OTT — RISK-KEEP C
+   L7 7/7 avg 3.6 · identity volume PASS
+   OTT GA 2.2 tight + game O/U 5.5 (lowest slate) — shot env thinner
+
+4. Gritsyuk O1.5 SOG vs BOS — RISK-KEEP C
+   L7 7/7 avg 3.6 but L10 has a 0 and a 1 · NJ@BOS O/U6.5 OK
+   slightly flakier than Gauthier
+
+CASH3: WPG +1.5 · Gauthier O1.5 · Draisaitl O1.5
+ALT3:  WPG +1.5 · Gauthier O1.5 · Gritsyuk O1.5
+BEST2: WPG +1.5 · Gauthier O1.5
+BAN: 3 SOG on one ticket · SOG as A spine alone · CHI/DET/VAN +1.5
+
+=== ADD-ON TO BEST2 HOCKEY (WPG +1.5 · Gauthier O1.5) — max 3 ===
+From user slips (NCAAM3 KEEP + NBA5):
+
+BEST ADD (1 only): Grayson Allen O9.5 PTS
+  clean floor 7/7 · different sport · no script fight with hockey
+
+ALT ADD: UNDER 228.5 ATL@POR
+  strongest NBA under · ATL STINGY + outs
+
+ALT ADD: OVER 148.5 MIZ@NEB  (or SBU@TEM O141.5)
+  best NCAAM over identity from the locked CASH3
+
+DO NOT ADD:
+  Podz with anything if you also want GS under later
+  GS U234.5 + Podz (same game)
+  2nd/3rd extra — would make 4+ legs
+  whole NBA5 or whole NCAAM3 onto the hockey 2
+
+MIXED CASH3: WPG +1.5 · Gauthier O1.5 · Allen O9.5 PTS
+
+=== UPDATE — Gauthier O1.5 NOT ON BOOK (starts O2.5) ===
+Gauthier O2.5: L7 only 5/7 (misses on 2,2) — CUT / not worth juice
+
+NEW BEST2 (no Gauthier):
+  WPG +1.5 · Allen O9.5 PTS     ← cleanest if SOG 1.5s missing
+  OR WPG +1.5 · Draisaitl O1.5  ← if book has 1.5
+  OR WPG +1.5 · Gritsyuk O1.5   ← if book has 1.5
+
+CASH3: WPG +1.5 · Allen O9.5 · U228.5 ATL@POR
+ALT3:  WPG +1.5 · Allen O9.5 · MIA ML
+ALT3:  WPG +1.5 · Draisaitl O1.5 · Allen O9.5
+
+BAN: Gauthier O2.5 as spine · forcing bad SOG lines

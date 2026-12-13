@@ -1,0 +1,37 @@
+USER 11-PICK WEED — ~12:49 PM ET — max 3 hard rule
+~294x fat ticket = CUT as constructed
+
+1. Lendeborg O17.5 PTS · GS@CLE — CUT
+   L7 4/7 avg18 cush+0.5 · CLE soft helps but clear soft
+2. Lendeborg O7.5 REB · GS@CLE — RISK-KEEP alone
+   L7 6/7 avg8.1 thin cush · BAN with his PTS (joint only 3/7)
+3. Bam O18.5 PTS · NY@MIA — RISK-KEEP
+   L7 5/7 avg18.9 thin cush / by-1
+4. Bam O8.5 REB · NY@MIA — RISK-KEEP alone
+   L7 5/7 · BAN with Bam PTS (joint 3/7)
+5. Kuminga O2.5 AST · MIN@PHX — CUT
+   L7 4/7 avg2.6
+6. Markkanen O17.5 PTS · DEN@UTAH — RISK-KEEP
+   cleaned L7 5/7 avg21 · DEN PTS 119 SOFT helps · had 2pts/6min outlier
+7. Bane O14.5 PTS · ORL@PHI — KEEP BEST ON SLIP
+   L7 6/7 avg19 cush+4.5 · vs PHI mid
+8. Curry O4.5 3PT · GS@CLE — RISK-KEEP
+   L7 6/7 avg6.1 · 3PT main variance · CLE soft helps threes env
+9. Aaron Wiggins O14.5 PTS — CUT
+   not sheeted for ATL@POR · Andrew Wiggins (MIA) O14.5 would be 0/7 avg8.4
+10. Jaquez O13.5 PTS · MIL@MEM — CUT
+    L7 4/7 · MEM PTS 101.9 STINGY
+11. Dybantsa O1.5 1Q REB — CUT
+    1Q specialty · not identity · CHA REB STINGY anyway
+
+SAME-GAME BANS ON THIS SLIP:
+  Lendeborg PTS+REB · Bam PTS+REB · Curry 3PT + Lendeborg (same GS@CLE)
+
+========== REBUILD max 3 ==========
+CASH3 BEST from slip: Bane O14.5 · Markkanen O17.5 · Curry O4.5 3PT
+ALT3: Bane O14.5 · Markkanen O17.5 · Bam O8.5 REB
+ALT3: Bane O14.5 · Curry O4.5 · Lendeborg O7.5 REB
+
+BETTER leave this slip — mix with board:
+  Bane O14.5 · WPG +1.5 · U228.5 ATL@POR
+  Bane O14.5 · MIA ML · U228.5

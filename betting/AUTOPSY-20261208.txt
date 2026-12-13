@@ -1,0 +1,53 @@
+AUTOPSY Tuesday 12/08 · lost night · $115 wasted
+Generated Wed 12/09 1:25 AM ET
+
+======= FINALS =======
+BOS 111 @ ATL 97 · TOTAL 208 · 1H BOS 62-45 (NOT a dog fight)
+SA 109 @ MEM 91 · TOTAL 200 · 1H SA 62-49 (NOT MEM 1H lead → SA still won)
+
+======= YOUR NBA SCRIPTS =======
+BOS@ATL OVER 217.5 · MISS (208) · dog-fight/ATL-pays WRONG
+BOS@ATL OVER 206.5 · HIT by 1.5
+SA@MEM OVER 219.5 / 212.5 · MISS (200) · both-sides over WRONG
+SA ML · HIT · blowout win yes · 1H script no
+
+======= KEY PROPS =======
+Tatum 33 · HIT floors
+JJ 14/7r · O9.5 PTS HIT · O20.5 MISS · O7.5 REB MISS (7)
+Daniels 10r · O5.5 HIT
+Queta 8 · O9.5 MISS by 1
+Wiggins 16 · O9.5 HIT
+NAW 20 · O14.5 HIT
+White 16 · O12.5 HIT
+Wemby 35 · O24.5 HIT
+Castle 20p / 4r+4a=8 A+R · PTS HIT · A+R O8.5/O9.5/O10.5 all MISS
+Champagnie 7r/2a · REB HIT · AST O1.5 HIT
+Wells 7 · O7.5 MISS by 0.5/print
+Murray 0 STL · O0.5 MISS
+Hendricks 0-5 threes · O0.5 3PT MISS
+Scheierman 2r · O2.5 MISS
+
+======= SOCCER =======
+PSG 1-1 Villa · PSG TT O1.5 MISS
+City 1-2 BAR · BAR O1.5 HIT · City O1.5 MISS · O3.5 MISS (total 3)
+Bayern 3-5 Slavia · Bayern TT O1.5 HIT · Bayern ML would DIE
+Wolves 1-0 QPR · WOL TT O1.5 MISS · game O1.5 MISS
+
+======= WHY $0 = PROCESS =======
+1. OVER thesis wrong BOTH NBA games (408 combined vs 430+ needed on mains)
+2. Fat tickets (7–14 legs) — one miss nukes; Queta-by-1 / Castle A+R / Wells-by-1 classic
+3. Soccer raised to O1.5 / O3.5 — floors O0.5 would have been cleaner (BAR/Bayern hit; PSG/WOL still dead on O0.5? PSG=1 hits O0.5, WOL=1 hits O0.5)
+4. User script lock overrode neutral totals — CHA/TOR hit yesterday; tonight the override failed — still show math, size smaller on override
+
+======= WHAT WOULD HAVE CASHED (max 3) =======
+A) SA ML + Wemby O24.5 + Castle O11.5/O12.5 PTS  → CLEAN 3
+B) SA ML + Wemby O24.5 + Champagnie 3+ REB
+C) Tatum O16.5 + Daniels O5.5 REB + Wiggins O9.5 (BOS side only — no over)
+Soccer O0.5 CASH3: PSG TT O0.5 + BAR TT O0.5 + Bayern TT O0.5 → would CASH (1,2,3)
+
+======= LOCK FOR TOMORROW =======
+- Max 3 legs. Period. No 7–14.
+- Overs need PF+PF ≥+8 OR tiny unit on user override
+- Queta-shape still by-1 risk — never spine alone on 8+ leg
+- Castle PTS > Castle A+R
+- Soccer PRIMARY = TT O0.5 zeros0 · raise O1.5 is HUNT only

@@ -1,0 +1,136 @@
+NBA REMAINING — THOROUGH FROM SCRATCH — 2026-12-05
+Generated 5:40 PM ET · Gate PASS · sheets GATE_SHEETS_20261205.json
+Rules: dual-window KEEP (L7 perfect + season≥75%) · MIN≥24 · soft floors banned · STL/BLK research only
+
+========================================================================
+Boston Celtics @ Detroit Pistons
+TIP 7:30 PM ET · Boston Celtics at Detroit Pistons · id 401909452
+BOARD BOS -5.5 · O/U 205.5 · ML BOS -205 / DET 171 · DraftKings
+MODEL ESPN proj BOS 58.2 – DET 41.8
+TV/Venue: check local · injuries:
+  DET: Cade Cunningham — Out (Knee)
+  DET: Jalen Duren — Out (Ankle)
+  DET: Taurean Prince — Out (Knee)
+MATCHUP PTS: DET allows L10 avg 103.1 → [137, 93, 109, 105, 107, 86, 98, 108, 99, 89]
+MATCHUP PTS: BOS allows L10 avg 102.8 → [94, 115, 105, 97, 88, 116, 87, 126, 101, 99]
+
+--- CLEARS THIS GAME (all tags) ---
+  [KEEP] Ausar Thompson (DET) O2.5 AST · L7 7/7 · season 12/12 (100%) · MIN 32.3 · drift -0.7 · vs BOS · OPP BOS PTS-allow context L10 102.8 (cat D proxy) · L7=[6.0, 6.0, 7.0, 4.0, 7.0, 5.0, 3.0] · miss=[] · BETTER
+  [KEEP] Jayson Tatum (BOS) O2.5 AST · L7 7/7 · season 12/12 (100%) · MIN 36.0 · drift 0.4 · vs DET · OPP DET PTS-allow context L10 103.1 (cat D proxy) · L7=[7.0, 10.0, 7.0, 5.0, 8.0, 6.0, 3.0] · miss=[] · BETTER
+  [KEEP] Jayson Tatum (BOS) O16.5 PTS · L7 7/7 · season 12/12 (100%) · MIN 36.0 · drift 0.2 · vs DET · OPP DET stingy PTS allow L10 103.1 · L7=[17.0, 22.0, 23.0, 20.0, 41.0, 27.0, 24.0] · miss=[] · DIFFICULT · stingy PTS D
+  [KEEP] Jayson Tatum (BOS) O5.5 REB · L7 7/7 · season 11/12 (92%) · MIN 36.0 · drift 0.5 · vs DET · OPP DET PTS-allow context L10 103.1 (cat D proxy) · L7=[11.0, 7.0, 7.0, 9.0, 6.0, 10.0, 8.0] · miss=[] · BETTER
+  [RISK-KEEP] Ausar Thompson (DET) O9.5 PTS · L7 6/7 · season 10/12 (83%) · MIN 32.3 · drift -0.1 · vs BOS · OPP BOS stingy PTS allow L10 102.8 · L7=[11.0, 10.0, 11.0, 12.0, 6.0, 18.0, 13.0] · miss=[6.0] · DIFFICULT · stingy PTS D
+  [RISK-KEEP] Derrick White (BOS) O2.5 AST · L7 6/7 · season 9/12 (75%) · MIN 30.1 · drift 0.3 · vs DET · OPP DET PTS-allow context L10 103.1 (cat D proxy) · L7=[4.0, 8.0, 5.0, 0.0, 5.0, 5.0, 8.0] · miss=[0.0] · BETTER
+  [RISK-KEEP] Duncan Robinson (DET) O1.5 3PT · L7 6/7 · season 11/12 (92%) · MIN 29.1 · drift -0.2 · vs BOS · OPP BOS PTS-allow context L10 102.8 (cat D proxy) · L7=[1.0, 2.0, 2.0, 3.0, 4.0, 3.0, 7.0] · miss=[1.0] · BETTER
+  [RISK-KEEP] Duncan Robinson (DET) O9.5 PTS · L7 6/7 · season 11/12 (92%) · MIN 29.1 · drift -1.2 · vs BOS · OPP BOS stingy PTS allow L10 102.8 · L7=[12.0, 6.0, 10.0, 13.0, 22.0, 12.0, 27.0] · miss=[6.0] · DIFFICULT · stingy PTS D
+  [RISK-KEEP] Isaiah Joe (DET) O1.5 3PT · L7 6/7 · season 8/11 (73%) · MIN 28.7 · drift 0.8 · vs BOS · OPP BOS PTS-allow context L10 102.8 (cat D proxy) · L7=[4.0, 4.0, 4.0, 5.0, 5.0, 3.0, 1.0] · miss=[1.0] · DIFFICULT · minutes cliff 5x <22
+  [RISK-KEEP] Isaiah Joe (DET) O9.5 PTS · L7 6/7 · season 8/11 (73%) · MIN 28.7 · drift 3.6 · vs BOS · OPP BOS stingy PTS allow L10 102.8 · L7=[15.0, 18.0, 23.0, 22.0, 21.0, 19.0, 9.0] · miss=[9.0] · DIFFICULT · hot drift +3.6 → shave, minutes cliff 5x <22, stingy PTS D
+  [RISK-KEEP] Kevin Huerter (DET) O2.5 AST · L7 6/7 · season 9/12 (75%) · MIN 30.1 · drift 0.4 · vs BOS · OPP BOS PTS-allow context L10 102.8 (cat D proxy) · L7=[5.0, 3.0, 5.0, 5.0, 1.0, 3.0, 7.0] · miss=[1.0] · BETTER
+  [RISK-KEEP] Neemias Queta (BOS) O9.5 PTS · L7 6/7 · season 9/12 (75%) · MIN 26.3 · drift 0.9 · vs DET · OPP DET stingy PTS allow L10 103.1 · L7=[12.0, 12.0, 12.0, 11.0, 21.0, 6.0, 15.0] · miss=[6.0] · DIFFICULT · minutes cliff 3x <22, stingy PTS D
+  [RISK-KEEP] Neemias Queta (BOS) O4.5 REB · L7 6/7 · season 11/12 (92%) · MIN 26.3 · drift -0.1 · vs DET · OPP DET PTS-allow context L10 103.1 (cat D proxy) · L7=[5.0, 4.0, 6.0, 22.0, 5.0, 10.0, 7.0] · miss=[4.0] · DIFFICULT · minutes cliff 3x <22
+  [RISK-KEEP] Paul George (BOS) O9.5 PTS · L7 6/7 · season 9/12 (75%) · MIN 31.0 · drift -1.4 · vs DET · OPP DET stingy PTS allow L10 103.1 · L7=[21.0, 12.0, 8.0, 28.0, 19.0, 10.0, 22.0] · miss=[8.0] · DIFFICULT · stingy PTS D
+  [RISK-KEEP] Paul Reed (DET) O4.5 REB · L7 6/7 · season 11/12 (92%) · MIN 24.6 · drift -1.3 · vs BOS · OPP BOS PTS-allow context L10 102.8 (cat D proxy) · L7=[7.0, 4.0, 7.0, 6.0, 5.0, 7.0, 7.0] · miss=[4.0] · DIFFICULT · minutes cliff 3x <22
+  [LEAN] Derrick White (BOS) O1.5 3PT · L7 6/7 · season 8/12 (67%) · MIN 30.1 · drift 0.0 · vs DET · OPP DET PTS-allow context L10 103.1 (cat D proxy) · L7=[4.0, 2.0, 2.0, 2.0, 2.0, 2.0, 0.0] · miss=[0.0] · DIFFICULT · LEAN only
+  [LEAN] Derrick White (BOS) O9.5 PTS · L7 6/7 · season 8/12 (67%) · MIN 30.1 · drift 0.5 · vs DET · OPP DET stingy PTS allow L10 103.1 · L7=[18.0, 12.0, 14.0, 13.0, 6.0, 14.0, 12.0] · miss=[6.0] · DIFFICULT · LEAN only, stingy PTS D
+
+--- SIDES THIS GAME ---
+  [KEEP] BOS ML — DET outs ['Cade Cunningham', 'Jalen Duren', 'Taurean Prince'] · board BOS -5.5 · ML ~-205 (prefer ML over -5.5 cover)
+  [LEAN] BOS -5.5 — Cover second — teen/mid chalk cover not spine after chalk-just-wins lessons
+  [LEAN] DET +5.5 — Home dog + outs still live for cover if BOS wins ugly — not primary
+
+========================================================================
+Memphis Grizzlies @ Portland Trail Blazers
+TIP 10:00 PM ET · Memphis Grizzlies at Portland Trail Blazers · id 401909453
+BOARD POR -3.5 · O/U 223.5 · ML MEM 142 / POR -170 · DraftKings
+MODEL ESPN proj MEM 39.3 – POR 60.7
+TV/Venue: check local · injuries:
+  POR: Jrue Holiday — Out (Shoulder)
+  POR: Yang Hansen — Out (Ankle)
+  POR: Damian Lillard — Out (Calf)
+  POR: Vit Krejci — Out (Ankle)
+  POR: Shaedon Sharpe — Out (Knee)
+  MEM: Scotty Pippen Jr. — Out (Back)
+  MEM: Cameron Boozer — Out (Ankle)
+  MEM: Jerami Grant — Out (Calf)
+  MEM: GG Jackson — Out (Foot)
+  MEM: Richie Saunders — Out (Knee)
+MATCHUP PTS: POR allows L10 avg 107.0 → [106, 106, 114, 97, 111, 111, 94, 109, 113, 109]
+MATCHUP PTS: MEM allows L10 avg 106.3 → [120, 121, 98, 104, 111, 97, 109, 103, 103, 97]
+
+--- CLEARS THIS GAME (all tags) ---
+  [KEEP] Cam Spencer (MEM) O3.5 AST · L7 7/7 · season 12/12 (100%) · MIN 26.3 · drift -1.2 · vs POR · OPP POR PTS-allow context L10 107.0 (cat D proxy) · L7=[5.0, 7.0, 6.0, 4.0, 4.0, 5.0, 5.0] · miss=[] · BETTER
+  [KEEP] Cedric Coward (MEM) O9.5 PTS · L7 7/7 · season 12/12 (100%) · MIN 29.4 · drift -0.3 · vs POR · OPP POR stingy PTS allow L10 107.0 · L7=[12.0, 24.0, 16.0, 22.0, 14.0, 16.0, 23.0] · miss=[] · DIFFICULT · stingy PTS D
+  [KEEP] Donovan Clingan (POR) O7.5 REB · L7 7/7 · season 12/12 (100%) · MIN 30.6 · drift 0.6 · vs MEM · OPP MEM PTS-allow context L10 106.3 (cat D proxy) · L7=[14.0, 13.0, 13.0, 12.0, 8.0, 18.0, 13.0] · miss=[] · BETTER
+  [KEEP] Ja Morant (POR) O2.5 AST · L7 7/7 · season 7/7 (100%) · MIN 26.7 · drift 0.0 · vs MEM · OPP MEM PTS-allow context L10 106.3 (cat D proxy) · L7=[4.0, 3.0, 10.0, 3.0, 4.0, 7.0, 8.0] · miss=[] · BETTER
+  [KEEP] Ja Morant (POR) O9.5 PTS · L7 7/7 · season 7/7 (100%) · MIN 26.7 · drift 0.0 · vs MEM · OPP MEM stingy PTS allow L10 106.3 · L7=[14.0, 12.0, 24.0, 14.0, 23.0, 12.0, 14.0] · miss=[] · DIFFICULT · stingy PTS D
+  [KEEP] Ty Jerome (MEM) O2.5 AST · L7 7/7 · season 11/12 (92%) · MIN 27.1 · drift -0.2 · vs POR · OPP POR PTS-allow context L10 107.0 (cat D proxy) · L7=[4.0, 4.0, 4.0, 3.0, 7.0, 3.0, 6.0] · miss=[] · BETTER
+  [KEEP] Ty Jerome (MEM) O9.5 PTS · L7 7/7 · season 12/12 (100%) · MIN 27.1 · drift -1.9 · vs POR · OPP POR stingy PTS allow L10 107.0 · L7=[17.0, 12.0, 11.0, 18.0, 17.0, 29.0, 18.0] · miss=[] · DIFFICULT · stingy PTS D
+  [RISK-KEEP] Deni Avdija (POR) O3.5 AST · L7 6/7 · season 10/12 (83%) · MIN 31.7 · drift 0.6 · vs MEM · OPP MEM PTS-allow context L10 106.3 (cat D proxy) · L7=[10.0, 7.0, 0.0, 7.0, 7.0, 7.0, 5.0] · miss=[0.0] · BETTER
+  [RISK-KEEP] Deni Avdija (POR) O18.5 PTS · L7 6/7 · season 10/12 (83%) · MIN 31.7 · drift -0.9 · vs MEM · OPP MEM stingy PTS allow L10 106.3 · L7=[27.0, 20.0, 7.0, 26.0, 33.0, 31.0, 20.0] · miss=[7.0] · DIFFICULT · stingy PTS D
+  [RISK-KEEP] Deni Avdija (POR) O5.5 REB · L7 6/7 · season 9/12 (75%) · MIN 31.7 · drift 1.4 · vs MEM · OPP MEM PTS-allow context L10 106.3 (cat D proxy) · L7=[8.0, 15.0, 7.0, 7.0, 12.0, 3.0, 9.0] · miss=[3.0] · BETTER
+  [RISK-KEEP] Donovan Clingan (POR) O9.5 PTS · L7 6/7 · season 9/12 (75%) · MIN 30.6 · drift 1.6 · vs MEM · OPP MEM stingy PTS allow L10 106.3 · L7=[13.0, 17.0, 11.0, 10.0, 5.0, 15.0, 22.0] · miss=[5.0] · DIFFICULT · stingy PTS D
+  [RISK-KEEP] Scoot Henderson (POR) O9.5 PTS · L7 6/7 · season 9/12 (75%) · MIN 28.3 · drift 1.1 · vs MEM · OPP MEM stingy PTS allow L10 106.3 · L7=[26.0, 11.0, 20.0, 18.0, 10.0, 17.0, 3.0] · miss=[3.0] · DIFFICULT · stingy PTS D
+
+--- SIDES THIS GAME ---
+  [LEAN] POR ML — Home chalk POR -3.5 · short number — ML over cover if model leans home; coin risk
+  [LEAN] MEM +3.5 — Dog +3.5 on short road number — cover path without ML juice; thin roster both ways → DIFFICULT
+  [LEAN] UNDER 223.5 — Only if pace/injuries compress — not dual-window boarded; research
+
+
+########################################################################
+LIST 2 — BETTER (13)
+########################################################################
+1. [KEEP] BOS ML · 7:30 PM ET · BOS@DET · DET outs ['Cade Cunningham', 'Jalen Duren', 'Taurean Prince'] · ML ~-205 · board BOS -5.5 · MATCHUP: prefer ML not -5.5 · opp allow L10 102.8
+2. [KEEP] Jayson Tatum (BOS) O5.5 REB · 7:30 PM ET · BOS@DET · L7 7/7 vals=[11.0, 7.0, 7.0, 9.0, 6.0, 10.0, 8.0] miss=[] · season 11/12 (92%) · MIN 36.0 · drift 0.5 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89]
+3. [KEEP] Jayson Tatum (BOS) O2.5 AST · 7:30 PM ET · BOS@DET · L7 7/7 vals=[7.0, 10.0, 7.0, 5.0, 8.0, 6.0, 3.0] miss=[] · season 12/12 (100%) · MIN 36.0 · drift 0.4 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89]
+4. [KEEP] Ty Jerome (MEM) O2.5 AST · 10:00 PM ET · MEM@POR · L7 7/7 vals=[4.0, 4.0, 4.0, 3.0, 7.0, 3.0, 6.0] miss=[] · season 11/12 (92%) · MIN 27.1 · drift -0.2 · OPP POR PTS-allow L10 107.0 [106, 106, 114, 97, 111, 111, 94, 109, 113, 109]
+5. [KEEP] Ja Morant (POR) O2.5 AST · 10:00 PM ET · MEM@POR · L7 7/7 vals=[4.0, 3.0, 10.0, 3.0, 4.0, 7.0, 8.0] miss=[] · season 7/7 (100%) · MIN 26.7 · drift 0.0 · OPP MEM PTS-allow L10 106.3 [120, 121, 98, 104, 111, 97, 109, 103, 103, 97]
+6. [KEEP] Donovan Clingan (POR) O7.5 REB · 10:00 PM ET · MEM@POR · L7 7/7 vals=[14.0, 13.0, 13.0, 12.0, 8.0, 18.0, 13.0] miss=[] · season 12/12 (100%) · MIN 30.6 · drift 0.6 · OPP MEM PTS-allow L10 106.3 [120, 121, 98, 104, 111, 97, 109, 103, 103, 97]
+7. [KEEP] Ausar Thompson (DET) O2.5 AST · 7:30 PM ET · BOS@DET · L7 7/7 vals=[6.0, 6.0, 7.0, 4.0, 7.0, 5.0, 3.0] miss=[] · season 12/12 (100%) · MIN 32.3 · drift -0.7 · OPP BOS PTS-allow L10 102.8 [94, 115, 105, 97, 88, 116, 87, 126, 101, 99]
+8. [KEEP] Cam Spencer (MEM) O3.5 AST · 10:00 PM ET · MEM@POR · L7 7/7 vals=[5.0, 7.0, 6.0, 4.0, 4.0, 5.0, 5.0] miss=[] · season 12/12 (100%) · MIN 26.3 · drift -1.2 · OPP POR PTS-allow L10 107.0 [106, 106, 114, 97, 111, 111, 94, 109, 113, 109]
+9. [RISK-KEEP] Deni Avdija (POR) O3.5 AST · 10:00 PM ET · MEM@POR · L7 6/7 vals=[10.0, 7.0, 0.0, 7.0, 7.0, 7.0, 5.0] miss=[0.0] · season 10/12 (83%) · MIN 31.7 · drift 0.6 · OPP MEM PTS-allow L10 106.3 [120, 121, 98, 104, 111, 97, 109, 103, 103, 97] · RISK one-miss OK
+10. [RISK-KEEP] Kevin Huerter (DET) O2.5 AST · 7:30 PM ET · BOS@DET · L7 6/7 vals=[5.0, 3.0, 5.0, 5.0, 1.0, 3.0, 7.0] miss=[1.0] · season 9/12 (75%) · MIN 30.1 · drift 0.4 · OPP BOS PTS-allow L10 102.8 [94, 115, 105, 97, 88, 116, 87, 126, 101, 99] · RISK one-miss OK
+11. [RISK-KEEP] Deni Avdija (POR) O5.5 REB · 10:00 PM ET · MEM@POR · L7 6/7 vals=[8.0, 15.0, 7.0, 7.0, 12.0, 3.0, 9.0] miss=[3.0] · season 9/12 (75%) · MIN 31.7 · drift 1.4 · OPP MEM PTS-allow L10 106.3 [120, 121, 98, 104, 111, 97, 109, 103, 103, 97] · RISK one-miss OK
+12. [RISK-KEEP] Derrick White (BOS) O2.5 AST · 7:30 PM ET · BOS@DET · L7 6/7 vals=[4.0, 8.0, 5.0, 0.0, 5.0, 5.0, 8.0] miss=[0.0] · season 9/12 (75%) · MIN 30.1 · drift 0.3 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89] · RISK one-miss OK
+13. [RISK-KEEP] Duncan Robinson (DET) O1.5 3PT · 7:30 PM ET · BOS@DET · L7 6/7 vals=[1.0, 2.0, 2.0, 3.0, 4.0, 3.0, 7.0] miss=[1.0] · season 11/12 (92%) · MIN 29.1 · drift -0.2 · OPP BOS PTS-allow L10 102.8 [94, 115, 105, 97, 88, 116, 87, 126, 101, 99] · RISK one-miss OK
+
+########################################################################
+LIST 1 — DIFFICULT (20)
+########################################################################
+1. [KEEP] Ja Morant (POR) O9.5 PTS · 10:00 PM ET · MEM@POR · L7 7/7 vals=[14.0, 12.0, 24.0, 14.0, 23.0, 12.0, 14.0] miss=[] · season 7/7 (100%) · MIN 26.7 · drift 0.0 · OPP MEM PTS-allow L10 106.3 [120, 121, 98, 104, 111, 97, 109, 103, 103, 97] · DIFFICULT (stingyD106.3)
+2. [KEEP] Jayson Tatum (BOS) O16.5 PTS · 7:30 PM ET · BOS@DET · L7 7/7 vals=[17.0, 22.0, 23.0, 20.0, 41.0, 27.0, 24.0] miss=[] · season 12/12 (100%) · MIN 36.0 · drift 0.2 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89] · DIFFICULT (stingyD103.1)
+3. [KEEP] Ty Jerome (MEM) O9.5 PTS · 10:00 PM ET · MEM@POR · L7 7/7 vals=[17.0, 12.0, 11.0, 18.0, 17.0, 29.0, 18.0] miss=[] · season 12/12 (100%) · MIN 27.1 · drift -1.9 · OPP POR PTS-allow L10 107.0 [106, 106, 114, 97, 111, 111, 94, 109, 113, 109] · DIFFICULT (stingyD107.0)
+4. [KEEP] Cedric Coward (MEM) O9.5 PTS · 10:00 PM ET · MEM@POR · L7 7/7 vals=[12.0, 24.0, 16.0, 22.0, 14.0, 16.0, 23.0] miss=[] · season 12/12 (100%) · MIN 29.4 · drift -0.3 · OPP POR PTS-allow L10 107.0 [106, 106, 114, 97, 111, 111, 94, 109, 113, 109] · DIFFICULT (stingyD107.0)
+5. [RISK-KEEP] Isaiah Joe (DET) O1.5 3PT · 7:30 PM ET · BOS@DET · L7 6/7 vals=[4.0, 4.0, 4.0, 5.0, 5.0, 3.0, 1.0] miss=[1.0] · season 8/11 (73%) · MIN 28.7 · drift 0.8 · OPP BOS PTS-allow L10 102.8 [94, 115, 105, 97, 88, 116, 87, 126, 101, 99] · DIFFICULT (cliff5)
+6. [RISK-KEEP] Ausar Thompson (DET) O9.5 PTS · 7:30 PM ET · BOS@DET · L7 6/7 vals=[11.0, 10.0, 11.0, 12.0, 6.0, 18.0, 13.0] miss=[6.0] · season 10/12 (83%) · MIN 32.3 · drift -0.1 · OPP BOS PTS-allow L10 102.8 [94, 115, 105, 97, 88, 116, 87, 126, 101, 99] · DIFFICULT (stingyD102.8)
+7. [RISK-KEEP] Isaiah Joe (DET) O9.5 PTS · 7:30 PM ET · BOS@DET · L7 6/7 vals=[15.0, 18.0, 23.0, 22.0, 21.0, 19.0, 9.0] miss=[9.0] · season 8/11 (73%) · MIN 28.7 · drift 3.6 · OPP BOS PTS-allow L10 102.8 [94, 115, 105, 97, 88, 116, 87, 126, 101, 99] · DIFFICULT (drift+3.6, cliff5, stingyD102.8)
+8. [RISK-KEEP] Duncan Robinson (DET) O9.5 PTS · 7:30 PM ET · BOS@DET · L7 6/7 vals=[12.0, 6.0, 10.0, 13.0, 22.0, 12.0, 27.0] miss=[6.0] · season 11/12 (92%) · MIN 29.1 · drift -1.2 · OPP BOS PTS-allow L10 102.8 [94, 115, 105, 97, 88, 116, 87, 126, 101, 99] · DIFFICULT (stingyD102.8)
+9. [RISK-KEEP] Deni Avdija (POR) O18.5 PTS · 10:00 PM ET · MEM@POR · L7 6/7 vals=[27.0, 20.0, 7.0, 26.0, 33.0, 31.0, 20.0] miss=[7.0] · season 10/12 (83%) · MIN 31.7 · drift -0.9 · OPP MEM PTS-allow L10 106.3 [120, 121, 98, 104, 111, 97, 109, 103, 103, 97] · DIFFICULT (stingyD106.3)
+10. [RISK-KEEP] Neemias Queta (BOS) O9.5 PTS · 7:30 PM ET · BOS@DET · L7 6/7 vals=[12.0, 12.0, 12.0, 11.0, 21.0, 6.0, 15.0] miss=[6.0] · season 9/12 (75%) · MIN 26.3 · drift 0.9 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89] · DIFFICULT (cliff3, stingyD103.1)
+11. [RISK-KEEP] Donovan Clingan (POR) O9.5 PTS · 10:00 PM ET · MEM@POR · L7 6/7 vals=[13.0, 17.0, 11.0, 10.0, 5.0, 15.0, 22.0] miss=[5.0] · season 9/12 (75%) · MIN 30.6 · drift 1.6 · OPP MEM PTS-allow L10 106.3 [120, 121, 98, 104, 111, 97, 109, 103, 103, 97] · DIFFICULT (stingyD106.3)
+12. [RISK-KEEP] Neemias Queta (BOS) O4.5 REB · 7:30 PM ET · BOS@DET · L7 6/7 vals=[5.0, 4.0, 6.0, 22.0, 5.0, 10.0, 7.0] miss=[4.0] · season 11/12 (92%) · MIN 26.3 · drift -0.1 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89] · DIFFICULT (cliff3)
+13. [RISK-KEEP] Scoot Henderson (POR) O9.5 PTS · 10:00 PM ET · MEM@POR · L7 6/7 vals=[26.0, 11.0, 20.0, 18.0, 10.0, 17.0, 3.0] miss=[3.0] · season 9/12 (75%) · MIN 28.3 · drift 1.1 · OPP MEM PTS-allow L10 106.3 [120, 121, 98, 104, 111, 97, 109, 103, 103, 97] · DIFFICULT (stingyD106.3)
+14. [RISK-KEEP] Paul George (BOS) O9.5 PTS · 7:30 PM ET · BOS@DET · L7 6/7 vals=[21.0, 12.0, 8.0, 28.0, 19.0, 10.0, 22.0] miss=[8.0] · season 9/12 (75%) · MIN 31.0 · drift -1.4 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89] · DIFFICULT (stingyD103.1)
+15. [RISK-KEEP] Paul Reed (DET) O4.5 REB · 7:30 PM ET · BOS@DET · L7 6/7 vals=[7.0, 4.0, 7.0, 6.0, 5.0, 7.0, 7.0] miss=[4.0] · season 11/12 (92%) · MIN 24.6 · drift -1.3 · OPP BOS PTS-allow L10 102.8 [94, 115, 105, 97, 88, 116, 87, 126, 101, 99] · DIFFICULT (cliff3)
+16. [LEAN] Derrick White (BOS) O9.5 PTS · 7:30 PM ET · BOS@DET · L7 6/7 vals=[18.0, 12.0, 14.0, 13.0, 6.0, 14.0, 12.0] miss=[6.0] · season 8/12 (67%) · MIN 30.1 · drift 0.5 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89] · DIFFICULT (stingyD103.1, LEAN)
+17. [LEAN] Derrick White (BOS) O1.5 3PT · 7:30 PM ET · BOS@DET · L7 6/7 vals=[4.0, 2.0, 2.0, 2.0, 2.0, 2.0, 0.0] miss=[0.0] · season 8/12 (67%) · MIN 30.1 · drift 0.0 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89] · DIFFICULT (LEAN)
+18. [LEAN] BOS -5.5 · 7:30 PM ET · cover-second on injury edge · DIFFICULT
+19. [LEAN] POR ML · 10:00 PM ET · MEM@POR · board POR -3.5 · short home chalk · coin · DIFFICULT
+20. [LEAN] MEM +3.5 · 10:00 PM ET · MEM@POR · dog cover path · DIFFICULT
+
+========================================================================
+STAND OUT / CASH IDEAS (from LIST 2)
+========================================================================
+CASH3:
+  · [KEEP] BOS ML · 7:30 PM ET · BOS@DET · DET outs ['Cade Cunningham', 'Jalen Duren', 'Taurean Prince'] · ML ~-205 · board BOS -5.5 · MATCHUP: prefer ML not -5.5 · opp allow L10 102.8
+  · [KEEP] Jayson Tatum (BOS) O5.5 REB · 7:30 PM ET · BOS@DET · L7 7/7 vals=[11.0, 7.0, 7.0, 9.0, 6.0, 10.0, 8.0] miss=[] · season 11/12 (92%) · MIN 36.0 · drift 0.5 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89]
+  · [KEEP] Jayson Tatum (BOS) O2.5 AST · 7:30 PM ET · BOS@DET · L7 7/7 vals=[7.0, 10.0, 7.0, 5.0, 8.0, 6.0, 3.0] miss=[] · season 12/12 (100%) · MIN 36.0 · drift 0.4 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89]
+BEST NBA floor:
+  · [KEEP] BOS ML · 7:30 PM ET · BOS@DET · DET outs ['Cade Cunningham', 'Jalen Duren', 'Taurean Prince'] · ML ~-205 · board BOS -5.5 · MATCHUP: prefer ML not -5.5 · opp allow L10 102.8
+  · [KEEP] Jayson Tatum (BOS) O5.5 REB · 7:30 PM ET · BOS@DET · L7 7/7 vals=[11.0, 7.0, 7.0, 9.0, 6.0, 10.0, 8.0] miss=[] · season 11/12 (92%) · MIN 36.0 · drift 0.5 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89]
+  · [KEEP] Jayson Tatum (BOS) O2.5 AST · 7:30 PM ET · BOS@DET · L7 7/7 vals=[7.0, 10.0, 7.0, 5.0, 8.0, 6.0, 3.0] miss=[] · season 12/12 (100%) · MIN 36.0 · drift 0.4 · OPP DET PTS-allow L10 103.1 [137, 93, 109, 105, 107, 86, 98, 108, 99, 89]
+  · [KEEP] Ty Jerome (MEM) O2.5 AST · 10:00 PM ET · MEM@POR · L7 7/7 vals=[4.0, 4.0, 4.0, 3.0, 7.0, 3.0, 6.0] miss=[] · season 11/12 (92%) · MIN 27.1 · drift -0.2 · OPP POR PTS-allow L10 107.0 [106, 106, 114, 97, 111, 111, 94, 109, 113, 109]
+  · [KEEP] Ja Morant (POR) O2.5 AST · 10:00 PM ET · MEM@POR · L7 7/7 vals=[4.0, 3.0, 10.0, 3.0, 4.0, 7.0, 8.0] miss=[] · season 7/7 (100%) · MIN 26.7 · drift 0.0 · OPP MEM PTS-allow L10 106.3 [120, 121, 98, 104, 111, 97, 109, 103, 103, 97]
+
+CUT / OFF SPINE: BOS -5.5 as must · POR -3.5 · any Cade/Duren prop · STL/BLK parlays · ghost soft O1.5 REB/AST
+CONFIRM HR floor on every prop before locking (THREE_GATES G3).

@@ -1,0 +1,41 @@
+NBA LIST2 WEED — 20261212 · book: no Trae REB · no Giannis REB
+
+1. U233.5 GS@CLE — KEEP A BEST TOTAL
+   PF+PF 219.5 edge +14 · L7 7/7 · Butler OUT
+   note: live alt U234.5 also OK (easier)
+
+2. U228.5 ATL@POR — KEEP A
+   edge +9.8 · L7 5/7 · Sharpe/Lillard/Holiday/McCollum OUT
+   ATL PTS allow 104.7 STINGY
+
+3. U236.5 DEN@UTAH — KEEP A (3rd total)
+   edge +10 · L7 5/7 · fine single; weaker outs story than #1/#2
+
+4. Allen O9.5 PTS — KEEP C BEST SCORE
+   L7 7/7 avg 13 · vs WSH mid · ON BOOK
+
+5. Diabate O6.5 REB — KEEP C GLASS
+   L7 7/7 avg 10.7 · vs WSH REB 44.6 mid
+   BAN with Allen same ticket (same-game dual PRIMARY)
+
+6. Giannis O6.5 REB — CUT for you (not on book)
+
+7. KAT O4.5 REB — KEEP C if offered / else skip
+   L7 7/7 avg 11.4 · floor glass vs MIA mid
+   BAN with MIA ML if you treat both as PRIMARY same game — prefer one NY@MIA leg
+
+8. Trae U5.5 REB — CUT for you (not on book)
+
+9. MIA ML — KEEP B
+   W8/10 home · real favorite -2.5 · close game risk OK as 1 leg
+   McBride+Clarkson OUT
+
+========== CASH3 (use these) ==========
+A BEST: Allen O9.5 · MIA ML · U228.5 ATL@POR
+B:      Allen O9.5 · U233.5/U234.5 GS@CLE · MIA ML
+C:      Allen O9.5 · Diabate OFF · U233.5 · U228.5
+   fix C: Allen O9.5 · U233.5 GS@CLE · U228.5 ATL@POR
+D:      Diabate O6.5 REB · MIA ML · U228.5
+E if KAT up: Allen O9.5 · KAT O4.5 REB · U228.5  (no MIA ML)
+
+BAN: Allen+Diabate · KAT+MIA ML · U233.5+GS prop · Trae/Giannis REB · 4+ legs

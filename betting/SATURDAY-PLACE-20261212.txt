@@ -1,0 +1,152 @@
+SATURDAY PLACE — 20261212 · 12:55 PM ET
+FROM SCRATCH · quant_score → PLACE · max 3 · Gate PASS · BOTH-SIDE O/U ON
+Locks: dated L5 tail · no same-game PRIMARY · SOG=C · unders scored
+
+========== UNDER FLIPS (posted · UNDER beat OVER) ==========
+  · [C] Zach Edey (MEM) U9.5 PTS · MIL@MEM [posted] · side=U clr7/7 cush+2.4 by1=0% cliff=60% Q=1 H=0 S=0 sc=134
+  · [C] Goga Bitadze (ORL) U7.5 PTS · ORL@PHI [posted] · side=U clr6/7 cush+3.2 by1=14% cliff=60% Q=1 H=0 S=0 sc=125
+  · [C] Cam Spencer (MEM) U7.5 AST · MIL@MEM [posted] · side=U clr7/7 cush+1.9 by1=0% cliff=10% Q=0 H=0 S=0 sc=121
+  · [C] Franz Wagner (ORL) U7.5 AST · ORL@PHI [posted] · side=U clr7/7 cush+1.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=113
+  · [C] Jaylon Tyson (CLE) U8.5 PTS · GS@CLE [posted] · side=U clr5/7 cush+3.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=108
+  · [C] Donovan Mitchell (CLE) U29.5 PTS · GS@CLE [posted] · side=U clr5/7 cush+3.1 by1=14% cliff=0% Q=0 H=0 S=0 sc=103
+  · [C] Cedric Coward (MEM) U18.5 PTS · MIL@MEM [posted] · side=U clr5/7 cush+2.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=98
+  · [C] Tyrese Maxey (PHI) U2.5 3PT · ORL@PHI [posted] · side=U clr6/7 cush+1.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=97
+  · [C] Desmond Bane (ORL) U3.5 REB · ORL@PHI [posted] · side=U clr6/7 cush+0.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=97
+  · [C] Draymond Green (GS) U6.5 AST · GS@CLE [posted] · side=U clr5/7 cush+2.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=96
+  · [C] Auston Matthews (TOR) U3.5 SOG [posted] · side=U clr6/7 cush+1.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=95
+  · [C] Rickard Rakell (PIT) U2.5 SOG [posted] · side=U clr6/7 cush+1.1 by1=0% cliff=20% Q=0 H=0 S=0 sc=95
+
+========== A PRIMARY 40% (floors · 1–1.5u · max 3) ==========
+SOCCER TT O0.5 (zeros0 · AM first):
+  · BAR TT O0.5 · LaLiga BAR@MCF 12:30 PM ET · side=O clr7/7 cush+3.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=159 zL5=0
+  · WHU TT O0.5 · CHAMP BRC@WHU 10:00 AM ET · side=O clr7/7 cush+2.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=140 zL5=0
+  · SOU TT O0.5 · CHAMP SOU@CAR 10:00 AM ET · side=O clr7/7 cush+2.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=137 zL5=0
+  · MNC TT O0.5 · EPL CHE@MNC 12:30 PM ET · side=O clr7/7 cush+2.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=137 zL5=0
+  · FCA TT O0.5 · Bundesliga FCA@DOR 9:30 AM ET · side=O clr7/7 cush+1.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=135 zL5=0
+  · MID TT O0.5 · CHAMP MID@PNE 7:30 AM ET · side=O clr7/7 cush+1.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=130 zL5=0
+  · PSG TT O0.5 · Ligue1 PAR@PSG 11:15 AM ET · side=O clr7/7 cush+1.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=130 zL5=0
+  · WOL TT O0.5 · CHAMP MIL@WOL 10:00 AM ET · side=O clr7/7 cush+1.6 by1=0% cliff=10% Q=0 H=0 S=0 sc=130 zL5=0
+  · BRE TT O0.5 · EPL BRE@FUL 10:00 AM ET · side=O clr7/7 cush+1.4 by1=0% cliff=10% Q=0 H=0 S=0 sc=126 zL5=0
+  · STK TT O0.5 · CHAMP WBA@STK 7:30 AM ET · side=O clr7/7 cush+1.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=125 zL5=0
+  · SAS TT O0.5 · SerieA SAS@LEC 12:00 PM ET · side=O clr7/7 cush+1.2 by1=0% cliff=10% Q=0 H=0 S=0 sc=125 zL5=0
+  · RAY TT O0.5 · LaLiga RAY@VIL 10:15 AM ET · side=O clr7/7 cush+1.1 by1=0% cliff=10% Q=0 H=0 S=0 sc=123 zL5=0
+CASH3 SOCCER:
+  S1: BAR TT O0.5 + WHU TT O0.5 + SOU TT O0.5  [joint=1.0]
+  S2: MNC TT O0.5 + FCA TT O0.5 + MID TT O0.5  [joint=1.0]
+  S3: PSG TT O0.5 + WOL TT O0.5 + BRE TT O0.5  [joint=1.0]
+NBA TOTALS A (PF+PF edge≥+8 · clear≥5/7 · both-side winner):
+  · OVER 153.5 · MIA@TEX (PF+PF=181.7 edge+28.2) · side=O clr7/7 cush+25.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=433 edge+28.2
+  · UNDER 233.5 · GS@CLE (PF+PF=219.5 edge-14.0) · side=U clr7/7 cush+14.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=302 edge+14.0
+  · OVER 144.5 · MINN@SMU (PF+PF=164.1 edge+19.6) · side=O clr5/7 cush+17.5 by1=14% cliff=0% Q=0 H=0 S=0 sc=296 edge+19.6
+  · UNDER 236.5 · DEN@UTAH (PF+PF=226.5 edge-10.0) · side=U clr5/7 cush+14.8 by1=14% cliff=0% Q=0 H=0 S=0 sc=264 edge+10.0
+  · OVER 143.5 · CLEM@TCU (PF+PF=163.4 edge+19.9) · side=O clr6/7 cush+9.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=230 edge+19.9
+  · OVER 221.5 · NY@MIA (PF+PF=229.5 edge+8.0) · side=O clr6/7 cush+6.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=188 edge+8.0
+NBA PROP A (posted preferred · non-smash · O or U):
+  · James Harden (CLE) O18.5 PTS · GS@CLE [posted] · side=O clr6/7 cush+5.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=157
+  · Coby White (CHA) O19.5 PTS · CHA@WSH [posted] · side=O clr6/7 cush+4.4 by1=0% cliff=10% Q=0 H=0 S=0 sc=136
+  · LeBron James (PHI) O17.5 PTS · ORL@PHI [posted] · side=O clr6/7 cush+3.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=133
+  · Bones Hyland (MIN) O13.5 PTS · MIN@PHX [posted] · side=O clr6/7 cush+4.5 by1=0% cliff=40% Q=0 H=0 S=0 sc=132
+  · Tristan da Silva (ORL) O10.5 PTS · ORL@PHI [posted] · side=O clr5/7 cush+4.8 by1=0% cliff=0% Q=0 H=0 S=0 sc=129
+  · Kyshawn George (WSH) O15.5 PTS · CHA@WSH [posted] · side=O clr5/7 cush+4.2 by1=0% cliff=0% Q=0 H=0 S=0 sc=122
+  · Stephen Curry (GS) O24.5 PTS · GS@CLE [posted] · side=O clr5/7 cush+4.4 by1=0% cliff=20% Q=0 H=0 S=0 sc=120
+  · Karl-Anthony Towns (NY) O19.5 PTS · NY@MIA [posted] · side=O clr5/7 cush+3.9 by1=14% cliff=0% Q=0 H=0 S=0 sc=114
+  · Anthony Black (ORL) O3.5 REB · ORL@PHI [posted] · side=O clr6/7 cush+1.9 by1=0% cliff=10% Q=0 H=0 S=0 sc=107
+  · Brandin Podziemski (GS) O15.5 PTS · GS@CLE [posted] · side=O clr5/7 cush+2.6 by1=0% cliff=0% Q=0 H=0 S=0 sc=103
+  · Naz Reid (CHA) O17.5 PTS · CHA@WSH [posted] · side=O clr5/7 cush+2.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=101
+  · Jaden McDaniels (MIN) O5.5 REB · MIN@PHX [posted] · side=O clr5/7 cush+2.4 by1=14% cliff=0% Q=0 H=0 S=0 sc=95
+
+========== B STRUCTURAL 25% ==========
+NHL dog PL:
+  · [B] WPG +1.5 vs MIN (chalk -205) · side=O clr7/7 cush+0.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=106
+  · [B] STL +1.5 vs DAL (chalk -192) · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  · [C] DET +1.5 vs FLA (chalk -205) · side=O clr3/7 cush-0.1 by1=57% cliff=50% Q=0 H=0 S=0 sc=12
+  · [C] CHI +1.5 vs UTA (chalk -218) · side=O clr2/7 cush-0.2 by1=71% cliff=50% Q=0 H=0 S=0 sc=-9
+NBA/NFL short ML / OUT scripts:
+  · WPG +1.5 vs MIN (chalk -205) · side=O clr7/7 cush+0.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=106
+  · TEX ML (spread -1.5) W10/10 · MIA@TEX · side=O clr7/7 cush+0.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=106
+  · STBK ML (spread -2.5) W8/10 · LAS@STBK · side=O clr7/7 cush+0.5 by1=0% cliff=20% Q=0 H=0 S=0 sc=102
+  · URI ML (spread -3.5) W9/10 · URI@TULN · side=O clr6/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=83
+  · SJU ML (spread -3.5) W9/10 · SJU@ALA · side=O clr6/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=83
+  · MUR ML (spread -3.5) W9/10 · SCU@MUR · side=O clr6/7 cush+0.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=83
+  · SBU ML (spread -1.5) W8/10 · SBU@TEM · side=O clr6/7 cush+0.4 by1=14% cliff=20% Q=0 H=0 S=0 sc=81
+  · ETSU ML (spread -1.5) W7/10 · ETSU@JXST · side=O clr6/7 cush+0.4 by1=14% cliff=30% Q=0 H=0 S=0 sc=79
+  · MIA ML (spread -2.5) W8/10 · NY@MIA · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  · STL +1.5 vs DAL (chalk -192) · side=O clr5/7 cush+0.2 by1=29% cliff=20% Q=0 H=0 S=0 sc=60
+  · MIN ML (spread -1.5) W7/10 · MIN@PHX · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+  · WMU ML (spread -2.5) W7/10 · TOL@WMU · side=O clr5/7 cush+0.2 by1=29% cliff=30% Q=0 H=0 S=0 sc=58
+
+========== C HUNT 20% ==========
+SOCCER TT O1.5 raises:
+  · BAR TT O1.5 · side=O clr7/7 cush+2.9 by1=0% cliff=0% Q=0 H=0 S=0 sc=127 zL5=0
+  · FCA TT O1.5 · side=O clr6/7 cush+0.9 by1=14% cliff=0% Q=0 H=0 S=0 sc=84 zL5=0
+  · WHU TT O1.5 · side=O clr5/7 cush+1.4 by1=29% cliff=0% Q=0 H=0 S=0 sc=70 zL5=0
+  · MNC TT O1.5 · side=O clr5/7 cush+1.2 by1=29% cliff=10% Q=0 H=0 S=0 sc=66 zL5=0
+  · PSG TT O1.5 · side=O clr5/7 cush+0.5 by1=29% cliff=0% Q=0 H=0 S=0 sc=59 zL5=0
+  · WOL TT O1.5 · side=O clr5/7 cush+0.6 by1=29% cliff=10% Q=0 H=0 S=0 sc=59 zL5=0
+QUETA PAY-ZONE (never A spine alone):
+  · Cedric Coward (MEM) U6.5 AST · MIL@MEM · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
+  · Grayson Allen (CHA) O9.5 PTS · CHA@WSH · side=O clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
+  · Grayson Allen (CHA) U16.5 PTS · CHA@WSH · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
+  · Moussa Diabate (CHA) U6.5 AST · CHA@WSH · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
+  · AJ Dybantsa (WSH) O5.5 REB · CHA@WSH · side=O clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
+  · Tristan da Silva (ORL) U4.5 AST · ORL@PHI · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
+  · Wendell Carter Jr. (ORL) O5.5 REB · ORL@PHI · side=O clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
+  · Donovan Mitchell (CLE) U7.5 REB · GS@CLE · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
+  · Landry Shamet (NY) U5.5 AST · NY@MIA · side=U clr7/7 cush+3.5 by1=0% cliff=0% Q=1 H=0 S=0 sc=160
+  · Tyler Herro (MIL) U7.5 REB · MIL@MEM · side=U clr7/7 cush+3.4 by1=0% cliff=0% Q=1 H=0 S=0 sc=158
+SOG2 SEPARATE ≤2 (posted preferred · O or U):
+  · [C] Connor Brown (NJ) O1.5 SOG [posted] · side=O clr6/7 cush+1.5 by1=0% cliff=10% Q=0 H=0 S=0 sc=102
+  · [C] Evgeni Malkin (PIT) O1.5 SOG [posted] · side=O clr6/7 cush+1.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=95
+  · [C] Auston Matthews (TOR) U3.5 SOG [posted] · side=U clr6/7 cush+1.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=95
+  · [C] Rickard Rakell (PIT) U2.5 SOG [posted] · side=U clr6/7 cush+1.1 by1=0% cliff=20% Q=0 H=0 S=0 sc=95
+  · [C] Frank Nazar (CHI) U2.5 SOG [posted] · side=U clr6/7 cush+1.2 by1=14% cliff=20% Q=0 H=0 S=0 sc=91
+  · [C] Nico Hischier (NJ) O1.5 SOG [posted] · side=O clr7/7 cush+1.1 by1=0% cliff=0% Q=0 H=1 S=0 sc=88
+  · [C] Jack Quinn (BUF) O2.5 SOG [posted] · side=O clr5/7 cush+1.4 by1=14% cliff=10% Q=0 H=0 S=0 sc=81
+  · [C] Nick Suzuki (MTL) O2.5 SOG [posted] · side=O clr5/7 cush+0.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=77
+  · [C] Logan Cooley (UTA) O1.5 SOG [posted] · side=O clr5/7 cush+1.2 by1=29% cliff=0% Q=0 H=0 S=0 sc=76
+  · [C] Kirill Kaprizov (MIN) U2.5 SOG [posted] · side=U clr5/7 cush+1.1 by1=14% cliff=30% Q=0 H=0 S=0 sc=73
+NFL TNF props:
+OTHER HUNT (no smash-U noise):
+  · UNDER 226.5 · MIL@MEM (PF+PF=218.8 edge-7.7) · side=U clr6/7 cush+13.5 by1=0% cliff=0% Q=0 H=0 S=0 sc=263 edge+7.7
+  · OVER 158.5 · WGA@VAN (PF+PF=166.3 edge+7.8) · side=O clr5/7 cush+14.4 by1=0% cliff=0% Q=0 H=0 S=0 sc=259 edge+7.8
+  · OVER 143.5 · MSST@MARQ (PF+PF=161.6 edge+18.1) · side=O clr4/7 cush+14.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=246 edge+18.1
+  · UNDER 153.5 · MONT@CP (PF+PF=143.7 edge-9.8) · side=U clr4/7 cush+14.1 by1=0% cliff=0% Q=0 H=0 S=0 sc=246 edge+9.8
+
+========== D BANG / E SINGLES ==========
+  · D Moussa Diabate (CHA) O9.5 REB · CHA@WSH
+  · D Drake Batherson (OTT) O1.5 SOG [posted]
+  · D Tristan da Silva (ORL) O14.5 PTS · ORL@PHI
+  · D Franz Wagner (ORL) O6.5 REB · ORL@PHI
+  · D Jaime Jaquez Jr. (MIL) O4.5 REB · MIL@MEM [posted]
+  · D Isaiah Stewart (MEM) O4.5 REB · MIL@MEM [posted]
+  · D Jaylen Wells (MEM) O9.5 PTS · MIL@MEM
+  · D Jonathan Marchessault (NSH) O2.5 SOG
+  · E BLK TT O0.5 · CHAMP DER@BLK 10:00 AM ET
+  · E BIR TT O0.5 · CHAMP BIR@POR 10:00 AM ET
+  · E Jake Guentzel (TB) O2.5 SOG [posted]
+  · E Connor Bedard (CHI) U3.5 SOG
+  · E Chase Wouters (VAN) U1.5 SOG
+  · E Naz Reid (CHA) U2.5 3PT · CHA@WSH [posted]
+  · E Kyshawn George (WSH) U4.5 AST · CHA@WSH [posted]
+  · E Wendell Carter Jr. (ORL) U1.5 STL · ORL@PHI
+NCAAM: short ML ≤3.5 only · BAN ≥20.5 cover
+
+========== TAP ORDER ==========
+A1 AM SOCCER: BAR TT O0.5 + WHU TT O0.5 + SOU TT O0.5
+A2 NBA FLOOR: James Harden (CLE) O18.5 PTS + Coby White (CHA) O19.5 PTS + LeBron James (PHI) O17.5 PTS
+A3 MIX: OVER 153.5 · MIA@TEX + James Harden (CLE) O18.5 PTS + Cedric Coward (MEM) U6.5 AST
+B1 NHL: WPG +1.5 vs MIN (chalk -205)  |  C1 SOG2: Connor Brown (NJ) O1.5 SOG [posted] + Evgeni Malkin (PIT) O1.5 SOG [posted]
+
+========== QUANT CASH3 PORTFOLIO ==========
+  T1 [A] OVER 153.5 · MIA@TEX (PF+PF=181.7 edge+28.2) + Cedric Coward (MEM) U6.5 AST · MIL@MEM + Grayson Allen (CHA) O9.5 PTS · CHA@WSH  fam=['ncaam_ou', 'ncaam_prop'] joint=1.0 kelly_u=1.5
+  T2 [A] UNDER 233.5 · GS@CLE (PF+PF=219.5 edge-14.0) + Grayson Allen (CHA) U16.5 PTS · CHA@WSH + Moussa Diabate (CHA) U6.5 AST · CHA@WSH  fam=['ncaam_ou', 'ncaam_prop'] joint=1.0 kelly_u=1.5
+  T3 [A] OVER 144.5 · MINN@SMU (PF+PF=164.1 edge+19.6) + James Harden (CLE) O18.5 PTS · GS@CLE [posted] + Coby White (CHA) O19.5 PTS · CHA@WSH [posted]  fam=['ncaam_ou', 'ncaam_prop'] joint=0.487 kelly_u=1.07
+  T4 [A] UNDER 236.5 · DEN@UTAH (PF+PF=226.5 edge-10.0) + LeBron James (PHI) O17.5 PTS · ORL@PHI [posted] + Bones Hyland (MIN) O13.5 PTS · MIN@PHX [posted]  fam=['ncaam_ou', 'ncaam_prop'] joint=0.487 kelly_u=1.07
+  T5 [A] BAR TT O0.5 · LaLiga BAR@MCF 12:30 PM ET + WHU TT O0.5 · CHAMP BRC@WHU 10:00 AM ET + SOU TT O0.5 · CHAMP SOU@CAR 10:00 AM ET  fam=['soccer_tt'] joint=1.0 kelly_u=1.5
+  T6 [A] MNC TT O0.5 · EPL CHE@MNC 12:30 PM ET + FCA TT O0.5 · Bundesliga FCA@DOR 9:30 AM ET + MID TT O0.5 · CHAMP MID@PNE 7:30 AM ET  fam=['soccer_tt'] joint=1.0 kelly_u=1.5
+
+========== BAN ==========
+  blank TT · O1.5 as A · form ML as A · goalie SOG · 3rd SOG · ≥20.5 NCAAM cover
+  7–14 SGPMAX · Queta as lone A · AST/3PT hooks · overs edge<+8 as A · same-game dual TT
+  overs-only analysis · smash U24.5 bench unders · soft U cush<+1 as identity
+  Win day = separate 3-leg tickets. Do NOT pyramid after a miss.

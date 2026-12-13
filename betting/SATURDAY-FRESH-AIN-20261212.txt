@@ -1,0 +1,419 @@
+YWP OS FRESH RUN — Sat Dec 12 · 12:59 PM ET
+Protocol: YWP OS · DAILY-CONSTRUCTION · PLACE-SYSTEM · AIN 7-point · HARD GATE
+GATE: PASS date=20261212 sheets=780/780 (fresh pull 12:55 PM ET)
+Posted: Betravon 789 · BOTH-SIDE O/U · dated L7 season=2027 · no prior-chat bias
+Slate: NBA 8 SCHEDULED · NHL 13 · Soccer AM mostly SETTLED
+
+SOCCER STATUS:
+  SETTLED AM — do not retap. FCA TT MISS. MID/STK/WHU/BRE HIT.
+  LIVE: CHE@MNC / BAR@MCF / PSG lead — skip new soccer PRIMARY.
+  Remaining afternoon soccer = E singles only if zeros0.
+
+========================================================================
+NBA OPP ALLOW L10 · slate mean PTS 111.4 / REB 42.8 / AST 26.5
+========================================================================
+  MEM: PTS 101.9 STINGY · REB 42.7 mid · AST 22.6 STINGY
+  ATL: PTS 104.7 STINGY · REB 43.3 mid · AST 25.6 mid
+  ORL: PTS 105.6 STINGY · REB 38.7 STINGY · AST 24.7 mid
+  MIN: PTS 107.0 mid · REB 41.9 mid · AST 22.0 STINGY
+  POR: PTS 108.9 mid · REB 43.8 mid · AST 22.4 STINGY
+  NY: PTS 109.8 mid · REB 43.4 mid · AST 25.9 mid
+  PHI: PTS 111.2 mid · REB 44.4 mid · AST 28.0 mid
+  UTAH: PTS 111.4 mid · REB 42.3 mid · AST 26.1 mid
+  PHX: PTS 111.7 mid · REB 44.8 mid · AST 26.4 mid
+  CHA: PTS 112.3 mid · REB 39.4 STINGY · AST 25.7 mid
+  GS: PTS 112.3 mid · REB 42.6 mid · AST 29.0 mid
+  WSH: PTS 112.9 mid · REB 44.6 mid · AST 30.1 SOFT
+  MIA: PTS 113.6 mid · REB 43.2 mid · AST 26.6 mid
+  MIL: PTS 118.9 SOFT · REB 43.9 mid · AST 28.8 mid
+  DEN: PTS 119.0 SOFT · REB 43.3 mid · AST 30.8 SOFT
+  CLE: PTS 121.0 SOFT · REB 42.5 mid · AST 29.7 SOFT
+
+KEY OUTS:
+  GS: Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis
+  MIN: Jaylen Clark, LaMelo Ball, Donte DiVincenzo, Anthony Edwards
+  POR: Jrue Holiday, Damian Lillard, Vit Krejci, Shaedon Sharpe
+  ORL: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero
+  NY: Miles McBride, Jordan Clarkson
+  MIL: Kyle Kuzma, Myles Turner
+  PHI: Dean Wade, Jaylen Brown, Ariel Hukporti
+  MEM: Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders
+  CHA: Kon Knueppel
+  WSH: Tristan Vukcevic, Justin Champagnie, Jamir Watkins
+  CLE: Norchad Omier, Nae'Qwan Tomlin
+  PHX: Mark Williams
+  DEN: Spencer Jones
+  UTAH: Svi Mykhailiuk, Jaren Jackson Jr., Josh Green
+  ATL: Mouhamed Gueye, Luguentz Dort, Asa Newell, CJ McCollum, Henri Veesaar
+
+========================================================================
+NBA TOTALS — OBVIOUS PF+PF vs posted
+========================================================================
+[A] U233.5 GS@CLE · 8:00 PM ET · CLE -2.5
+  PF+PF=219.5 (GS 107.4+CLE 112.1) edge -14.0
+  joint L7 7/7 cush+14.4 vals=[196.0, 231.0, 213.0, 212.0, 226.0, 225.0, 231.0]
+  GS OUT: Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis | CLE OUT: Norchad Omier, Nae'Qwan Tomlin
+  OUT scoring down helps UNDER
+  AIN: Matchup✓ · Form✓ · OUT✓ · Injury✓ · Pace✓ · H2H~ · Market✓
+[A] U236.5 DEN@UTAH · 9:30 PM ET · DEN -6.5
+  PF+PF=226.5 (DEN 114.9+UTAH 111.6) edge -10.0
+  joint L7 5/7 cush+14.8 vals=[195.0, 227.0, 217.0, 213.0, 212.0, 251.0, 237.0]
+  DEN OUT: Spencer Jones | UTAH OUT: Svi Mykhailiuk, Jaren Jackson Jr., Josh Green
+  AIN: Matchup✓ · Form✓ · OUT✓ · Injury✓ · Pace✓ · H2H~ · Market✓
+[A] O221.5 NY@MIA · 8:30 PM ET · MIA -2.5
+  PF+PF=229.5 (NY 109.2+MIA 120.3) edge +8.0
+  joint L7 6/7 cush+6.4 vals=[225.0, 213.0, 232.0, 222.0, 228.0, 222.0, 253.0]
+  NY OUT: Miles McBride, Jordan Clarkson
+  AIN: Matchup✓ · Form✓ · OUT✓ · Injury✓ · Pace✓ · H2H~ · Market✓
+[C] U226.5 MIL@MEM · 5:00 PM ET · MEM -8.5
+  PF+PF=218.8 (MIL 114.7+MEM 104.1) edge -7.7
+  joint L7 6/7 cush+13.5 vals=[212.0, 212.0, 214.0, 229.0, 203.0, 211.0, 210.0]
+  MIL OUT: Kyle Kuzma, Myles Turner | MEM OUT: Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders
+  AIN: Matchup~ · Form✓ · OUT✓ · Injury✓ · Pace~ · H2H~ · Market✓
+[C] O216.5 MIN@PHX · 9:00 PM ET · MIN -1.5
+  PF+PF=223.5 (MIN 113.1+PHX 110.4) edge +7.0
+  joint L7 4/7 cush+1.8 vals=[217.0, 218.0, 221.0, 207.0, 240.0, 215.0, 210.0]
+  MIN OUT: Jaylen Clark, LaMelo Ball, Donte DiVincenzo, Anthony Edwards | PHX OUT: Mark Williams
+  AIN: Matchup~ · Form✗ · OUT✓ · Injury✓ · Pace~ · H2H~ · Market~
+[C] U225.5 ATL@POR · 10:00 PM ET · POR -1.5
+  PF+PF=218.7 (ATL 109.0+POR 109.7) edge -6.8
+  joint L7 5/7 cush+11.5 vals=[223.0, 203.0, 244.0, 204.0, 237.0, 195.0, 192.0]
+  ATL OUT: Mouhamed Gueye, Luguentz Dort, Asa Newell, CJ McCollum, Henri Veesaar | POR OUT: Jrue Holiday, Damian Lillard, Vit Krejci, Shaedon Sharpe
+  OUT scoring down helps UNDER
+  AIN: Matchup✓ · Form✓ · OUT✓ · Injury✓ · Pace~ · H2H~ · Market✓
+
+========================================================================
+LIST 2 BETTER — posted · matchup OK · clear≥5 · FULL DETAIL
+========================================================================
+1. Cam Spencer U7.5 AST · MIL@MEM · MEM vs MIL
+   L7 7/7 [4.0, 4.0, 6.0, 7.0, 5.0, 7.0, 6.0] avg5.6 cush+1.9 by1=29%
+   opp D: U vs MIL AST mid (28.8)
+   team OUT: Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders
+   opp OUT: Kyle Kuzma, Myles Turner
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 24/16.0/0.0/4.0/0.0/0.0 | 28/16.0/6.0/4.0/3.0/2.0 | 26/6.0/4.0/6.0/0.0/0.0 | 27/21.0/0.0/7.0/0.0/0.0 | 28/10.0/7.0/5.0/1.0/0.0 | 32/24.0/5.0/7.0/0.0/0.0 | 37/15.0/6.0/6.0/2.0/0.0
+   id=4433083 · floor · sc=713
+2. Franz Wagner U7.5 AST · ORL@PHI · ORL vs PHI
+   L7 7/7 [6.0, 6.0, 6.0, 7.0, 6.0, 7.0, 7.0] avg6.4 cush+1.1 by1=43%
+   opp D: U vs PHI AST mid (28.0)
+   team OUT: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero
+   opp OUT: Dean Wade, Jaylen Brown, Ariel Hukporti
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 32/16.0/8.0/6.0/2.0/0.0 | 38/20.0/9.0/6.0/0.0/1.0 | 30/23.0/4.0/6.0/0.0/0.0 | 37/31.0/6.0/7.0/2.0/0.0 | 37/26.0/12.0/6.0/0.0/1.0 | 37/37.0/7.0/7.0/1.0/1.0 | 38/21.0/5.0/7.0/1.0/1.0
+   id=4566434 · floor · sc=698
+3. Brandin Podziemski O2.5 3PT · GS@CLE · GS vs CLE
+   L7 7/7 [4.0, 3.0, 3.0, 5.0, 3.0, 3.0, 3.0] avg3.4 cush+0.9 by1=71%
+   opp D: 
+   team OUT: Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis
+   opp OUT: Norchad Omier, Nae'Qwan Tomlin
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 38/18.0/7.0/2.0/0.0/0.0 | 32/13.0/2.0/6.0/1.0/1.0 | 35/16.0/4.0/4.0/1.0/1.0 | 34/24.0/2.0/2.0/0.0/0.0 | 36/21.0/3.0/5.0/2.0/0.0 | 37/12.0/9.0/1.0/1.0/0.0 | 33/23.0/7.0/7.0/1.0/0.0
+   id=4709138 · floor · sc=686
+4. Bones Hyland O13.5 PTS · MIN@PHX · MIN vs PHX
+   L7 6/7 [16.0, 15.0, 16.0, 32.0, 17.0, 21.0] avg19.5 cush+6.0 by1=0%
+   opp D: O vs PHX PTS mid (111.7); team OUT usage possible
+   team OUT: Jaylen Clark, LaMelo Ball, Donte DiVincenzo, Anthony Edwards
+   opp OUT: Mark Williams
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 17/9.0/1.0/2.0/1.0/2.0 | 28/16.0/4.0/4.0/0.0/0.0 | 24/15.0/4.0/4.0/0.0/0.0 | 22/16.0/5.0/8.0/2.0/0.0 | 25/32.0/2.0/3.0/1.0/0.0 | 28/17.0/5.0/4.0/2.0/1.0 | 25/21.0/3.0/1.0/0.0/0.0
+   id=4592492 · floor · sc=680
+5. James Harden O18.5 PTS · GS@CLE · CLE vs GS
+   L7 6/7 [51.0, 21.0, 28.0, 20.0, 19.0, 12.0, 20.0] avg24.4 cush+5.9 by1=14%
+   opp D: O vs GS PTS mid (112.3)
+   team OUT: Norchad Omier, Nae'Qwan Tomlin
+   opp OUT: Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 40/51.0/6.0/6.0/1.0/0.0 | 37/21.0/6.0/5.0/0.0/0.0 | 36/28.0/1.0/5.0/0.0/1.0 | 34/20.0/4.0/9.0/0.0/0.0 | 32/19.0/5.0/9.0/1.0/0.0 | 35/12.0/5.0/5.0/0.0/0.0 | 26/20.0/5.0/4.0/2.0/0.0
+   id=3992 · floor · sc=666
+6. Kel'el Ware O7.5 REB · MIL@MEM · MIL vs MEM
+   L7 6/7 [14.0, 7.0, 13.0, 11.0, 13.0, 9.0, 10.0] avg11.0 cush+3.5 by1=14%
+   opp D: O vs MEM REB mid (42.7)
+   team OUT: Kyle Kuzma, Myles Turner
+   opp OUT: Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 22/13.0/14.0/2.0/0.0/2.0 | 20/7.0/7.0/2.0/0.0/2.0 | 31/30.0/13.0/1.0/1.0/1.0 | 29/20.0/11.0/5.0/2.0/2.0 | 30/18.0/13.0/2.0/3.0/2.0 | 32/8.0/9.0/1.0/2.0/0.0 | 28/9.0/10.0/1.0/0.0/2.0
+   id=5105623 · QUETA · sc=655
+7. Coby White O19.5 PTS · CHA@WSH · CHA vs WSH
+   L7 6/7 [21.0, 11.0, 37.0, 32.0, 25.0, 20.0, 21.0] avg23.9 cush+4.4 by1=14%
+   opp D: O vs WSH PTS mid (112.9)
+   team OUT: Kon Knueppel
+   opp OUT: Tristan Vukcevic, Justin Champagnie, Jamir Watkins
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 28/21.0/3.0/2.0/0.0/1.0 | 25/11.0/5.0/6.0/1.0/1.0 | 31/37.0/3.0/4.0/3.0/1.0 | 31/32.0/2.0/2.0/0.0/0.0 | 30/25.0/3.0/4.0/1.0/0.0 | 31/20.0/2.0/3.0/0.0/0.0 | 33/21.0/5.0/9.0/1.0/0.0
+   id=4395651 · floor · sc=647
+8. Bones Hyland O2.5 3PT · MIN@PHX · MIN vs PHX
+   L7 6/7 [4.0, 3.0, 3.0, 8.0, 3.0, 6.0] avg4.5 cush+2.0 by1=50%
+   opp D: 
+   team OUT: Jaylen Clark, LaMelo Ball, Donte DiVincenzo, Anthony Edwards
+   opp OUT: Mark Williams
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 17/9.0/1.0/2.0/1.0/2.0 | 28/16.0/4.0/4.0/0.0/0.0 | 24/15.0/4.0/4.0/0.0/0.0 | 22/16.0/5.0/8.0/2.0/0.0 | 25/32.0/2.0/3.0/1.0/0.0 | 28/17.0/5.0/4.0/2.0/1.0 | 25/21.0/3.0/1.0/0.0/0.0
+   id=4592492 · QUETA · sc=624
+9. Coby White O2.5 3PT · CHA@WSH · CHA vs WSH
+   L7 6/7 [5.0, 0.0, 5.0, 7.0, 4.0, 4.0, 4.0] avg4.1 cush+1.6 by1=0%
+   opp D: 
+   team OUT: Kon Knueppel
+   opp OUT: Tristan Vukcevic, Justin Champagnie, Jamir Watkins
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 28/21.0/3.0/2.0/0.0/1.0 | 25/11.0/5.0/6.0/1.0/1.0 | 31/37.0/3.0/4.0/3.0/1.0 | 31/32.0/2.0/2.0/0.0/0.0 | 30/25.0/3.0/4.0/1.0/0.0 | 31/20.0/2.0/3.0/0.0/0.0 | 33/21.0/5.0/9.0/1.0/0.0
+   id=4395651 · floor · sc=620
+10. Tristan da Silva O2.5 3PT · ORL@PHI · ORL vs PHI
+   L7 6/7 [4.0, 4.0, 6.0, 3.0, 7.0, 4.0, 1.0] avg4.1 cush+1.6 by1=14%
+   opp D: 
+   team OUT: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero
+   opp OUT: Dean Wade, Jaylen Brown, Ariel Hukporti
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 27/18.0/3.0/0.0/0.0/0.0 | 33/16.0/3.0/1.0/0.0/0.0 | 27/22.0/4.0/2.0/0.0/1.0 | 29/9.0/4.0/2.0/1.0/0.0 | 31/23.0/8.0/1.0/1.0/1.0 | 30/14.0/3.0/1.0/0.0/0.0 | 28/5.0/1.0/0.0/1.0/0.0
+   id=4702382 · floor · sc=615
+11. Anthony Black O3.5 REB · ORL@PHI · ORL vs PHI
+   L7 6/7 [7.0, 5.0, 4.0, 2.0, 8.0, 8.0, 4.0] avg5.4 cush+1.9 by1=29%
+   opp D: O vs PHI REB mid (44.4)
+   team OUT: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero
+   opp OUT: Dean Wade, Jaylen Brown, Ariel Hukporti
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 37/13.0/7.0/6.0/3.0/2.0 | 35/14.0/5.0/2.0/2.0/0.0 | 28/5.0/4.0/2.0/0.0/1.0 | 19/7.0/2.0/5.0/0.0/0.0 | 32/11.0/8.0/8.0/0.0/0.0 | 30/8.0/8.0/3.0/3.0/1.0 | 25/5.0/4.0/6.0/1.0/0.0
+   id=4712849 · floor · sc=613
+12. VJ Edgecombe O3.5 AST · ORL@PHI · PHI vs ORL
+   L7 6/7 [5.0, 7.0, 7.0, 6.0, 4.0, 6.0, 3.0] avg5.4 cush+1.9 by1=29%
+   opp D: O vs ORL AST mid (24.7)
+   team OUT: Dean Wade, Jaylen Brown, Ariel Hukporti
+   opp OUT: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 36/18.0/6.0/5.0/2.0/0.0 | 32/9.0/5.0/7.0/1.0/1.0 | 31/14.0/4.0/7.0/0.0/0.0 | 34/11.0/6.0/6.0/1.0/1.0 | 32/26.0/3.0/4.0/2.0/1.0 | 36/15.0/6.0/6.0/1.0/0.0 | 30/7.0/3.0/3.0/1.0/1.0
+   id=5124612 · floor · sc=613
+13. Karl-Anthony Towns O3.5 AST · NY@MIA · NY vs MIA
+   L7 6/7 [5.0, 7.0, 4.0, 4.0, 7.0, 2.0, 6.0] avg5.0 cush+1.5 by1=29%
+   opp D: O vs MIA AST mid (26.6)
+   team OUT: Miles McBride, Jordan Clarkson
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 29/30.0/13.0/5.0/3.0/2.0 | 33/12.0/10.0/7.0/1.0/3.0 | 34/19.0/10.0/4.0/0.0/1.0 | 33/27.0/11.0/4.0/1.0/1.0 | 32/23.0/13.0/7.0/0.0/1.0 | 33/20.0/13.0/2.0/0.0/0.0 | 38/33.0/10.0/6.0/3.0/2.0
+   id=3136195 · floor · sc=608
+14. Stephen Curry O4.5 3PT · GS@CLE · GS vs CLE
+   L7 6/7 [8.0, 5.0, 6.0, 5.0, 4.0, 9.0, 6.0] avg6.1 cush+1.6 by1=43%
+   opp D: 
+   team OUT: Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis
+   opp OUT: Norchad Omier, Nae'Qwan Tomlin
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 33/34.0/6.0/7.0/1.0/0.0 | 28/29.0/1.0/4.0/1.0/0.0 | 36/41.0/6.0/6.0/0.0/0.0 | 21/25.0/5.0/2.0/0.0/0.0 | 6/3.0/0.0/0.0/0.0/0.0 | 31/47.0/2.0/3.0/0.0/0.0 | 27/23.0/1.0/6.0/2.0/1.0
+   id=3975 · floor · sc=605
+15. Jaylon Tyson O1.5 AST · GS@CLE · CLE vs GS
+   L7 6/7 [4.0, 4.0, 3.0, 2.0, 3.0, 0.0, 2.0] avg2.6 cush+1.1 by1=29%
+   opp D: O vs GS AST mid (29.0)
+   team OUT: Norchad Omier, Nae'Qwan Tomlin
+   opp OUT: Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 12/0.0/2.0/0.0/0.0/0.0 | 29/6.0/6.0/4.0/0.0/0.0 | 25/4.0/4.0/3.0/3.0/0.0 | 31/10.0/6.0/2.0/1.0/0.0 | 28/4.0/5.0/3.0/0.0/1.0 | 24/3.0/1.0/0.0/1.0/0.0 | 29/10.0/3.0/2.0/2.0/1.0
+   id=4683747 · floor · sc=603
+16. Isaiah Stewart U1.5 AST · MIL@MEM · MEM vs MIL
+   L7 6/7 [1.0, 0.0, 0.0, 0.0, 0.0, 2.0, 0.0] avg0.4 cush+1.1 by1=29%
+   opp D: U vs MIL AST mid (28.8)
+   team OUT: Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders
+   opp OUT: Kyle Kuzma, Myles Turner
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 21/11.0/4.0/0.0/0.0/0.0 | 14/10.0/3.0/1.0/1.0/2.0 | 19/14.0/7.0/0.0/0.0/0.0 | 23/9.0/7.0/0.0/0.0/0.0 | 18/6.0/5.0/0.0/0.0/1.0 | 21/13.0/7.0/2.0/0.0/3.0 | 20/8.0/6.0/0.0/0.0/2.0
+   id=4432810 · floor · sc=603
+17. Tyrese Maxey U2.5 3PT · ORL@PHI · PHI vs ORL
+   L7 6/7 [3.0, 0.0, 2.0, 2.0, 1.0, 0.0, 0.0] avg1.1 cush+1.4 by1=43%
+   opp D: 
+   team OUT: Dean Wade, Jaylen Brown, Ariel Hukporti
+   opp OUT: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 37/30.0/4.0/6.0/1.0/0.0 | 29/14.0/1.0/6.0/0.0/0.0 | 26/17.0/2.0/7.0/0.0/0.0 | 38/29.0/2.0/4.0/2.0/0.0 | 33/26.0/11.0/7.0/4.0/0.0 | 40/15.0/4.0/4.0/3.0/0.0 | 33/19.0/4.0/4.0/0.0/2.0
+   id=4431678 · floor · sc=601
+18. Joel Embiid O0.5 BLK · ORL@PHI · PHI vs ORL
+   L7 6/7 [2.0, 3.0, 1.0, 0.0, 3.0, 2.0, 1.0] avg1.7 cush+1.2 by1=43%
+   opp D: 
+   team OUT: Dean Wade, Jaylen Brown, Ariel Hukporti
+   opp OUT: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 32/37.0/5.0/1.0/1.0/2.0 | 36/26.0/6.0/7.0/2.0/3.0 | 34/26.0/17.0/9.0/0.0/1.0 | 28/14.0/11.0/3.0/3.0/0.0 | 35/14.0/11.0/9.0/0.0/3.0 | 35/24.0/7.0/9.0/3.0/2.0 | 27/14.0/8.0/2.0/1.0/1.0
+   id=3059318 · floor · sc=600
+19. Wendell Carter Jr. O1.5 AST · ORL@PHI · ORL vs PHI
+   L7 6/7 [3.0, 2.0, 4.0, 2.0, 2.0, 2.0, 0.0] avg2.1 cush+0.6 by1=57%
+   opp D: O vs PHI AST mid (28.0)
+   team OUT: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero
+   opp OUT: Dean Wade, Jaylen Brown, Ariel Hukporti
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 26/9.0/6.0/3.0/1.0/1.0 | 38/9.0/13.0/2.0/3.0/0.0 | 27/17.0/7.0/4.0/1.0/0.0 | 38/11.0/10.0/2.0/2.0/1.0 | 35/7.0/9.0/2.0/2.0/1.0 | 27/13.0/7.0/2.0/0.0/1.0 | 31/18.0/11.0/0.0/0.0/1.0
+   id=4277847 · floor · sc=588
+20. Yaxel Lendeborg O7.5 REB · GS@CLE · GS vs CLE
+   L7 6/7 [8.0, 8.0, 7.0, 8.0, 8.0, 9.0, 9.0] avg8.1 cush+0.6 by1=71%
+   opp D: O vs CLE REB mid (42.5)
+   team OUT: Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis
+   opp OUT: Norchad Omier, Nae'Qwan Tomlin
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 34/12.0/8.0/3.0/0.0/0.0 | 31/15.0/8.0/2.0/3.0/1.0 | 30/18.0/7.0/2.0/1.0/2.0 | 38/26.0/8.0/6.0/0.0/0.0 | 34/22.0/8.0/3.0/2.0/0.0 | 26/8.0/9.0/4.0/0.0/0.0 | 33/25.0/9.0/8.0/1.0/0.0
+   id=5175737 · floor · sc=583
+21. Jaden McDaniels O1.5 STL · MIN@PHX · MIN vs PHX
+   L7 6/7 [2.0, 1.0, 2.0, 2.0, 2.0, 2.0, 6.0] avg2.4 cush+0.9 by1=86%
+   opp D: 
+   team OUT: Jaylen Clark, LaMelo Ball, Donte DiVincenzo, Anthony Edwards
+   opp OUT: Mark Williams
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 34/34.0/10.0/6.0/2.0/0.0 | 37/32.0/10.0/5.0/1.0/1.0 | 29/13.0/8.0/2.0/2.0/2.0 | 29/6.0/3.0/2.0/2.0/1.0 | 30/17.0/7.0/2.0/2.0/0.0 | 37/11.0/12.0/7.0/2.0/0.0 | 39/7.0/5.0/7.0/6.0/1.0
+   id=4431671 · floor · sc=581
+22. Brayden Burries O0.5 3PT · MIL@MEM · MIL vs MEM
+   L7 6/7 [1.0, 0.0, 2.0, 1.0, 1.0, 1.0, 1.0] avg1.0 cush+0.5 by1=86%
+   opp D: 
+   team OUT: Kyle Kuzma, Myles Turner
+   opp OUT: Ty Jerome, Cameron Boozer, GG Jackson, Richie Saunders
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 22/3.0/3.0/3.0/0.0/0.0 | 28/23.0/6.0/1.0/1.0/0.0 | 37/20.0/7.0/5.0/2.0/0.0 | 15/7.0/5.0/3.0/0.0/0.0 | 19/10.0/9.0/1.0/1.0/0.0 | 22/7.0/3.0/5.0/0.0/0.0 | 26/13.0/8.0/2.0/1.0/0.0
+   id=5082206 · floor · sc=576
+23. Tristan da Silva O10.5 PTS · ORL@PHI · ORL vs PHI
+   L7 5/7 [18.0, 16.0, 22.0, 9.0, 23.0, 14.0, 5.0] avg15.3 cush+4.8 by1=0%
+   opp D: O vs PHI PTS mid (111.2); team OUT usage possible
+   team OUT: Izaiyah Nelson, Noah Penda, Jonathan Isaac, Paolo Banchero
+   opp OUT: Dean Wade, Jaylen Brown, Ariel Hukporti
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 27/18.0/3.0/0.0/0.0/0.0 | 33/16.0/3.0/1.0/0.0/0.0 | 27/22.0/4.0/2.0/0.0/1.0 | 29/9.0/4.0/2.0/1.0/0.0 | 31/23.0/8.0/1.0/1.0/1.0 | 30/14.0/3.0/1.0/0.0/0.0 | 28/5.0/1.0/0.0/1.0/0.0
+   id=4702382 · floor · sc=565
+24. Kyshawn George O15.5 PTS · CHA@WSH · WSH vs CHA
+   L7 5/7 [24.0, 24.0, 13.0, 13.0, 28.0, 19.0, 17.0] avg19.7 cush+4.2 by1=0%
+   opp D: O vs CHA PTS mid (112.3)
+   team OUT: Tristan Vukcevic, Justin Champagnie, Jamir Watkins
+   opp OUT: Kon Knueppel
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 36/24.0/3.0/4.0/0.0/1.0 | 38/24.0/9.0/3.0/1.0/0.0 | 30/13.0/5.0/4.0/1.0/2.0 | 33/13.0/4.0/5.0/2.0/0.0 | 30/28.0/6.0/7.0/0.0/0.0 | 38/19.0/3.0/5.0/1.0/1.0 | 36/17.0/8.0/2.0/3.0/6.0
+   id=5174563 · floor · sc=551
+25. Brandin Podziemski O15.5 PTS · GS@CLE · GS vs CLE
+   L7 5/7 [18.0, 13.0, 16.0, 24.0, 21.0, 12.0, 23.0] avg18.1 cush+2.6 by1=14%
+   opp D: O into CLE PTS SOFT (121.0); team OUT usage possible
+   team OUT: Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis
+   opp OUT: Norchad Omier, Nae'Qwan Tomlin
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 38/18.0/7.0/2.0/0.0/0.0 | 32/13.0/2.0/6.0/1.0/1.0 | 35/16.0/4.0/4.0/1.0/1.0 | 34/24.0/2.0/2.0/0.0/0.0 | 36/21.0/3.0/5.0/2.0/0.0 | 37/12.0/9.0/1.0/1.0/0.0 | 33/23.0/7.0/7.0/1.0/0.0
+   id=4709138 · floor · sc=545
+26. Karl-Anthony Towns O19.5 PTS · NY@MIA · NY vs MIA
+   L7 5/7 [30.0, 12.0, 19.0, 27.0, 23.0, 20.0, 33.0] avg23.4 cush+3.9 by1=29%
+   opp D: O vs MIA PTS mid (113.6)
+   team OUT: Miles McBride, Jordan Clarkson
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 29/30.0/13.0/5.0/3.0/2.0 | 33/12.0/10.0/7.0/1.0/3.0 | 34/19.0/10.0/4.0/0.0/1.0 | 33/27.0/11.0/4.0/1.0/1.0 | 32/23.0/13.0/7.0/0.0/1.0 | 33/20.0/13.0/2.0/0.0/0.0 | 38/33.0/10.0/6.0/3.0/2.0
+   id=3136195 · floor · sc=537
+27. Donovan Mitchell U29.5 PTS · GS@CLE · CLE vs GS
+   L7 5/7 [28.0, 30.0, 27.0, 27.0, 22.0, 31.0, 20.0] avg26.4 cush+3.1 by1=14%
+   opp D: U vs GS PTS mid (112.3)
+   team OUT: Norchad Omier, Nae'Qwan Tomlin
+   opp OUT: Draymond Green, Moses Moody, Jimmy Butler III, Kristaps Porzingis
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 37/28.0/3.0/5.0/1.0/2.0 | 34/30.0/4.0/4.0/4.0/2.0 | 35/27.0/4.0/9.0/5.0/0.0 | 36/27.0/1.0/3.0/1.0/0.0 | 36/22.0/6.0/4.0/3.0/1.0 | 37/31.0/5.0/8.0/0.0/0.0 | 29/20.0/5.0/3.0/1.0/0.0
+   id=3908809 · floor · sc=532
+28. Naz Reid O17.5 PTS · CHA@WSH · CHA vs WSH
+   L7 5/7 [24.0, 18.0, 27.0, 16.0, 9.0, 24.0, 22.0] avg20.0 cush+2.5 by1=14%
+   opp D: O vs WSH PTS mid (112.9)
+   team OUT: Kon Knueppel
+   opp OUT: Tristan Vukcevic, Justin Champagnie, Jamir Watkins
+   L7 FULL MIN/PTS/REB/AST/STL/BLK: 38/24.0/6.0/3.0/2.0/0.0 | 35/18.0/8.0/2.0/0.0/2.0 | 38/27.0/4.0/2.0/1.0/0.0 | 29/16.0/10.0/4.0/1.0/0.0 | 32/9.0/3.0/1.0/1.0/1.0 | 40/24.0/14.0/1.0/1.0/1.0 | 36/22.0/8.0/2.0/0.0/0.0
+   id=4396971 · floor · sc=525
+
+========================================================================
+LIST 1 DIFFICULT — stingy D / thin cushion
+========================================================================
+1. LeBron James O17.5 PTS · ORL@PHI
+   L7 6/7 [21.0, 23.0, 25.0, 21.0, 20.0, 28.0, 12.0] avg21.4 cush+3.9 · O into ORL PTS STINGY (105.6) · sc=650
+2. Jaden McDaniels O5.5 REB · MIN@PHX
+   L7 5/7 [10.0, 10.0, 8.0, 3.0, 7.0, 12.0, 5.0] avg7.9 cush+2.4 · O vs PHX REB mid (44.8) · sc=523
+3. Desmond Bane O17.5 PTS · ORL@PHI
+   L7 5/7 [17.0, 21.0, 7.0, 27.0, 22.0, 20.0, 19.0] avg19.0 cush+1.5 · O vs PHI PTS mid (111.2); team OUT usage possible · sc=521
+4. Trae Young O8.5 AST · CHA@WSH
+   L7 5/7 [11.0, 12.0, 7.0, 7.0, 10.0, 12.0, 12.0] avg10.1 cush+1.6 · O vs CHA AST mid (25.7) · sc=520
+5. Josh Hart O4.5 AST · NY@MIA
+   L7 5/7 [6.0, 10.0, 11.0, 8.0, 3.0, 4.0, 5.0] avg6.7 cush+2.2 · O vs MIA AST mid (26.6) · sc=517
+6. Grant Williams O7.5 PTS · CHA@WSH
+   L7 5/7 [11.0, 12.0, 7.0, 9.0, 13.0, 0.0, 11.0] avg9.0 cush+1.5 · O vs WSH PTS mid (112.9) · sc=513
+7. Cedric Coward U18.5 PTS · MIL@MEM
+   L7 5/7 [14.0, 22.0, 16.0, 24.0, 12.0, 9.0, 17.0] avg16.3 cush+2.2 · U into MIL PTS SOFT (118.9) · sc=512
+8. Draymond Green U6.5 AST · GS@CLE
+   L7 5/7 [2.0, 3.0, 11.0, 2.0, 2.0, 1.0, 9.0] avg4.3 cush+2.2 · U into CLE AST SOFT (29.7) · sc=512
+9. Terrence Shannon Jr. U3.5 REB · MIN@PHX
+   L7 5/7 [2.0, 6.0, 4.0, 1.0, 2.0, 2.0, 0.0] avg2.4 cush+1.1 · U vs PHX REB mid (44.8) · sc=508
+10. Jalen Suggs O3.5 REB · ORL@PHI
+   L7 5/7 [4.0, 3.0, 8.0, 8.0, 3.0, 5.0, 6.0] avg5.3 cush+1.8 · O vs PHI REB mid (44.4) · sc=506
+11. Andrew Wiggins U9.5 PTS · NY@MIA
+   L7 5/7 [8.0, 7.0, 9.0, 5.0, 8.0, 10.0, 12.0] avg8.4 cush+1.1 · U vs NY PTS mid (109.8) · sc=503
+12. Miles Bridges U13.5 PTS · MIN@PHX
+   L7 5/7 [2.0, 13.0, 14.0, 18.0, 13.0, 13.0, 11.0] avg12.0 cush+1.5 · U vs MIN PTS mid (107.0) · sc=498
+13. Draymond Green U5.5 REB · GS@CLE
+   L7 5/7 [1.0, 6.0, 4.0, 5.0, 5.0, 0.0, 10.0] avg4.4 cush+1.1 · U vs CLE REB mid (42.5) · sc=498
+14. Anthony Davis O10.5 REB · CHA@WSH
+   L7 5/7 [11.0, 7.0, 13.0, 10.0, 14.0, 16.0, 14.0] avg12.1 cush+1.6 · O into CHA REB STINGY (39.4) · sc=495
+15. AJ Dybantsa O7.5 REB · CHA@WSH
+   L7 5/7 [8.0, 11.0, 6.0, 6.0, 14.0, 8.0, 10.0] avg9.0 cush+1.5 · O into CHA REB STINGY (39.4) · sc=493
+16. Ousmane Dieng O3.5 AST · MIL@MEM
+   L7 5/7 [0.0, 4.0, 9.0, 7.0, 4.0, 6.0] avg5.0 cush+1.5 · O into MEM AST STINGY (22.6) · sc=491
+
+========================================================================
+UNDER FLIPS (posted UNDER clearer)
+========================================================================
+  Cam Spencer U7.5 AST · MIL@MEM · L7 7/7 cush+1.9 · U vs MIL AST mid (28.8)
+  Franz Wagner U7.5 AST · ORL@PHI · L7 7/7 cush+1.1 · U vs PHI AST mid (28.0)
+  Isaiah Stewart U1.5 AST · MIL@MEM · L7 6/7 cush+1.1 · U vs MIL AST mid (28.8)
+  Tyrese Maxey U2.5 3PT · ORL@PHI · L7 6/7 cush+1.4 · 
+  Donovan Mitchell U29.5 PTS · GS@CLE · L7 5/7 cush+3.1 · U vs GS PTS mid (112.3)
+  Cedric Coward U18.5 PTS · MIL@MEM · L7 5/7 cush+2.2 · U into MIL PTS SOFT (118.9)
+  Draymond Green U6.5 AST · GS@CLE · L7 5/7 cush+2.2 · U into CLE AST SOFT (29.7)
+  Terrence Shannon Jr. U3.5 REB · MIN@PHX · L7 5/7 cush+1.1 · U vs PHX REB mid (44.8)
+  Andrew Wiggins U9.5 PTS · NY@MIA · L7 5/7 cush+1.1 · U vs NY PTS mid (109.8)
+  Miles Bridges U13.5 PTS · MIN@PHX · L7 5/7 cush+1.5 · U vs MIN PTS mid (107.0)
+  Draymond Green U5.5 REB · GS@CLE · L7 5/7 cush+1.1 · U vs CLE REB mid (42.5)
+
+========================================================================
+NHL DOG +1.5
+========================================================================
+[B] WPG +1.5 vs MIN (MIN -205) · 3:30 PM ET WPG@MIN
+  dog cover 10/10 · chalk W 4/10 · dog L7 diff [-1.0, -1.0, -1.0, -1.0, -1.0, 1.0, 3.0]
+[B] CBJ +1.5 vs MTL (MTL -135) · 1:00 PM ET MTL@CBJ
+  dog cover 9/10 · chalk W 1/10 · dog L7 diff [-1.0, -2.0, 2.0, 1.0, 1.0, 1.0, 3.0]
+[B] ANA +1.5 vs BUF (BUF -130) · 7:00 PM ET ANA@BUF
+  dog cover 8/10 · chalk W 5/10 · dog L7 diff [-2.0, -1.0, -1.0, 3.0, 1.0, -5.0, 1.0]
+[B] TOR +1.5 vs VGK (VGK -142) · 7:00 PM ET VGK@TOR
+  dog cover 8/10 · chalk W 6/10 · dog L7 diff [2.0, 2.0, -1.0, 1.0, -1.0, -1.0, -3.0]
+[C] STL +1.5 vs DAL (DAL -192) · 8:00 PM ET STL@DAL
+  dog cover 8/10 · chalk W 7/10 · dog L7 diff [2.0, -3.0, -1.0, 3.0, 1.0, 3.0, -2.0]
+[C] EDM +1.5 vs OTT (OTT -142) · 7:00 PM ET EDM@OTT
+  dog cover 7/10 · chalk W 7/10 · dog L7 diff [-2.0, 1.0, 1.0, 2.0, 2.0, 4.0, 2.0]
+[C] WSH +1.5 vs COL (COL -142) · 9:00 PM ET WSH@COL
+  dog cover 7/10 · chalk W 8/10 · dog L7 diff [-1.0, 3.0, 3.0, -2.0, 7.0, 2.0, 3.0]
+[C] PIT +1.5 vs TB (TB -148) · 3:30 PM ET PIT@TB
+  dog cover 6/10 · chalk W 4/10 · dog L7 diff [1.0, -2.0, 1.0, -3.0, 1.0, 2.0, -2.0]
+[C] SEA +1.5 vs NSH (NSH -162) · 10:00 PM ET NSH@SEA
+  dog cover 6/10 · chalk W 5/10 · dog L7 diff [-1.0, -2.0, 1.0, -3.0, 2.0, -1.0, -3.0]
+[CUT] DET +1.5 vs FLA (FLA -205) · 7:00 PM ET FLA@DET
+  dog cover 5/10 · chalk W 7/10 · dog L7 diff [2.0, -1.0, -2.0, -4.0, -3.0, -6.0, -1.0]
+[CUT] BOS +1.5 vs NJ (NJ -162) · 1:00 PM ET NJ@BOS
+  dog cover 5/10 · chalk W 9/10 · dog L7 diff [-2.0, -2.0, 1.0, -3.0, 3.0, -4.0, 4.0]
+[CUT] VAN +1.5 vs LA (LA -265) · 10:00 PM ET VAN@LA
+  dog cover 2/10 · chalk W 7/10 · dog L7 diff [-3.0, -1.0, -3.0, -2.0, -3.0, -2.0, -4.0]
+
+========================================================================
+NHL SOG2 (posted · ≤2 · never A)
+========================================================================
+  Nico Hischier (NJ) O1.5 SOG · L7 7/7 [2.0, 3.0, 2.0, 4.0, 2.0, 2.0, 3.0] avg2.6 cush+1.1
+  Connor Brown (NJ) O1.5 SOG · L7 6/7 [4.0, 0.0, 5.0, 3.0, 4.0, 3.0, 2.0] avg3.0 cush+1.5
+  Auston Matthews (TOR) U3.5 SOG · L7 6/7 [1.0, 0.0, 4.0, 3.0, 2.0, 3.0, 2.0] avg2.1 cush+1.4
+  Evgeni Malkin (PIT) O1.5 SOG · L7 6/7 [6.0, 3.0, 1.0, 2.0, 3.0, 3.0, 2.0] avg2.9 cush+1.4
+  Frank Nazar (CHI) U2.5 SOG · L7 6/7 [1.0, 1.0, 1.0, 1.0, 3.0, 0.0, 2.0] avg1.3 cush+1.2
+  Rickard Rakell (PIT) U2.5 SOG · L7 6/7 [0.0, 0.0, 1.0, 4.0, 1.0, 2.0, 2.0] avg1.4 cush+1.1
+  Jack Quinn (BUF) O2.5 SOG · L7 5/7 [4.0, 4.0, 5.0, 2.0, 0.0, 5.0, 7.0] avg3.9 cush+1.4
+  Logan Cooley (UTA) O1.5 SOG · L7 5/7 [2.0, 1.0, 4.0, 4.0, 4.0, 1.0, 3.0] avg2.7 cush+1.2
+  Cole Perfetti (WPG) O1.5 SOG · L7 5/7 [4.0, 2.0, 5.0, 1.0, 2.0, 0.0, 4.0] avg2.6 cush+1.1
+  Kirill Kaprizov (MIN) U2.5 SOG · L7 5/7 [0.0, 1.0, 5.0, 0.0, 1.0, 0.0, 3.0] avg1.4 cush+1.1
+  Cole Caufield (MTL) U2.5 SOG · L7 5/7 [1.0, 1.0, 2.0, 0.0, 3.0, 3.0, 1.0] avg1.6 cush+0.9
+
+========================================================================
+PLACE CARD — remaining only
+========================================================================
+A PRIMARY 40% (floors · max 3 · 1-1.5u):
+  TOTALS:
+    · U233.5 GS@CLE edge-14.0 · 7/7
+    · U236.5 DEN@UTAH edge-10.0 · 5/7
+    · O221.5 NY@MIA edge+8.0 · 6/7
+  PROPS List2:
+    · Bones Hyland O13.5 PTS · MIN@PHX · 6/7 cush+6.0
+    · James Harden O18.5 PTS · GS@CLE · 6/7 cush+5.9
+    · Kel'el Ware O7.5 REB · MIL@MEM · 6/7 cush+3.5
+    · Coby White O19.5 PTS · CHA@WSH · 6/7 cush+4.4
+B STRUCTURAL 25%:
+    · WPG +1.5 vs MIN cover10/10
+    · CBJ +1.5 vs MTL cover9/10
+    · ANA +1.5 vs BUF cover8/10
+    · MIA ML (NY McBride+Clarkson OUT · MIA PF 120.3)
+C HUNT 20%:
+    · Kel'el Ware O7.5 REB · MIL@MEM QUETA
+    · LeBron James O17.5 PTS · ORL@PHI QUETA
+    · Bones Hyland O2.5 3PT · MIN@PHX QUETA
+    · SOG2 Nico Hischier O1.5
+    · SOG2 Connor Brown O1.5
+    · SOG2 Auston Matthews U3.5
+    · SOG2 Evgeni Malkin O1.5
+
+========== TAP ORDER ==========
+A1 CASH3 BEST: UNDER 233.5 GS@CLE · WPG +1.5 · Bones Hyland O13.5 PTS
+A2 CASH3: U225.5 ATL@POR · MIA ML · Kel'el Ware O7.5 REB
+B1 MIX: WPG +1.5 · UNDER 233.5 GS@CLE · Kel'el Ware O7.5 REB
+C1 SOG2: Nico Hischier O1.5 · Connor Brown O1.5
+
+AIN SWEEP (7-point) — top tickets
+  A1: UNDER 233.5 GS@CLE · WPG +1.5 · Bones Hyland O13.5 PTS
+    Matchup ✓ · L5/L10 ✓ · Situational(OUT) ✓ · Injury/Rest ✓ · Pace ✓ · H2H soft ~ · Market cushion ✓
+  A2: U225.5 ATL@POR · MIA ML · Kel'el Ware O7.5 REB
+    Matchup ✓ · L5/L10 ✓ · Situational(OUT) ✓ · Injury/Rest ✓ · Pace ✓ · H2H soft ~ · Market cushion ✓
+  B1: WPG +1.5 · UNDER 233.5 GS@CLE · Kel'el Ware O7.5 REB
+    Matchup ✓ · L5/L10 ✓ · Situational(OUT) ✓ · Injury/Rest ✓ · Pace ✓ · H2H soft ~ · Market cushion ✓
+
+BAN: 4+ legs · blank TT · O1.5 as A · same-game dual NBA PRIMARY · SOG on A · smash floors · ≥20.5 NCAAM cover
+Win day = separate 3-leg tickets. Tip-check OUT/ACTIVE before lock.

@@ -1,0 +1,227 @@
+SATURDAY PARLAYS — 2026-12-05
+Source: thorough board · split into 3-pick tickets · then one ALL-IN
+Rules used while packing: 1 soccer leg per match · no TT+DC same team · NHL SOG ≤2 · NCAAM CASH3 max
+
+================================================================================
+MASTER PICK LIST (eligible building blocks)
+================================================================================
+
+SOCCER TT / DC
+  KEEP     BOU TT O0.5     10:00 AM  Hull @ Bournemouth
+  KEEP     BHA TT O0.5     12:30 PM  Brighton @ Nott'm Forest
+  KEEP     MNC TT O0.5     3:00 PM   Man City @ Brentford
+  KEEP     BRE TT O0.5     3:00 PM   Man City @ Brentford
+  KEEP     RAY TT O0.5     10:15 AM  Levante @ Rayo
+  KEEP     BAR TT O0.5     3:00 PM   Celta @ Barcelona
+  KEEP     MON TT O0.5     9:00 AM   Como @ Monza
+  KEEP     INT TT O0.5     12:00 PM  Inter @ Frosinone
+  KEEP     B04 TT O0.5     9:30 AM   Gladbach @ Leverkusen
+  KEEP     FCA TT O0.5     9:30 AM   Cologne @ Augsburg
+  KEEP     M05 TT O0.5     9:30 AM   Mainz @ Leipzig
+  KEEP     RBL TT O0.5     9:30 AM   Mainz @ Leipzig
+  KEEP     SCF TT O0.5     9:30 AM   Hoffenheim @ Freiburg
+  KEEP     SVW TT O0.5     12:30 PM  Bremen @ Frankfurt
+  RISK     IPS TT O0.5 · DEP TT O0.5 · COMO TT O0.5 · FRO TT O0.5 · NAP TT O0.5
+  RISK     KOE TT O0.5 · TSG TT O0.5 · SGE TT O0.5
+  RISK     BAR TT O1.5 · B04 TT O1.5
+  RISK DC  BAR DC · B04 DC · RBL DC · SCF DC · FRO DC
+  (Do NOT stack any team's TT with its DC on the same ticket)
+
+NBA
+  RISK     BOS ML          7:30 PM   Celtics @ Pistons (Cade + Duren OUT)
+  KEEP     Tatum O16.5 PTS · Tatum O5.5 REB · Tatum O2.5 AST · Ausar O2.5 AST
+  KEEP     Clingan O7.5 REB · Morant O9.5 PTS · Morant O2.5 AST
+  KEEP     Cam Spencer O3.5 AST · Cedric Coward O9.5 PTS · Ty Jerome O9.5 PTS / O2.5 AST
+
+NHL SIDES
+  RISK     FLA ML          1:00 PM
+  RISK     NJ ML           3:00 PM
+  RISK     COL ML          7:00 PM
+  RISK     TOR +1.5        7:00 PM   vs CAR −298
+  RISK     PHI +1.5        8:00 PM   vs MIN −230
+  RISK     VAN +1.5        10:00 PM  vs DAL −340
+
+NHL SOG (KEEP O1.5)
+  DeBrincat · Jenner · Leonard · Coronato · Lehkonen · Eichel · Connor · Eriksson Ek · Laferriere · Johnston
+
+NCAAM
+  RISK ML  UK · CAM · ILST · UNM · TNST · SFA · ORST · UCSB
+  RISK     TXST/HOU OVER 135.5
+
+================================================================================
+STEP 1 — ALL 3-PICK PARLAYS
+================================================================================
+
+--- SOCCER ---
+
+S1  Morning Europe
+  1. MON TT O0.5     (9:00 AM  Como @ Monza)
+  2. B04 TT O0.5     (9:30 AM  Leverkusen)
+  3. FCA TT O0.5     (9:30 AM  Augsburg)
+  NOTE: different matches · all KEEP TT0.5
+
+S2  EPL afternoon
+  1. BOU TT O0.5     (10:00 AM)
+  2. BHA TT O0.5     (12:30 PM)
+  3. BAR TT O0.5     (3:00 PM)
+  NOTE: core soccer cash3 from AM card
+
+S3  City slate (split teams — both can score)
+  1. MNC TT O0.5
+  2. BRE TT O0.5
+  3. INT TT O0.5
+  NOTE: MNC+BRE same match = BTTS proxy · INT diversifies
+
+S4  Bundesliga / LaLiga mix
+  1. RAY TT O0.5     (10:15 AM)
+  2. SCF TT O0.5     (9:30 AM Freiburg)
+  3. SVW TT O0.5     (12:30 PM Bremen)
+
+S5  Soccer RISK juice (TT1.5 / stronger)
+  1. BAR TT O1.5
+  2. B04 TT O1.5
+  3. NAP TT O0.5
+  NOTE: higher variance · smaller unit
+
+--- NHL ---
+
+H1  Form MLs
+  1. FLA ML
+  2. NJ ML
+  3. COL ML
+
+H2  Dog PLs (mega chalk fades)
+  1. TOR +1.5
+  2. PHI +1.5
+  3. VAN +1.5
+
+H3  Mix sides
+  1. FLA ML
+  2. TOR +1.5
+  3. VAN +1.5
+
+H4  SOG2 + side (respects SOG cap)
+  1. DeBrincat O1.5 SOG
+  2. Jenner O1.5 SOG
+  3. FLA ML
+  ALT SOG pair: Eichel O1.5 + Connor O1.5 + TOR +1.5
+
+--- NBA ---
+
+N1  Celtics night (DET gutted)
+  1. BOS ML
+  2. Tatum O16.5 PTS
+  3. Tatum O5.5 REB
+
+N2  Tatum floor 3
+  1. Tatum O16.5 PTS
+  2. Tatum O5.5 REB
+  3. Tatum O2.5 AST
+  NOTE: same-player SGP — correlated · OK as SGP only
+
+N3  Portland props
+  1. Clingan O7.5 REB
+  2. Morant O9.5 PTS
+  3. Cam Spencer O3.5 AST
+
+N4  BOS side + POR props
+  1. BOS ML
+  2. Clingan O7.5 REB
+  3. Morant O2.5 AST
+
+--- NCAAM ---
+
+C1  Teen ML pack A
+  1. UNM ML     (2:15 PM)
+  2. ILST ML    (2:00 PM)
+  3. UK ML      (1:00 PM)
+
+C2  Teen ML pack B
+  1. TNST ML    (6:00 PM)
+  2. ORST ML    (8:30 PM)
+  3. UCSB ML    (9:00 PM)
+
+C3  ML + total
+  1. UNM ML
+  2. TNST ML
+  3. TXST/HOU OVER 135.5
+  NOTE: total is RISK · smaller unit than C1
+
+--- CROSS-SPORT 3s ---
+
+X1  Morning → night bridge
+  1. BOU TT O0.5
+  2. FLA ML
+  3. BOS ML
+
+X2  Soccer + dog PLs
+  1. BAR TT O0.5
+  2. TOR +1.5
+  3. VAN +1.5
+
+X3  Best board 3 (recommended primary)
+  1. BOU TT O0.5
+  2. BAR TT O0.5
+  3. FLA ML
+
+X4  Night closer
+  1. TOR +1.5
+  2. BOS ML
+  3. COL ML
+
+================================================================================
+STEP 2 — REVIEW PASS (weed before you bet)
+================================================================================
+
+CUT / shrink:
+  · S3: MNC+BRE same game — fine as BTTS-style but if you want uncorrelated, swap BRE → RAY
+  · N2: all Tatum — SGP only, not a “diversified” 3
+  · S5: TT1.5s — RISK unit only
+  · C3: OVER 135.5 with HOU −22.5 board — OK as total but don’t also take HOU spread
+  · H4: never add a 3rd SOG
+  · BAR DC / B04 DC: not on any 3 above with that team’s TT (already avoided)
+  · Jrue Holiday props: already excluded (DTD)
+
+BEST 3-PICKS TO ACTUALLY PLAY (ranked):
+  1) X3 — BOU TT · BAR TT · FLA ML
+  2) S2 — BOU TT · BHA TT · BAR TT
+  3) H1 — FLA ML · NJ ML · COL ML
+  4) H2 — TOR +1.5 · PHI +1.5 · VAN +1.5
+  5) N1 — BOS ML · Tatum O16.5 · Tatum O5.5 REB
+  6) C1 — UNM ML · ILST ML · UK ML
+  7) X4 — TOR +1.5 · BOS ML · COL ML
+
+================================================================================
+STEP 3 — THE ALL-IN (one ticket with the core)
+================================================================================
+
+ALL-IN 8 (from the best 3s — one leg each theme):
+  1. BOU TT O0.5          (soccer floor)
+  2. BAR TT O0.5          (soccer floor)
+  3. INT TT O0.5          (soccer diversify)
+  4. FLA ML               (NHL form)
+  5. NJ ML                (NHL form)
+  6. TOR +1.5             (NHL dog PL)
+  7. BOS ML               (NBA injury spot)
+  8. UNM ML               (NCAAM teen ML)
+
+ALL-IN 10 (add juice — smaller unit):
+  9. COL ML
+ 10. Tatum O16.5 PTS
+
+ALL-IN MAX (only if you insist on “everything” — expect variance):
+  ALL-IN 10
+  + BHA TT O0.5
+  + VAN +1.5
+  + ILST ML
+  + Clingan O7.5 REB
+  = 14 legs — BANGER size only, not bankroll spine
+
+================================================================================
+HOW TO USE
+================================================================================
+  · Bankroll spine: play X3 + H1 as two separate 3s
+  · Soccer morning: S1 then S2
+  · Night: N1 or X4
+  · ALL-IN 8: one shot after the 3s are booked
+  · Confirm HR on every prop before tip

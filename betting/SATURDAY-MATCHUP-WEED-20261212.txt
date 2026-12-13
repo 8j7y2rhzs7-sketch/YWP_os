@@ -1,0 +1,923 @@
+SATURDAY MATCHUP WEED — PASS 1+2 — 20261212
+Opponents · who does what · dead floors cut · List2 tightened
+
+NBA OPP ALLOW L10:
+ATL PTS104.7 STINGY · CHA REB39.4 STINGY · CLE PTS121.0/AST29.7 SOFT
+MEM PTS101.9/AST22.6 STINGY · MIN PTS107.0/AST22.0 STINGY · ORL PTS105.6/REB38.7/AST24.7 STINGY
+POR AST22.4 STINGY · WSH AST30.1 SOFT · MIL PTS118.9/AST28.8 SOFT · DEN PTS119.0/AST30.8 SOFT
+PHX REB44.8 SOFT · GS AST29.0 SOFT
+
+========================================================================
+NBA
+========================================================================
+
+--- KEEP (9) ---
+[KEEP] [A 302] UNDER 233.5 · GS@CLE (PF+PF=219.5 edge-14.0)
+    PF+PF=219.5 vs 233.5 edge +14.0
+    GS PF107.4/PA112.3 · CLE PF112.1/PA121.0
+    L7 pair clear 7/7 [196.0, 231.0, 213.0, 212.0, 226.0, 225.0, 231.0]
+    OUT: Jimmy Butler III
+    Butler OUT helps UNDER (GS scoring down)
+[KEEP] [A 265] UNDER 228.5 · ATL@POR (PF+PF=218.7 edge-9.8)
+    PF+PF=218.7 vs 228.5 edge +9.8
+    ATL PF109.0/PA104.7 · POR PF109.7/PA108.9
+    L7 pair clear 5/7 [223.0, 203.0, 244.0, 204.0, 237.0, 195.0, 192.0]
+    OUT: Shaedon Sharpe, CJ McCollum, Damian Lillard, Jrue Holiday
+[KEEP] [A 264] UNDER 236.5 · DEN@UTAH (PF+PF=226.5 edge-10.0)
+    PF+PF=226.5 vs 236.5 edge +10.0
+    DEN PF114.9/PA119.0 · UTAH PF111.6/PA111.4
+    L7 pair clear 5/7 [195.0, 227.0, 217.0, 213.0, 212.0, 251.0, 237.0]
+[KEEP] [C 160] Grayson Allen (CHA) O9.5 PTS · CHA@WSH
+    L7 7/7 [14.0, 12.0, 16.0, 11.0, 10.0, 13.0, 15.0] avg 13.0 · min 30
+    vs WSH PTS allow L10=112.9 mid
+    PASS2: real floor ~13 vs WSH mid PTS — OK Queta
+[KEEP] [A 155] Giannis Antetokounmpo (MIA) O6.5 REB · NY@MIA
+    L7 6/7 [14.0, 14.0, 23.0, 9.0, 9.0, 13.0, 4.0] avg 12.3 · min 32
+    vs NY REB allow L10=43.4 mid
+    PASS2: glass 12.3 vs NY REB mid — 1 miss OK
+[KEEP] [C 153] Trae Young (WSH) U5.5 REB · CHA@WSH
+    L7 7/7 [4.0, 0.0, 3.0, 2.0, 2.0, 2.0, 5.0] avg 2.6 · min 32
+    vs CHA REB allow L10=39.4 STINGY
+    UNDER helped by STINGY opp D
+[KEEP] [C 153] Karl-Anthony Towns (NY) O4.5 REB · NY@MIA
+    L7 7/7 [13.0, 10.0, 10.0, 11.0, 13.0, 13.0, 10.0] avg 11.4 · min 33
+    vs MIA REB allow L10=43.2 mid
+    PASS2: glass 11.4 vs MIA mid — floor
+[KEEP] [A 151] Moussa Diabate (CHA) O6.5 REB · CHA@WSH
+    L7 7/7 [15.0, 10.0, 14.0, 7.0, 9.0, 11.0, 9.0] avg 10.7 · min 33
+    vs WSH REB allow L10=44.6 mid
+    PASS2: glass 10.7 avg vs WSH REB 44.6 mid
+[KEEP] [B 60] MIA ML (spread -2.5) W8/10 · NY@MIA
+    W8/10 L10 · vs NY
+    own PF120.3 · opp PA allow on NY: PTS 109.8 mid
+    OUTs in game: Jordan Clarkson, Miles McBride
+    PASS2: W8/10 PF120 vs NY — McBride/Clarkson OUT on NY side helps
+
+--- RISK-KEEP (22) ---
+[RISK-KEEP] [C 263] UNDER 226.5 · MIL@MEM (PF+PF=218.8 edge-7.7)
+    PF+PF=218.8 vs 226.5 edge +7.7
+    MIL PF114.7/PA118.9 · MEM PF104.1/PA101.9
+    L7 pair clear 6/7 [212.0, 212.0, 214.0, 229.0, 203.0, 211.0, 210.0]
+    OUT: Myles Turner
+    PASS2: edge +7.7 <+8 — MEM stingy PA101.9 helps but not A
+[RISK-KEEP] [C 159] Terrence Shannon Jr. (MIN) U22.5 PTS · MIN@PHX
+    L7 7/7 [8.0, 14.0, 12.0, 17.0, 21.0, 18.0, 13.0] avg 14.7 · min 28
+    vs PHX PTS allow L10=111.7 mid
+    PASS2: cushion under — Edwards OUT may raise MIN usage chaos
+[RISK-KEEP] [C 158] Jonathan Kuminga (MIN) U22.5 PTS · MIN@PHX
+    L7 7/7 [7.0, 19.0, 14.0, 20.0, 16.0, 21.0, 9.0] avg 15.1 · min 34
+    vs PHX PTS allow L10=111.7 mid
+    PASS2: cushion under — Edwards OUT usage up risk
+[RISK-KEEP] [A 157] Joel Embiid (PHI) O4.5 REB · ORL@PHI
+    L7 7/7 [5.0, 6.0, 17.0, 11.0, 11.0, 7.0, 8.0] avg 9.3 · min 32
+    vs ORL REB allow L10=38.7 STINGY
+    PASS2: glass identity but vs ORL REB allow 38.7 STINGY — demote
+[RISK-KEEP] [A 153] Pelle Larsson (MIA) U14.5 PTS · NY@MIA
+    L7 7/7 [8.0, 11.0, 12.0, 13.0, 0.0, 14.0, 10.0] avg 9.7 · min 27
+    vs NY PTS allow L10=109.8 mid
+    PASS2: role scorer can spike; NY mid PTS D
+[RISK-KEEP] [C 153] UNDER 215.5 · ORL@PHI (PF+PF=216.5 edge+1.0)
+    PF+PF=216.5 vs 215.5 edge -1.0
+    ORL PF107.3/PA105.6 · PHI PF109.2/PA111.2
+    L7 pair clear 5/7 [207.0, 197.0, 209.0, 211.0, 223.0, 216.0, 194.0]
+    OUT: Paolo Banchero
+    Banchero OUT → ORL scoring down helps UNDER
+    PASS2: edge -1.0 / PF+PF≈line — Banchero OUT only soft help
+[RISK-KEEP] [C 151] Peyton Watson (CLE) U18.5 PTS · GS@CLE
+    L7 7/7 [8.0, 8.0, 11.0, 17.0, 18.0, 18.0, 2.0] avg 11.7 · min 27
+    vs GS PTS allow L10=112.3 mid
+    PASS2: can spike to 17-18; CLE soft but usage swing
+[RISK-KEEP] [C 151] Davion Mitchell (MIA) U20.5 PTS · NY@MIA
+    L7 7/7 [20.0, 12.0, 14.0, 16.0, 16.0, 11.0, 7.0] avg 13.7 · min 35
+    vs NY PTS allow L10=109.8 mid
+    PASS2: hit 20 once in L7 — by-1/hook risk
+[RISK-KEEP] [A 150] Kel'el Ware (MIL) U20.5 PTS · MIL@MEM
+    L7 6/7 [13.0, 7.0, 30.0, 20.0, 18.0, 8.0, 9.0] avg 15.0 · min 27
+    vs MEM PTS allow L10=101.9 STINGY
+    UNDER helped by STINGY opp D
+    PASS2: printed 30 in L7 — MEM stingy helps but heater risk
+[RISK-KEEP] [C 150] Miles Bridges (PHX) U8.5 REB · MIN@PHX
+    L7 7/7 [8.0, 5.0, 7.0, 6.0, 4.0, 8.0, 3.0] avg 5.9 · min 28
+    vs MIN REB allow L10=41.9 mid
+    PASS2: avg5.9 soft under into MIN mid REB
+[RISK-KEEP] [C 148] Wendell Carter Jr. (ORL) U18.5 PTS · ORL@PHI
+    L7 7/7 [9.0, 9.0, 17.0, 11.0, 7.0, 13.0, 18.0] avg 12.0 · min 32
+    vs PHI PTS allow L10=111.2 mid
+    PASS2: printed 17-18 — hook risk vs PHI mid
+[RISK-KEEP] [B 58] MIN ML (spread -2.5) W7/10 · MIN@PHX
+    W7/10 L10 · vs PHX
+    own PF113.1 · opp PA allow on PHX: PTS 111.7 mid
+    OUTs in game: Anthony Edwards, Donte DiVincenzo, Jaylen Clark, LaMelo Ball, Mark Williams
+    PASS2: Edwards OUT — chalk without star
+[RISK-KEEP] [C 160] Donovan Mitchell (CLE) U7.5 REB · GS@CLE
+    L7 7/7 [3.0, 4.0, 4.0, 1.0, 6.0, 5.0, 5.0] avg 4.0 · min 35
+    vs GS REB allow L10=42.6 mid
+    soft REB under floor
+[RISK-KEEP] [C 158] Tyler Herro (MIL) U7.5 REB · MIL@MEM
+    L7 7/7 [6.0, 2.0, 3.0, 4.0, 5.0, 4.0, 5.0] avg 4.1 · min 35
+    vs MEM REB allow L10=42.7 mid
+    soft REB under floor
+[RISK-KEEP] [C 156] Stephen Curry (GS) U6.5 REB · GS@CLE
+    L7 7/7 [6.0, 1.0, 6.0, 5.0, 0.0, 2.0, 1.0] avg 3.0 · min 26
+    vs CLE REB allow L10=42.5 mid
+    soft REB under floor
+[RISK-KEEP] [C 156] Andrew Wiggins (MIA) U6.5 REB · NY@MIA
+    L7 7/7 [2.0, 4.0, 2.0, 4.0, 1.0, 5.0, 3.0] avg 3.0 · min 22
+    vs NY REB allow L10=43.4 mid
+    soft REB under floor
+[RISK-KEEP] [C 154] Jerami Grant (MEM) U4.5 REB · MIL@MEM
+    L7 7/7 [0.0, 3.0, 2.0, 1.0, 1.0, 0.0, 0.0] avg 1.0 · min 20
+    vs MIL REB allow L10=43.9 mid
+    soft REB under floor
+[RISK-KEEP] [C 154] Sam Merrill (CLE) U5.5 REB · GS@CLE
+    L7 7/7 [3.0, 1.0, 1.0, 5.0, 3.0, 0.0, 1.0] avg 2.0 · min 24
+    vs GS REB allow L10=42.6 mid
+    soft REB under floor
+[RISK-KEEP] [A 152] Mikal Bridges (NY) U8.5 REB · NY@MIA
+    L7 7/7 [8.0, 6.0, 2.0, 4.0, 3.0, 2.0, 4.0] avg 4.1 · min 34
+    vs MIA REB allow L10=43.2 mid
+    soft REB under floor
+[RISK-KEEP] [C 107] OVER 224.5 · NY@MIA (PF+PF=229.5 edge+5.0)
+    PF+PF=229.5 vs 224.5 edge +5.0
+    NY PF109.2/PA109.8 · MIA PF120.3/PA113.6
+    L7 pair clear 4/7 [225.0, 213.0, 232.0, 222.0, 228.0, 222.0, 253.0]
+    clear ≤4/7
+[RISK-KEEP] [C 102] OVER 215.5 · MIN@PHX (PF+PF=223.5 edge+8.0)
+    PF+PF=223.5 vs 215.5 edge +8.0
+    MIN PF113.1/PA107.0 · PHX PF110.4/PA111.7
+    L7 pair clear 4/7 [217.0, 218.0, 221.0, 207.0, 240.0, 215.0, 210.0]
+    OUT: Anthony Edwards
+    clear ≤4/7
+[RISK-KEEP] [C 79] OVER 217.5 · CHA@WSH (PF+PF=216.5 edge-1.0)
+    PF+PF=216.5 vs 217.5 edge -1.0
+    CHA PF107.6/PA112.3 · WSH PF108.9/PA112.9
+    L7 pair clear 5/7 [227.0, 221.0, 207.0, 218.0, 220.0, 226.0, 209.0]
+    OVER edge soft
+
+--- CUT (39) ---
+[CUT] [C 160] Tristan da Silva (ORL) U4.5 AST · ORL@PHI
+    L7 7/7 [0.0, 1.0, 2.0, 2.0, 1.0, 1.0, 0.0] avg 1.0 · min 29
+    vs PHI AST allow L10=28.0 mid
+    PASS2: dead AST floor avg1.0 — not facilitator
+[CUT] [C 156] Jaylen Wells (MEM) U4.5 AST · MIL@MEM
+    L7 7/7 [1.0, 2.0, 1.0, 0.0, 2.0, 1.0, 1.0] avg 1.1 · min 26
+    vs MIL AST allow L10=28.8 SOFT
+    PASS2: dead AST floor avg1.1
+[CUT] [C 156] Bilal Coulibaly (WSH) U4.5 AST · CHA@WSH
+    L7 7/7 [1.0, 1.0, 1.0, 1.0, 2.0, 0.0, 1.0] avg 1.0 · min 24
+    vs CHA AST allow L10=25.7 mid
+    PASS2: dead AST floor avg1.0
+[CUT] [C 153] Pete Nance (MIL) U14.5 PTS · MIL@MEM
+    L7 7/7 [7.0, 0.0, 9.0, 7.0, 8.0, 5.0, 10.0] avg 6.6 · min 20
+    vs MEM PTS allow L10=101.9 STINGY
+    UNDER helped by STINGY opp D
+    PASS2: bench fringe — not identity
+[CUT] [C 151] Alex Sarr (WSH) U4.5 AST · CHA@WSH
+    L7 7/7 [2.0, 0.0, 1.0, 0.0, 2.0, 2.0, 2.0] avg 1.3 · min 25
+    vs CHA AST allow L10=25.7 mid
+    PASS2: dead AST floor avg1.3
+[CUT] [C 151] Kentavious Caldwell-Pope (PHI) U4.5 AST · ORL@PHI
+    L7 7/7 [3.0, 1.0, 4.0, 0.0, 0.0, 0.0, 1.0] avg 1.3 · min 25
+    vs ORL AST allow L10=24.7 STINGY
+    UNDER helped by STINGY opp D
+    PASS2: dead AST floor avg1.3
+[CUT] [C 147] Anfernee Simons (PHI) U4.5 AST · ORL@PHI
+    L7 7/7 [1.0, 3.0, 0.0, 1.0, 1.0, 2.0, 1.0] avg 1.3 · min 21
+    vs ORL AST allow L10=24.7 STINGY
+    UNDER helped by STINGY opp D
+    PASS2: dead AST floor avg1.3
+[CUT] [C 289] Giannis Antetokounmpo (MIA) O9.5 PTS · NY@MIA
+    L7 7/7 [27.0, 32.0, 22.0, 36.0, 27.0, 29.0, 21.0] avg 27.7 · min 32
+    vs NY PTS allow L10=109.8 mid
+    smash floor O9.5 — dead juice not identity
+[CUT] [C 254] Franz Wagner (ORL) O9.5 PTS · ORL@PHI
+    L7 7/7 [16.0, 20.0, 23.0, 31.0, 26.0, 37.0, 21.0] avg 24.9 · min 36
+    vs PHI PTS allow L10=111.2 mid
+    smash floor O9.5 — dead juice not identity
+[CUT] [C 253] Devin Booker (PHX) O9.5 PTS · MIN@PHX
+    L7 7/7 [25.0, 31.0, 23.0, 13.0, 31.0, 31.0, 19.0] avg 24.7 · min 36
+    vs MIN PTS allow L10=107.0 STINGY
+    smash floor O9.5 — dead juice not identity
+[CUT] [C 222] Joel Embiid (PHI) O9.5 PTS · ORL@PHI
+    L7 7/7 [37.0, 26.0, 26.0, 14.0, 14.0, 24.0, 14.0] avg 22.1 · min 32
+    vs ORL PTS allow L10=105.6 STINGY
+    smash floor O9.5 — dead juice not identity
+[CUT] [C 182] AJ Dybantsa (WSH) O9.5 PTS · CHA@WSH
+    L7 7/7 [16.0, 20.0, 16.0, 17.0, 25.0, 22.0, 16.0] avg 18.9 · min 35
+    vs CHA PTS allow L10=112.3 mid
+    smash floor O9.5 — dead juice not identity
+[CUT] [C 160] Cedric Coward (MEM) U6.5 AST · MIL@MEM
+    L7 7/7 [1.0, 3.0, 4.0, 4.0, 3.0, 2.0, 4.0] avg 3.0 · min 30
+    vs MIL AST allow L10=28.8 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [C 160] Moussa Diabate (CHA) U6.5 AST · CHA@WSH
+    L7 7/7 [2.0, 3.0, 2.0, 6.0, 3.0, 2.0, 3.0] avg 3.0 · min 33
+    vs WSH AST allow L10=30.1 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [C 160] Landry Shamet (NY) U5.5 AST · NY@MIA
+    L7 7/7 [0.0, 3.0, 0.0, 5.0, 3.0, 2.0, 1.0] avg 2.0 · min 32
+    vs MIA AST allow L10=26.6 mid
+    dead AST under — not a facilitator identity
+[CUT] [C 158] Jaime Jaquez Jr. (MIL) U6.5 AST · MIL@MEM
+    L7 7/7 [1.0, 2.0, 4.0, 3.0, 3.0, 3.0, 5.0] avg 3.0 · min 28
+    vs MEM AST allow L10=22.6 STINGY
+    dead AST under — not a facilitator identity
+[CUT] [C 158] Kel'el Ware (MIL) U5.5 AST · MIL@MEM
+    L7 7/7 [2.0, 2.0, 1.0, 5.0, 2.0, 1.0, 1.0] avg 2.0 · min 27
+    vs MEM AST allow L10=22.6 STINGY
+    dead AST under — not a facilitator identity
+[CUT] [C 158] Naz Reid (CHA) U5.5 AST · CHA@WSH
+    L7 7/7 [3.0, 2.0, 2.0, 4.0, 1.0, 1.0, 2.0] avg 2.1 · min 35
+    vs WSH AST allow L10=30.1 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [C 158] Jaylon Tyson (CLE) U5.5 AST · GS@CLE
+    L7 7/7 [0.0, 4.0, 3.0, 2.0, 3.0, 0.0, 2.0] avg 2.0 · min 25
+    vs GS AST allow L10=29.0 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [A 157] Tristan da Silva (ORL) U8.5 REB · ORL@PHI
+    L7 7/7 [3.0, 3.0, 4.0, 4.0, 8.0, 3.0, 1.0] avg 3.7 · min 29
+    vs PHI REB allow L10=44.4 mid
+    soft REB under floor
+    dead REB under
+[CUT] [A 157] VJ Edgecombe (PHI) U9.5 REB · ORL@PHI
+    L7 7/7 [6.0, 5.0, 4.0, 6.0, 3.0, 6.0, 3.0] avg 4.7 · min 33
+    vs ORL REB allow L10=38.7 STINGY
+    soft REB under floor
+    dead REB under
+[CUT] [A 157] Jarrett Allen (CLE) U6.5 AST · GS@CLE
+    L7 7/7 [0.0, 1.0, 2.0, 3.0, 1.0, 4.0, 1.0] avg 1.7 · min 31
+    vs GS AST allow L10=29.0 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [A 157] Peyton Watson (CLE) U6.5 AST · GS@CLE
+    L7 7/7 [3.0, 2.0, 1.0, 3.0, 2.0, 0.0, 1.0] avg 1.7 · min 27
+    vs GS AST allow L10=29.0 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [A 157] Landry Shamet (NY) U8.5 REB · NY@MIA
+    L7 7/7 [2.0, 7.0, 0.0, 5.0, 3.0, 2.0, 7.0] avg 3.7 · min 32
+    vs MIA REB allow L10=43.2 mid
+    soft REB under floor
+    dead REB under
+[CUT] [A 157] Ayo Dosunmu (MIN) U8.5 REB · MIN@PHX
+    L7 7/7 [3.0, 4.0, 6.0, 4.0, 2.0, 2.0, 5.0] avg 3.7 · min 35
+    vs PHX REB allow L10=44.8 SOFT
+    soft REB under floor
+    dead REB under
+[CUT] [A 157] Dillon Brooks (PHX) U6.5 AST · MIN@PHX
+    L7 7/7 [4.0, 3.0, 1.0, 0.0, 2.0, 0.0, 2.0] avg 1.7 · min 31
+    vs MIN AST allow L10=22.0 STINGY
+    dead AST under — not a facilitator identity
+[CUT] [C 157] Brandon Miller (CHA) U6.5 AST · CHA@WSH
+    L7 7/7 [5.0, 1.0, 3.0, 6.0, 3.0, 2.0, 3.0] avg 3.3 · min 33
+    vs WSH AST allow L10=30.1 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [C 157] Evan Mobley (CLE) U6.5 AST · GS@CLE
+    L7 7/7 [4.0, 3.0, 4.0, 5.0, 3.0, 3.0, 1.0] avg 3.3 · min 30
+    vs GS AST allow L10=29.0 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [C 156] Terrence Shannon Jr. (MIN) U6.5 AST · MIN@PHX
+    L7 7/7 [3.0, 4.0, 4.0, 2.0, 1.0, 5.0, 2.0] avg 3.0 · min 28
+    vs PHX AST allow L10=26.4 mid
+    dead AST under — not a facilitator identity
+[CUT] [C 155] Grayson Allen (CHA) U6.5 AST · CHA@WSH
+    L7 7/7 [6.0, 4.0, 2.0, 3.0, 3.0, 3.0, 3.0] avg 3.4 · min 30
+    vs WSH AST allow L10=30.1 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [C 155] Desmond Bane (ORL) U6.5 AST · ORL@PHI
+    L7 7/7 [5.0, 5.0, 5.0, 2.0, 2.0, 3.0, 2.0] avg 3.4 · min 34
+    vs PHI AST allow L10=28.0 mid
+    dead AST under — not a facilitator identity
+[CUT] [C 155] Miles Bridges (PHX) U5.5 AST · MIN@PHX
+    L7 7/7 [4.0, 0.0, 1.0, 4.0, 4.0, 2.0, 2.0] avg 2.4 · min 28
+    vs MIN AST allow L10=22.0 STINGY
+    dead AST under — not a facilitator identity
+[CUT] [A 154] Jaylon Tyson (CLE) U8.5 REB · GS@CLE
+    L7 7/7 [2.0, 6.0, 4.0, 6.0, 5.0, 1.0, 3.0] avg 3.9 · min 25
+    vs GS REB allow L10=42.6 mid
+    soft REB under floor
+    dead REB under
+[CUT] [A 153] Andrew Wiggins (MIA) U6.5 AST · NY@MIA
+    L7 7/7 [2.0, 2.0, 2.0, 1.0, 0.0, 2.0, 3.0] avg 1.7 · min 22
+    vs NY AST allow L10=25.9 mid
+    dead AST under — not a facilitator identity
+[CUT] [C 153] Kris Murray (MEM) U5.5 AST · MIL@MEM
+    L7 7/7 [3.0, 2.0, 3.0, 3.0, 0.0, 4.0, 1.0] avg 2.3 · min 29
+    vs MIL AST allow L10=28.8 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [C 153] Jonathan Kuminga (MIN) U5.5 AST · MIN@PHX
+    L7 7/7 [1.0, 1.0, 3.0, 4.0, 4.0, 3.0, 2.0] avg 2.6 · min 34
+    vs PHX AST allow L10=26.4 mid
+    dead AST under — not a facilitator identity
+[CUT] [C 152] Sam Merrill (CLE) U5.5 AST · GS@CLE
+    L7 7/7 [2.0, 0.0, 2.0, 3.0, 2.0, 5.0, 1.0] avg 2.1 · min 24
+    vs GS AST allow L10=29.0 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [A 151] Taylor Hendricks (MEM) U5.5 AST · MIL@MEM
+    L7 7/7 [1.0, 0.0, 0.0, 2.0, 0.0, 0.0, 2.0] avg 0.7 · min 23
+    vs MIL AST allow L10=28.8 SOFT
+    dead AST under — not a facilitator identity
+[CUT] [A 149] Rudy Gobert (MIN) U6.5 AST · MIN@PHX
+    L7 7/7 [3.0, 0.0, 6.0, 2.0, 3.0, 2.0, 1.0] avg 2.4 · min 31
+    vs PHX AST allow L10=26.4 mid
+    dead AST under — not a facilitator identity
+========================================================================
+SOCCER
+========================================================================
+
+--- KEEP (9) ---
+[KEEP] [A 159] BAR TT O0.5
+    own L5 GF [4.0, 5.0, 5.0, 2.0, 5.0] zeros=0
+    opp MCF L5 GF [1.0, 0.0, 0.0, 1.0, 0.0] (attack form — not GA proxy but pace)
+    12:30 PM ET LaLiga Barcelona @ Málaga (BAR@MCF) · BAR -600 O/U4.5 · STATUS_SCHED
+[KEEP] [A 140] WHU TT O0.5
+    own L5 GF [3.0, 4.0, 1.0, 1.0, 2.0] zeros=0
+    opp BRC L5 GF [2.0, 3.0, 2.0, 2.0, 0.0] (attack form — not GA proxy but pace)
+    10:00 AM ET CHAMP Bristol City @ West Ham United (BRC@WHU) · WHU -205 O/U2.5 · S
+[KEEP] [A 137] MNC TT O0.5
+    own L5 GF [5.0, 1.0, 1.0, 4.0, 2.0] zeros=0
+    opp CHE L5 GF [0.0, 2.0, 1.0, 4.0, 3.0] (attack form — not GA proxy but pace)
+    12:30 PM ET EPL Chelsea @ Manchester City (CHE@MNC) · MNC -165 O/U3.5 · STATUS_S
+[KEEP] [A 137] SOU TT O0.5
+    own L5 GF [1.0, 1.0, 5.0, 3.0, 1.0] zeros=0
+    opp CAR L5 GF [0.0, 1.0, 2.0, 2.0, 1.0] (attack form — not GA proxy but pace)
+    10:00 AM ET CHAMP Southampton @ Cardiff City (SOU@CAR) · SOU +120 O/U3.5 · STATU
+[KEEP] [A 130] WOL TT O0.5
+    own L5 GF [2.0, 2.0, 4.0, 3.0, 2.0] zeros=0
+    opp MIL L5 GF [4.0, 0.0, 1.0, 3.0, 2.0] (attack form — not GA proxy but pace)
+    10:00 AM ET CHAMP Millwall @ Wolverhampton Wanderers (MIL@WOL) · WOL -210 O/U2.5
+[KEEP] [A 130] PSG TT O0.5
+    own L5 GF [2.0, 1.0, 1.0, 2.0, 2.0] zeros=0
+    opp PAR L5 GF [2.0, 0.0, 3.0, 3.0, 0.0] (attack form — not GA proxy but pace)
+    11:15 AM ET Ligue1 Paris FC @ Paris Saint-Germain (PAR@PSG) · PSG -200 O/U3.5 ·
+[KEEP] [A 126] BRE TT O0.5
+    own L5 GF [3.0, 2.0, 1.0, 1.0, 3.0] zeros=0
+    opp FUL L5 GF [1.0, 0.0, 2.0, 0.0, 2.0] (attack form — not GA proxy but pace)
+    10:00 AM ET EPL Brentford @ Fulham (BRE@FUL) · BRE +125 O/U2.5 · STATUS_SCHEDULE
+[KEEP] [A 125] SAS TT O0.5
+    own L5 GF [1.0, 3.0, 2.0, 2.0, 1.0] zeros=0
+    opp LEC L5 GF [0.0, 3.0, 0.0, 0.0, 2.0] (attack form — not GA proxy but pace)
+    12:00 PM ET SerieA Sassuolo @ Lecce (SAS@LEC) · SAS +150 O/U2.5 · STATUS_SCHEDUL
+[KEEP] [A 123] RAY TT O0.5
+    own L5 GF [1.0, 3.0, 2.0, 1.0, 1.0] zeros=0
+    opp VIL L5 GF [1.0, 2.0, 0.0, 2.0, 2.0] (attack form — not GA proxy but pace)
+    10:15 AM ET LaLiga Rayo Vallecano @ Villarreal (RAY@VIL) · VIL -150 O/U3.5 · STA
+
+--- RISK-KEEP (13) ---
+[RISK-KEEP] [A 120] BUR TT O0.5
+    own L5 GF [1.0, 1.0, 1.0, 1.0, 2.0] zeros=0
+    opp SHU L5 GF [1.0, 3.0, 2.0, 0.0, 0.0] (attack form — not GA proxy but pace)
+    10:00 AM ET CHAMP Burnley @ Sheffield United (BUR@SHU) · SHU -120 O/U2.5 · STATU
+    PASS2: cush thin
+[RISK-KEEP] [A 119] WBA TT O0.5
+    own L5 GF [1.0, 1.0, 1.0, 3.0, 2.0] zeros=0
+    opp STK L5 GF [4.0, 1.0, 1.0, 1.0, 1.0] (attack form — not GA proxy but pace)
+    7:30 AM ET CHAMP West Bromwich Albion @ Stoke City (WBA@STK) · WBA +155 O/U2.5 ·
+    PASS2: weaker than STK/WHU class
+[RISK-KEEP] [A 119] BET TT O0.5
+    own L5 GF [2.0, 1.0, 2.0, 1.0, 1.0] zeros=0
+    opp RAC L5 GF [2.0, 2.0, 3.0, 0.0, 2.0] (attack form — not GA proxy but pace)
+    3:00 PM ET LaLiga Racing Santander @ Real Betis (RAC@BET) · BET -200 O/U3.5 · ST
+    PASS2: weaker A
+[RISK-KEEP] [A 105] DOR TT O0.5
+    own L5 GF [2.0, 1.0, 3.0, 3.0, 2.0] zeros=0
+    opp FCA L5 GF [2.0, 2.0, 2.0, 4.0, 3.0] (attack form — not GA proxy but pace)
+    9:30 AM ET Bundesliga FC Augsburg @ Borussia Dortmund (FCA@DOR) · DOR -170 O/U3.
+    PASS2: weaker A band
+[RISK-KEEP] [A 100] NEW TT O0.5
+    own L5 GF [2.0, 1.0, 2.0, 2.0, 2.0] zeros=0
+    opp IPS L5 GF [0.0, 3.0, 0.0, 2.0, 2.0] (attack form — not GA proxy but pace)
+    10:00 AM ET EPL Newcastle United @ Ipswich Town (NEW@IPS) · NEW +105 O/U2.5 · ST
+    PASS2: sc100 cliff band — not top TT
+[RISK-KEEP] [A 100] MNS TT O0.5
+    own L5 GF [2.0, 2.0, 1.0, 2.0, 2.0] zeros=0
+    opp HAC L5 GF [2.0, 0.0, 1.0, 1.0, 0.0] (attack form — not GA proxy but pace)
+    2:45 PM ET Ligue1 Le Mans @ Le Havre AC (MNS@HAC) · HAC +165 O/U2.5 · STATUS_SCH
+    PASS2: sc100 cliff band
+[RISK-KEEP] [C 82] ALA TT O0.5
+    own L5 GF [1.0, 5.0, 1.0, 1.0, 3.0] zeros=0
+    opp LEV L5 GF [2.0, 0.0, 5.0, 0.0, 0.0] (attack form — not GA proxy but pace)
+    8:00 AM ET LaLiga Alavés @ Levante (ALA@LEV) · ALA +150 O/U2.5 · STATUS_SCHEDULE
+    PASS2: C tier zeros risk
+[RISK-KEEP] [C 77] KOE TT O0.5
+    own L5 GF [2.0, 1.0, 1.0, 1.0, 3.0] zeros=0
+    opp RBL L5 GF [6.0, 0.0, 5.0, 1.0, 3.0] (attack form — not GA proxy but pace)
+    9:30 AM ET Bundesliga RB Leipzig @ FC Cologne (RBL@KOE) · RBL -125 O/U3.5 · STAT
+    PASS2: C tier
+[RISK-KEEP] [C 67] RBL TT O0.5
+    own L5 GF [6.0, 0.0, 5.0, 1.0, 3.0] zeros=1
+    opp KOE L5 GF [2.0, 1.0, 1.0, 1.0, 3.0] (attack form — not GA proxy but pace)
+    9:30 AM ET Bundesliga RB Leipzig @ FC Cologne (RBL@KOE) · RBL -125 O/U3.5 · STAT
+    PASS2: C tier
+[RISK-KEEP] [C 65] VAN TT O0.5
+    own L5 GF [0.0, 6.0, 4.0, 3.0, 1.0] zeros=1
+    opp STL L5 GF [3.0, 0.0, 0.0, 0.0, 1.0] (attack form — not GA proxy but pace)
+    9:00 PM ET MLS St. Louis CITY SC @ Vancouver Whitecaps (STL@VAN) · VAN -185 O/U2
+    PASS2: C tier — MLS VAN not BAR
+[RISK-KEEP] [C 127] BAR TT O1.5
+    own L5 GF [4.0, 5.0, 5.0, 2.0, 5.0] zeros=0
+    opp MCF L5 GF [1.0, 0.0, 0.0, 1.0, 0.0] (attack form — not GA proxy but pace)
+    12:30 PM ET LaLiga Barcelona @ Málaga (BAR@MCF) · BAR -600 O/U4.5 · STATUS_SCHED
+    TT O1.5 hunt only
+[RISK-KEEP] [C 59] WOL TT O1.5
+    own L5 GF [2.0, 2.0, 4.0, 3.0, 2.0] zeros=0
+    opp MIL L5 GF [4.0, 0.0, 1.0, 3.0, 2.0] (attack form — not GA proxy but pace)
+    10:00 AM ET CHAMP Millwall @ Wolverhampton Wanderers (MIL@WOL) · WOL -210 O/U2.5
+    TT O1.5 hunt only
+[RISK-KEEP] [C 58] RAC TT O1.5
+    own L5 GF [2.0, 2.0, 3.0, 0.0, 2.0] zeros=1
+    opp BET L5 GF [2.0, 1.0, 2.0, 1.0, 1.0] (attack form — not GA proxy but pace)
+    3:00 PM ET LaLiga Racing Santander @ Real Betis (RAC@BET) · BET -200 O/U3.5 · ST
+    TT O1.5 hunt only
+
+--- CUT (7) ---
+[CUT] [C 71] VAN TT O1.5
+    own L5 GF [0.0, 6.0, 4.0, 3.0, 1.0] zeros=1
+    opp STL L5 GF [3.0, 0.0, 0.0, 0.0, 1.0] (attack form — not GA proxy but pace)
+    9:00 PM ET MLS St. Louis CITY SC @ Vancouver Whitecaps (STL@VAN) · VAN -185 O/U2
+    TT O1.5 soft clear
+[CUT] [C 70] WHU TT O1.5
+    own L5 GF [3.0, 4.0, 1.0, 1.0, 2.0] zeros=0
+    opp BRC L5 GF [2.0, 3.0, 2.0, 2.0, 0.0] (attack form — not GA proxy but pace)
+    10:00 AM ET CHAMP Bristol City @ West Ham United (BRC@WHU) · WHU -205 O/U2.5 · S
+    TT O1.5 soft clear
+[CUT] [C 66] MNC TT O1.5
+    own L5 GF [5.0, 1.0, 1.0, 4.0, 2.0] zeros=0
+    opp CHE L5 GF [0.0, 2.0, 1.0, 4.0, 3.0] (attack form — not GA proxy but pace)
+    12:30 PM ET EPL Chelsea @ Manchester City (CHE@MNC) · MNC -165 O/U3.5 · STATUS_S
+    TT O1.5 soft clear
+[CUT] [C 64] CHE TT O1.5
+    own L5 GF [0.0, 2.0, 1.0, 4.0, 3.0] zeros=1
+    opp MNC L5 GF [5.0, 1.0, 1.0, 4.0, 2.0] (attack form — not GA proxy but pace)
+    12:30 PM ET EPL Chelsea @ Manchester City (CHE@MNC) · MNC -165 O/U3.5 · STATUS_S
+    TT O1.5 soft clear
+[CUT] [C 60] IPS TT O1.5
+    own L5 GF [0.0, 3.0, 0.0, 2.0, 2.0] zeros=2
+    opp NEW L5 GF [2.0, 1.0, 2.0, 2.0, 2.0] (attack form — not GA proxy but pace)
+    10:00 AM ET EPL Newcastle United @ Ipswich Town (NEW@IPS) · NEW +105 O/U2.5 · ST
+    ≥2 zeros L5 — not TT spine
+[CUT] [C 59] PSG TT O1.5
+    own L5 GF [2.0, 1.0, 1.0, 2.0, 2.0] zeros=0
+    opp PAR L5 GF [2.0, 0.0, 3.0, 3.0, 0.0] (attack form — not GA proxy but pace)
+    11:15 AM ET Ligue1 Paris FC @ Paris Saint-Germain (PAR@PSG) · PSG -200 O/U3.5 ·
+    TT O1.5 soft clear
+[CUT] [C 57] VIL TT O1.5
+    own L5 GF [1.0, 2.0, 0.0, 2.0, 2.0] zeros=1
+    opp RAY L5 GF [1.0, 3.0, 2.0, 1.0, 1.0] (attack form — not GA proxy but pace)
+    10:15 AM ET LaLiga Rayo Vallecano @ Villarreal (RAY@VIL) · VIL -150 O/U3.5 · STA
+    TT O1.5 soft clear
+
+--- GRADED-HIT (2) ---
+[GRADED-HIT] [A 130] MID TT O0.5
+    already cashed
+[GRADED-HIT] [A 125] STK TT O0.5
+    already cashed
+
+--- GRADED-MISS (2) ---
+[GRADED-MISS] [A 135] FCA TT O0.5
+    already missed — don't chase
+[GRADED-MISS] [C 84] FCA TT O1.5
+    already missed — don't chase
+========================================================================
+NHL
+========================================================================
+
+--- KEEP (4) ---
+[KEEP] [B 106] WPG +1.5 vs MIN (chalk -198)
+    cover+1.5 proxy 10/10 L10 diffs=[2, 2, 2, -1, -1, -1, -1, -1, 1, 3]
+    vs MIN PF3.3/PA3.7
+    chalk MIN W4/10
+[KEEP] [C 145] Cutter Gauthier (ANA) O1.5 SOG
+    L7 SOG 7/7 [5.0, 4.0, 3.0, 7.0, 2.0, 2.0, 3.0] avg 3.7
+    vs BUF GF3.9/GA3.1 (GA high → more shot volume against)
+[KEEP] [C 143] Leon Draisaitl (EDM) O1.5 SOG
+    L7 SOG 7/7 [4.0, 2.0, 4.0, 5.0, 3.0, 2.0, 5.0] avg 3.6
+    vs OTT GF3.4/GA2.2 (GA high → more shot volume against)
+[KEEP] [C 141] Arseny Gritsyuk (NJ) O1.5 SOG
+    L7 SOG 7/7 [4.0, 3.0, 5.0, 3.0, 4.0, 4.0, 2.0] avg 3.6
+    vs BOS GF3.5/GA3.6 (GA high → more shot volume against)
+
+--- RISK-KEEP (2) ---
+[RISK-KEEP] [B 60] STL +1.5 vs DAL (chalk -185)
+    cover+1.5 proxy 8/10 L10 diffs=[3, 1, -1, 2, -3, -1, 3, 1, 3, -2]
+    vs DAL PF3.5/PA2.6
+    chalk DAL W7/10
+    PASS2: softer cover proxy vs DAL chalk
+[RISK-KEEP] [C 91] Frank Nazar (CHI) U2.5 SOG [posted] [POSTED]
+    L7 SOG 6/7 [1.0, 1.0, 1.0, 1.0, 3.0, 0.0, 2.0] avg 1.3
+    vs UTA GF3.1/GA3.7 (GA high → more shot volume against)
+    posted U2.5 — hunt only
+========================================================================
+NCAAM
+========================================================================
+
+--- KEEP (48) ---
+[KEEP] [A 433] OVER 153.5 · MIA@TEX (PF+PF=181.7 edge+28.2)
+    PF+PF=181.7 vs 153.5 edge +28.2
+    MIA PF92.5/PA62.6 · TEX PF89.2/PA63.3
+    L7 clear 7/7
+[KEEP] [A 407] UNDER 144.5 · UAPB@EIU (PF+PF=124.6 edge-19.9)
+    PF+PF=124.6 vs 144.5 edge +19.9
+    UAPB PF55.0/PA102.7 · EIU PF69.6/PA80.7
+    L7 clear 7/7
+[KEEP] [A 393] OVER 143.5 · SBU@TEM (PF+PF=161.5 edge+18.0)
+    PF+PF=161.5 vs 143.5 edge +18.0
+    SBU PF78.7/PA68.6 · TEM PF82.8/PA76.5
+    L7 clear 6/7
+[KEEP] [A 374] OVER 134.5 · ETSU@JXST (PF+PF=146.7 edge+12.2)
+    PF+PF=146.7 vs 134.5 edge +12.2
+    ETSU PF78.2/PA69.0 · JXST PF68.5/PA74.3
+    L7 clear 7/7
+[KEEP] [A 371] OVER 136.5 · GW@BC (PF+PF=154.5 edge+18.0)
+    PF+PF=154.5 vs 136.5 edge +18.0
+    GW PF82.2/PA62.8 · BC PF72.3/PA62.0
+    L7 clear 7/7
+[KEEP] [A 363] OVER 140.5 · HALL@RUTG (PF+PF=159.6 edge+19.1)
+    PF+PF=159.6 vs 140.5 edge +19.1
+    HALL PF74.5/PA60.2 · RUTG PF85.1/PA73.0
+    L7 clear 6/7
+[KEEP] [A 322] OVER 126.5 · ODU@GMU (PF+PF=146.6 edge+20.1)
+    PF+PF=146.6 vs 126.5 edge +20.1
+    ODU PF71.3/PA62.0 · GMU PF75.3/PA59.3
+    L7 clear 6/7
+[KEEP] [A 307] OVER 150.5 · MIZ@NEB (PF+PF=172.3 edge+21.8)
+    PF+PF=172.3 vs 150.5 edge +21.8
+    MIZ PF85.3/PA66.6 · NEB PF87.0/PA67.7
+    L7 clear 6/7
+[KEEP] [A 307] OVER 141.5 · LAS@STBK (PF+PF=155.5 edge+14.0)
+    PF+PF=155.5 vs 141.5 edge +14.0
+    LAS PF79.8/PA73.4 · STBK PF75.7/PA56.7
+    L7 clear 5/7
+[KEEP] [A 303] OVER 145.5 · IDHO@SDST (PF+PF=160.0 edge+14.5)
+    PF+PF=160.0 vs 145.5 edge +14.5
+    IDHO PF79.4/PA74.0 · SDST PF80.6/PA71.5
+    L7 clear 6/7
+[KEEP] [A 298] OVER 148.5 · KU@CONN (PF+PF=168.9 edge+20.4)
+    PF+PF=168.9 vs 148.5 edge +20.4
+    KU PF87.0/PA66.8 · CONN PF81.9/PA64.8
+    L7 clear 5/7
+[KEEP] [A 294] OVER 139.5 · SFA@LT (PF+PF=155.1 edge+15.6)
+    PF+PF=155.1 vs 139.5 edge +15.6
+    SFA PF85.3/PA70.6 · LT PF69.8/PA62.7
+    L7 clear 7/7
+[KEEP] [A 291] OVER 134.5 · YALE@UCSB (PF+PF=153.8 edge+19.3)
+    PF+PF=153.8 vs 134.5 edge +19.3
+    YALE PF72.1/PA67.3 · UCSB PF81.7/PA60.9
+    L7 clear 6/7
+[KEEP] [A 289] OVER 154.5 · VCU@FAU (PF+PF=166.8 edge+12.3)
+    PF+PF=166.8 vs 154.5 edge +12.3
+    VCU PF84.0/PA70.7 · FAU PF82.8/PA76.9
+    L7 clear 7/7
+[KEEP] [A 285] OVER 167.5 · ARST@STMN (PF+PF=177.1 edge+9.6)
+    PF+PF=177.1 vs 167.5 edge +9.6
+    ARST PF94.7/PA84.9 · STMN PF82.4/PA71.7
+    L7 clear 6/7
+[KEEP] [A 283] OVER 151.5 · SAM@PRES (PF+PF=163.9 edge+12.4)
+    PF+PF=163.9 vs 151.5 edge +12.4
+    SAM PF85.8/PA79.1 · PRES PF78.1/PA80.2
+    L7 clear 5/7
+[KEEP] [A 277] OVER 146.5 · MINN@SMU (PF+PF=164.1 edge+17.6)
+    PF+PF=164.1 vs 146.5 edge +17.6
+    MINN PF77.4/PA66.7 · SMU PF86.7/PA70.8
+    L7 clear 5/7
+[KEEP] [A 262] OVER 134.5 · MERC@SYR (PF+PF=151.3 edge+16.8)
+    PF+PF=151.3 vs 134.5 edge +16.8
+    MERC PF72.0/PA70.4 · SYR PF79.3/PA67.1
+    L7 clear 5/7
+[KEEP] [A 261] OVER 157.5 · UCF@IU (PF+PF=171.1 edge+13.6)
+    PF+PF=171.1 vs 157.5 edge +13.6
+    UCF PF84.4/PA75.8 · IU PF86.7/PA67.7
+    L7 clear 6/7
+[KEEP] [A 257] OVER 145.5 · SF@FRES (PF+PF=157.4 edge+11.9)
+    PF+PF=157.4 vs 145.5 edge +11.9
+    SF PF74.5/PA68.3 · FRES PF82.9/PA79.8
+    L7 clear 5/7
+[KEEP] [A 255] OVER 172.5 · WIN@USU (PF+PF=183.2 edge+10.7)
+    PF+PF=183.2 vs 172.5 edge +10.7
+    WIN PF87.5/PA87.3 · USU PF95.7/PA69.2
+    L7 clear 6/7
+[KEEP] [A 250] OVER 159.5 · GONZ@CREI (PF+PF=171.7 edge+12.2)
+    PF+PF=171.7 vs 159.5 edge +12.2
+    GONZ PF88.5/PA71.9 · CREI PF83.2/PA76.2
+    L7 clear 5/7
+[KEEP] [A 235] OVER 149.5 · OSU@ND (PF+PF=165.7 edge+16.2)
+    PF+PF=165.7 vs 149.5 edge +16.2
+    OSU PF82.0/PA72.2 · ND PF83.7/PA71.3
+    L7 clear 5/7
+[KEEP] [A 234] OVER 128.5 · COLG@IONA (PF+PF=138.3 edge+9.8)
+    PF+PF=138.3 vs 128.5 edge +9.8
+    COLG PF72.5/PA65.2 · IONA PF65.8/PA69.8
+    L7 clear 5/7
+[KEEP] [A 233] OVER 133.5 · MRMK@MSU (PF+PF=147.1 edge+13.6)
+    PF+PF=147.1 vs 133.5 edge +13.6
+    MRMK PF65.8/PA67.3 · MSU PF81.3/PA66.3
+    L7 clear 5/7
+[KEEP] [A 233] OVER 147.5 · NCAT@FUR (PF+PF=164.3 edge+16.8)
+    PF+PF=164.3 vs 147.5 edge +16.8
+    NCAT PF77.6/PA65.8 · FUR PF86.7/PA70.9
+    L7 clear 5/7
+[KEEP] [A 218] OVER 144.5 · CLEM@TCU (PF+PF=163.4 edge+18.9)
+    PF+PF=163.4 vs 144.5 edge +18.9
+    CLEM PF73.9/PA69.7 · TCU PF89.5/PA72.5
+    L7 clear 6/7
+[KEEP] [A 214] OVER 149.5 · OKST@OU (PF+PF=162.5 edge+13.0)
+    PF+PF=162.5 vs 149.5 edge +13.0
+    OKST PF89.5/PA69.9 · OU PF73.0/PA64.5
+    L7 clear 5/7
+[KEEP] [A 202] UNDER 133.5 · NORF@HAMP (PF+PF=124.4 edge-9.1)
+    PF+PF=124.4 vs 133.5 edge +9.1
+    NORF PF65.2/PA75.8 · HAMP PF59.2/PA72.9
+    L7 clear 5/7
+[KEEP] [A 198] OVER 161.5 · UNCW@GASO (PF+PF=170.2 edge+8.7)
+    PF+PF=170.2 vs 161.5 edge +8.7
+    UNCW PF88.2/PA75.9 · GASO PF82.0/PA81.8
+    L7 clear 5/7
+[KEEP] [A 197] OVER 147.5 · DEP@SLU (PF+PF=164.2 edge+16.7)
+    PF+PF=164.2 vs 147.5 edge +16.7
+    DEP PF75.3/PA58.6 · SLU PF88.9/PA75.7
+    L7 clear 5/7
+[KEEP] [A 188] OVER 146.5 · INST@ORE (PF+PF=157.9 edge+11.4)
+    PF+PF=157.9 vs 146.5 edge +11.4
+    INST PF75.7/PA65.5 · ORE PF82.2/PA74.1
+    L7 clear 5/7
+[KEEP] [A 181] OVER 147.5 · CARK@COLO (PF+PF=159.2 edge+11.7)
+    PF+PF=159.2 vs 147.5 edge +11.7
+    CARK PF84.1/PA70.9 · COLO PF75.1/PA68.3
+    L7 clear 5/7
+[KEEP] [A 175] OVER 152.5 · SHSU@NEV (PF+PF=161.0 edge+8.5)
+    PF+PF=161.0 vs 152.5 edge +8.5
+    SHSU PF80.3/PA77.4 · NEV PF80.7/PA67.8
+    L7 clear 6/7
+[KEEP] [A 175] OVER 153.5 · USF@DAY (PF+PF=163.5 edge+10.0)
+    PF+PF=163.5 vs 153.5 edge +10.0
+    USF PF85.7/PA73.6 · DAY PF77.8/PA72.9
+    L7 clear 5/7
+[KEEP] [A 167] OVER 158.5 · UNC@GTWN (PF+PF=167.4 edge+8.9)
+    PF+PF=167.4 vs 158.5 edge +8.9
+    UNC PF81.4/PA70.6 · GTWN PF86.0/PA73.7
+    L7 clear 5/7
+[KEEP] [A 156] OVER 152.5 · LOU@UK (PF+PF=161.8 edge+9.3)
+    PF+PF=161.8 vs 152.5 edge +9.3
+    LOU PF83.5/PA74.9 · UK PF78.3/PA70.5
+    L7 clear 5/7
+[KEEP] [A 113] OVER 156.5 · AMCC@BOIS (PF+PF=167.5 edge+11.0)
+    PF+PF=167.5 vs 156.5 edge +11.0
+    AMCC PF75.6/PA69.8 · BOIS PF91.9/PA77.7
+    L7 clear 5/7
+[KEEP] [B 106] TEX ML (spread -1.5) W10/10 · MIA@TEX
+    W10/10 · spread listed 1.5
+    vs MIA PF92.5/PA62.6 W9/10
+[KEEP] [B 102] STBK ML (spread -3.5) W8/10 · LAS@STBK
+    W8/10 · spread listed 3.5
+    vs LAS PF79.8/PA73.4 W7/10
+[KEEP] [B 83] MUR ML (spread -3.5) W9/10 · SCU@MUR
+    W9/10 · spread listed 3.5
+    vs SCU PF84.7/PA78.3 W7/10
+[KEEP] [B 83] URI ML (spread -3.5) W9/10 · URI@TULN
+    W9/10 · spread listed 3.5
+    vs TULN PF73.5/PA71.2 W4/10
+[KEEP] [B 81] SBU ML (spread -2.5) W8/10 · SBU@TEM
+    W8/10 · spread listed 2.5
+    vs TEM PF82.8/PA76.5 W4/10
+[KEEP] [B 79] ETSU ML (spread -1.5) W7/10 · ETSU@JXST
+    W7/10 · spread listed 1.5
+    vs JXST PF68.5/PA74.3 W4/10
+[KEEP] [B 60] BC ML (spread -3.5) W8/10 · GW@BC
+    W8/10 · spread listed 3.5
+    vs GW PF82.2/PA62.8 W8/10
+[KEEP] [B 60] GTWN ML (spread -1.5) W8/10 · UNC@GTWN
+    W8/10 · spread listed 1.5
+    vs UNC PF81.4/PA70.6 W6/10
+[KEEP] [B 58] FRES ML (spread -2.5) W7/10 · SF@FRES
+    W7/10 · spread listed 2.5
+    vs SF PF74.5/PA68.3 W6/10
+[KEEP] [B 58] WMU ML (spread -2.5) W7/10 · TOL@WMU
+    W7/10 · spread listed 2.5
+    vs TOL PF73.3/PA75.7 W5/10
+
+--- RISK-KEEP (8) ---
+[RISK-KEEP] [A 269] OVER 174.5 · TNTC@ARIZ (PF+PF=184.4 edge+9.9)
+    PF+PF=184.4 vs 174.5 edge +9.9
+    TNTC PF98.7/PA75.8 · ARIZ PF85.7/PA72.4
+    L7 clear 6/7
+    PASS2: ARIZ can grind — huge number
+[RISK-KEEP] [A 228] OVER 175.5 · PSU@ILL (PF+PF=187.4 edge+11.9)
+    PF+PF=187.4 vs 175.5 edge +11.9
+    PSU PF81.3/PA72.3 · ILL PF106.1/PA71.9
+    L7 clear 6/7
+    PASS2: big number P4
+[RISK-KEEP] [A 185] OVER 171.5 · FSU@TA&M (PF+PF=184.3 edge+12.8)
+    PF+PF=184.3 vs 171.5 edge +12.8
+    FSU PF89.2/PA71.3 · TA&M PF95.1/PA70.8
+    L7 clear 5/7
+    PASS2: big number
+[RISK-KEEP] [B 83] SJU ML (spread -3.5) W9/10 · SJU@ALA
+    W9/10 · spread listed 3.5
+    vs ALA PF89.1/PA82.6 W6/10
+    PASS2: SJU at ALA — P4 road chalk risk
+[RISK-KEEP] [B 58] GONZ ML (spread -1.5) W7/10 · GONZ@CREI
+    W7/10 · spread listed 1.5
+    vs CREI PF83.2/PA76.2 W7/10
+    PASS2: GONZ@CREI road short
+[RISK-KEEP] [B 58] LOU ML (spread -2.5) W7/10 · LOU@UK
+    W7/10 · spread listed 2.5
+    vs UK PF78.3/PA70.5 W7/10
+    PASS2: LOU@UK road
+[RISK-KEEP] [A 259] OVER 156.5 · M-OH@HPU (PF+PF=166.5 edge+10.0)
+    PF+PF=166.5 vs 156.5 edge +10.0
+    M-OH PF83.0/PA73.4 · HPU PF83.5/PA62.6
+    L7 clear 6/7
+    stingy D in pair: HPU stingy PA62.6
+[RISK-KEEP] [A 171] OVER 140.5 · UVU@PAC (PF+PF=151.0 edge+10.5)
+    PF+PF=151.0 vs 140.5 edge +10.5
+    UVU PF79.8/PA75.4 · PAC PF71.2/PA63.3
+    L7 clear 5/7
+    stingy D in pair: PAC stingy PA63.3
+
+========================================================================
+LIST 2 BETTER — USE THESE
+========================================================================
+
+NBA (9):
+  · UNDER 233.5 · GS@CLE (PF+PF=219.5 edge-14.0)
+    PF+PF=219.5 vs 233.5 edge +14.0
+  · UNDER 228.5 · ATL@POR (PF+PF=218.7 edge-9.8)
+    PF+PF=218.7 vs 228.5 edge +9.8
+  · UNDER 236.5 · DEN@UTAH (PF+PF=226.5 edge-10.0)
+    PF+PF=226.5 vs 236.5 edge +10.0
+  · Grayson Allen (CHA) O9.5 PTS · CHA@WSH
+    L7 7/7 [14.0, 12.0, 16.0, 11.0, 10.0, 13.0, 15.0] avg 13.0 · min 30
+  · Giannis Antetokounmpo (MIA) O6.5 REB · NY@MIA
+    L7 6/7 [14.0, 14.0, 23.0, 9.0, 9.0, 13.0, 4.0] avg 12.3 · min 32
+  · Trae Young (WSH) U5.5 REB · CHA@WSH
+    L7 7/7 [4.0, 0.0, 3.0, 2.0, 2.0, 2.0, 5.0] avg 2.6 · min 32
+  · Karl-Anthony Towns (NY) O4.5 REB · NY@MIA
+    L7 7/7 [13.0, 10.0, 10.0, 11.0, 13.0, 13.0, 10.0] avg 11.4 · min 33
+  · Moussa Diabate (CHA) O6.5 REB · CHA@WSH
+    L7 7/7 [15.0, 10.0, 14.0, 7.0, 9.0, 11.0, 9.0] avg 10.7 · min 33
+  · MIA ML (spread -2.5) W8/10 · NY@MIA
+    W8/10 L10 · vs NY
+
+SOCCER (9):
+  · BAR TT O0.5
+    own L5 GF [4.0, 5.0, 5.0, 2.0, 5.0] zeros=0
+  · WHU TT O0.5
+    own L5 GF [3.0, 4.0, 1.0, 1.0, 2.0] zeros=0
+  · MNC TT O0.5
+    own L5 GF [5.0, 1.0, 1.0, 4.0, 2.0] zeros=0
+  · SOU TT O0.5
+    own L5 GF [1.0, 1.0, 5.0, 3.0, 1.0] zeros=0
+  · WOL TT O0.5
+    own L5 GF [2.0, 2.0, 4.0, 3.0, 2.0] zeros=0
+  · PSG TT O0.5
+    own L5 GF [2.0, 1.0, 1.0, 2.0, 2.0] zeros=0
+  · BRE TT O0.5
+    own L5 GF [3.0, 2.0, 1.0, 1.0, 3.0] zeros=0
+  · SAS TT O0.5
+    own L5 GF [1.0, 3.0, 2.0, 2.0, 1.0] zeros=0
+  · RAY TT O0.5
+    own L5 GF [1.0, 3.0, 2.0, 1.0, 1.0] zeros=0
+
+NHL (4):
+  · Cutter Gauthier (ANA) O1.5 SOG
+    L7 SOG 7/7 [5.0, 4.0, 3.0, 7.0, 2.0, 2.0, 3.0] avg 3.7
+  · Leon Draisaitl (EDM) O1.5 SOG
+    L7 SOG 7/7 [4.0, 2.0, 4.0, 5.0, 3.0, 2.0, 5.0] avg 3.6
+  · Arseny Gritsyuk (NJ) O1.5 SOG
+    L7 SOG 7/7 [4.0, 3.0, 5.0, 3.0, 4.0, 4.0, 2.0] avg 3.6
+  · WPG +1.5 vs MIN (chalk -198)
+    cover+1.5 proxy 10/10 L10 diffs=[2, 2, 2, -1, -1, -1, -1, -1, 1, 3]
+
+NCAAM (18):
+  · OVER 153.5 · MIA@TEX (PF+PF=181.7 edge+28.2)
+    PF+PF=181.7 vs 153.5 edge +28.2
+  · UNDER 144.5 · UAPB@EIU (PF+PF=124.6 edge-19.9)
+    PF+PF=124.6 vs 144.5 edge +19.9
+  · OVER 143.5 · SBU@TEM (PF+PF=161.5 edge+18.0)
+    PF+PF=161.5 vs 143.5 edge +18.0
+  · OVER 134.5 · ETSU@JXST (PF+PF=146.7 edge+12.2)
+    PF+PF=146.7 vs 134.5 edge +12.2
+  · OVER 136.5 · GW@BC (PF+PF=154.5 edge+18.0)
+    PF+PF=154.5 vs 136.5 edge +18.0
+  · OVER 140.5 · HALL@RUTG (PF+PF=159.6 edge+19.1)
+    PF+PF=159.6 vs 140.5 edge +19.1
+  · OVER 126.5 · ODU@GMU (PF+PF=146.6 edge+20.1)
+    PF+PF=146.6 vs 126.5 edge +20.1
+  · OVER 150.5 · MIZ@NEB (PF+PF=172.3 edge+21.8)
+    PF+PF=172.3 vs 150.5 edge +21.8
+  · OVER 141.5 · LAS@STBK (PF+PF=155.5 edge+14.0)
+    PF+PF=155.5 vs 141.5 edge +14.0
+  · OVER 145.5 · IDHO@SDST (PF+PF=160.0 edge+14.5)
+    PF+PF=160.0 vs 145.5 edge +14.5
+  · OVER 148.5 · KU@CONN (PF+PF=168.9 edge+20.4)
+    PF+PF=168.9 vs 148.5 edge +20.4
+  · OVER 139.5 · SFA@LT (PF+PF=155.1 edge+15.6)
+    PF+PF=155.1 vs 139.5 edge +15.6
+  · OVER 134.5 · YALE@UCSB (PF+PF=153.8 edge+19.3)
+    PF+PF=153.8 vs 134.5 edge +19.3
+  · OVER 154.5 · VCU@FAU (PF+PF=166.8 edge+12.3)
+    PF+PF=166.8 vs 154.5 edge +12.3
+  · OVER 167.5 · ARST@STMN (PF+PF=177.1 edge+9.6)
+    PF+PF=177.1 vs 167.5 edge +9.6
+  · OVER 151.5 · SAM@PRES (PF+PF=163.9 edge+12.4)
+    PF+PF=163.9 vs 151.5 edge +12.4
+  · OVER 146.5 · MINN@SMU (PF+PF=164.1 edge+17.6)
+    PF+PF=164.1 vs 146.5 edge +17.6
+  · OVER 134.5 · MERC@SYR (PF+PF=151.3 edge+16.8)
+    PF+PF=151.3 vs 134.5 edge +16.8
+
+========================================================================
+LIST 1 DIFFICULT
+========================================================================
+
+NBA (22):
+  · UNDER 226.5 · MIL@MEM (PF+PF=218.8 edge-7.7)
+    PF+PF=218.8 vs 226.5 edge +7.7; MIL PF114.7/PA118.9 · MEM PF104.1/PA101.9
+  · Terrence Shannon Jr. (MIN) U22.5 PTS · MIN@PHX
+    L7 7/7 [8.0, 14.0, 12.0, 17.0, 21.0, 18.0, 13.0] avg 14.7 · min 28; vs PHX PTS allow L10=111.7 mid
+  · Jonathan Kuminga (MIN) U22.5 PTS · MIN@PHX
+    L7 7/7 [7.0, 19.0, 14.0, 20.0, 16.0, 21.0, 9.0] avg 15.1 · min 34; vs PHX PTS allow L10=111.7 mid
+  · Joel Embiid (PHI) O4.5 REB · ORL@PHI
+    L7 7/7 [5.0, 6.0, 17.0, 11.0, 11.0, 7.0, 8.0] avg 9.3 · min 32; vs ORL REB allow L10=38.7 STINGY
+  · Pelle Larsson (MIA) U14.5 PTS · NY@MIA
+    L7 7/7 [8.0, 11.0, 12.0, 13.0, 0.0, 14.0, 10.0] avg 9.7 · min 27; vs NY PTS allow L10=109.8 mid
+  · UNDER 215.5 · ORL@PHI (PF+PF=216.5 edge+1.0)
+    PF+PF=216.5 vs 215.5 edge -1.0; ORL PF107.3/PA105.6 · PHI PF109.2/PA111.2
+  · Peyton Watson (CLE) U18.5 PTS · GS@CLE
+    L7 7/7 [8.0, 8.0, 11.0, 17.0, 18.0, 18.0, 2.0] avg 11.7 · min 27; vs GS PTS allow L10=112.3 mid
+  · Davion Mitchell (MIA) U20.5 PTS · NY@MIA
+    L7 7/7 [20.0, 12.0, 14.0, 16.0, 16.0, 11.0, 7.0] avg 13.7 · min 35; vs NY PTS allow L10=109.8 mid
+  · Kel'el Ware (MIL) U20.5 PTS · MIL@MEM
+    L7 6/7 [13.0, 7.0, 30.0, 20.0, 18.0, 8.0, 9.0] avg 15.0 · min 27; vs MEM PTS allow L10=101.9 STINGY
+  · Miles Bridges (PHX) U8.5 REB · MIN@PHX
+    L7 7/7 [8.0, 5.0, 7.0, 6.0, 4.0, 8.0, 3.0] avg 5.9 · min 28; vs MIN REB allow L10=41.9 mid
+  · Wendell Carter Jr. (ORL) U18.5 PTS · ORL@PHI
+    L7 7/7 [9.0, 9.0, 17.0, 11.0, 7.0, 13.0, 18.0] avg 12.0 · min 32; vs PHI PTS allow L10=111.2 mid
+  · MIN ML (spread -2.5) W7/10 · MIN@PHX
+    W7/10 L10 · vs PHX; own PF113.1 · opp PA allow on PHX: PTS 111.7 mid
+  · Donovan Mitchell (CLE) U7.5 REB · GS@CLE
+    L7 7/7 [3.0, 4.0, 4.0, 1.0, 6.0, 5.0, 5.0] avg 4.0 · min 35; vs GS REB allow L10=42.6 mid
+  · Tyler Herro (MIL) U7.5 REB · MIL@MEM
+    L7 7/7 [6.0, 2.0, 3.0, 4.0, 5.0, 4.0, 5.0] avg 4.1 · min 35; vs MEM REB allow L10=42.7 mid
+  · Stephen Curry (GS) U6.5 REB · GS@CLE
+    L7 7/7 [6.0, 1.0, 6.0, 5.0, 0.0, 2.0, 1.0] avg 3.0 · min 26; vs CLE REB allow L10=42.5 mid
+  · Andrew Wiggins (MIA) U6.5 REB · NY@MIA
+    L7 7/7 [2.0, 4.0, 2.0, 4.0, 1.0, 5.0, 3.0] avg 3.0 · min 22; vs NY REB allow L10=43.4 mid
+  · Jerami Grant (MEM) U4.5 REB · MIL@MEM
+    L7 7/7 [0.0, 3.0, 2.0, 1.0, 1.0, 0.0, 0.0] avg 1.0 · min 20; vs MIL REB allow L10=43.9 mid
+  · Sam Merrill (CLE) U5.5 REB · GS@CLE
+    L7 7/7 [3.0, 1.0, 1.0, 5.0, 3.0, 0.0, 1.0] avg 2.0 · min 24; vs GS REB allow L10=42.6 mid
+  · Mikal Bridges (NY) U8.5 REB · NY@MIA
+    L7 7/7 [8.0, 6.0, 2.0, 4.0, 3.0, 2.0, 4.0] avg 4.1 · min 34; vs MIA REB allow L10=43.2 mid
+  · OVER 224.5 · NY@MIA (PF+PF=229.5 edge+5.0)
+    PF+PF=229.5 vs 224.5 edge +5.0; NY PF109.2/PA109.8 · MIA PF120.3/PA113.6
+
+SOCCER (13):
+  · BUR TT O0.5
+    own L5 GF [1.0, 1.0, 1.0, 1.0, 2.0] zeros=0; opp SHU L5 GF [1.0, 3.0, 2.0, 0.0, 0.0] (attack form — not GA proxy but pace)
+  · WBA TT O0.5
+    own L5 GF [1.0, 1.0, 1.0, 3.0, 2.0] zeros=0; opp STK L5 GF [4.0, 1.0, 1.0, 1.0, 1.0] (attack form — not GA proxy but pace)
+  · BET TT O0.5
+    own L5 GF [2.0, 1.0, 2.0, 1.0, 1.0] zeros=0; opp RAC L5 GF [2.0, 2.0, 3.0, 0.0, 2.0] (attack form — not GA proxy but pace)
+  · DOR TT O0.5
+    own L5 GF [2.0, 1.0, 3.0, 3.0, 2.0] zeros=0; opp FCA L5 GF [2.0, 2.0, 2.0, 4.0, 3.0] (attack form — not GA proxy but pace)
+  · NEW TT O0.5
+    own L5 GF [2.0, 1.0, 2.0, 2.0, 2.0] zeros=0; opp IPS L5 GF [0.0, 3.0, 0.0, 2.0, 2.0] (attack form — not GA proxy but pace)
+  · MNS TT O0.5
+    own L5 GF [2.0, 2.0, 1.0, 2.0, 2.0] zeros=0; opp HAC L5 GF [2.0, 0.0, 1.0, 1.0, 0.0] (attack form — not GA proxy but pace)
+  · ALA TT O0.5
+    own L5 GF [1.0, 5.0, 1.0, 1.0, 3.0] zeros=0; opp LEV L5 GF [2.0, 0.0, 5.0, 0.0, 0.0] (attack form — not GA proxy but pace)
+  · KOE TT O0.5
+    own L5 GF [2.0, 1.0, 1.0, 1.0, 3.0] zeros=0; opp RBL L5 GF [6.0, 0.0, 5.0, 1.0, 3.0] (attack form — not GA proxy but pace)
+  · RBL TT O0.5
+    own L5 GF [6.0, 0.0, 5.0, 1.0, 3.0] zeros=1; opp KOE L5 GF [2.0, 1.0, 1.0, 1.0, 3.0] (attack form — not GA proxy but pace)
+  · VAN TT O0.5
+    own L5 GF [0.0, 6.0, 4.0, 3.0, 1.0] zeros=1; opp STL L5 GF [3.0, 0.0, 0.0, 0.0, 1.0] (attack form — not GA proxy but pace)
+  · BAR TT O1.5
+    own L5 GF [4.0, 5.0, 5.0, 2.0, 5.0] zeros=0; opp MCF L5 GF [1.0, 0.0, 0.0, 1.0, 0.0] (attack form — not GA proxy but pace)
+  · WOL TT O1.5
+    own L5 GF [2.0, 2.0, 4.0, 3.0, 2.0] zeros=0; opp MIL L5 GF [4.0, 0.0, 1.0, 3.0, 2.0] (attack form — not GA proxy but pace)
+  · RAC TT O1.5
+    own L5 GF [2.0, 2.0, 3.0, 0.0, 2.0] zeros=1; opp BET L5 GF [2.0, 1.0, 2.0, 1.0, 1.0] (attack form — not GA proxy but pace)
+
+NHL (2):
+  · STL +1.5 vs DAL (chalk -185)
+    cover+1.5 proxy 8/10 L10 diffs=[3, 1, -1, 2, -3, -1, 3, 1, 3, -2]; vs DAL PF3.5/PA2.6
+  · Frank Nazar (CHI) U2.5 SOG [posted] [POSTED]
+    L7 SOG 6/7 [1.0, 1.0, 1.0, 1.0, 3.0, 0.0, 2.0] avg 1.3; vs UTA GF3.1/GA3.7 (GA high → more shot volume against)
+
+NCAAM (8):
+  · OVER 174.5 · TNTC@ARIZ (PF+PF=184.4 edge+9.9)
+    PF+PF=184.4 vs 174.5 edge +9.9; TNTC PF98.7/PA75.8 · ARIZ PF85.7/PA72.4
+  · OVER 175.5 · PSU@ILL (PF+PF=187.4 edge+11.9)
+    PF+PF=187.4 vs 175.5 edge +11.9; PSU PF81.3/PA72.3 · ILL PF106.1/PA71.9
+  · OVER 171.5 · FSU@TA&M (PF+PF=184.3 edge+12.8)
+    PF+PF=184.3 vs 171.5 edge +12.8; FSU PF89.2/PA71.3 · TA&M PF95.1/PA70.8
+  · SJU ML (spread -3.5) W9/10 · SJU@ALA
+    W9/10 · spread listed 3.5; vs ALA PF89.1/PA82.6 W6/10
+  · GONZ ML (spread -1.5) W7/10 · GONZ@CREI
+    W7/10 · spread listed 1.5; vs CREI PF83.2/PA76.2 W7/10
+  · LOU ML (spread -2.5) W7/10 · LOU@UK
+    W7/10 · spread listed 2.5; vs UK PF78.3/PA70.5 W7/10
+  · OVER 156.5 · M-OH@HPU (PF+PF=166.5 edge+10.0)
+    PF+PF=166.5 vs 156.5 edge +10.0; M-OH PF83.0/PA73.4 · HPU PF83.5/PA62.6
+  · OVER 140.5 · UVU@PAC (PF+PF=151.0 edge+10.5)
+    PF+PF=151.0 vs 140.5 edge +10.5; UVU PF79.8/PA75.4 · PAC PF71.2/PA63.3

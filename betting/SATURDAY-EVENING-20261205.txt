@@ -1,0 +1,105 @@
+SATURDAY EVENING RE-RUN — 2026-12-05 @ 4:54 PM ET
+Gate PASS · from-scratch refresh · morning graded · night rebuilt
+
+========== AM GRADE (honest) ==========
+SOCCER
+  BOU TT O0.5     HUL 2-0 BOU      LOSS (0 GF)     ← killed S2/X3 spines
+  BHA TT O0.5     BHA 0-0 NFO      LOSS (0 GF)
+  RAY TT O0.5     LEV 1-2 RAY      WIN
+  MON TT O0.5     COMO 0-2 MON     WIN
+  B04 TT O0.5     BMG 1-3 B04      WIN
+  FCA TT O0.5     KOE 0-2 FCA      WIN
+  INT TT O0.5     INT 4-4 FRO      WIN
+  BAR TT O0.5     CEL 0-4 BAR      WIN (live/FT path)
+  MNC TT O0.5     MNC 1-1 BRE      WIN (90+)
+  BRE TT O0.5     MNC 1-1 BRE      WIN
+  NAP TT O0.5     LEC 1-0 NAP      LOSS
+NHL
+  FLA ML          FLA 2-4 MTL      LOSS
+  NJ ML           NJ 3-2 PIT (end 2nd)  LIVE — do not add
+NCAAF
+  MIA ML lean     WAKE 34-31 MIA   LOSS outright
+  TOL -7.5 lean   TOL 17-16 BUFF   LOSS (won by 1)
+
+Lesson lock: TT O0.5 on cold/patchy attacks (BOU/BHA blanks) still die — night tickets lean sides/props with form edges, not more soft TT chase.
+
+========== STILL OPEN — PLAY THESE ==========
+
+NBA
+  7:30 PM  BOS @ DET   BOS -5.5 (was -4.5) · O/U 206.5
+           DET OUT: Cade · Duren · Prince → BOS ML RISK-KEEP
+           PROPS: Tatum O16.5 PTS · O5.5 REB · O2.5 AST · Ausar O2.5 AST
+  10:00 PM MEM @ POR   POR -3.5 · O/U 223.5
+           POR OUT: Holiday · Lillard · Sharpe · Rob Will → LEAN POR ML only
+           PROPS: Clingan O7.5 REB · Morant O9.5 PTS / O2.5 AST · Spencer O3.5 AST
+
+NHL (pre only)
+  7:00 PM  COL ML      COL @ NYR (−148)     form W8/10
+  7:00 PM  TOR +1.5    TOR @ CAR (−270)     mega chalk PL
+  8:00 PM  PHI +1.5    PHI @ MIN (−198)     juice chalk PL
+  10:00 PM VAN +1.5    DAL @ VAN (−360)     mega chalk PL
+  SOG2: Lehkonen O1.5 · Eichel O1.5 (or Connor / Eriksson Ek / Laferriere / Johnston)
+  SKIP live NJ@PIT / WSH@CGY
+
+NCAAM (pre from 5:00 on)
+  TNST ML · SFA ML · ORST ML · UCSB ML
+  TXST/HOU OVER 136.5 (O9/9) — RISK single · HOU −23.5 spread BAN
+  PASS coins · ≥20.5 spines (MIA −35.5 / USU −24.5)
+
+NCAAF
+  8:00 PM  IU ML (not −14) vs UCLA · LEAN
+  8:00 PM  UNT/UTSA — PASS coin
+
+========== NIGHT 3-PICK PARLAYS ==========
+
+NIGHT1 (primary)
+  1. COL ML
+  2. TOR +1.5
+  3. BOS ML
+
+NIGHT2 (dog PLs)
+  1. TOR +1.5
+  2. PHI +1.5
+  3. VAN +1.5
+
+NIGHT3 (NBA)
+  1. BOS ML
+  2. Tatum O16.5 PTS
+  3. Tatum O5.5 REB
+
+NIGHT4 (NBA props mix)
+  1. BOS ML
+  2. Clingan O7.5 REB
+  3. Morant O9.5 PTS
+
+NIGHT5 (NCAAM)
+  1. TNST ML
+  2. ORST ML
+  3. UCSB ML
+
+NIGHT6 (cross)
+  1. COL ML
+  2. BOS ML
+  3. TOR +1.5
+
+NIGHT7 (SOG2 + side)
+  1. Lehkonen O1.5 SOG
+  2. Eichel O1.5 SOG
+  3. TOR +1.5
+
+========== NIGHT ALL-IN 7 ==========
+  1. COL ML
+  2. TOR +1.5
+  3. PHI +1.5
+  4. VAN +1.5
+  5. BOS ML
+  6. Tatum O16.5 PTS
+  7. TNST ML
+
+ALL-IN 9 add: Clingan O7.5 REB · ORST ML
+
+========== DO NOT ==========
+  · Chase BOU/BHA misses with more soft TT
+  · Add live NJ or WSH games
+  · CAR/DAL/MIN/HOU mega spreads as spines
+  · 3rd SOG on any ticket

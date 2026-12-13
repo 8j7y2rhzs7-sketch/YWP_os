@@ -1,0 +1,422 @@
+MONDAY LATE EXHAUSTIVE — 2026-12-07
+Generated 4:27 PM ET · Gate PASS sheets 546/546 · DAILY-CONSTRUCTION
+No shortcuts · every game · props · Reed/goalie/≥20.5/blank TT bans live
+SETTLED: COL @ NYI Final/SO COL 2-1 (form ML would cash) · SAS @ VEN FT
+
+########################################################################
+SOCCER
+########################################################################
+
+3:00 PM ET Málaga @ Sevilla (LaLiga) [in|66'] · SEV -220 O/U 2.5
+  [KEEP] SEV TT O0.5 — TT0.5 10/10 GF L5=[1.0, 1.0, 1.0, 3.0, 2.0] zerosL5=0
+
+12:30 PM ET Sassuolo @ Venezia (SerieA) [post|FT] ·  O/U None
+  [KEEP] SAS TT O0.5 — TT0.5 9/10 GF L5=[1.0, 3.0, 2.0, 2.0, 1.0] zerosL5=0
+
+2:45 PM ET Cagliari @ Fiorentina (SerieA) [in|78'] · FIO -150 O/U 2.5
+  [LEAN] FIO TT O0.5 — TT0.5 8/10 GF L5=[1.0, 4.0, 1.0, 0.0, 0.0] zerosL5=2
+
+########################################################################
+NFL
+########################################################################
+
+8:15 PM ET Dallas Cowboys @ Seattle Seahawks [pre] · SEA -6 O/U 51.5
+  form L5 margins A[-3, 4, -6, 21, -1] H[17, -17, 14, 8, -3]
+  OUTS: SEA: Anthony Bradford; SEA: Jarran Reed; SEA: Abraham Lucas; SEA: Jadarian Price; DAL: Jonathan Mingo
+  [RISK-KEEP] SEA ML — short number · ATS 5/10 · prefer ML
+  PROPS:
+  [KEEP] DAL · CeeDee Lamb O49.5 REC YDS — L7 7/7 [70.0, 74.0, 58.0, 195.0, 72.0, 132.0, 134.0]
+  [KEEP] DAL · Javonte Williams O39.5 RUSH YDS — L7 7/7 [41.0, 155.0, 56.0, 101.0, 63.0, 67.0, 101.0]
+  [KEEP] DAL · George Pickens O39.5 REC YDS — L7 7/7 [130.0, 73.0, 57.0, 48.0, 145.0, 102.0, 67.0]
+  [KEEP] DAL · Javonte Williams O9.5 RUSH ATT — L7 7/7 [11.0, 25.0, 24.0, 20.0, 16.0, 18.0, 29.0]
+  [KEEP] DAL · CeeDee Lamb O4.5 REC — L7 7/7 [9.0, 5.0, 7.0, 10.0, 7.0, 11.0, 7.0]
+  [KEEP] DAL · Dak Prescott O0.5 PASS TD — L7 7/7 [1.0, 3.0, 1.0, 2.0, 5.0, 4.0, 2.0]
+  [RISK-KEEP] DAL · Dak Prescott O199.5 PASS YDS — L7 6/7 [258.0, 212.0, 195.0, 335.0, 343.0, 325.0, 291.0]
+  [RISK-KEEP] DAL · Ryan Flournoy O29.5 REC YDS — L7 6/7 [90.0, 40.0, 70.0, 38.0, 53.0, 71.0, 11.0]
+  [RISK-KEEP] DAL · George Pickens O3.5 REC — L7 6/7 [9.0, 6.0, 4.0, 2.0, 11.0, 7.0, 5.0]
+  [KEEP] SEA · Jaxon Smith-Njigba O49.5 REC YDS — L7 7/7 [102.0, 134.0, 150.0, 118.0, 51.0, 171.0, 138.0]
+  [KEEP] SEA · Jaxon Smith-Njigba O4.5 REC — L7 7/7 [5.0, 12.0, 9.0, 6.0, 7.0, 8.0, 7.0]
+  [RISK-KEEP] SEA · Sam Darnold O0.5 PASS TD — L7 5/6 [2.0, 1.0, 0.0, 1.0, 2.0, 2.0]
+
+########################################################################
+NBA
+########################################################################
+
+7:00 PM ET Miami Heat @ Indiana Pacers [pre] · IND -2.5 O/U 235.5
+  OUT: Ben Sheppard, Johnny Furphy, Quenton Jackson
+  IND: Johnny Furphy — Out
+  IND: Quenton Jackson — Out
+  IND: Ben Sheppard — Out
+  MIA: Pelle Larsson — Day-To-Day
+  MIA: Giannis Antetokounmpo — Day-To-Day
+  [RISK-KEEP] IND ML — short IND -2.5 — ML
+  PROPS:
+  [KEEP] Andrew Nembhard (id 4395712) O2.5 AST — IND vs MIA — OPP MIA pace-proxy 22.6 — L7 7/7 [12.0, 5.0, 9.0, 3.0, 6.0, 8.0, 8.0] miss=[] · season 12/12 (100%) · L7avg MIN31.7 PTS11.6 REB2.3 AST7.3 STL1.1 BLK0.3 TO2.7
+  [KEEP] Davion Mitchell (id 4278053) O9.5 PTS — MIA vs IND — OPP IND pace-proxy 100.6 — L7 7/7 [16.0, 16.0, 14.0, 12.0, 20.0, 14.0, 24.0] miss=[] · season 12/12 (100%) · L7avg MIN36.7 PTS16.6 REB2.3 AST8.3 STL1.0 BLK0.4 TO3.3
+  [KEEP] Davion Mitchell (id 4278053) O2.5 AST — MIA vs IND — OPP IND pace-proxy 30.6 — L7 7/7 [12.0, 9.0, 9.0, 9.0, 10.0, 3.0, 6.0] miss=[] · season 12/12 (100%) · L7avg MIN36.7 PTS16.6 REB2.3 AST8.3 STL1.0 BLK0.4 TO3.3
+  [KEEP] Giannis Antetokounmpo (id 3032977) O18.5 PTS — MIA vs IND — OPP IND pace-proxy 100.6 — L7 7/7 [29.0, 27.0, 36.0, 22.0, 32.0, 27.0, 20.0] miss=[] · season 12/12 (100%) · L7avg MIN32.4 PTS27.6 REB13.6 AST4.9 STL1.0 BLK1.1 TO2.7
+  [KEEP] Giannis Antetokounmpo (id 3032977) O8.5 REB — MIA vs IND — OPP IND pace-proxy 48.4 — L7 7/7 [13.0, 9.0, 9.0, 23.0, 14.0, 14.0, 13.0] miss=[] · season 12/12 (100%) · L7avg MIN32.4 PTS27.6 REB13.6 AST4.9 STL1.0 BLK1.1 TO2.7
+  [KEEP] Giannis Antetokounmpo (id 3032977) O2.5 AST — MIA vs IND — OPP IND pace-proxy 30.6 — L7 7/7 [3.0, 5.0, 4.0, 3.0, 4.0, 9.0, 6.0] miss=[] · season 11/12 (92%) · L7avg MIN32.4 PTS27.6 REB13.6 AST4.9 STL1.0 BLK1.1 TO2.7
+  [KEEP] Pascal Siakam (id 3149673) O9.5 PTS — IND vs MIA — OPP MIA pace-proxy 107.2 — L7 7/7 [24.0, 38.0, 14.0, 11.0, 20.0, 25.0, 21.0] miss=[] · season 12/12 (100%) · L7avg MIN31.3 PTS21.9 REB5.4 AST2.9 STL0.6 BLK0.1 TO1.4
+  [RISK-KEEP] Aaron Nesmith (id 4396909) O0.5 STL — IND vs MIA — OPP MIA pace-proxy 5.2 — L7 6/7 [1.0, 2.0, 1.0, 2.0, 1.0, 0.0, 1.0] miss=[0.0] · season 7/12 (58%) · L7avg MIN30.7 PTS8.6 REB4.9 AST2.9 STL1.1 BLK0.6 TO1.6
+  [RISK-KEEP] Andrew Nembhard (id 4395712) O0.5 STL — IND vs MIA — OPP MIA pace-proxy 5.2 — L7 6/7 [1.0, 1.0, 2.0, 1.0, 2.0, 0.0, 1.0] miss=[0.0] · season 7/12 (58%) · L7avg MIN31.7 PTS11.6 REB2.3 AST7.3 STL1.1 BLK0.3 TO2.7
+  [RISK-KEEP] Bam Adebayo (id 4066261) O16.5 PTS — MIA vs IND — OPP IND pace-proxy 100.6 — L7 6/7 [23.0, 8.0, 19.0, 25.0, 17.0, 24.0, 26.0] miss=[8.0] · season 9/12 (75%) · L7avg MIN35.4 PTS20.3 REB9.9 AST4.9 STL1.3 BLK0.6 TO1.6
+  [RISK-KEEP] Bam Adebayo (id 4066261) O6.5 REB — MIA vs IND — OPP IND pace-proxy 48.4 — L7 6/7 [13.0, 10.0, 9.0, 7.0, 11.0, 15.0, 4.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN35.4 PTS20.3 REB9.9 AST4.9 STL1.3 BLK0.6 TO1.6
+  [RISK-KEEP] Bam Adebayo (id 4066261) O0.5 STL — MIA vs IND — OPP IND pace-proxy 4.7 — L7 6/7 [1.0, 0.0, 2.0, 1.0, 1.0, 2.0, 2.0] miss=[0.0] · season 10/12 (83%) · L7avg MIN35.4 PTS20.3 REB9.9 AST4.9 STL1.3 BLK0.6 TO1.6
+  [RISK-KEEP] Ivica Zubac (id 4017837) O4.5 REB — IND vs MIA — OPP MIA pace-proxy 42.2 — L7 6/7 [4.0, 11.0, 16.0, 16.0, 15.0, 14.0, 10.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN27.3 PTS11.6 REB12.3 AST1.9 STL0.1 BLK0.4 TO2.0
+  [RISK-KEEP] Kelly Oubre Jr. (id 3133603) O12.5 PTS — IND vs MIA — OPP MIA pace-proxy 107.2 — L7 6/7 [14.0, 17.0, 19.0, 8.0, 20.0, 15.0, 17.0] miss=[8.0] · season 11/12 (92%) · L7avg MIN26.7 PTS15.7 REB4.1 AST0.9 STL1.3 BLK1.0 TO0.6
+  [RISK-KEEP] Klay Thompson (id 6475) O1.5 3PT — MIA vs IND — OPP IND pace-proxy 9.4 — L7 6/7 [3.0, 7.0, 3.0, 2.0, 1.0, 3.0, 4.0] miss=[1.0] · season 11/12 (92%) · L7avg MIN26.4 PTS13.9 REB2.7 AST2.3 STL0.7 BLK0.6 TO0.7
+  [LEAN] Giannis Antetokounmpo (id 3032977) O0.5 STL · L7 5/7
+  [LEAN] Davion Mitchell (id 4278053) O0.5 STL · L7 5/7
+  [LEAN] Tyrese Haliburton (id 4396993) O9.5 PTS · L7 5/5
+  [LEAN] Tyrese Haliburton (id 4396993) O5.5 AST · L7 5/5
+  [CUT Reed-class] Simone Fontecchio (MIA) — Reed-class avg_min12.3 cliff11
+  [CUT Reed-class] Vladislav Goldin (MIA) — Reed-class avg_min2.1 cliff9
+  [CUT Reed-class] Myron Gardner (MIA) — Reed-class avg_min12.3 cliff10
+  [CUT Reed-class] Dru Smith (MIA) — Reed-class avg_min8.1 cliff7
+  [CUT Reed-class] Nick Richards (MIA) — Reed-class avg_min2.0 cliff7
+  [CUT Reed-class] Tim Hardaway Jr. (MIA) — Reed-class avg_min10.0 cliff11
+  [CUT Reed-class] Nikola Jovic (MIA) — Reed-class avg_min11.6 cliff11
+  [CUT Reed-class] Ryan Conwell (MIA) — Reed-class avg_min23.7 cliff4
+
+7:30 PM ET Charlotte Hornets @ Toronto Raptors [pre] · TOR -6.5 O/U 207.5
+  OUT: Kawhi Leonard, Kon Knueppel, RJ Barrett, Trayce Jackson-Davis
+  TOR: Trayce Jackson-Davis — Out
+  TOR: RJ Barrett — Out
+  TOR: Kawhi Leonard — Out
+  CHA: Coby White — Day-To-Day
+  CHA: Kon Knueppel — Out
+  [LEAN] TOR ML — TOR -6.5 mid — ML lean
+  PROPS:
+  [KEEP] Immanuel Quickley (id 4395724) O12.5 PTS — TOR vs CHA — OPP CHA pace-proxy 86.2 — L7 7/7 [15.0, 18.0, 24.0, 13.0, 18.0, 24.0, 14.0] miss=[] · season 11/12 (92%) · L7avg MIN33.9 PTS18.0 REB3.4 AST9.3 STL0.4 BLK0 TO1.9
+  [KEEP] Immanuel Quickley (id 4395724) O4.5 AST — TOR vs CHA — OPP CHA pace-proxy 23.0 — L7 7/7 [9.0, 14.0, 14.0, 6.0, 10.0, 5.0, 7.0] miss=[] · season 10/12 (83%) · L7avg MIN33.9 PTS18.0 REB3.4 AST9.3 STL0.4 BLK0 TO1.9
+  [KEEP] Immanuel Quickley (id 4395724) O1.5 3PT — TOR vs CHA — OPP CHA pace-proxy 13.5 — L7 7/7 [3.0, 3.0, 4.0, 2.0, 3.0, 4.0, 2.0] miss=[] · season 10/12 (83%) · L7avg MIN33.9 PTS18.0 REB3.4 AST9.3 STL0.4 BLK0 TO1.9
+  [KEEP] Jakob Poeltl (id 3134908) O6.5 REB — TOR vs CHA — OPP CHA pace-proxy 35.8 — L7 7/7 [10.0, 8.0, 7.0, 9.0, 10.0, 9.0, 9.0] miss=[] · season 9/12 (75%) · L7avg MIN29.9 PTS11.9 REB8.9 AST3.3 STL1.3 BLK1.1 TO2.1
+  [KEEP] Moussa Diabate (id 4433249) O6.5 REB — CHA vs TOR — OPP TOR pace-proxy 46.6 — L7 7/7 [9.0, 7.0, 14.0, 10.0, 15.0, 16.0, 12.0] miss=[] · season 11/12 (92%) · L7avg MIN32.6 PTS11.3 REB11.9 AST2.9 STL1.0 BLK1.0 TO1.9
+  [KEEP] Scottie Barnes (id 4433134) O18.5 PTS — TOR vs CHA — OPP CHA pace-proxy 86.2 — L7 7/7 [39.0, 41.0, 34.0, 31.0, 29.0, 20.0, 30.0] miss=[] · season 11/12 (92%) · L7avg MIN36.7 PTS32.0 REB5.4 AST5.3 STL1.0 BLK1.9 TO1.9
+  [RISK-KEEP] Brandon Miller (id 4433287) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 6/7 [12.0, 24.0, 4.0, 35.0, 20.0, 19.0, 28.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN33.4 PTS20.3 REB3.3 AST3.6 STL0.7 BLK0.7 TO3.3
+  [RISK-KEEP] Brandon Miller (id 4433287) O2.5 AST — CHA vs TOR — OPP TOR pace-proxy 18.7 — L7 6/7 [3.0, 6.0, 3.0, 1.0, 5.0, 3.0, 4.0] miss=[1.0] · season 9/12 (75%) · L7avg MIN33.4 PTS20.3 REB3.3 AST3.6 STL0.7 BLK0.7 TO3.3
+  [RISK-KEEP] Coby White (id 4395651) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 7/7 [25.0, 32.0, 37.0, 11.0, 21.0, 11.0, 19.0] miss=[] · season 10/12 (83%) · L7avg MIN28.1 PTS22.3 REB3.3 AST4.4 STL1.3 BLK0.6 TO2.1
+  [RISK-KEEP] Dennis Schroder (id 3032979) O3.5 AST — CHA vs TOR — OPP TOR pace-proxy 18.7 — L7 6/7 [4.0, 1.0, 7.0, 8.0, 5.0, 5.0, 5.0] miss=[1.0] · season 7/9 (78%) · L7avg MIN30.7 PTS9.9 REB3.4 AST5.0 STL1.0 BLK0 TO3.1
+  [RISK-KEEP] Grayson Allen (id 3135045) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 6/7 [10.0, 11.0, 16.0, 12.0, 14.0, 27.0, 0.0] miss=[0.0] · season 9/12 (75%) · L7avg MIN27.7 PTS12.9 REB4.0 AST3.9 STL0.9 BLK0 TO2.1
+  [RISK-KEEP] Grayson Allen (id 3135045) O1.5 3PT — CHA vs TOR — OPP TOR pace-proxy 12.4 — L7 6/7 [2.0, 3.0, 2.0, 2.0, 4.0, 6.0, 0.0] miss=[0.0] · season 10/12 (83%) · L7avg MIN27.7 PTS12.9 REB4.0 AST3.9 STL0.9 BLK0 TO2.1
+  [RISK-KEEP] Naz Reid (id 4396971) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 6/7 [9.0, 16.0, 27.0, 18.0, 24.0, 12.0, 23.0] miss=[9.0] · season 11/12 (92%) · L7avg MIN36.1 PTS18.4 REB7.4 AST2.7 STL1.0 BLK0.7 TO2.3
+  [RISK-KEEP] Scottie Barnes (id 4433134) O3.5 AST — TOR vs CHA — OPP CHA pace-proxy 23.0 — L7 6/7 [9.0, 4.0, 5.0, 8.0, 5.0, 2.0, 4.0] miss=[2.0] · season 11/12 (92%) · L7avg MIN36.7 PTS32.0 REB5.4 AST5.3 STL1.0 BLK1.9 TO1.9
+  [LEAN] Grayson Allen (id 3135045) O2.5 AST · L7 6/7
+  [LEAN] Brandon Miller (id 4433287) O1.5 3PT · L7 6/7
+  [LEAN] Moussa Diabate (id 4433249) O0.5 STL · L7 5/7
+  [LEAN] Naz Reid (id 4396971) O0.5 STL · L7 5/7
+  [LEAN] Allen Graves (id 5149115) O0.5 STL · L7 5/7
+  [LEAN] Ja'Kobe Walter (id 4684272) O0.5 STL · L7 5/7
+  [CUT Reed-class] Christian Anderson (CHA) — Reed-class avg_min21.4 cliff7
+  [CUT Reed-class] Royce O'Neale (CHA) — Reed-class avg_min19.9 cliff6
+  [CUT Reed-class] Liam McNeeley (CHA) — Reed-class avg_min8.9 cliff10
+  [CUT Reed-class] Grant Williams (CHA) — Reed-class avg_min21.3 cliff3
+  [CUT Reed-class] Hannes Steinbach (CHA) — Reed-class avg_min11.4 cliff7
+  [CUT Reed-class] Ryan Kalkbrenner (CHA) — Reed-class avg_min16.9 cliff10
+  [CUT Reed-class] Tidjane Salaun (CHA) — Reed-class avg_min10.0 cliff11
+  [CUT Reed-class] Kyle Anderson (TOR) — Reed-class avg_min8.3 cliff11
+
+8:00 PM ET Brooklyn Nets @ Chicago Bulls [pre] · CHI -2.5 O/U 228.5
+  OUT: Caleb Wilson, Moritz Wagner, Nolan Traore, Norman Powell
+  CHI: Norman Powell — Out
+  CHI: Caleb Wilson — Out
+  BKN: Moritz Wagner — Out
+  BKN: Nolan Traore — Out
+  [RISK-KEEP] CHI ML — short CHI -2.5 — ML
+  PROPS:
+  [KEEP] Josh Giddey (id 4871145) O4.5 AST — CHI vs BKN — OPP BKN pace-proxy 18.3 — L7 7/7 [5.0, 12.0, 7.0, 11.0, 22.0, 7.0, 9.0] miss=[] · season 12/12 (100%) · L7avg MIN29.3 PTS11.0 REB8.3 AST10.4 STL0.4 BLK0.7 TO3.0
+  [KEEP] Julius Randle (id 3064514) O16.5 PTS — BKN vs CHI — OPP CHI pace-proxy 99.3 — L7 7/7 [18.0, 20.0, 28.0, 21.0, 28.0, 29.0, 27.0] miss=[] · season 11/12 (92%) · L7avg MIN35.9 PTS24.4 REB6.1 AST4.6 STL0.9 BLK0 TO3.3
+  [KEEP] Julius Randle (id 3064514) O2.5 AST — BKN vs CHI — OPP CHI pace-proxy 21.8 — L7 7/7 [7.0, 4.0, 3.0, 5.0, 3.0, 4.0, 6.0] miss=[] · season 11/12 (92%) · L7avg MIN35.9 PTS24.4 REB6.1 AST4.6 STL0.9 BLK0 TO3.3
+  [KEEP] Michael Porter Jr. (id 4278104) O9.5 PTS — BKN vs CHI — OPP CHI pace-proxy 99.3 — L7 7/7 [35.0, 24.0, 23.0, 17.0, 12.0, 11.0, 16.0] miss=[] · season 11/12 (92%) · L7avg MIN35.1 PTS19.7 REB6.3 AST3.0 STL1.0 BLK0 TO2.9
+  [RISK-KEEP] Buddy Hield (id 2990984) O1.5 3PT — CHI vs BKN — OPP BKN pace-proxy 12.6 — L7 7/7 [5.0, 2.0, 5.0, 3.0, 4.0, 7.0, 4.0] miss=[] · season 11/12 (92%) · L7avg MIN28.0 PTS16.6 REB5.0 AST2.7 STL0.9 BLK0.1 TO1.4
+  [RISK-KEEP] Jalen Smith (id 4397189) O9.5 PTS — CHI vs BKN — OPP BKN pace-proxy 73.6 — L7 6/7 [13.0, 26.0, 9.0, 11.0, 26.0, 14.0, 17.0] miss=[9.0] · season 10/12 (83%) · L7avg MIN27.9 PTS16.6 REB7.1 AST3.1 STL0.9 BLK0.9 TO2.0
+  [RISK-KEEP] Jalen Smith (id 4397189) O2.5 AST — CHI vs BKN — OPP BKN pace-proxy 18.3 — L7 6/7 [4.0, 4.0, 3.0, 4.0, 1.0, 3.0, 3.0] miss=[1.0] · season 9/12 (75%) · L7avg MIN27.9 PTS16.6 REB7.1 AST3.1 STL0.9 BLK0.9 TO2.0
+  [RISK-KEEP] Matas Buzelis (id 4711294) O14.5 PTS — CHI vs BKN — OPP BKN pace-proxy 73.6 — L7 6/7 [16.0, 26.0, 22.0, 24.0, 15.0, 21.0, 9.0] miss=[9.0] · season 9/12 (75%) · L7avg MIN31.6 PTS19.0 REB5.3 AST1.4 STL0.3 BLK0.9 TO1.0
+  [RISK-KEEP] Matas Buzelis (id 4711294) O4.5 REB — CHI vs BKN — OPP BKN pace-proxy 24.5 — L7 6/7 [4.0, 5.0, 7.0, 5.0, 6.0, 5.0, 5.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN31.6 PTS19.0 REB5.3 AST1.4 STL0.3 BLK0.9 TO1.0
+  [RISK-KEEP] Michael Porter Jr. (id 4278104) O1.5 3PT — BKN vs CHI — OPP CHI pace-proxy 9.4 — L7 6/7 [6.0, 6.0, 4.0, 3.0, 2.0, 0.0, 3.0] miss=[0.0] · season 10/12 (83%) · L7avg MIN35.1 PTS19.7 REB6.3 AST3.0 STL1.0 BLK0 TO2.9
+  [LEAN] Julius Randle (id 3064514) O4.5 REB · L7 6/7
+  [LEAN] Michael Porter Jr. (id 4278104) O0.5 STL · L7 5/7
+  [LEAN] Jalen Smith (id 4397189) O1.5 3PT · L7 6/7
+  [CUT Reed-class] Chaney Johnson (BKN) — Reed-class avg_min9.9 cliff9
+  [CUT Reed-class] Egor Demin (BKN) — Reed-class avg_min21.1 cliff5
+  [CUT Reed-class] Grant Nelson (BKN) — Reed-class avg_min15.3 cliff6
+  [CUT Reed-class] Terance Mann (BKN) — Reed-class avg_min9.4 cliff10
+  [CUT Reed-class] Keon Ellis (BKN) — Reed-class avg_min19.0 cliff7
+  [CUT Reed-class] Drake Powell (BKN) — Reed-class avg_min7.2 cliff5
+  [CUT Reed-class] Josh Minott (BKN) — Reed-class avg_min6.0 cliff10
+  [CUT Reed-class] Nic Claxton (CHI) — Reed-class avg_min22.1 cliff6
+
+8:00 PM ET Golden State Warriors @ New Orleans Pelicans [pre] · GS -3.5 O/U 235.5
+  OUT: Bennedict Mathurin, Gary Payton II, Jimmy Butler III, Karlo Matkovic, Kristaps Porzingis, Moses Moody, Stephen Curry
+  NO: Karlo Matkovic — Out
+  NO: Bennedict Mathurin — Out
+  NO: Julian Reese — Day-To-Day
+  GS: Gary Payton II — Out
+  GS: Stephen Curry — Out
+  GS: Kristaps Porzingis — Out
+  GS: Moses Moody — Out
+  GS: Jimmy Butler III — Out
+  [RISK-KEEP] GS ML — short GS -3.5 — ML
+  PROPS:
+  [KEEP] Brandin Podziemski (id 4709138) O9.5 PTS — GS vs NO — OPP NO pace-proxy 90.2 — L7 7/7 [21.0, 24.0, 16.0, 13.0, 18.0, 15.0, 10.0] miss=[] · season 11/12 (92%) · L7avg MIN33.7 PTS16.7 REB3.4 AST3.6 STL0.7 BLK0.3 TO2.0
+  [KEEP] Jeremiah Fears (id 5144091) O3.5 AST — NO vs GS — OPP GS pace-proxy 28.9 — L7 7/7 [10.0, 6.0, 5.0, 4.0, 11.0, 4.0, 5.0] miss=[] · season 12/12 (100%) · L7avg MIN35.4 PTS17.3 REB4.4 AST6.4 STL2.4 BLK0.3 TO3.3
+  [KEEP] Yaxel Lendeborg (id 5175737) O9.5 PTS — GS vs NO — OPP NO pace-proxy 90.2 — L7 7/7 [22.0, 26.0, 18.0, 15.0, 12.0, 11.0, 13.0] miss=[] · season 11/12 (92%) · L7avg MIN32.9 PTS16.7 REB7.4 AST3.9 STL1.3 BLK0.7 TO3.0
+  [KEEP] Yaxel Lendeborg (id 5175737) O4.5 REB — GS vs NO — OPP NO pace-proxy 45.6 — L7 7/7 [8.0, 8.0, 7.0, 8.0, 8.0, 8.0, 5.0] miss=[] · season 12/12 (100%) · L7avg MIN32.9 PTS16.7 REB7.4 AST3.9 STL1.3 BLK0.7 TO3.0
+  [KEEP] Zion Williamson (id 4395628) O14.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 7/7 [18.0, 34.0, 25.0, 25.0, 22.0, 24.0, 16.0] miss=[] · season 11/12 (92%) · L7avg MIN34.0 PTS23.4 REB6.7 AST3.6 STL1.1 BLK0.9 TO2.3
+  [RISK-KEEP] De'Anthony Melton (id 4066436) O2.5 AST — GS vs NO — OPP NO pace-proxy 20.1 — L7 6/7 [3.0, 9.0, 3.0, 7.0, 7.0, 5.0, 2.0] miss=[2.0] · season 9/12 (75%) · L7avg MIN25.6 PTS9.7 REB3.4 AST5.1 STL2.0 BLK0.7 TO2.7
+  [RISK-KEEP] Herbert Jones (id 4277813) O0.5 STL — NO vs GS — OPP GS pace-proxy 7.5 — L7 6/7 [2.0, 1.0, 3.0, 3.0, 1.0, 0.0, 3.0] miss=[0.0] · season 8/12 (67%) · L7avg MIN28.7 PTS7.0 REB3.3 AST2.9 STL1.9 BLK0.1 TO1.4
+  [RISK-KEEP] Jalen Green (id 4437244) O9.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 6/7 [13.0, 15.0, 5.0, 16.0, 25.0, 14.0, 18.0] miss=[5.0] · season 9/12 (75%) · L7avg MIN28.6 PTS15.1 REB4.0 AST3.1 STL0.9 BLK0.3 TO1.7
+  [RISK-KEEP] Jeremiah Fears (id 5144091) O9.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 6/7 [20.0, 21.0, 11.0, 11.0, 7.0, 29.0, 22.0] miss=[7.0] · season 11/12 (92%) · L7avg MIN35.4 PTS17.3 REB4.4 AST6.4 STL2.4 BLK0.3 TO3.3
+  [RISK-KEEP] Trey Murphy III (id 4397688) O9.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 6/7 [21.0, 30.0, 25.0, 9.0, 17.0, 26.0, 10.0] miss=[9.0] · season 10/12 (83%) · L7avg MIN33.1 PTS19.7 REB5.3 AST2.4 STL2.1 BLK0.3 TO1.7
+  [RISK-KEEP] Trey Murphy III (id 4397688) O0.5 STL — NO vs GS — OPP GS pace-proxy 7.5 — L7 7/7 [1.0, 1.0, 6.0, 2.0, 2.0, 1.0, 2.0] miss=[] · season 11/12 (92%) · L7avg MIN33.1 PTS19.7 REB5.3 AST2.4 STL2.1 BLK0.3 TO1.7
+  [RISK-KEEP] Zion Williamson (id 4395628) O4.5 REB — NO vs GS — OPP GS pace-proxy 45.6 — L7 6/7 [5.0, 12.0, 7.0, 4.0, 6.0, 7.0, 6.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN34.0 PTS23.4 REB6.7 AST3.6 STL1.1 BLK0.9 TO2.3
+  [RISK-KEEP] Zion Williamson (id 4395628) O0.5 STL — NO vs GS — OPP GS pace-proxy 7.5 — L7 6/7 [1.0, 1.0, 1.0, 1.0, 2.0, 0.0, 2.0] miss=[0.0] · season 8/12 (67%) · L7avg MIN34.0 PTS23.4 REB6.7 AST3.6 STL1.1 BLK0.9 TO2.3
+  [LEAN] Yaxel Lendeborg (id 5175737) O0.5 STL · L7 5/7
+  [LEAN] Jeremiah Fears (id 5144091) O1.5 STL · L7 5/7
+  [CUT Reed-class] LJ Cryer (GS) — Reed-class avg_min15.7 cliff10
+  [CUT Reed-class] Graham Ike (GS) — Reed-class avg_min8.1 cliff11
+  [CUT Reed-class] Charles Bassey (GS) — Reed-class avg_min23.3 cliff5
+  [CUT Reed-class] Al Horford (GS) — Reed-class avg_min16.3 cliff12
+  [CUT Reed-class] Malevy Leons (GS) — Reed-class avg_min7.0 cliff11
+  [CUT Reed-class] Georges Niang (GS) — Reed-class avg_min14.9 cliff11
+  [CUT Reed-class] Will Richard (GS) — Reed-class avg_min18.7 cliff7
+  [CUT Reed-class] Gui Santos (GS) — Reed-class avg_min19.6 cliff8
+
+########################################################################
+NHL
+########################################################################
+
+1:00 PM ET Colorado Avalanche @ New York Islanders [post|Final/SO] SETTLED ·  O/U None
+  [RISK-KEEP] COL ML — form W9/10 ML -162 — ONE form ML max
+  [RISK-KEEP] Martin Necas (id 4233586) O1.5 SOG · L7 6/7 [3.0, 5.0, 5.0, 3.0, 2.0, 3.0, 1.0]
+  [RISK-KEEP] Brock Nelson (id 5798) O1.5 SOG · L7 6/7 [2.0, 0.0, 5.0, 3.0, 4.0, 2.0, 5.0]
+  [RISK-KEEP] Artturi Lehkonen (id 3042050) O1.5 SOG · L7 7/7 [2.0, 2.0, 2.0, 3.0, 4.0, 5.0, 2.0]
+  [RISK-KEEP] Cale Makar (id 4233563) O1.5 SOG · L7 7/7 [7.0, 4.0, 2.0, 4.0, 4.0, 3.0, 4.0]
+  [CUT goalie] Ilya Sorokin · avg27.4
+  [CUT goalie] Semyon Varlamov · avg26.7
+  [CUT goalie] Mackenzie Blackwood · avg26.6
+  [CUT goalie] Scott Wedgewood · avg25.3
+
+7:00 PM ET Columbus Blue Jackets @ Tampa Bay Lightning [pre|Mon, December 7th at 7:00 PM EST] · TB -135 O/U 5.5
+  [RISK-KEEP] Zach Werenski (id 3899972) O1.5 SOG · L7 6/7 [1.0, 2.0, 5.0, 3.0, 2.0, 6.0, 4.0]
+  [CUT goalie] Jet Greaves · avg27.3
+  [CUT goalie] Dennis Hildeby · avg25.3
+  [CUT goalie] Cam Talbot · avg27.7
+  [CUT goalie] Andrei Vasilevskiy · avg22.0
+
+7:00 PM ET New Jersey Devils @ New York Rangers [pre|Mon, December 7th at 7:00 PM EST] · NJ -148 O/U 6.5
+  [RISK-KEEP] NJ ML — form W8/10 ML -148 — ONE form ML max
+  [RISK-KEEP] Jack Hughes (id 4565222) O1.5 SOG · L7 6/7 [5.0, 2.0, 4.0, 7.0, 3.0, 5.0, 0.0]
+  [RISK-KEEP] Arseny Gritsyuk (id 4915855) O1.5 SOG · L7 6/7 [4.0, 3.0, 5.0, 3.0, 4.0, 0.0, 4.0]
+  [RISK-KEEP] Pavel Dorofeyev (id 4587588) O1.5 SOG · L7 6/7 [2.0, 4.0, 3.0, 6.0, 3.0, 4.0, 1.0]
+  [RISK-KEEP] Dougie Hamilton (id 2562605) O1.5 SOG · L7 6/7 [4.0, 1.0, 2.0, 2.0, 2.0, 3.0, 4.0]
+  [CUT goalie] Jake Allen · avg26.1
+  [CUT goalie] Connor Hellebuyck · avg22.9
+  [CUT goalie] Igor Shesterkin · avg21.8
+  [CUT goalie] Arvid Soderblom · avg26.6
+  [CUT goalie] Dylan Garand · avg25.7
+  [CUT goalie] Joonas Korpisalo · avg30.9
+
+9:00 PM ET Washington Capitals @ Vancouver Canucks [pre|Mon, December 7th at 9:00 PM EST] · WSH -285 O/U 6.5
+  [RISK-KEEP] VAN +1.5 — away chalk ML -285 — dog PL
+  [RISK-KEEP] Boone Jenner (id 2563054) O1.5 SOG · L7 7/7 [3.0, 3.0, 2.0, 3.0, 2.0, 4.0, 2.0]
+  [RISK-KEEP] Ryan Leonard (id 5149172) O1.5 SOG · L7 7/7 [2.0, 5.0, 2.0, 3.0, 3.0, 5.0, 2.0]
+  [RISK-KEEP] Liam Ohgren (id 5080163) O1.5 SOG · L7 6/7 [2.0, 4.0, 0.0, 5.0, 2.0, 3.0, 3.0]
+  [RISK-KEEP] Cole Hutson (id 5216918) O1.5 SOG · L7 6/7 [1.0, 3.0, 2.0, 2.0, 4.0, 4.0, 3.0]
+  [CUT goalie] Charlie Lindgren · avg22.3
+  [CUT goalie] Logan Thompson · avg22.6
+  [CUT goalie] Thatcher Demko · avg26.0
+  [CUT goalie] Kevin Lankinen · avg26.0
+  [CUT goalie] Leevi Merilainen · avg30.9
+
+########################################################################
+NCAAM (every game · ML / BAN cover)
+########################################################################
+11:00 AM ET SOVA @ WCU [post|Final] · n/a model~0.0
+  [LEAN] SKIP no odds — no posted odds
+6:00 PM ET CTDM @ VMI [pre|Mon, December 7th at 6:00 PM EST] · n/a model~90
+  [LEAN] SKIP no odds — no posted odds
+6:00 PM ET YUNY @ ARMY [pre|Mon, December 7th at 6:00 PM EST] · n/a model~90
+  [LEAN] SKIP no odds — no posted odds
+7:00 PM ET IU @ IOWA [pre|Mon, December 7th at 7:00 PM EST] · IOWA -1.5 model~90
+  [RISK-KEEP] IOWA ML — short IOWA -1.5 · model~90
+7:00 PM ET PENN @ LAF [pre|Mon, December 7th at 7:00 PM EST] · PENN -4.5 model~90
+  [RISK-KEEP] PENN ML — short PENN -4.5 · model~90
+7:00 PM ET ETAM @ LAM [pre|Mon, December 7th at 7:00 PM EST] · LAM -10.5 model~90
+  [RISK-KEEP] LAM ML — model~90% mid/teen — ML not cover
+7:00 PM ET NJIT @ HALL [pre|Mon, December 7th at 7:00 PM EST] · HALL -25.5 model~90
+  [CUT] BAN HALL -25.5 — ≥20.5 cover ban — ML only if played
+  [LEAN] HALL ML — mega chalk ML not spine
+7:00 PM ET HCU @ SELA [pre|Mon, December 7th at 7:00 PM EST] · HCU -1.5 model~54.49999999999999
+  [LEAN] HCU ML — short HCU -1.5 · model~54.49999999999999
+7:00 PM ET NCCU @ VCU [pre|Mon, December 7th at 7:00 PM EST] · VCU -30.5 model~90
+  [CUT] BAN VCU -30.5 — ≥20.5 cover ban — ML only if played
+  [LEAN] VCU ML — mega chalk ML not spine
+7:00 PM ET MERC @ COPP [pre|Mon, December 7th at 7:00 PM EST] · MERC -2.5 model~90
+  [RISK-KEEP] MERC ML — short MERC -2.5 · model~90
+7:00 PM ET WNWL @ CHSO [pre|Mon, December 7th at 7:00 PM EST] · n/a model~90
+  [LEAN] SKIP no odds — no posted odds
+7:00 PM ET FDU @ FOR [pre|Mon, December 7th at 7:00 PM EST] · FOR -17.5 model~90
+  [RISK-KEEP] FOR ML — model~90% mid/teen — ML not cover
+7:00 PM ET AAMU @ MSST [pre|Mon, December 7th at 7:00 PM EST] · MSST -25.5 model~90
+  [CUT] BAN MSST -25.5 — ≥20.5 cover ban — ML only if played
+  [LEAN] MSST ML — mega chalk ML not spine
+7:30 PM ET WLCH @ TNTC [pre|Mon, December 7th at 7:30 PM EST] · n/a model~90
+  [LEAN] SKIP no odds — no posted odds
+7:30 PM ET AMCC @ NOLA [pre|Mon, December 7th at 7:30 PM EST] · AMCC -3.5 model~90
+  [RISK-KEEP] AMCC ML — short AMCC -3.5 · model~90
+7:30 PM ET UIW @ MCN [pre|Mon, December 7th at 7:30 PM EST] · MCN -17.5 model~90
+  [RISK-KEEP] MCN ML — model~90% mid/teen — ML not cover
+7:30 PM ET FGCU @ LMU [pre|Mon, December 7th at 7:30 PM EST] · LMU -7.5 model~90
+  [RISK-KEEP] LMU ML — short LMU -7.5 · model~90
+8:00 PM ET W&M @ MISS [pre|Mon, December 7th at 8:00 PM EST] · MISS -21.5 model~90
+  [CUT] BAN MISS -21.5 — ≥20.5 cover ban — ML only if played
+  [LEAN] MISS ML — mega chalk ML not spine
+9:00 PM ET WCBC @ MTST [pre|Mon, December 7th at 9:00 PM EST] · n/a model~90
+  [LEAN] SKIP no odds — no posted odds
+9:00 PM ET ALST @ OU [pre|Mon, December 7th at 9:00 PM EST] · OU -24.5 model~90
+  [CUT] BAN OU -24.5 — ≥20.5 cover ban — ML only if played
+  [LEAN] OU ML — mega chalk ML not spine
+
+########################################################################
+LIST 2 — BETTER (45)
+########################################################################
+1. [KEEP] Julius Randle (id 3064514) O2.5 AST — BKN vs CHI — OPP CHI pace-proxy 21.8 — L7 7/7 [7.0, 4.0, 3.0, 5.0, 3.0, 4.0, 6.0] miss=[] · season 11/12 (92%) · L7avg MIN35.9 PTS24.4 REB6.1 AST4.6 STL0.9 BLK0 TO3.3
+2. [KEEP] Giannis Antetokounmpo (id 3032977) O8.5 REB — MIA vs IND — OPP IND pace-proxy 48.4 — L7 7/7 [13.0, 9.0, 9.0, 23.0, 14.0, 14.0, 13.0] miss=[] · season 12/12 (100%) · L7avg MIN32.4 PTS27.6 REB13.6 AST4.9 STL1.0 BLK1.1 TO2.7
+3. [KEEP] Josh Giddey (id 4871145) O4.5 AST — CHI vs BKN — OPP BKN pace-proxy 18.3 — L7 7/7 [5.0, 12.0, 7.0, 11.0, 22.0, 7.0, 9.0] miss=[] · season 12/12 (100%) · L7avg MIN29.3 PTS11.0 REB8.3 AST10.4 STL0.4 BLK0.7 TO3.0
+4. [KEEP] Scottie Barnes (id 4433134) O18.5 PTS — TOR vs CHA — OPP CHA pace-proxy 86.2 — L7 7/7 [39.0, 41.0, 34.0, 31.0, 29.0, 20.0, 30.0] miss=[] · season 11/12 (92%) · L7avg MIN36.7 PTS32.0 REB5.4 AST5.3 STL1.0 BLK1.9 TO1.9
+5. [KEEP] Michael Porter Jr. (id 4278104) O9.5 PTS — BKN vs CHI — OPP CHI pace-proxy 99.3 — L7 7/7 [35.0, 24.0, 23.0, 17.0, 12.0, 11.0, 16.0] miss=[] · season 11/12 (92%) · L7avg MIN35.1 PTS19.7 REB6.3 AST3.0 STL1.0 BLK0 TO2.9
+6. [KEEP] Dak Prescott O0.5 PASS TD — DAL · L7 7/7 [1.0, 3.0, 1.0, 2.0, 5.0, 4.0, 2.0]
+7. [KEEP] Brandin Podziemski (id 4709138) O9.5 PTS — GS vs NO — OPP NO pace-proxy 90.2 — L7 7/7 [21.0, 24.0, 16.0, 13.0, 18.0, 15.0, 10.0] miss=[] · season 11/12 (92%) · L7avg MIN33.7 PTS16.7 REB3.4 AST3.6 STL0.7 BLK0.3 TO2.0
+8. [KEEP] Yaxel Lendeborg (id 5175737) O4.5 REB — GS vs NO — OPP NO pace-proxy 45.6 — L7 7/7 [8.0, 8.0, 7.0, 8.0, 8.0, 8.0, 5.0] miss=[] · season 12/12 (100%) · L7avg MIN32.9 PTS16.7 REB7.4 AST3.9 STL1.3 BLK0.7 TO3.0
+9. [KEEP] Jeremiah Fears (id 5144091) O3.5 AST — NO vs GS — OPP GS pace-proxy 28.9 — L7 7/7 [10.0, 6.0, 5.0, 4.0, 11.0, 4.0, 5.0] miss=[] · season 12/12 (100%) · L7avg MIN35.4 PTS17.3 REB4.4 AST6.4 STL2.4 BLK0.3 TO3.3
+10. [KEEP] Giannis Antetokounmpo (id 3032977) O18.5 PTS — MIA vs IND — OPP IND pace-proxy 100.6 — L7 7/7 [29.0, 27.0, 36.0, 22.0, 32.0, 27.0, 20.0] miss=[] · season 12/12 (100%) · L7avg MIN32.4 PTS27.6 REB13.6 AST4.9 STL1.0 BLK1.1 TO2.7
+11. [KEEP] Jaxon Smith-Njigba O49.5 REC YDS — SEA · L7 7/7 [102.0, 134.0, 150.0, 118.0, 51.0, 171.0, 138.0]
+12. [KEEP] George Pickens O39.5 REC YDS — DAL · L7 7/7 [130.0, 73.0, 57.0, 48.0, 145.0, 102.0, 67.0]
+13. [KEEP] Zion Williamson (id 4395628) O14.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 7/7 [18.0, 34.0, 25.0, 25.0, 22.0, 24.0, 16.0] miss=[] · season 11/12 (92%) · L7avg MIN34.0 PTS23.4 REB6.7 AST3.6 STL1.1 BLK0.9 TO2.3
+14. [KEEP] Immanuel Quickley (id 4395724) O4.5 AST — TOR vs CHA — OPP CHA pace-proxy 23.0 — L7 7/7 [9.0, 14.0, 14.0, 6.0, 10.0, 5.0, 7.0] miss=[] · season 10/12 (83%) · L7avg MIN33.9 PTS18.0 REB3.4 AST9.3 STL0.4 BLK0 TO1.9
+15. [KEEP] Julius Randle (id 3064514) O16.5 PTS — BKN vs CHI — OPP CHI pace-proxy 99.3 — L7 7/7 [18.0, 20.0, 28.0, 21.0, 28.0, 29.0, 27.0] miss=[] · season 11/12 (92%) · L7avg MIN35.9 PTS24.4 REB6.1 AST4.6 STL0.9 BLK0 TO3.3
+16. [KEEP] Immanuel Quickley (id 4395724) O12.5 PTS — TOR vs CHA — OPP CHA pace-proxy 86.2 — L7 7/7 [15.0, 18.0, 24.0, 13.0, 18.0, 24.0, 14.0] miss=[] · season 11/12 (92%) · L7avg MIN33.9 PTS18.0 REB3.4 AST9.3 STL0.4 BLK0 TO1.9
+17. [KEEP] Davion Mitchell (id 4278053) O9.5 PTS — MIA vs IND — OPP IND pace-proxy 100.6 — L7 7/7 [16.0, 16.0, 14.0, 12.0, 20.0, 14.0, 24.0] miss=[] · season 12/12 (100%) · L7avg MIN36.7 PTS16.6 REB2.3 AST8.3 STL1.0 BLK0.4 TO3.3
+18. [KEEP] CeeDee Lamb O49.5 REC YDS — DAL · L7 7/7 [70.0, 74.0, 58.0, 195.0, 72.0, 132.0, 134.0]
+19. [KEEP] SEV TT O0.5 · 3:00 PM ET · MCF @ SEV · TT0.5 10/10 GF L5=[1.0, 1.0, 1.0, 3.0, 2.0] zerosL5=0
+20. [KEEP] Immanuel Quickley (id 4395724) O1.5 3PT — TOR vs CHA — OPP CHA pace-proxy 13.5 — L7 7/7 [3.0, 3.0, 4.0, 2.0, 3.0, 4.0, 2.0] miss=[] · season 10/12 (83%) · L7avg MIN33.9 PTS18.0 REB3.4 AST9.3 STL0.4 BLK0 TO1.9
+21. [KEEP] Yaxel Lendeborg (id 5175737) O9.5 PTS — GS vs NO — OPP NO pace-proxy 90.2 — L7 7/7 [22.0, 26.0, 18.0, 15.0, 12.0, 11.0, 13.0] miss=[] · season 11/12 (92%) · L7avg MIN32.9 PTS16.7 REB7.4 AST3.9 STL1.3 BLK0.7 TO3.0
+22. [KEEP] Davion Mitchell (id 4278053) O2.5 AST — MIA vs IND — OPP IND pace-proxy 30.6 — L7 7/7 [12.0, 9.0, 9.0, 9.0, 10.0, 3.0, 6.0] miss=[] · season 12/12 (100%) · L7avg MIN36.7 PTS16.6 REB2.3 AST8.3 STL1.0 BLK0.4 TO3.3
+23. [KEEP] Andrew Nembhard (id 4395712) O2.5 AST — IND vs MIA — OPP MIA pace-proxy 22.6 — L7 7/7 [12.0, 5.0, 9.0, 3.0, 6.0, 8.0, 8.0] miss=[] · season 12/12 (100%) · L7avg MIN31.7 PTS11.6 REB2.3 AST7.3 STL1.1 BLK0.3 TO2.7
+24. [KEEP] Moussa Diabate (id 4433249) O6.5 REB — CHA vs TOR — OPP TOR pace-proxy 46.6 — L7 7/7 [9.0, 7.0, 14.0, 10.0, 15.0, 16.0, 12.0] miss=[] · season 11/12 (92%) · L7avg MIN32.6 PTS11.3 REB11.9 AST2.9 STL1.0 BLK1.0 TO1.9
+25. [KEEP] CeeDee Lamb O4.5 REC — DAL · L7 7/7 [9.0, 5.0, 7.0, 10.0, 7.0, 11.0, 7.0]
+26. [KEEP] Jaxon Smith-Njigba O4.5 REC — SEA · L7 7/7 [5.0, 12.0, 9.0, 6.0, 7.0, 8.0, 7.0]
+27. [KEEP] Giannis Antetokounmpo (id 3032977) O2.5 AST — MIA vs IND — OPP IND pace-proxy 30.6 — L7 7/7 [3.0, 5.0, 4.0, 3.0, 4.0, 9.0, 6.0] miss=[] · season 11/12 (92%) · L7avg MIN32.4 PTS27.6 REB13.6 AST4.9 STL1.0 BLK1.1 TO2.7
+28. [KEEP] Jakob Poeltl (id 3134908) O6.5 REB — TOR vs CHA — OPP CHA pace-proxy 35.8 — L7 7/7 [10.0, 8.0, 7.0, 9.0, 10.0, 9.0, 9.0] miss=[] · season 9/12 (75%) · L7avg MIN29.9 PTS11.9 REB8.9 AST3.3 STL1.3 BLK1.1 TO2.1
+29. [KEEP] Pascal Siakam (id 3149673) O9.5 PTS — IND vs MIA — OPP MIA pace-proxy 107.2 — L7 7/7 [24.0, 38.0, 14.0, 11.0, 20.0, 25.0, 21.0] miss=[] · season 12/12 (100%) · L7avg MIN31.3 PTS21.9 REB5.4 AST2.9 STL0.6 BLK0.1 TO1.4
+30. [KEEP] Javonte Williams O39.5 RUSH YDS — DAL · L7 7/7 [41.0, 155.0, 56.0, 101.0, 63.0, 67.0, 101.0]
+31. [KEEP] Javonte Williams O9.5 RUSH ATT — DAL · L7 7/7 [11.0, 25.0, 24.0, 20.0, 16.0, 18.0, 29.0]
+32. [RISK-KEEP] MCN ML · 7:30 PM ET · UIW @ MCN · model~90% mid/teen — ML not cover
+33. [RISK-KEEP] IND ML · 7:00 PM ET · MIA @ IND · short IND -2.5 — ML
+34. [RISK-KEEP] IOWA ML · 7:00 PM ET · IU @ IOWA · short IOWA -1.5 · model~90
+35. [RISK-KEEP] LMU ML · 7:30 PM ET · FGCU @ LMU · short LMU -7.5 · model~90
+36. [RISK-KEEP] CHI ML · 8:00 PM ET · BKN @ CHI · short CHI -2.5 — ML
+37. [RISK-KEEP] PENN ML · 7:00 PM ET · PENN @ LAF · short PENN -4.5 · model~90
+38. [RISK-KEEP] MERC ML · 7:00 PM ET · MERC @ COPP · short MERC -2.5 · model~90
+39. [RISK-KEEP] AMCC ML · 7:30 PM ET · AMCC @ NOLA · short AMCC -3.5 · model~90
+40. [RISK-KEEP] LAM ML · 7:00 PM ET · ETAM @ LAM · model~90% mid/teen — ML not cover
+41. [RISK-KEEP] NJ ML · 7:00 PM ET · NJ @ NYR · form W8/10 ML -148 — ONE form ML max
+42. [RISK-KEEP] FOR ML · 7:00 PM ET · FDU @ FOR · model~90% mid/teen — ML not cover
+43. [RISK-KEEP] VAN +1.5 · 9:00 PM ET · WSH @ VAN · away chalk ML -285 — dog PL
+44. [RISK-KEEP] GS ML · 8:00 PM ET · GS @ NO · short GS -3.5 — ML
+45. [RISK-KEEP] SEA ML · 8:15 PM ET · DAL @ SEA · short number · ATS 5/10 · prefer ML
+
+########################################################################
+LIST 1 — DIFFICULT (61)
+########################################################################
+1. [RISK-KEEP] Aaron Nesmith (id 4396909) O0.5 STL — IND vs MIA — OPP MIA pace-proxy 5.2 — L7 6/7 [1.0, 2.0, 1.0, 2.0, 1.0, 0.0, 1.0] miss=[0.0] · season 7/12 (58%) · L7avg MIN30.7 PTS8.6 REB4.9 AST2.9 STL1.1 BLK0.6 TO1.6
+2. [RISK-KEEP] Kelly Oubre Jr. (id 3133603) O12.5 PTS — IND vs MIA — OPP MIA pace-proxy 107.2 — L7 6/7 [14.0, 17.0, 19.0, 8.0, 20.0, 15.0, 17.0] miss=[8.0] · season 11/12 (92%) · L7avg MIN26.7 PTS15.7 REB4.1 AST0.9 STL1.3 BLK1.0 TO0.6
+3. [RISK-KEEP] Trey Murphy III (id 4397688) O0.5 STL — NO vs GS — OPP GS pace-proxy 7.5 — L7 7/7 [1.0, 1.0, 6.0, 2.0, 2.0, 1.0, 2.0] miss=[] · season 11/12 (92%) · L7avg MIN33.1 PTS19.7 REB5.3 AST2.4 STL2.1 BLK0.3 TO1.7
+4. [RISK-KEEP] Grayson Allen (id 3135045) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 6/7 [10.0, 11.0, 16.0, 12.0, 14.0, 27.0, 0.0] miss=[0.0] · season 9/12 (75%) · L7avg MIN27.7 PTS12.9 REB4.0 AST3.9 STL0.9 BLK0 TO2.1
+5. [RISK-KEEP] Zach Werenski (id 3899972) O1.5 SOG · 7:00 PM ET · CBJ @ TB · L7 6/7 [1.0, 2.0, 5.0, 3.0, 2.0, 6.0, 4.0]
+6. [RISK-KEEP] Matas Buzelis (id 4711294) O14.5 PTS — CHI vs BKN — OPP BKN pace-proxy 73.6 — L7 6/7 [16.0, 26.0, 22.0, 24.0, 15.0, 21.0, 9.0] miss=[9.0] · season 9/12 (75%) · L7avg MIN31.6 PTS19.0 REB5.3 AST1.4 STL0.3 BLK0.9 TO1.0
+7. [RISK-KEEP] Bam Adebayo (id 4066261) O6.5 REB — MIA vs IND — OPP IND pace-proxy 48.4 — L7 6/7 [13.0, 10.0, 9.0, 7.0, 11.0, 15.0, 4.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN35.4 PTS20.3 REB9.9 AST4.9 STL1.3 BLK0.6 TO1.6
+8. [RISK-KEEP] Zion Williamson (id 4395628) O0.5 STL — NO vs GS — OPP GS pace-proxy 7.5 — L7 6/7 [1.0, 1.0, 1.0, 1.0, 2.0, 0.0, 2.0] miss=[0.0] · season 8/12 (67%) · L7avg MIN34.0 PTS23.4 REB6.7 AST3.6 STL1.1 BLK0.9 TO2.3
+9. [RISK-KEEP] Ryan Leonard (id 5149172) O1.5 SOG · 9:00 PM ET · WSH @ VAN · L7 7/7 [2.0, 5.0, 2.0, 3.0, 3.0, 5.0, 2.0]
+10. [RISK-KEEP] Matas Buzelis (id 4711294) O4.5 REB — CHI vs BKN — OPP BKN pace-proxy 24.5 — L7 6/7 [4.0, 5.0, 7.0, 5.0, 6.0, 5.0, 5.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN31.6 PTS19.0 REB5.3 AST1.4 STL0.3 BLK0.9 TO1.0
+11. [RISK-KEEP] Jeremiah Fears (id 5144091) O9.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 6/7 [20.0, 21.0, 11.0, 11.0, 7.0, 29.0, 22.0] miss=[7.0] · season 11/12 (92%) · L7avg MIN35.4 PTS17.3 REB4.4 AST6.4 STL2.4 BLK0.3 TO3.3
+12. [RISK-KEEP] Dennis Schroder (id 3032979) O3.5 AST — CHA vs TOR — OPP TOR pace-proxy 18.7 — L7 6/7 [4.0, 1.0, 7.0, 8.0, 5.0, 5.0, 5.0] miss=[1.0] · season 7/9 (78%) · L7avg MIN30.7 PTS9.9 REB3.4 AST5.0 STL1.0 BLK0 TO3.1
+13. [RISK-KEEP] Coby White (id 4395651) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 7/7 [25.0, 32.0, 37.0, 11.0, 21.0, 11.0, 19.0] miss=[] · season 10/12 (83%) · L7avg MIN28.1 PTS22.3 REB3.3 AST4.4 STL1.3 BLK0.6 TO2.1
+14. [RISK-KEEP] Grayson Allen (id 3135045) O1.5 3PT — CHA vs TOR — OPP TOR pace-proxy 12.4 — L7 6/7 [2.0, 3.0, 2.0, 2.0, 4.0, 6.0, 0.0] miss=[0.0] · season 10/12 (83%) · L7avg MIN27.7 PTS12.9 REB4.0 AST3.9 STL0.9 BLK0 TO2.1
+15. [RISK-KEEP] Ryan Flournoy O29.5 REC YDS — DAL · L7 6/7 [90.0, 40.0, 70.0, 38.0, 53.0, 71.0, 11.0]
+16. [RISK-KEEP] Michael Porter Jr. (id 4278104) O1.5 3PT — BKN vs CHI — OPP CHI pace-proxy 9.4 — L7 6/7 [6.0, 6.0, 4.0, 3.0, 2.0, 0.0, 3.0] miss=[0.0] · season 10/12 (83%) · L7avg MIN35.1 PTS19.7 REB6.3 AST3.0 STL1.0 BLK0 TO2.9
+17. [RISK-KEEP] Arseny Gritsyuk (id 4915855) O1.5 SOG · 7:00 PM ET · NJ @ NYR · L7 6/7 [4.0, 3.0, 5.0, 3.0, 4.0, 0.0, 4.0]
+18. [RISK-KEEP] Trey Murphy III (id 4397688) O9.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 6/7 [21.0, 30.0, 25.0, 9.0, 17.0, 26.0, 10.0] miss=[9.0] · season 10/12 (83%) · L7avg MIN33.1 PTS19.7 REB5.3 AST2.4 STL2.1 BLK0.3 TO1.7
+19. [RISK-KEEP] Pavel Dorofeyev (id 4587588) O1.5 SOG · 7:00 PM ET · NJ @ NYR · L7 6/7 [2.0, 4.0, 3.0, 6.0, 3.0, 4.0, 1.0]
+20. [RISK-KEEP] De'Anthony Melton (id 4066436) O2.5 AST — GS vs NO — OPP NO pace-proxy 20.1 — L7 6/7 [3.0, 9.0, 3.0, 7.0, 7.0, 5.0, 2.0] miss=[2.0] · season 9/12 (75%) · L7avg MIN25.6 PTS9.7 REB3.4 AST5.1 STL2.0 BLK0.7 TO2.7
+21. [RISK-KEEP] Boone Jenner (id 2563054) O1.5 SOG · 9:00 PM ET · WSH @ VAN · L7 7/7 [3.0, 3.0, 2.0, 3.0, 2.0, 4.0, 2.0]
+22. [RISK-KEEP] Jalen Green (id 4437244) O9.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 6/7 [13.0, 15.0, 5.0, 16.0, 25.0, 14.0, 18.0] miss=[5.0] · season 9/12 (75%) · L7avg MIN28.6 PTS15.1 REB4.0 AST3.1 STL0.9 BLK0.3 TO1.7
+23. [RISK-KEEP] Liam Ohgren (id 5080163) O1.5 SOG · 9:00 PM ET · WSH @ VAN · L7 6/7 [2.0, 4.0, 0.0, 5.0, 2.0, 3.0, 3.0]
+24. [RISK-KEEP] Brandon Miller (id 4433287) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 6/7 [12.0, 24.0, 4.0, 35.0, 20.0, 19.0, 28.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN33.4 PTS20.3 REB3.3 AST3.6 STL0.7 BLK0.7 TO3.3
+25. [RISK-KEEP] Herbert Jones (id 4277813) O0.5 STL — NO vs GS — OPP GS pace-proxy 7.5 — L7 6/7 [2.0, 1.0, 3.0, 3.0, 1.0, 0.0, 3.0] miss=[0.0] · season 8/12 (67%) · L7avg MIN28.7 PTS7.0 REB3.3 AST2.9 STL1.9 BLK0.1 TO1.4
+26. [RISK-KEEP] Jalen Smith (id 4397189) O9.5 PTS — CHI vs BKN — OPP BKN pace-proxy 73.6 — L7 6/7 [13.0, 26.0, 9.0, 11.0, 26.0, 14.0, 17.0] miss=[9.0] · season 10/12 (83%) · L7avg MIN27.9 PTS16.6 REB7.1 AST3.1 STL0.9 BLK0.9 TO2.0
+27. [RISK-KEEP] Ivica Zubac (id 4017837) O4.5 REB — IND vs MIA — OPP MIA pace-proxy 42.2 — L7 6/7 [4.0, 11.0, 16.0, 16.0, 15.0, 14.0, 10.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN27.3 PTS11.6 REB12.3 AST1.9 STL0.1 BLK0.4 TO2.0
+28. [RISK-KEEP] Jack Hughes (id 4565222) O1.5 SOG · 7:00 PM ET · NJ @ NYR · L7 6/7 [5.0, 2.0, 4.0, 7.0, 3.0, 5.0, 0.0]
+29. [RISK-KEEP] Klay Thompson (id 6475) O1.5 3PT — MIA vs IND — OPP IND pace-proxy 9.4 — L7 6/7 [3.0, 7.0, 3.0, 2.0, 1.0, 3.0, 4.0] miss=[1.0] · season 11/12 (92%) · L7avg MIN26.4 PTS13.9 REB2.7 AST2.3 STL0.7 BLK0.6 TO0.7
+30. [RISK-KEEP] Buddy Hield (id 2990984) O1.5 3PT — CHI vs BKN — OPP BKN pace-proxy 12.6 — L7 7/7 [5.0, 2.0, 5.0, 3.0, 4.0, 7.0, 4.0] miss=[] · season 11/12 (92%) · L7avg MIN28.0 PTS16.6 REB5.0 AST2.7 STL0.9 BLK0.1 TO1.4
+31. [RISK-KEEP] Zion Williamson (id 4395628) O4.5 REB — NO vs GS — OPP GS pace-proxy 45.6 — L7 6/7 [5.0, 12.0, 7.0, 4.0, 6.0, 7.0, 6.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN34.0 PTS23.4 REB6.7 AST3.6 STL1.1 BLK0.9 TO2.3
+32. [RISK-KEEP] Sam Darnold O0.5 PASS TD — SEA · L7 5/6 [2.0, 1.0, 0.0, 1.0, 2.0, 2.0]
+33. [RISK-KEEP] Brandon Miller (id 4433287) O2.5 AST — CHA vs TOR — OPP TOR pace-proxy 18.7 — L7 6/7 [3.0, 6.0, 3.0, 1.0, 5.0, 3.0, 4.0] miss=[1.0] · season 9/12 (75%) · L7avg MIN33.4 PTS20.3 REB3.3 AST3.6 STL0.7 BLK0.7 TO3.3
+34. [RISK-KEEP] Dak Prescott O199.5 PASS YDS — DAL · L7 6/7 [258.0, 212.0, 195.0, 335.0, 343.0, 325.0, 291.0]
+35. [RISK-KEEP] Naz Reid (id 4396971) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 6/7 [9.0, 16.0, 27.0, 18.0, 24.0, 12.0, 23.0] miss=[9.0] · season 11/12 (92%) · L7avg MIN36.1 PTS18.4 REB7.4 AST2.7 STL1.0 BLK0.7 TO2.3
+36. [RISK-KEEP] Scottie Barnes (id 4433134) O3.5 AST — TOR vs CHA — OPP CHA pace-proxy 23.0 — L7 6/7 [9.0, 4.0, 5.0, 8.0, 5.0, 2.0, 4.0] miss=[2.0] · season 11/12 (92%) · L7avg MIN36.7 PTS32.0 REB5.4 AST5.3 STL1.0 BLK1.9 TO1.9
+37. [RISK-KEEP] Dougie Hamilton (id 2562605) O1.5 SOG · 7:00 PM ET · NJ @ NYR · L7 6/7 [4.0, 1.0, 2.0, 2.0, 2.0, 3.0, 4.0]
+38. [RISK-KEEP] Andrew Nembhard (id 4395712) O0.5 STL — IND vs MIA — OPP MIA pace-proxy 5.2 — L7 6/7 [1.0, 1.0, 2.0, 1.0, 2.0, 0.0, 1.0] miss=[0.0] · season 7/12 (58%) · L7avg MIN31.7 PTS11.6 REB2.3 AST7.3 STL1.1 BLK0.3 TO2.7
+39. [RISK-KEEP] Bam Adebayo (id 4066261) O0.5 STL — MIA vs IND — OPP IND pace-proxy 4.7 — L7 6/7 [1.0, 0.0, 2.0, 1.0, 1.0, 2.0, 2.0] miss=[0.0] · season 10/12 (83%) · L7avg MIN35.4 PTS20.3 REB9.9 AST4.9 STL1.3 BLK0.6 TO1.6
+40. [RISK-KEEP] Bam Adebayo (id 4066261) O16.5 PTS — MIA vs IND — OPP IND pace-proxy 100.6 — L7 6/7 [23.0, 8.0, 19.0, 25.0, 17.0, 24.0, 26.0] miss=[8.0] · season 9/12 (75%) · L7avg MIN35.4 PTS20.3 REB9.9 AST4.9 STL1.3 BLK0.6 TO1.6
+41. [RISK-KEEP] George Pickens O3.5 REC — DAL · L7 6/7 [9.0, 6.0, 4.0, 2.0, 11.0, 7.0, 5.0]
+42. [RISK-KEEP] Jalen Smith (id 4397189) O2.5 AST — CHI vs BKN — OPP BKN pace-proxy 18.3 — L7 6/7 [4.0, 4.0, 3.0, 4.0, 1.0, 3.0, 3.0] miss=[1.0] · season 9/12 (75%) · L7avg MIN27.9 PTS16.6 REB7.1 AST3.1 STL0.9 BLK0.9 TO2.0
+43. [RISK-KEEP] Cole Hutson (id 5216918) O1.5 SOG · 9:00 PM ET · WSH @ VAN · L7 6/7 [1.0, 3.0, 2.0, 2.0, 4.0, 4.0, 3.0]
+44. [LEAN] FIO TT O0.5 · 2:45 PM ET · CAG @ FIO · TT0.5 8/10 GF L5=[1.0, 4.0, 1.0, 0.0, 0.0] zerosL5=2
+45. [LEAN] HALL ML · 7:00 PM ET · NJIT @ HALL · mega chalk ML not spine
+46. [CUT] BAN MISS -21.5 · 8:00 PM ET · W&M @ MISS · ≥20.5 cover ban — ML only if played
+47. [LEAN] SKIP no odds · 6:00 PM ET · YUNY @ ARMY · no posted odds
+48. [CUT] BAN MSST -25.5 · 7:00 PM ET · AAMU @ MSST · ≥20.5 cover ban — ML only if played
+49. [LEAN] MSST ML · 7:00 PM ET · AAMU @ MSST · mega chalk ML not spine
+50. [CUT] BAN OU -24.5 · 9:00 PM ET · ALST @ OU · ≥20.5 cover ban — ML only if played
+51. [LEAN] SKIP no odds · 9:00 PM ET · WCBC @ MTST · no posted odds
+52. [LEAN] OU ML · 9:00 PM ET · ALST @ OU · mega chalk ML not spine
+53. [CUT] BAN HALL -25.5 · 7:00 PM ET · NJIT @ HALL · ≥20.5 cover ban — ML only if played
+54. [LEAN] TOR ML · 7:30 PM ET · CHA @ TOR · TOR -6.5 mid — ML lean
+55. [LEAN] SKIP no odds · 7:00 PM ET · WNWL @ CHSO · no posted odds
+56. [LEAN] HCU ML · 7:00 PM ET · HCU @ SELA · short HCU -1.5 · model~54.49999999999999
+57. [LEAN] MISS ML · 8:00 PM ET · W&M @ MISS · mega chalk ML not spine
+58. [LEAN] VCU ML · 7:00 PM ET · NCCU @ VCU · mega chalk ML not spine
+59. [CUT] BAN VCU -30.5 · 7:00 PM ET · NCCU @ VCU · ≥20.5 cover ban — ML only if played
+60. [LEAN] SKIP no odds · 7:30 PM ET · WLCH @ TNTC · no posted odds
+61. [LEAN] SKIP no odds · 6:00 PM ET · CTDM @ VMI · no posted odds
+
+########################################################################
+BANGERS (HUNT/BANG size — not PRIMARY)
+########################################################################
+1. [RISK-KEEP] Aaron Nesmith (id 4396909) O0.5 STL — IND vs MIA — OPP MIA pace-proxy 5.2 — L7 6/7 [1.0, 2.0, 1.0, 2.0, 1.0, 0.0, 1.0] miss=[0.0] · season 7/12 (58%) · L7avg MIN30.7 PTS8.6 REB4.9 AST2.9 STL1.1 BLK0.6 TO1.6
+2. [RISK-KEEP] Kelly Oubre Jr. (id 3133603) O12.5 PTS — IND vs MIA — OPP MIA pace-proxy 107.2 — L7 6/7 [14.0, 17.0, 19.0, 8.0, 20.0, 15.0, 17.0] miss=[8.0] · season 11/12 (92%) · L7avg MIN26.7 PTS15.7 REB4.1 AST0.9 STL1.3 BLK1.0 TO0.6
+3. [RISK-KEEP] Trey Murphy III (id 4397688) O0.5 STL — NO vs GS — OPP GS pace-proxy 7.5 — L7 7/7 [1.0, 1.0, 6.0, 2.0, 2.0, 1.0, 2.0] miss=[] · season 11/12 (92%) · L7avg MIN33.1 PTS19.7 REB5.3 AST2.4 STL2.1 BLK0.3 TO1.7
+4. [RISK-KEEP] Grayson Allen (id 3135045) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 6/7 [10.0, 11.0, 16.0, 12.0, 14.0, 27.0, 0.0] miss=[0.0] · season 9/12 (75%) · L7avg MIN27.7 PTS12.9 REB4.0 AST3.9 STL0.9 BLK0 TO2.1
+5. [RISK-KEEP] Zach Werenski (id 3899972) O1.5 SOG · 7:00 PM ET · CBJ @ TB · L7 6/7 [1.0, 2.0, 5.0, 3.0, 2.0, 6.0, 4.0]
+6. [RISK-KEEP] Matas Buzelis (id 4711294) O14.5 PTS — CHI vs BKN — OPP BKN pace-proxy 73.6 — L7 6/7 [16.0, 26.0, 22.0, 24.0, 15.0, 21.0, 9.0] miss=[9.0] · season 9/12 (75%) · L7avg MIN31.6 PTS19.0 REB5.3 AST1.4 STL0.3 BLK0.9 TO1.0
+7. [RISK-KEEP] Bam Adebayo (id 4066261) O6.5 REB — MIA vs IND — OPP IND pace-proxy 48.4 — L7 6/7 [13.0, 10.0, 9.0, 7.0, 11.0, 15.0, 4.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN35.4 PTS20.3 REB9.9 AST4.9 STL1.3 BLK0.6 TO1.6
+8. [RISK-KEEP] Zion Williamson (id 4395628) O0.5 STL — NO vs GS — OPP GS pace-proxy 7.5 — L7 6/7 [1.0, 1.0, 1.0, 1.0, 2.0, 0.0, 2.0] miss=[0.0] · season 8/12 (67%) · L7avg MIN34.0 PTS23.4 REB6.7 AST3.6 STL1.1 BLK0.9 TO2.3
+9. [RISK-KEEP] Ryan Leonard (id 5149172) O1.5 SOG · 9:00 PM ET · WSH @ VAN · L7 7/7 [2.0, 5.0, 2.0, 3.0, 3.0, 5.0, 2.0]
+10. [RISK-KEEP] Matas Buzelis (id 4711294) O4.5 REB — CHI vs BKN — OPP BKN pace-proxy 24.5 — L7 6/7 [4.0, 5.0, 7.0, 5.0, 6.0, 5.0, 5.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN31.6 PTS19.0 REB5.3 AST1.4 STL0.3 BLK0.9 TO1.0
+11. [RISK-KEEP] Jeremiah Fears (id 5144091) O9.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 6/7 [20.0, 21.0, 11.0, 11.0, 7.0, 29.0, 22.0] miss=[7.0] · season 11/12 (92%) · L7avg MIN35.4 PTS17.3 REB4.4 AST6.4 STL2.4 BLK0.3 TO3.3
+12. [RISK-KEEP] Dennis Schroder (id 3032979) O3.5 AST — CHA vs TOR — OPP TOR pace-proxy 18.7 — L7 6/7 [4.0, 1.0, 7.0, 8.0, 5.0, 5.0, 5.0] miss=[1.0] · season 7/9 (78%) · L7avg MIN30.7 PTS9.9 REB3.4 AST5.0 STL1.0 BLK0 TO3.1
+13. [RISK-KEEP] Coby White (id 4395651) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 7/7 [25.0, 32.0, 37.0, 11.0, 21.0, 11.0, 19.0] miss=[] · season 10/12 (83%) · L7avg MIN28.1 PTS22.3 REB3.3 AST4.4 STL1.3 BLK0.6 TO2.1
+14. [RISK-KEEP] Grayson Allen (id 3135045) O1.5 3PT — CHA vs TOR — OPP TOR pace-proxy 12.4 — L7 6/7 [2.0, 3.0, 2.0, 2.0, 4.0, 6.0, 0.0] miss=[0.0] · season 10/12 (83%) · L7avg MIN27.7 PTS12.9 REB4.0 AST3.9 STL0.9 BLK0 TO2.1
+15. [RISK-KEEP] Ryan Flournoy O29.5 REC YDS — DAL · L7 6/7 [90.0, 40.0, 70.0, 38.0, 53.0, 71.0, 11.0]
+16. [RISK-KEEP] Michael Porter Jr. (id 4278104) O1.5 3PT — BKN vs CHI — OPP CHI pace-proxy 9.4 — L7 6/7 [6.0, 6.0, 4.0, 3.0, 2.0, 0.0, 3.0] miss=[0.0] · season 10/12 (83%) · L7avg MIN35.1 PTS19.7 REB6.3 AST3.0 STL1.0 BLK0 TO2.9
+17. [RISK-KEEP] Arseny Gritsyuk (id 4915855) O1.5 SOG · 7:00 PM ET · NJ @ NYR · L7 6/7 [4.0, 3.0, 5.0, 3.0, 4.0, 0.0, 4.0]
+18. [RISK-KEEP] Trey Murphy III (id 4397688) O9.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 6/7 [21.0, 30.0, 25.0, 9.0, 17.0, 26.0, 10.0] miss=[9.0] · season 10/12 (83%) · L7avg MIN33.1 PTS19.7 REB5.3 AST2.4 STL2.1 BLK0.3 TO1.7
+19. [RISK-KEEP] Pavel Dorofeyev (id 4587588) O1.5 SOG · 7:00 PM ET · NJ @ NYR · L7 6/7 [2.0, 4.0, 3.0, 6.0, 3.0, 4.0, 1.0]
+20. [RISK-KEEP] De'Anthony Melton (id 4066436) O2.5 AST — GS vs NO — OPP NO pace-proxy 20.1 — L7 6/7 [3.0, 9.0, 3.0, 7.0, 7.0, 5.0, 2.0] miss=[2.0] · season 9/12 (75%) · L7avg MIN25.6 PTS9.7 REB3.4 AST5.1 STL2.0 BLK0.7 TO2.7
+21. [RISK-KEEP] Boone Jenner (id 2563054) O1.5 SOG · 9:00 PM ET · WSH @ VAN · L7 7/7 [3.0, 3.0, 2.0, 3.0, 2.0, 4.0, 2.0]
+22. [RISK-KEEP] Jalen Green (id 4437244) O9.5 PTS — NO vs GS — OPP GS pace-proxy 113.9 — L7 6/7 [13.0, 15.0, 5.0, 16.0, 25.0, 14.0, 18.0] miss=[5.0] · season 9/12 (75%) · L7avg MIN28.6 PTS15.1 REB4.0 AST3.1 STL0.9 BLK0.3 TO1.7
+23. [RISK-KEEP] Liam Ohgren (id 5080163) O1.5 SOG · 9:00 PM ET · WSH @ VAN · L7 6/7 [2.0, 4.0, 0.0, 5.0, 2.0, 3.0, 3.0]
+24. [RISK-KEEP] Brandon Miller (id 4433287) O9.5 PTS — CHA vs TOR — OPP TOR pace-proxy 120.5 — L7 6/7 [12.0, 24.0, 4.0, 35.0, 20.0, 19.0, 28.0] miss=[4.0] · season 9/12 (75%) · L7avg MIN33.4 PTS20.3 REB3.3 AST3.6 STL0.7 BLK0.7 TO3.3

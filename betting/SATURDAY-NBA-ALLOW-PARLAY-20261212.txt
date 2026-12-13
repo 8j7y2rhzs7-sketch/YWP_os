@@ -1,0 +1,61 @@
+NBA ALLOW PARLAYS — no Trae REB · no Giannis REB (not on book) — 20261212 · max 3
+
+CUT from prior cards: Trae U5.5 REB · Giannis O6.5 REB
+
+POSTED / FLOOR SWAPS THAT FIT ALLOW BOARD:
+  Allen O9.5 PTS (or Naz Reid O17.5 / Coby White O20.5) · CHA vs WSH
+  Diabate O6.5 REB · CHA glass (not with Allen same ticket)
+  Podziemski O15.5 PTS · vs CLE PTS 121 SOFT
+  Curry O24.5 PTS · vs CLE soft (main — not with U233.5)
+  da Silva O10.5 PTS · ORL@PHI
+  KAT O4.5 REB floor OR Bridges O12.5 PTS · NY@MIA
+  Jaden McDaniels O5.5 REB · vs PHX REB 44.8 SOFT
+  UNDER 233.5 / 228.5 / 236.5 · MIA ML
+
+========== PLAY ==========
+
+CASH3 A — BEST (total + 2 scorers, diff games)
+  1. UNDER 228.5 ATL@POR        ← ATL PTS 104.7 STINGY
+  2. Grayson Allen O9.5 PTS     ← CHA scoring
+  3. Podziemski O15.5 PTS       ← vs CLE 121 SOFT
+
+CASH3 B — under spine + score + ML
+  1. UNDER 233.5 GS@CLE
+  2. Allen O9.5 PTS
+  3. MIA ML
+
+CASH3 C — under + glass + under
+  1. UNDER 233.5 GS@CLE
+  2. Diabate O6.5 REB           ← not with Allen
+  3. UNDER 228.5 ATL@POR
+
+CASH3 D — soft REB + score + under
+  1. McDaniels O5.5 REB         ← vs PHX REB 44.8 SOFT
+  2. Allen O9.5 PTS
+  3. UNDER 228.5 ATL@POR
+
+CASH3 E — juice scorers
+  1. Naz Reid O17.5 PTS · CHA@WSH
+  2. Podz O15.5 PTS · GS@CLE
+  3. UNDER 228.5 ATL@POR
+
+SWAP BOARD if Allen O9.5 not up: Naz O17.5 or Coby O20.5 or da Silva O10.5
+
+BAN still:
+  U233.5 + Curry/Podz same ticket
+  Allen + Diabate same ticket
+  AD O REB into CHA STINGY 39.4
+  Trae REB / Giannis REB (not offered)
+
+=== USER SLIP WEED — 5 picks ~11:11 AM ET ===
+1. Allen O9.5 PTS — KEEP
+2. GS@CLE U234.5 — KEEP (easier than our 233.5)
+3. Podz O11.5 PTS — KEEP alone (L7 clears; vs CLE soft) but SAME GAME as #2 → BAN together
+4. MIA ML — KEEP
+5. ATL@POR U228.5 — KEEP
+
+SLIP: CUT (5 legs + same-game GS under+Podz)
+
+CASH3 BEST: Allen O9.5 · MIA ML · U228.5 ATL@POR
+ALT3:      Allen O9.5 · U234.5 GS@CLE · MIA ML   (DROP Podz)
+ALT3b:     Allen O9.5 · Podz O11.5 · U228.5      (DROP GS under + MIA)

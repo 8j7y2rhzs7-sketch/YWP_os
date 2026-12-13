@@ -5,12 +5,13 @@ Chat memory does not enforce process. Use these prompts + the repo skill/rule/ga
 ## Daily run (default — agent should not need this prompt)
 ```
 Run /betting-run end-to-end for today.
-Order: require_gate → full sheets → scratch → BANGERS → SAFE → by-game → MATCHUP WEED (List1 difficult / List2 better, FULL DETAIL IN CHAT) → weed last.
+Order: require_gate → DAILY-CONSTRUCTION law (WHAT-WE-NEED + PLACE-SYSTEM) → full sheets → scratch → BANGERS → SAFE → by-game → MATCHUP WEED (List1 difficult / List2 better, FULL DETAIL IN CHAT) → PLACE card (A/B/C/D/E taps) → weed last.
+Construction is WHAT-WE-NEED / DAILY-CONSTRUCTION only — unless I request otherwise or newer locked data supersedes.
 Reply only after GATE_TODAY.json = PASS.
 Show athlete id + full MIN/PTS/REB/AST/STL/BLK for every boarded player.
 Every pick line includes opponent + what that D allows.
-Paste full lists in chat — no file links, no truncated boards.
-No SAFE-only card. Nothing extra unless asked.
+Paste full lists + PLACE taps in chat — no file links, no truncated boards.
+PRIMARY = floors only · max 3 on A/B/C · no SAFE-only card.
 Done only if completion block is all PASS/yes.
 ```
 

@@ -12,6 +12,10 @@ A line is spine-KEEP only if **both**:
 
 If L7 is 7/7 but season ≤70% → **TRAP** → shave until season ≥75%, or CUT.
 
+## Current-season dated form (LOCKED 2026-12-10)
+
+L5/L7/L10 must come from the **active ESPN season** (`espn_season_year()`, Dec 2026 → 2027) with rows **date-sorted** oldest→newest. Prior-season April tails and unsorted `rows[:12]` category slices are invalid — same class of error as preseason mix.
+
 ## Minutes master variable
 
 League avg correlations (MIN → stat):

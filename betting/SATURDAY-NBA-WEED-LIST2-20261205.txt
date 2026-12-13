@@ -1,0 +1,39 @@
+NBA LIST2 WEED — 8 KEEPs — 2026-12-05 ~5:56 PM ET
+
+Opp allow L10 (boxscore): AST~25 / REB~44 league-ish
+  DET: PTS 103.1 · REB 47.5 SOFT · AST 24.7 mid
+  BOS: PTS 102.8 · REB 43.7 · AST 24.3 mid
+  POR: PTS 107.0 · REB 44.0 · AST 22.1 STINGY
+  MEM: PTS 106.3 · REB 41.1 STINGY · AST 23.6 mid
+
+1. BOS ML (-205) 7:30 — KEEP
+   Cade/Duren/Prince OUT. Prefer ML not -5.5.
+
+2. Tatum O5.5 REB — KEEP
+   L7 7/7 [11,7,7,9,6,10,8] season 11/12. DET REB allow 47.5 soft.
+
+3. Tatum O2.5 AST — RISK-KEEP (corr)
+   L7 7/7 clears but soft floor. Stacking with REB = FLAG not auto-cut.
+   Prefer REB as the Tatum spine; AST only if book needs a 3rd.
+
+4. Ty Jerome O2.5 AST — CUT spine / LEAN
+   Clears L7 but POR AST allow 22.1 stingy + soft 2.5 line.
+   Worse than Cam Spencer O3.5 on same D.
+
+5. Ja Morant O2.5 AST — RISK-KEEP (thin)
+   L7 7/7 but season n=7 only. Soft 2.5. MEM AST allow 23.6 mid.
+
+6. Clingan O7.5 REB — RISK-KEEP (matchup)
+   L7 7/7 floor 8 · season 12/12. MEM REB allow 41.1 stingy.
+   Glass identity — do not auto-CUT; demote from auto-SAFE.
+
+7. Ausar O2.5 AST — KEEP
+   L7 7/7. Cade OUT → handle up. BOS AST allow 24.3 mid. Soft line OK as floor.
+
+8. Cam Spencer O3.5 AST — RISK-KEEP (matchup)
+   L7 7/7 better line than Jerome. Still POR AST stingy 22.1.
+
+CLEANED CASH3: BOS ML · Tatum O5.5 REB · Ausar O2.5 AST
+ALT CASH3:     BOS ML · Tatum O5.5 REB · Clingan O7.5 REB
+LATE2:         Clingan O7.5 REB · Cam Spencer O3.5 AST (max one MEM AST)
+OFF:           Jerome O2.5 · stacking Jerome+Spencer · BOS -5.5 as must · Ja as spine

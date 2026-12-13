@@ -1,0 +1,89 @@
+THURSDAY PLACE — 20261210 · NBA REBUILD 12:28 PM ET
+FROM SCRATCH · Gate PASS 780/780 · quant_score ON · max 3 A/B/C
+Slate: NBA 13 · NHL 11 · NCAAM 19 · MIN@NE TNF · UEL
+
+SLIP WEED RECHECK (L5 2026-27 dated): prior cut was wrong-season. L5 keeps LeBron/Joe/Zion/da Silva/White;
+  still BAN 9-leg. Barnes=heater smash. Oubre L5 only 3/5 demoted.
+NBA REBUILD (killed Harden spine):
+  Harden O18.5 L7=[12,19,20,28,21,51,14] → TWO unders + 51 outlier · BAN as A
+  Powell O16.5 also soft (16/12 unders) → demote off A2 spine
+
+OBVIOUS TOTALS (NBA PF+PF — none clear A ≥+8):
+  NY@CHA O208.5 · edge +7.3 · clr6/7 → C HUNT (closest)
+  HOU@LAC O220.5 · edge +6.5 → C
+  UNDER DEN@GS 231.5 · edge −16.1 → C lean
+  BAN as A: CHI@ORL / CLE@MIA / TOR@MIL / UTAH@LAL
+
+========== A PRIMARY 40% (floors · 1–1.5u · max 3) ==========
+SOCCER TT O0.5 zeros0 (AM first · 12:45 window):
+  · JUV TT O0.5 · UEL JUV@HBE 12:45 · sc142
+  · CRY TT O0.5 · UEL CRY@JAG 12:45 · sc132
+  · Celtic TT O0.5 · UEL CEL@OMON 12:45 · sc125 (NOT Celta@Marseille)
+  · BOU TT O0.5 · UEL PLZ@BOU 3:00 · sc137
+  · BES TT O0.5 · UEL BES@B04 3:00 · sc137
+  · USG TT O0.5 · UEL USG@LYON 3:00 · sc135
+
+CASH3 SOCCER:
+  S1 (AM): JUV TT O0.5 + CRY TT O0.5 + Celtic TT O0.5
+  S2 (3pm): BOU TT O0.5 + BES TT O0.5 + USG TT O0.5
+
+NBA PROP A — REBUILT (posted · no Harden):
+  · Zion Williamson (NO) O21.5 PTS [posted] · 6/7 cush+3.8 · L10 8/10 · NO@BKN · BEST PTS spine
+  · Anthony Davis (WSH) O7.5 REB [posted] · 6/7 cush+4.6 · L10 8/10 · IND@WSH · BEST glass
+  · Kelly Oubre Jr. (IND) O12.5 PTS [posted] · 6/7 cush+3.1 · L10 9/10 · Queta-band → OK in 3-leg not lone A
+  · Tristan da Silva (ORL) O11.5 PTS [posted] · 5/7 cush+3.9 · L10 8/10 · Paolo OUT usage
+  · Isaiah Joe (DET) O16.5 PTS [posted] · 6/7 cush+3.4 · L10 6/10 · Cade OUT · cliff30 → prefer C size
+  · Grayson Allen (CHA) O11.5 PTS [posted] · 5/7 · backup only
+CUT A: Harden O18.5 · Powell as spine · Hali O15.5 (cush+6.5 thin-n) · smash O9.5 stars · White O19.5 (two 11s)
+
+NBA FLOOR CASH3 (NEW):
+  A2: LeBron O17.5 + Joe O14.5 + Zion O21.5     ← SLIP REGRADE PRIMARY
+  A2b: LeBron O17.5 + Joe O14.5 + da Silva O11.5
+  A2c: Joe O14.5 + Zion O21.5 + da Silva O11.5  ← no sale-smash LeBron
+  A3: Zion O21.5 + AD O7.5 REB + da Silva O11.5 ← Paolo-out alt
+  A4: Oubre O12.5 + da Silva O11.5 + Allen O11.5 ← no-star small
+
+========== B STRUCTURAL 25% (OUT scripts · 0.75–1u) ==========
+ORL — Paolo OUT · Isaac OUT → Franz climb HUNT · da Silva KEEP · WCJ Queta
+TOR — Kawhi OUT · RJ OUT → Scottie/Quickley tip
+DET — Cade OUT · Duren OUT → Joe usage OK · BAN Cade props
+CLE — Mobley OUT · Harden PTS BAN A (form) · Mitchell tip
+MIA — Giannis DTD → if OUT Bam up; if IN Giannis floor only not smash
+TNF MIN@NE (−4.5 / O39.5) — Maye OUT · DeVito:
+  · B BEST: MIN ML (not −4.5 as A) · BAN NE pass props (DeVito L10 2/6)
+  · C: OVER 39.5 edge+5.3 HUNT only (not A) · Jones O35.5 RUSH small
+  · full card: THURSDAY-NFL-TNF-20261210.txt
+NHL dog PL: PIT +1.5 BEST · SEA +1.5 OK · CHI +1.5 WEAK → C only
+
+========== C HUNT 20% (0.5u) ==========
+SOCCER O1.5 raises: JUV · BOU · BES
+QUETA PAY-ZONE (never lone A):
+  · Josh Hart O4.5 REB · 7/7 cush+3.2
+  · KAT O8.5 / O7.5 REB climb · 7/7
+  · Wendell Carter Jr O5.5 REB · 7/7
+  · AJ Dybantsa O5.5 REB · 7/7
+  · Franz O4.5 REB · 6/7 (Paolo-out)
+  · Harden O4.5 AST only (not PTS) · Queta · small
+SOG2: Eichel O2.5 + Bertuzzi O1.5 [posted]
+NBA climbs: Towns O16.5 · Zion raise · Miles Bridges O12.5 (L10 9/10 PHX) · Clingan O11.5 REB
+NBA totals C: NY@CHA O208.5 · HOU@LAC O · UNDER GS 231.5
+NCAAM: short ML ≤3.5 only · BAN ≥20.5
+
+========== D BANG / E ==========
+  Embiid AST hooks · late alt climbs · NCAAM mid MLs
+  BAN: ≥20.5 cover · 3rd SOG · blank TT · 7–14 SGPMAX · Harden PTS A
+
+========== TAP ORDER (do these) ==========
+A1 AM SOCCER: JUV TT O0.5 + CRY TT O0.5 + Celtic TT O0.5
+A2 NBA (slip regrade): LeBron O17.5 + Joe O14.5 + Zion O21.5
+A2b: LeBron O17.5 + Joe O14.5 + da Silva O11.5
+B1 NHL: PIT +1.5 alone  |  C1 SOG2: Eichel O2.5 + Bertuzzi O1.5
+C2 Queta glass: Hart O4.5 REB + KAT O8.5 REB + WCJ O5.5 REB
+C3: NY@CHA OVER 208.5 HUNT
+TNF B: MIN ML alone · C optional OVER 39.5 / Jones rush
+
+========== BAN ==========
+  Harden PTS as A · blank TT · TT O1.5 as A · form ML as A · goalie SOG
+  ≥20.5 NCAAM · fat 7–14 · Queta lone A · overs edge <+8 as A
+  smash O9.5 · Cade/Paolo/Kawhi/Maye OUT props
+  Win day = separate 3-leg tickets. Do NOT pyramid after a miss.

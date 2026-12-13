@@ -1,0 +1,70 @@
+MONDAY 2026-12-07 — PLACE CARD (DAILY-CONSTRUCTION)
+Gate PASS 544/544 · low units = more tickets OK · max 3 legs A/B/C · confirm HR
+
+========== A PRIMARY 40% (floors · 1–1.5u) ==========
+
+A1 SOCCER (zerosL5=0 only — only 2 clean TT today)
+  1. SAS TT O0.5     12:30 PM  SAS @ VEN
+  2. SEV TT O0.5      3:00 PM  MCF @ SEV
+  OFF: MCF · VEN · FIO (blank hygiene) · CAG lean only
+  → 2-leg OK when slate has <3 clean TT (don’t force blank into X3)
+
+A2 NBA FLOOR CASH3
+  1. Giannis O18.5 PTS      MIA @ IND 7:00
+  2. Scottie Barnes O18.5 PTS  CHA @ TOR 7:30 (Kawhi/RJ OUT)
+  3. Julius Randle O16.5 PTS   BKN @ CHI 8:00
+
+A3 NBA FLOOR CASH3 alt
+  1. Davion Mitchell O2.5 AST  MIA @ IND
+  2. Quickley O4.5 AST         CHA @ TOR
+  3. Josh Giddey O4.5 AST      BKN @ CHI
+
+A4 NFL PROP CASH3 (DAL @ SEA 8:15)
+  1. CeeDee Lamb O4.5 REC
+  2. CeeDee Lamb O49.5 REC YDS
+  3. JSN O4.5 REC   (or O49.5 YDS)
+
+========== B STRUCTURAL 25% (OUT scripts · 0.75–1u) ==========
+
+B1 TOR script (Kawhi · RJ · Trayce OUT)
+  1. Scottie O18.5 PTS
+  2. Quickley O12.5 PTS
+  3. Poeltl O6.5 REB
+
+B2 GS @ NO (Curry · Butler · KP OUT)
+  1. Zion O14.5 PTS
+  2. Podziemski O9.5 PTS
+  3. GS ML or Zion O4.5 REB RISK
+
+B3 DAL (Ferguson OUT → pass catchers)
+  1. CeeDee O3.5 REC
+  2. Pickens O39.5 REC YDS
+  3. Dak O0.5 PASS TD
+
+B4 NHL dog PL
+  1. VAN +1.5 vs WSH -285
+
+========== C HUNT 20% (0.5u) ==========
+
+C1: Giannis O8.5 REB · Bam O4.5 REB · Siakam O9.5 PTS
+C2: Diabate O6.5 REB · Brandon Miller O9.5 PTS · Coby White O9.5
+C3: SEA ML · Javonte O39.5 RUSH · Dak O199.5 PASS YDS
+C4 SOG2 SEPARATE ≤2:
+  Makar O1.5 · Hughes O1.5 · OR Necas · Lehkonen · Werenski · Jenner
+  NO goalie · no 3rd SOG
+
+C5 COL form ML (ONE form ML max) — COL @ NYI 1pm
+
+========== D BANG 10% ==========
+  Haliburton O9.5/AST lean (thin n) · JSN O49.5 · Randle climb · Zion stack
+
+========== E SINGLES 5% ==========
+  NCAAM: IOWA ML · PENN ML · MERC ML · HCU ML (short) — one at a time
+  BAN cover: HALL -24.5 · VCU -31.5 · MSST -26.5 · MISS -21.5 · OU -25.5
+
+========== IF LOW UNITS — FIRE MANY ==========
+  A1 · A2 · A3 · A4 · B1 · B2 · B3 · B4 · C4 · C5 as separate taps
+
+========== BAN ==========
+  Soft TT blanks · DEN-class covers · Reed-class bench · goalie SOG · 3rd SOG ·
+  8–10 leg SGPMAX · Curry props (OUT) · Kawhi/RJ props (OUT) · Ferguson props (OUT)

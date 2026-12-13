@@ -1,0 +1,51 @@
+THURSDAY NFL TNF — 20261210 · 6:45 PM ET
+Gate PASS · MIN@NE 8:15 ET · MIN −4.5 / O39.5 · Drake Maye OUT
+
+========== OBVIOUS FROM DATA ==========
+TOTALS:
+  L5 PF+PF 45.2 vs 39.5 · edge +5.7
+  L10 PF+PF 44.8 vs 39.5 · edge +5.3
+  → NOT A (need ≥+8). Board OVER as C HUNT 0.25–0.5u only.
+  Backup-QB script can also go UNDER — do not spine OVER.
+
+SIDES:
+  MIN L10 cover proxy (−4.5): 7/10 · ML wins 7/10
+  Prefer MIN ML over −4.5 cover (cover-by-small risk · DEN-class caution)
+  NE home form mixed; Maye OUT is the structural edge for MIN
+
+OUT SCRIPT:
+  NE Drake Maye OUT → Tommy DeVito / depth QB
+  BAN: all NE pass props (DeVito PASS_YD O174.5 L10 2/6 dead)
+  BAN: Maye anytime / pass yards
+  MIN: Van Ginkel OUT (edge) · Rodgers OUT (DB)
+
+========== PLACE ==========
+A PRIMARY: (none on TNF alone — no ≥+8 total · no zeros0 soccer here)
+  If pairing into day ticket: keep NFL off soccer/NBA A slips (split families)
+
+B STRUCTURAL 0.75–1u:
+  B1: MIN ML (Maye-out script) — BEST NFL tap
+  B2: MIN −4.5 only if needing spread juice — RISK vs ML
+  Sides ≠ props — separate tickets
+
+C HUNT 0.5u:
+  C1: OVER 39.5 · edge +5.3 · HUNT size only
+  C2 props (small · not spine):
+    · Aaron Jones O35.5 RUSH_YD [posted] L10 6/10 — MIN run lean
+    · Jordan Mason O49.5 RUSH_YD L10 5/8 — committee risk
+    · Kirk Cousins O235.5 PASS_YD L10 6/10 — OK alt if taking pass
+  Soft/BAN props:
+    · DeVito PASS_YD / NE pass stack — BAN
+    · Jefferson O7.5 REC / O87.5 REC_YD — thin L10
+    · Jones O8.5 REC_YD — soft floor juice trap
+    · Hollins O2.5 REC (7/8) — backup-QB chaos, RISK only
+
+D/E: live unders if DeVito can’t move it · NE +4.5 live dog
+
+========== TAP ==========
+1) MIN ML alone (B)
+2) optional separate: OVER 39.5 (C small) OR Jones O35.5 rush (C)
+Do NOT SGPMAX side+total+3 props.
+
+========== BAN ==========
+  NE pass props · Maye props · fat TNF SGP · OVER as A · −4.5 as lone A identity

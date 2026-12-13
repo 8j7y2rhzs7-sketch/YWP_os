@@ -1,0 +1,30 @@
+MONDAY LATE CLEAN TAPS — 2026-12-07
+4:30 PM ET · tip-check OUT/DTD before lock · Giannis DTD · Coby DTD
+
+WAVE NBA 7–8PM
+A2: Giannis O18.5 (ACTIVE?) · Scottie O18.5 · Randle O16.5
+A3: Giannis O8.5 REB (or Bam O6.5) · Poeltl O6.5 · Giddey O4.5 AST
+B1 TOR: Scottie O18.5 · Quickley O12.5 · Poeltl O6.5
+B2 GS OUT: Zion O14.5 · Podz O9.5 · Lendeborg O4.5 REB
+
+WAVE NHL 7–9PM
+B4: VAN +1.5
+C3 SOG2: Werenski O1.5 · Hughes O1.5
+NO second form ML (COL settled)
+
+WAVE NFL 8:15
+A4: CeeDee O4.5 REC · CeeDee O49.5 YDS · JSN O4.5 REC
+B3: Pickens O39.5 · Dak O0.5 TD · CeeDee floor
+C2: SEA ML alone
+
+WAVE NCAAM E
+IOWA · PENN · MERC · LAM · FOR · AMCC ML
+BAN: HALL−25.5 · VCU−30.5 · MSST−25.5 · MISS−21.5 · OU−24.5
+
+DONE CHECK
+- require_gate: PASS date=20261207 sheets_ok=546/546
+- GATE_TODAY.json date=20261207 status=PASS
+- sheets_path=/cursor/stores/self/betting/GATE_SHEETS_20261207.json
+- BANGERS section: yes
+- athlete_ids shown: yes
+- task shape matched user ask: yes

@@ -1,0 +1,71 @@
+MONDAY LATE PLACE — 2026-12-07
+Generated 4:30 PM ET · DAILY-CONSTRUCTION · max 3 A/B/C · confirm HR · tip-check OUT/DTD
+Soccer live/FT — SEV only if still open · SAS SETTLED · COL form ML SETTLED (cash) — NO second form ML
+Giannis DTD — confirm ACTIVE before A2/A3 lock · Coby White DTD → RISK only
+
+========== A PRIMARY 40% (floors · 1–1.5u) ==========
+
+A1 SOCCER (open zeros0 only)
+  · SEV TT O0.5 (MCF @ SEV — live; skip if already scored / closed)
+  OFF blanks: FIO (zerosL5=2)
+
+A2 NBA FLOOR CASH3 (confirm Giannis ACTIVE)
+  1. Giannis O18.5 PTS   MIA @ IND 7:00  · else swap Davion O9.5 PTS
+  2. Scottie Barnes O18.5 PTS  CHA @ TOR 7:30
+  3. Julius Randle O16.5 PTS   BKN @ CHI 8:00
+
+A3 NBA FLOOR AST/REB CASH3
+  1. Giannis O8.5 REB (or Bam O6.5 REB RISK if Giannis sits)
+  2. Poeltl O6.5 REB
+  3. Giddey O4.5 AST
+
+A4 NFL PROP CASH3 (DAL @ SEA 8:15 · SEA −6)
+  1. CeeDee Lamb O4.5 REC
+  2. CeeDee Lamb O49.5 REC YDS
+  3. JSN O4.5 REC  (or JSN O49.5 YDS)
+
+========== B STRUCTURAL 25% (OUT scripts · 0.75–1u) ==========
+
+B1 TOR OUT (Kawhi · RJ · Trayce OUT) — 3 distinct
+  1. Scottie O18.5 PTS
+  2. Quickley O12.5 PTS
+  3. Poeltl O6.5 REB
+
+B2 GS @ NO — USER TIP: Curry IN (ESPN still Out — trust tip)
+  KILL old “Curry-out usage heir” script
+  Still OUT: Butler · KP · Moody · GP2
+  1. Zion O14.5 PTS (KEEP — still clears w/ Curry in)
+  2. Curry soft floor if posted: O14.5/O18.5 PTS or O1.5 3PT RISK (L7 has 6-min 3-pt dud)
+  3. Podz O9.5 PTS or Lendeborg O4.5 REB or GS ML (Curry-in strengthens ML)
+  DROP: NO +15.5 as spine (softer blowout PL; −442 juice dead)
+
+B3 DAL pass catchers (Ferguson NOT on current OUT board — volume still KEEP)
+  1. CeeDee O3.5/O4.5 REC
+  2. Pickens O39.5 REC YDS
+  3. Dak O0.5 PASS TD
+  (sides ≠ props — SEA ML on C2)
+
+B4 NHL dog PL
+  1. VAN +1.5 vs WSH −285
+
+========== C HUNT 20% (0.5u) ==========
+
+C1: Bam O16.5 / O6.5 REB · Siakam O9.5 · Mitchell O2.5 AST
+C2: SEA ML (short −6) — SEPARATE from prop tickets
+C3 SOG2: Werenski O1.5 · Hughes O1.5  (alt: Gritsyuk · Dorofeyev · Jenner) — ≤2 · no goalie
+C4: NJ form ML — CAP/LEAN only (COL already used)
+C5: Diabate O6.5 · Brandon Miller O9.5 · Buddy O1.5 3PT
+
+========== D BANG 10% ==========
+  Murphy O0.5 STL · Nesmith O0.5 STL · Buzelis O14.5 · Oubre O12.5 · Javonte O39.5 · Dak O199.5
+
+========== E SINGLES 5% ==========
+  IOWA ML · PENN ML · MERC ML · LAM ML · FOR ML · AMCC ML · HCU/LMU/MCN mid
+  BAN cover: HALL −25.5 · VCU −30.5 · MSST −25.5 · MISS −21.5 · OU −24.5
+
+========== IF LOW UNITS — FIRE MANY ==========
+  A2 · A3 · A4 · B1 · B2 · B3 · B4 · C2 · C3 as separate taps
+
+========== BAN ==========
+  blank TT PRIMARY · 2nd form ML · goalie SOG · 3rd SOG · Reed-class · ≥20.5 cover ·
+  Curry/Kawhi/RJ/Butler/KP props · 8–10 SGPMAX · Giannis ANY if DNP
