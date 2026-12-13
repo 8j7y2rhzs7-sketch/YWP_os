@@ -1,0 +1,114 @@
+18-SLIP REMAKE · KEEP/CUT · 2026 ESPN · 6:50 AM ET
+Walker=KC · Coleman=DEN · 17/18 visible legs
+
+========== BEST → WORST ==========
+1. [CHANGE→KEEP] Ashton Jeanty O24.5 REC YDS (LV)
+   L7 O7/7 avg59.0 cush+34.5 [50.0, 36.0, 61.0, 64.0, 46.0, 90.0, 66.0]
+   O24.5 REC is smash; U42.5 rush is real KEEP
+   CHANGE: Swap to posted U42.5 RUSH
+
+2. [CHANGE→KEEP] George Kittle O29.5 REC YDS (SF)
+   L7 O7/7 avg62.3 cush+32.8 [69.0, 88.0, 58.0, 74.0, 34.0, 55.0, 58.0]
+   29.5 is dead smash floor
+   CHANGE: Move to posted O49.5 REC (L7 O6/7 vs 49.5)
+
+3. [CHANGE→RISK] Rome Odunze O39.5 REC YDS (CHI)
+   L7 O6/7 avg73.7 cush+34.2 [39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0]
+   39.5 smash floor
+   CHANGE: Move to posted O51.5 if keeping
+
+4. [RISK] Christian McCaffrey O0.5 ATD (SF)
+   L7 O7/7 avg1.6 cush+1.1 [2.0, 1.0, 2.0, 3.0, 1.0, 1.0, 1.0]
+   ATD variance · L7 O7/7 avg1.6
+
+5. [RISK] Chuba Hubbard O2.5 REC (CAR)
+   L7 O6/7 avg4.0 cush+1.5 [4.0, 7.0, 4.0, 5.0, 0.0, 4.0, 4.0]
+   Thin · L7 O6/7 avg4.0 cush+1.5
+   CHANGE: Book posts REC 3.5 — slip 2.5 softer
+
+6. [RISK] Bucky Irving O0.5 ATD (TB)
+   L7 O6/7 avg1.3 cush+0.8 [0.0, 2.0, 1.0, 2.0, 1.0, 2.0, 1.0]
+   ATD variance · L7 O6/7 avg1.3
+
+7. [RISK] Blake Corum O0.5 ATD (LAR)
+   L7 O6/7 avg0.9 cush+0.4 [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0]
+   ATD variance · L7 O6/7 avg0.9
+
+8. [RISK] Jonah Coleman O2.5 REC (DEN)
+   L7 O5/7 avg3.7 cush+1.2 [3.0, 2.0, 4.0, 4.0, 4.0, 8.0, 1.0]
+   Thin · L7 O5/7 avg3.7 cush+1.2
+
+9. [RISK] Kenneth Walker III O0.5 ATD (KC)
+   L7 O5/7 avg1.4 cush+0.9 [2.0, 2.0, 2.0, 0.0, 0.0, 3.0, 1.0]
+   ATD variance · L7 O5/7 avg1.4
+
+10. [RISK] Jonah Coleman O0.5 ATD (DEN)
+   L7 O5/7 avg1.0 cush+0.5 [1.0, 0.0, 1.0, 1.0, 3.0, 0.0, 1.0]
+   ATD variance · L7 O5/7 avg1.0 · don't stack with his REC leg
+
+11. [RISK] Saquon Barkley O0.5 ATD (PHI)
+   L7 O5/7 avg0.9 cush+0.4 [0.0, 1.0, 1.0, 1.0, 1.0, 0.0, 2.0]
+   ATD variance · L7 O5/7 avg0.9
+
+12. [RISK (smash)] Harold Fannin Jr. O29.5 REC YDS (CLE)
+   L7 O6/7 avg71.4 cush+41.9 [9.0, 91.0, 154.0, 42.0, 91.0, 52.0, 61.0]
+   Hits but dead juice · L7 O6/7 cush+41.9
+
+13. [RISK (smash)] KC Concepcion O29.5 REC YDS (CLE)
+   L7 O6/7 avg65.0 cush+35.5 [37.0, 129.0, 37.0, 85.0, 21.0, 62.0, 84.0]
+   Hits but dead juice · L7 O6/7 cush+35.5
+
+14. [RISK (smash)] Cam Skattebo O29.5 RUSH YDS (NYG)
+   L7 O6/7 avg58.0 cush+28.5 [58.0, 59.0, 0.0, 124.0, 78.0, 34.0, 53.0]
+   Hits but dead juice · L7 O6/7 cush+28.5
+
+15. [CUT] Jared Goff O2.5 Rush Yds (DET)
+   L7 O5/7 avg5.9 cush+3.4 [1.0, 0.0, 5.0, 3.0, 12.0, 10.0, 10.0]
+   QB rush 2.5 noise floor — not identity
+
+16. [CUT] Brock Purdy O1.5 Pass TDs (SF)
+   L7 O5/7 avg2.3 cush+0.8 [2.0, 1.0, 1.0, 2.0, 3.0, 3.0, 4.0]
+   Pass TD O1.5 spine ban · L7 5/7 still banned
+   CHANGE: If anything: posted O254.5 PASS YDS
+
+17. [CUT] Bryce Young O1.5 Pass TDs (CAR)
+   L7 O4/7 avg1.6 cush+0.1 [1.0, 1.0, 3.0, 0.0, 2.0, 2.0, 2.0]
+   Pass TD O1.5 spine ban · L7 only 4/7
+
+========== KEEP (play — after CHANGE if noted) ==========
+  · Ashton Jeanty O24.5 REC YDS (LV) — L7 7/7 · O24.5 REC is smash; U42.5 rush is real KEEP | CHANGE: Swap to posted U42.5 RUSH
+  · George Kittle O29.5 REC YDS (SF) — L7 7/7 · 29.5 is dead smash floor | CHANGE: Move to posted O49.5 REC (L7 O6/7 vs 49.5)
+
+========== RISK (only as 3rd leg / C-hunt) ==========
+  · Rome Odunze O39.5 REC YDS (CHI) — L7 6/7 · 39.5 smash floor | CHANGE: Move to posted O51.5 if keeping
+  · Christian McCaffrey O0.5 ATD (SF) — L7 7/7 · ATD variance · L7 O7/7 avg1.6
+  · Chuba Hubbard O2.5 REC (CAR) — L7 6/7 · Thin · L7 O6/7 avg4.0 cush+1.5 | CHANGE: Book posts REC 3.5 — slip 2.5 softer
+  · Bucky Irving O0.5 ATD (TB) — L7 6/7 · ATD variance · L7 O6/7 avg1.3
+  · Blake Corum O0.5 ATD (LAR) — L7 6/7 · ATD variance · L7 O6/7 avg0.9
+  · Jonah Coleman O2.5 REC (DEN) — L7 5/7 · Thin · L7 O5/7 avg3.7 cush+1.2
+  · Kenneth Walker III O0.5 ATD (KC) — L7 5/7 · ATD variance · L7 O5/7 avg1.4
+  · Jonah Coleman O0.5 ATD (DEN) — L7 5/7 · ATD variance · L7 O5/7 avg1.0 · don't stack with his REC leg
+  · Saquon Barkley O0.5 ATD (PHI) — L7 5/7 · ATD variance · L7 O5/7 avg0.9
+  · Harold Fannin Jr. O29.5 REC YDS (CLE) — L7 6/7 · Hits but dead juice · L7 O6/7 cush+41.9
+  · KC Concepcion O29.5 REC YDS (CLE) — L7 6/7 · Hits but dead juice · L7 O6/7 cush+35.5
+  · Cam Skattebo O29.5 RUSH YDS (NYG) — L7 6/7 · Hits but dead juice · L7 O6/7 cush+28.5
+
+========== CUT (remove) ==========
+  · Jared Goff O2.5 Rush Yds (DET) — L7 5/7 · QB rush 2.5 noise floor — not identity
+  · Brock Purdy O1.5 Pass TDs (SF) — L7 5/7 · Pass TD O1.5 spine ban · L7 5/7 still banned | CHANGE: If anything: posted O254.5 PASS YDS
+  · Bryce Young O1.5 Pass TDs (CAR) — L7 4/7 · Pass TD O1.5 spine ban · L7 only 4/7
+
+========== WHAT TO DO ==========
+CUT from slip now:
+  ✗ Jared Goff O2.5 Rush Yds
+  ✗ Brock Purdy O1.5 Pass TDs
+  ✗ Bryce Young O1.5 Pass TDs
+KEEP / upgrade:
+  ✓ Swap to posted U42.5 RUSH  (was Ashton Jeanty O24.5 REC YDS)
+  ✓ Move to posted O49.5 REC (L7 O6/7 vs 49.5)  (was George Kittle O29.5 REC YDS)
+If building one CASH3 from this slip:
+  1) Kittle O49.5 REC
+  2) Jeanty U42.5 RUSH
+  3) CMC O0.5 ATD  OR  Walker O0.5 ATD
+Still better than slip DNA: Herbert U204.5 · Nix O199.5 · SF/DET/CHI TT
+BAN: leave as 18-leg / ~2908x
