@@ -1,0 +1,130 @@
+WED 12/16 PLAYER AIN — 2026-27 season only (verified teams)
+==========================================================
+Think-like-me: soft overs, floor props, fade bloated stars / dead roles
+
+ROSTER CHECK (do not use old teams)
+  CLE: Harden, Mitchell, Mobley, Allen
+  ORL: Suggs, Bane, Black — Paolo OUT · Franz OUT
+  GS: Curry, Podz — Butler OUT · Porzingis OUT · Draymond DTD
+  IND: Siakam, Nembhard — Haliburton DTD (calf / B2B risk)
+  NY: Brunson, KAT, OG, Bridges — McBride/Clarkson OUT
+  NO: Zion, MPJ, Jalen Green, Missi, Bey, Herb — Mathurin OUT
+      (CJ McCollum = ATL OUT · Trey Murphy = BKN · not NO)
+  SA: Wemby, Castle — Fox OUT · Harper OUT
+  TOR: Scottie, RJ, IQ — Kawhi OUT
+  LAL: Reaves · Luka DTD · (LeBron = PHI this season)
+  MIN: Gobert · Ant OUT · (Kuminga = MIN · Randle = BKN)
+  MIA: Bam · Giannis = MIA · Herro = MIL
+  HOU: KD, Amen · Sengun DTD
+  DET: Cade OUT → Daniss Jenkins volume
+  OKC: SGA · Chet/JDub OUT
+
+========================
+A-TIER SMASH / FLOOR
+========================
+1) Allen O0.5 BLK (CLE@ORL) — 20/26 (77%) L5 4/5 ★
+   Cashed yesterday (1). Soft floor.
+
+2) KAT O10.5 REB (NY@NO) — 21/28 (75%) L10 7/10 ★
+   Soft alt O9.5 = 25/28 (89%). Pels allow boards.
+
+3) Scottie Barnes O20.5 / O22.5 PTS (vs SA) — 74%/70% · L5 5/5 ★
+   Kawhi OUT · usage monster (L5: 29/24/27/54/39)
+
+4) Scottie O32.5 PRA — 16/23 (70%) L5 5/5 ★
+   Soft PRA over fat pts if needed.
+
+5) Castle O4.5 AST (SA@TOR) — 22/31 (71%) ★
+   Fox OUT = on-ball bump (14 ast yesterday).
+
+6) Castle O14.5 PTS — 21/31 (68%) L10 9/10 ★
+   Or Castle O24.5 PRA = 25/31 (81%) smash floor.
+
+7) Podziemski O12.5 PTS (GS@IND) — 21/28 (75%) ★
+   Butler+KP OUT → Podz volume. Soft O14.5 still 68%.
+
+8) Desmond Bane O16.5 PTS — 18/26 (69%) L5 5/5 ★
+   Franz/Paolo OUT · Bane is the clean ORL scorer.
+   Bane O2.5 3PM = 22/26 (85%) ★★ soft 3s.
+
+9) MPJ O16.5 / O18.5 PTS (NO vs NY) — 70%/63% ★
+   Pelicans "ripping" = MPJ engine (L5: 13/28/21/21/35).
+   Soft O16.5 smash; fade O22.5.
+
+10) Zion O20.5 PTS — 19/28 (68%) L10 9/10 ★
+    Soft floor; fade O24.5 (32%).
+
+11) Austin Reaves O18.5 / O20.5 — 82%/68% ★
+    Ant OUT · Luka DTD — if Luka sits, Reaves goes nuclear.
+    Confirm Luka before locking soft; if Luka IN still O18.5 floor.
+
+12) Siakam O18.5 PTS — 21/28 (75%) L5 5/5 ★
+    Soft; fade O22.5/O24.5.
+
+13) Wemby O26.5 / O28.5 PTS — 60% season · L5 5/5 heater ★
+    O10.5 REB = 18/30 (60%) L10 8/10
+    BOTH O29.5p+O10.5r = 12/30 (40%) · when scores 30+: 12/16 (75%)
+    Prefer O28.5p + O10.5r stack like yesterday (cashed 39/12).
+
+14) Mitchell O30.5 PRA — 20/28 (71%) ★
+    Safer than O24.5 pts (46%).
+
+15) OG O14.5 PTS — 15/24 (62%) L5 4/5 ★ soft
+
+16) Amen Thompson O14.5 PTS — 18/28 (64%) ★
+    Sengun DTD bump if OUT.
+
+17) Giannis (MIA) O24.5 / O26.5 PTS — 62% ★ · O10.5 REB 69%
+18) Bam O16.5 PTS — 63% ★
+19) Herro (MIL) O18.5 — 62% ★ soft; fade 22.5
+20) RJ Barrett O16.5 — 75% ★ · IQ O14.5 62%
+21) Randle (BKN) O18.5 — 66% ★
+22) Missi O7.5 REB — 63% soft; fade 9.5+
+23) Nembhard O5.5 AST if Hali OUT — 62% ★ (confirm Hali)
+
+========================
+B / CONDITIONAL
+========================
+- Curry O22.5 PTS — 68% soft floor · fade 28.5+
+- Harden O16.5 / O18.5 coin · fade O20.5 (27%)
+- Brunson O22.5 coin · fade 26.5+ (L5 cold 17/24/22/37/13)
+- Luka O28.5 IF ACTIVE — 62% · wait Q status
+- SGA O28.5 — 59% ok in OKC -13.5 pace trap (blowout risk)
+- Daniss Jenkins O12.5 / O14.5 — Cade OUT heater L5 21/23/20/22/24
+- Suggs pts: season 10.3 — DO NOT smash O16.5+ despite last 2 (26/22). Alt soft O12.5 only if priced.
+- Black: Franz OUT bump but L5 cold except 26 — O12.5 max
+
+========================
+DEAD / FADE (kill order)
+========================
+✗ Paolo / Franz / Kawhi / Ant / Cade / Fox / Mathurin / CJ McCollum props — OUT
+✗ Zion PRA 34.5+ — 7% dead (avg PRA 29)
+✗ Jalen Green O18.5+ — 18% (avg 13.4) — not Houston Green
+✗ Herb Jones pts overs — avg 5.8
+✗ Mobley reb 9.5+ / Allen reb 9.5+ — stiff (Allen 8.1 avg)
+✗ Siakam reb 6.5+ — 32%
+✗ Scottie reb 7.5+ — 26% (he's a pts/PRA play)
+✗ KD O24.5 — 25% · Gobert O11.5 — 31%
+✗ Brunson / Mitchell raw O26.5+ pts without soft alt
+✗ Any "LeBron LAL" / "Giannis MIL" / "Herro MIA" / "Randle MIN" / "Murphy NO" / "CJ NO" slips — wrong teams
+
+========================
+BUILD IDEAS (max 3–4 legs)
+========================
+A) Floor stack (think-like-me)
+   Allen O0.5 blk · KAT O10.5 reb · Bane O2.5 3s · Castle O4.5 ast
+
+B) Pels ripping + Knicks boards
+   Zion O20.5 · MPJ O16.5 · KAT O10.5 · (game O218.5 soft)
+
+C) Spurs/Raps heater
+   Wemby O28.5 · Castle O14.5 · Scottie O20.5
+
+D) GS volume
+   Podz O12.5 · Curry O22.5 · Siakam O18.5
+
+E) If Luka OUT @ MIN
+   Reaves O20.5 / O22.5 · LAL +3.5 or ML soft
+
+CONFIRM BEFORE LOCK
+  Haliburton (IND) · Luka (LAL) · Sengun (HOU) · Draymond (GS)
