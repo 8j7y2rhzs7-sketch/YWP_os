@@ -1,0 +1,33 @@
+ROSTER CORRECTION — Walker / Coleman · 20261213 · 2026 ESPN
+
+PRIOR MISS: weeded as "not on SEA/NYJ roster". Wrong team assumptions.
+
+========== WHERE THEY ARE ==========
+Kenneth Walker III · KC · RB #9 · ESPN id 4567048 · Active
+  Slate: KC@CIN 1pm — slip header Chiefs vs Bengals was CORRECT
+
+Jonah Coleman · DEN · RB #20 · ESPN id 4702555 · Active
+  Slate: DEN@NYJ 1pm — slip header Broncos vs Jets was CORRECT
+
+========== 2026 GAMELOG GRADES ==========
+Walker O0.5 ATD (slip):
+  L7 O5/7 avg1.4 TDs vals=[2,2,2,0,0,3,1] · last 1 TD vs LAR 12/4
+  → RISK (not CUT) · Active
+  Posted better markets: RUSH O82.5 / REC 2.5 / REC_YD 17.5
+
+Coleman O2.5 REC (slip):
+  L7 O5/7 avg3.7 vals=[3,2,4,4,4,8,1] · last 1 vs MIA 12/6
+  → RISK thin (not CUT)
+  Posted: REC 2.5 · REC_YD 24.5 · RUSH 59.5
+
+Coleman O0.5 ATD (slip):
+  L7 O5/7 avg1.0 vals=[1,0,1,1,3,0,1]
+  → RISK (not CUT)
+
+========== RANK INSERT (re-open from CUT) ==========
+Was #15–17 CUT → now RISK cluster with other ATD/rec thin legs:
+  Walker O0.5 ATD ≈ Saquon tier (L7 5/7)
+  Coleman O2.5 REC ≈ Hubbard tier but thinner last game
+  Coleman O0.5 ATD ≈ Saquon tier
+
+Still BAN whole 18. These are playable only inside ≤3 rebuild, not identity A.

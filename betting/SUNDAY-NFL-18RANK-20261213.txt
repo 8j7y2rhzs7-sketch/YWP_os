@@ -1,0 +1,137 @@
+SUNDAY 18-SLIP RANKED · 2026 ESPN gamelogs · 6:45 AM ET
+Visible 17/18 legs (1 pick off-screen in screenshots). Best→worst.
+
+1. [RISK (smash floor)] Ashton Jeanty O24.5 REC YDS
+   L7 O7/7 avg59.0 cush+34.5 vals=[50.0, 36.0, 61.0, 64.0, 46.0, 90.0, 66.0]
+   L5 O5/5 avg65.4 · season n=11 avg52.5
+   last3: 2026-11-15 vs SEA: 46.0; 2026-11-22 vs DEN: 90.0; 2026-11-30 vs CLE: 66.0
+   note: slip soft floor
+   CHANGE: CHANGE → prefer U42.5 RUSH posted KEEP, or O25.5 REC smash
+
+2. [RISK (smash floor)] George Kittle O29.5 REC YDS
+   L7 O7/7 avg62.3 cush+32.8 vals=[69.0, 88.0, 58.0, 74.0, 34.0, 55.0, 58.0]
+   L5 O5/5 avg55.8 · season n=12 avg58.7
+   last3: 2026-11-23 vs MIN: 34.0; 2026-11-29 vs SEA: 55.0; 2026-12-06 vs NYG: 58.0
+   note: slip soft floor
+   CHANGE: CHANGE → O49.5 posted KEEP
+
+3. [RISK (smash floor)] Harold Fannin Jr. O29.5 REC YDS
+   L7 O6/7 avg71.4 cush+41.9 vals=[9.0, 91.0, 154.0, 42.0, 91.0, 52.0, 61.0]
+   L5 O5/5 avg80.0 · season n=12 avg54.8
+   last3: 2026-11-15 vs HOU: 91.0; 2026-11-30 vs LV: 52.0; 2026-12-06 vs CIN: 61.0
+
+4. [RISK (smash floor)] KC Concepcion O29.5 REC YDS
+   L7 O6/7 avg65.0 cush+35.5 vals=[37.0, 129.0, 37.0, 85.0, 21.0, 62.0, 84.0]
+   L5 O4/5 avg57.8 · season n=12 avg50.3
+   last3: 2026-11-15 vs HOU: 21.0; 2026-11-30 vs LV: 62.0; 2026-12-06 vs CIN: 84.0
+
+5. [RISK (smash floor)] Rome Odunze O39.5 REC YDS
+   L7 O6/7 avg73.7 cush+34.2 vals=[39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0]
+   L5 O5/5 avg81.6 · season n=12 avg65.8
+   last3: 2026-11-22 vs NO: 45.0; 2026-11-26 vs DET: 87.0; 2026-12-06 vs JAX: 129.0
+   note: slip soft floor
+   CHANGE: CHANGE → O51.5 posted (still RISK-smash)
+
+6. [RISK (smash floor)] Cam Skattebo O29.5 RUSH YDS
+   L7 O6/7 avg58.0 cush+28.5 vals=[58.0, 59.0, 0.0, 124.0, 78.0, 34.0, 53.0]
+   L5 O4/5 avg57.8 · season n=10 avg58.3
+   last3: 2026-11-13 vs WSH: 78.0; 2026-11-22 vs JAX: 34.0; 2026-11-29 vs IND: 53.0
+
+7. [RISK] Christian McCaffrey O0.5 ATD
+   L7 O7/7 avg1.6 cush+1.1 vals=[2.0, 1.0, 2.0, 3.0, 1.0, 1.0, 1.0]
+   L5 O5/5 avg1.6 · season n=12 avg1.3
+   last3: 2026-11-23 vs MIN: 1.0; 2026-11-29 vs SEA: 1.0; 2026-12-06 vs NYG: 1.0
+
+8. [RISK] Chuba Hubbard O2.5 REC
+   L7 O6/7 avg4.0 cush+1.5 vals=[4.0, 7.0, 4.0, 5.0, 0.0, 4.0, 4.0]
+   L5 O4/5 avg3.4 · season n=12 avg3.2
+   last3: 2026-11-22 vs BAL: 0.0; 2026-12-01 vs TB: 4.0; 2026-12-06 vs MIN: 4.0
+   CHANGE: Posted REC is 3.5 — slip 2.5 is softer
+
+9. [RISK] Bucky Irving O0.5 ATD
+   L7 O6/7 avg1.3 cush+0.8 vals=[0.0, 2.0, 1.0, 2.0, 1.0, 2.0, 1.0]
+   L5 O5/5 avg1.4 · season n=12 avg1.0
+   last3: 2026-11-22 vs DET: 1.0; 2026-12-01 vs CAR: 2.0; 2026-12-06 vs LAC: 1.0
+
+10. [RISK] Blake Corum O0.5 ATD
+   L7 O6/7 avg0.9 cush+0.4 vals=[1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0]
+   L5 O4/5 avg0.8 · season n=12 avg0.6
+   last3: 2026-11-15 vs ARI: 1.0; 2026-11-26 vs GB: 1.0; 2026-12-04 vs KC: 0.0
+
+11. [RISK] Saquon Barkley O0.5 ATD
+   L7 O5/7 avg0.9 cush+0.4 vals=[0.0, 1.0, 1.0, 1.0, 1.0, 0.0, 2.0]
+   L5 O4/5 avg1.0 · season n=10 avg0.6
+   last3: 2026-11-22 vs PIT: 1.0; 2026-11-26 vs DAL: 0.0; 2026-12-06 vs ARI: 2.0
+
+12. [CUT] Jared Goff O2.5 Rush Yds
+   L7 O5/7 avg5.9 cush+3.4 vals=[1.0, 0.0, 5.0, 3.0, 12.0, 10.0, 10.0]
+   L5 O5/5 avg8.0 · season n=11 avg5.1
+   last3: 2026-11-22 vs TB: 12.0; 2026-11-26 vs CHI: 10.0; 2026-12-06 vs ATL: 10.0
+   note: noise floor
+
+13. [CUT (spine ban)] Brock Purdy O1.5 Pass TDs
+   L7 O5/7 avg2.3 cush+0.8 vals=[2.0, 1.0, 1.0, 2.0, 3.0, 3.0, 4.0]
+   L5 O4/5 avg2.6 · season n=11 avg2.5
+   last3: 2026-11-15 vs DAL: 3.0; 2026-11-23 vs MIN: 3.0; 2026-12-06 vs NYG: 4.0
+   note: BAN pass-TD spine
+   CHANGE: If forcing Purdy, prefer O254.5 PASS YDS posted
+
+14. [CUT] Bryce Young O1.5 Pass TDs
+   L7 O4/7 avg1.6 cush+0.1 vals=[1.0, 1.0, 3.0, 0.0, 2.0, 2.0, 2.0]
+   L5 O4/5 avg1.8 · season n=12 avg1.8
+   last3: 2026-11-22 vs BAL: 2.0; 2026-12-01 vs TB: 2.0; 2026-12-06 vs MIN: 2.0
+   note: BAN pass-TD spine
+
+15. [RISK — ROSTER FIXED] Kenneth Walker III O0.5 ATD
+   TEAM: KC RB #9 (NOT SEA) · Active · slip KC@CIN header was CORRECT
+   L7 O5/7 avg1.4 TDs vals=[2,2,2,0,0,3,1] · last 1 TD vs LAR 12/4
+   CHANGE: posted RUSH O82.5 / REC 2.5 also available
+
+16. [RISK — ROSTER FIXED] Jonah Coleman O2.5 REC
+   TEAM: DEN RB #20 (NOT NYJ) · Active · slip DEN@NYJ header was CORRECT
+   L7 O5/7 avg3.7 vals=[3,2,4,4,4,8,1] · last 1 vs MIA 12/6
+   note: thin last game
+
+17. [RISK — ROSTER FIXED] Jonah Coleman O0.5 ATD
+   TEAM: DEN RB #20 · Active
+   L7 O5/7 avg1.0 vals=[1,0,1,1,3,0,1]
+   note: duplicate market vs his REC leg — don't stack both on same A ticket
+
+================================================================
+KEEP (after CHANGE to posted lines)
+  · George Kittle O49.5 REC YDS (from slip 29.5) · L7 O6/7 avg62.3 cush+12.8
+  · Ashton Jeanty U42.5 RUSH YDS (replace slip O24.5 REC) · L7 U6/7 avg30.0 cush+12.5
+RISK (as ticketed on the 18)
+  · Ashton Jeanty O24.5 REC YDS · smash floor
+  · George Kittle O29.5 REC YDS · smash floor
+  · Harold Fannin Jr. O29.5 REC YDS · smash floor
+  · KC Concepcion O29.5 REC YDS · smash floor
+  · Rome Odunze O39.5 REC YDS · smash floor
+  · Cam Skattebo O29.5 RUSH YDS · smash floor (has a 0)
+  · Christian McCaffrey O0.5 ATD
+  · Chuba Hubbard O2.5 REC
+  · Bucky Irving O0.5 ATD
+  · Blake Corum O0.5 ATD
+  · Saquon Barkley O0.5 ATD
+CUT
+  · Jared Goff O2.5 Rush Yds · noise floor
+  · Brock Purdy O1.5 Pass TDs · BAN pass-TD spine
+  · Bryce Young O1.5 Pass TDs · BAN pass-TD spine / L7 4/7
+RISK reopened (roster fix)
+  · Kenneth Walker III O0.5 ATD · KC Active · L7 5/7
+  · Jonah Coleman O2.5 REC · DEN Active · L7 5/7
+  · Jonah Coleman O0.5 ATD · DEN Active · L7 5/7
+CHANGES
+  · Kittle O29.5 → O49.5 posted KEEP
+  · Jeanty O24.5 REC → U42.5 RUSH posted KEEP
+  · Odunze O39.5 → O51.5 posted (still smash RISK)
+  · Hubbard O2.5 REC → book posts 3.5
+  · Purdy O1.5 Pass TD → O254.5 PASS YDS if anything
+  · Walker: was false CUT (SEA) → KC roster RISK
+  · Coleman: was false CUT (missing) → DEN roster RISK
+
+REBUILD CASH3 (from slip after CHANGES):
+  1) George Kittle O49.5 REC YDS [KEEP]
+  2) Ashton Jeanty U42.5 RUSH YDS [KEEP]
+  3) Christian McCaffrey O0.5 ATD [RISK]  or  Walker O0.5 ATD [RISK]
+Preferred A (leave slip): Herbert U204.5 · Nix O199.5 · SF/DET/CHI TT

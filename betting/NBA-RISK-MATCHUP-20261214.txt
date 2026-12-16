@@ -1,0 +1,64 @@
+NBA 12-SLIP RISK LEGS × 2026-27 FORM × OPPONENT ALLOWS · Dec 14 · 9:20 AM ET
+Source: ESPN gamelogs season=2027 + schedule PA ranks + L8 boxscores
+
+OPPONENT DEFENSE (season PA allowed, lower=# better D)
+  MEM 108.3 (#6)  L8 PA 101.1  ← tough scoring env
+  GS  112.1 (#17) L8 PA 109.0
+  DAL 112.0 (#14) L8 PA 109.6
+  MIL 120.7 (#30) L8 PA 119.8  ← softest D + high totals ~231
+
+--------------------------------------------------------------
+1) Stephen Curry O24.5 PTS · GS @ MEM
+   Form: L7 O4/7 [29,41,25,3,47,23,24] · return 47/23/24 (1/3)
+   Opp: MEM #6 D · L8 max GUARD pts avg 24.1 (line sits on the nose)
+   H2H: 24 pts vs MEM 10/24 (push/miss)
+   ROOM: NO — elite D + two straight sub-25s
+   VERDICT: CUT / demote  (matchup kills the “he’s back” bump)
+
+2) Brandin Podziemski O15.5 PTS · GS @ MEM
+   Form: L7 O5/7 [13,16,24,21,12,23,24] avg19.0 cush+3.5
+   Opp: MEM allows a 20+min O15.5 in 8/8 L8
+   H2H: 18 · 15 vs MEM
+   ROOM: YES for secondary scorer (line lower than Curry)
+   VERDICT: RISK keep  (better MEM lean than Curry)
+
+3) Cedric Coward O7.5 REB · MEM vs GS
+   Form: L7 O5/7 [3,13,3,10,8,8,11] cush+0.5 · two 3s
+   Opp: GS allows O7.5 reb in 6/8 L8 (not locked)
+   H2H: 4 reb vs GS 11/20
+   ROOM: THIN
+   VERDICT: CUT lean  (volatility + weak H2H)
+
+4) Jaime Jaquez Jr. O13.5 PTS · MIL @ DAL
+   Form: L7 O5/7 [3,21,16,4,19,20,22] · L5 4/5 hot
+   Opp: DAL #14 · allows O13.5 in 8/8 L8
+   ROOM: YES
+   VERDICT: RISK keep  (form noisy, matchup fine)
+
+5) Cooper Flagg O6.5 REB · DAL vs MIL
+   Form: L7 O5/7 [3,6,7,7,8,7,8] cush+0.1 · L5 5/5
+   Opp: MIL #30 worst D · O6.5 reb allowed 8/8 · tot avg 231
+   ROOM: YES — best reb matchup on the RISK list
+   VERDICT: UPGRADE toward KEEP  (matchup covers thin cushion)
+
+6) Daniel Gafford O5.5 REB · DAL vs MIL
+   Form: L7 O5/7 [4,6,8,1,8,11,9] cush+1.2 · has a 1
+   Opp: MIL #30 · O5.5 reb allowed 8/8
+   ROOM: YES
+   VERDICT: UPGRADE toward KEEP  (easier line than Flagg + soft D)
+
+NOTE: Ware O7.5 was already KEEP — vs DAL still fine (8/8 allow O7.5).
+
+--------------------------------------------------------------
+MATCHUP-ADJUSTED RISK ORDER (best → worst)
+ 1. Gafford O5.5 REB vs MIL   ← add if stretching
+ 2. Flagg O6.5 REB vs MIL     ← add if stretching
+ 3. Podz O15.5 vs MEM
+ 4. Jaquez O13.5 vs DAL
+ 5. Coward O7.5 vs GS         ← cut first
+ 6. Curry O24.5 vs MEM        ← cut — no room
+
+SAFE PROP BAND STILL:
+  Barnes PRA · Randle PTS · Ware REB · Edgecombe AST · Bane PTS · Jenkins PTS
+  Stretch: Gafford / Flagg
+  Drop: Curry, Coward

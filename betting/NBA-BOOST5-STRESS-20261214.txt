@@ -1,0 +1,84 @@
+NBA 50% BOOST 5-PICK · FULL AIN + STRESS · Dec 14, 2026 · 11:12 AM ET
+Ticket: BKN O102.5 TT · Jenkins O14.5 · Randle O2.5 AST · PHI -2.5 · NY@HOU O212.5
+Price: SGPMAX ~+1146 before boost
+
+======================================================================
+LEG-BY-LEG AIN
+======================================================================
+
+1) BKN TT O102.5 · BKN@DET
+   Board: DET -8.5 / OU 213.5 → implied TT 102.5 (AT POSTED)
+   Form✓     L7 O5/7 avg111.7 · Away L7 O6/7 avg112.1
+   Matchup~  DET PA 106.2 (#2 D) · L7 PA 103.7 — toughest part
+   Situational✓ BKN lottery/cup · less standings stress to "play free"
+   Injury✓   Cade OUT (DET) — favorite less efficient, dog scoring room
+   H2H~      10/30 BKN scored 94 (MISS) — old script w/ Cade
+   Market✓   at implied
+   AIN: Matchup~ · Form✓ · Situational✓ · Injury✓ · Pace~ · H2H~ · Market✓
+   TAG: KEEP | stress = DET clamp
+
+2) Jenkins O14.5 PTS · DET vs BKN
+   Form✓     Cade-era Dec3+: [24,22,20,23] O14.5 4/4 · L5 O4/5
+   Matchup✓  BKN PA 116.8 soft defense
+   Situational✓ Cade OUT usage bump · home
+   Market✓   under main ~15.5
+   H2H~      10/30 only 6 pts (pre-usage)
+   AIN: Matchup✓ · Form✓ · Situational✓ · Injury✓ · Market✓
+   TAG: KEEP | stress = dud minutes game
+
+3) Randle O2.5 AST · BKN@DET
+   Form✓✓    L7 O7/7 · L10 O10/10 · SEA 22/24 · floor usually 4
+   Matchup✓  pass work vs DET
+   H2H✓      vs DET had 3 AST — still CLEARS 2.5
+   Market    smash soft (main ~3.5)
+   AIN: all green · soft juice
+   TAG: KEEP smash | least likely fail on ticket
+
+4) PHI -2.5 · PHI@ORL
+   Board NOW: PHI -2.5 (line moved to your number)
+   Form~     L10 cover 5/10 · on L3 skid · away cover-2.5 8/11 season
+   Matchup✓✓ Franz OUT + Paolo OUT — ORL gutted
+   Situational✓ PHI top East — win matters
+   H2H~      lost 12/13 at home to ORL (Franz played 18 limited) — not tonight's Magic
+   Market✓   asking the board number
+   AIN: Matchup✓✓ · Form~ · Situational✓ · Injury✓✓ · Market✓
+   TAG: KEEP | #1 ticket risk (skid + road)
+
+5) NY@HOU O212.5
+   Board: HOU -4.5 / OU 212.5 — AT POSTED
+   Form✓✓    joint PF O6/7 · edge +14.4 · HOU gameTOT 7/7 · NY 6/7
+   Matchup✓  both can score
+   AIN: all green
+   TAG: KEEP | strongest pure total
+
+======================================================================
+CORRELATION STRESS (SGP 3-leg @ DET)
+======================================================================
+Same game: BKN TT + Randle AST + Jenkins PTS
++ Helps: competitive/medium pace → BKN scores + Randle dishes + Jenkins eats
++ Helps: DET blowout → Jenkins still likely; Randle AST usually fine; TT is the hole
+- Kills: low-total DET defensive clamp (BKN <103) — H2H precedent 94
+- DET sans Cade tots avg 207.5 (not a shootout factory) — slight TT pressure
+Jenkins & Randle are OPPOSITE teams → good diversification inside SGP
+Worst case path: DET sits on BKN (TT miss) while others cash
+
+======================================================================
+TICKET KILL ORDER (most → least likely)
+======================================================================
+1. PHI -2.5
+2. BKN TT O102.5
+3. NY@HOU O212.5
+4. Jenkins O14.5
+5. Randle O2.5 AST
+
+======================================================================
+DECISION
+======================================================================
+LOCK the boost 5 as built.
+
+Optional only if you want max safety (costs price):
+  A) PHI -2.5 → PHI ML
+  B) BKN O102.5 → O100.5
+
+Do NOT lower Jenkins/Randle AST/HOU further.
+Overall confidence: HIGH on 4/5 · MEDIUM on PHI -2.5 · playable LOCK.

@@ -1,0 +1,80 @@
+WED 12/16 PLAYER PROPS — DEEP DIVE (2026-27 only)
+================================================
+Think-like-me: soft floors · role bumps · kill fat lines
+Teams verified. Board note: GS@IND OU moved to 232.5
+
+YOUR SA@TOR SGP (soft build) — CONFIRMED
+  Castle O13.5 (81%) · Wemby O10.5r (60%) · Scottie O36.5 PRA (65%)
+  IQ O5.5 ast (73%) · Wemby O28.5p (60%)
+  Wemby both when clears 28.5: 12/18 (67%)
+
+========================
+★★ SMASH FLOORS (tap these)
+========================
+KAT O9.5 reb 89% · O10.5 reb 75% · O30.5 PRA 82%
+Castle O12.5/O13.5 pts 87%/81% · O24.5 PRA 81%  (Fox OUT)
+Bane O2.5 3PM 85% · O14.5 pts 81%  (Franz+Paolo OUT)
+Scottie O18.5/O20.5 pts 83%/74%  (Kawhi OUT)
+Reaves O18.5 pts 82%  (Ant OUT · bigger if Luka OUT)
+Podz O10.5/O12.5 pts 79%/75%  (Butler+KP OUT)
+IQ O4.5/O5.5 ast 77%/73% · O12.5 pts 73%
+Allen O0.5 blk 77%
+da Silva O10.5 pts 77%  (ORL minutes bump — sneaky)
+RJ O16.5 pts 75%
+Siakam O18.5 pts 75%
+Castle O4.5 ast 71%
+
+========================
+★ STRONG / SOFT LEANS
+========================
+Mitchell O20.5 pts / O30.5 PRA 68%/71%  (B2B — prefer PRA)
+Wemby O9.5 reb 70% · O28.5 pts 60% · O40.5 PRA 67%
+Scottie O22.5 pts 70% · O32.5–36.5 PRA 65–70%
+Bane O16.5 pts 69%  (both w/ O2.5 3s = 18/18 when pts hit)
+MPJ O16.5 pts 70% · O5.5 reb 67%
+Zion O20.5 pts 68%  (fade PRA 32.5+ = 25%)
+Curry O22.5 pts 68% soft  (fade 28.5 / 5.5 threes)
+OG O12.5 pts 71% · O14.5 62%
+Reaves O20.5 68%
+Giannis (MIA) O10.5/11.5 reb 69%/65% · O24.5/26.5 pts 62%
+Randle (BKN) O18.5 66%
+Tatum O22.5 65%
+Herro (MIL) O18.5 62%
+Missi O7.5 reb 63%
+Nembhard O5.5 ast 62% IF Hali OUT
+Amen O14.5 64% if Sengun OUT
+Bam O16.5 63%
+
+========================
+BOTH-RATES (stack math)
+========================
+Wemby 28.5p+10.5r: 40% overall · 67% when pts clears
+Wemby 28.5p+9.5r: 47% · 78% when pts  ← softest both
+Scottie 20.5p → O36.5 PRA: 15/17 (88%) when pts hits
+Castle 13.5p+4.5ast: 58% · 72% when pts
+KAT 18.5p+10.5r: 54% · 83% when pts
+Bane 16.5p+2.5th: 69% · 100% when pts clears
+Zion 20.5p+30.5 PRA: 46% · 68% when pts
+
+========================
+✗ KILL / FADE
+========================
+Suggs O12.5+ pts — season avg 10.3 (L2 heater trap)
+Jalen Green (NO) O16.5+ — avg 13.4
+Zion PRA 32.5+ · Scottie ast 6.5+ · IQ ast 7.5+
+Allen/Mobley reb 9.5+ · Harden pts 20.5+ / ast 7.5+
+Brunson 24.5+ · KAT pts 22.5+ · KD 24.5+ · Gobert 11.5+
+Curry 5.5 threes · Hali/Luka/Sengun until ACTIVE
+OUT: Paolo Franz Kawhi Fox Ant Cade Mathurin JB Butler KP
+
+========================
+BEST BUILDS
+========================
+1) SA@TOR soft (yours) — already optimal
+2) Floor 4-leg: Allen 0.5 blk · KAT 10.5 reb · Bane 2.5 3s · Castle 13.5
+3) ORL volume: Bane 14.5/16.5 · da Silva 10.5 · Allen 0.5
+4) Pels/Knicks: Zion 20.5 · MPJ 16.5 · KAT 10.5/30.5 PRA
+5) GS volume: Podz 12.5 · Curry 22.5 · Siakam 18.5
+6) If Luka OUT: Reaves 20.5/22.5 naked or + Gobert fade
+
+CONFIRM: Hali · Luka · Sengun · Draymond

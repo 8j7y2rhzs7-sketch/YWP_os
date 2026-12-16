@@ -1,0 +1,62 @@
+NFL SUNDAY SLIP LIST · BEST → WORST · Cook ATD + Bo Nix O0.5 Pass TD · 7:01 AM ET
+Source: ESPN 2026 gamelogs · Walker=KC · Coleman=DEN · Cook=BUF · Nix=DEN · max 3
+
+#  ACTION   TICKETED LEG              → PLAY INSTEAD              L7 STATS
+--------------------------------------------------------------------------------------------
+ 1. KEEP    Kittle O29.5 REC         → Kittle O49.5 REC           O6/7 avg62.3 cush+12.8
+      SF    [69.0, 88.0, 58.0, 74.0, 34.0, 55.0, 58.0]
+      note: CHANGE from O29.5 smash
+ 2. KEEP    Jeanty O24.5 REC         → Jeanty U42.5 RUSH          U6/7 avg30.0 cush+12.5
+      LV    [22.0, 15.0, 9.0, 25.0, 18.0, 79.0, 42.0]
+      note: CHANGE from O24.5 REC smash
+ 3. KEEP    James Cook O0.5 ATD      → Cook O0.5 ATD              O7/7 avg1.0 cush+0.5
+      BUF   [1, 1, 1, 1, 1, 1, 1] · L10 10/10 · Active · BUF@GB 8:20pm
+ 4. RISK    CMC O0.5 ATD             → CMC O0.5 ATD               O7/7 avg1.6 cush+1.1
+      SF    [2.0, 1.0, 2.0, 3.0, 1.0, 1.0, 1.0]
+ 5. RISK    Fannin O29.5 REC         → Fannin O29.5 REC           O6/7 avg71.4 cush+41.9
+      CLE   [9.0, 91.0, 154.0, 42.0, 91.0, 52.0, 61.0]
+ 6. RISK    Concepcion O29.5 REC     → Concepcion O29.5 REC       O6/7 avg65.0 cush+35.5
+      CLE   [37.0, 129.0, 37.0, 85.0, 21.0, 62.0, 84.0]
+ 7. RISK    Skattebo O29.5 RUSH      → Skattebo O29.5 RUSH        O6/7 avg58.0 cush+28.5
+      NYG   [58.0, 59.0, 0.0, 124.0, 78.0, 34.0, 53.0]
+ 8. RISK    Hubbard O2.5 REC         → Hubbard O2.5 REC           O6/7 avg4.0 cush+1.5
+      CAR   [4.0, 7.0, 4.0, 5.0, 0.0, 4.0, 4.0]
+ 9. RISK    Irving O0.5 ATD          → Irving O0.5 ATD            O6/7 avg1.3 cush+0.8
+      TB    [0.0, 2.0, 1.0, 2.0, 1.0, 2.0, 1.0]
+10. RISK    Bo Nix O0.5 Pass TD      → Nix O0.5 Pass TD           O5/7 avg1.29 cush+0.79
+      DEN   [0, 1, 2, 2, 1, 0, 3] · season O10/12 · Active · DEN@NYJ 1pm
+      note: ADD corrected — O0.5 not O1.5; spine ban is O1.5 only
+11. RISK    Corum O0.5 ATD           → Corum O0.5 ATD             O6/7 avg0.9 cush+0.4
+      LAR   [1.0, 1.0, 1.0, 1.0, 1.0, 1.0, 0.0]
+12. RISK    Odunze O39.5 REC         → Odunze O51.5 REC           O5/7 avg73.7 cush+22.2
+      CHI   [39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0]
+13. RISK    Coleman O2.5 REC         → Coleman O2.5 REC           O5/7 avg3.7 cush+1.2
+      DEN   [3.0, 2.0, 4.0, 4.0, 4.0, 8.0, 1.0]
+14. RISK    Walker O0.5 ATD          → Walker O0.5 ATD            O5/7 avg1.4 cush+0.9
+      KC    [2.0, 2.0, 2.0, 0.0, 0.0, 3.0, 1.0]
+15. RISK    Coleman O0.5 ATD         → Coleman O0.5 ATD           O5/7 avg1.0 cush+0.5
+      DEN   [1.0, 0.0, 1.0, 1.0, 3.0, 0.0, 1.0]
+16. RISK    Saquon O0.5 ATD          → Saquon O0.5 ATD            O5/7 avg0.9 cush+0.4
+      PHI   [0.0, 1.0, 1.0, 1.0, 1.0, 0.0, 2.0]
+17. CUT     Goff O2.5 Rush           → REMOVE                     O5/7 avg5.9 cush+3.4
+      DET   [1.0, 0.0, 5.0, 3.0, 12.0, 10.0, 10.0]
+18. CUT     Purdy O1.5 Pass TD       → REMOVE                     O5/7 avg2.3 cush+0.8
+      SF    [2.0, 1.0, 1.0, 2.0, 3.0, 3.0, 4.0]
+19. CUT     Young O1.5 Pass TD       → REMOVE                     O4/7 avg1.6 cush+0.1
+      CAR   [1.0, 1.0, 3.0, 0.0, 2.0, 2.0, 2.0]
+
+========================================
+KEEP (3)
+  ✓ Kittle O49.5 REC
+  ✓ Jeanty U42.5 RUSH
+  ✓ James Cook O0.5 ATD
+RISK — Bo Nix O0.5 Pass TD = #10 (playable; 2 zeros in L7)
+CUT (3)
+  ✗ Goff O2.5 Rush · Purdy O1.5 Pass TD · Young O1.5 Pass TD
+
+CASH3 TAP
+  1) Kittle O49.5 REC
+  2) Jeanty U42.5 RUSH
+  3) James Cook O0.5 ATD
+Alt 3rd: CMC ATD  |  Nix O0.5 Pass TD only if you want QB TD floor over ATD
+BAN fat SGP. Alt A: Herbert U204.5 · Nix O199.5 YD · SF/DET/CHI TT

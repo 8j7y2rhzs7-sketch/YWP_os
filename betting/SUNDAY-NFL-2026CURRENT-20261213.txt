@@ -1,0 +1,646 @@
+YWP OS — 2026 SEASON CURRENT STATS · refreshed 6:43 AM ET
+Source: ESPN athlete gamelog?season=2026 + team schedule?season=2026 (Week 14 slate)
+NOT 2025. Each row dated. Both-side O/U on L5/L7/L10.
+
+========================================================================
+TEAM TOTALS — 2026 season PF only
+========================================================================
+
+[A1] SF 2026 PF dated:
+  Wk? 2026-09-11 vs LAR: 27 (PA7) W
+  Wk? 2026-09-20 vs MIA: 35 (PA13) W
+  Wk? 2026-09-27 vs ARI: 36 (PA30) W
+  Wk? 2026-10-04 vs DEN: 24 (PA14) W
+  Wk? 2026-10-11 vs SEA: 32 (PA29) W
+  Wk? 2026-10-20 vs WSH: 23 (PA17) W
+  Wk? 2026-10-25 vs ATL: 20 (PA29) L
+  Wk? 2026-11-08 vs LV: 38 (PA17) W
+  Wk? 2026-11-15 vs DAL: 46 (PA40) W
+  Wk? 2026-11-23 vs MIN: 35 (PA10) W
+  Wk? 2026-11-29 vs SEA: 20 (PA17) W
+  Wk? 2026-12-06 vs NYG: 33 (PA23) W
+  TT O16.5 L5: O5/5 avg34.4 cush+17.9 vals=[38.0, 46.0, 35.0, 20.0, 33.0]
+  TT O16.5 L7: O7/7 avg30.7 cush+14.2 vals=[23.0, 20.0, 38.0, 46.0, 35.0, 20.0, 33.0]
+  TT O16.5 L10: O10/10 avg30.7 cush+14.2 vals=[36.0, 24.0, 32.0, 23.0, 20.0, 38.0, 46.0, 35.0, 20.0, 33.0]
+
+[A1] DET 2026 PF dated:
+  Wk? 2026-09-13 vs NO: 31 (PA30) W
+  Wk? 2026-09-18 vs BUF: 31 (PA41) L
+  Wk? 2026-09-27 vs NYJ: 31 (PA24) W
+  Wk? 2026-10-05 vs CAR: 26 (PA32) L
+  Wk? 2026-10-11 vs ARI: 45 (PA21) W
+  Wk? 2026-10-25 vs GB: 20 (PA17) W
+  Wk? 2026-11-01 vs MIN: 19 (PA15) W
+  Wk? 2026-11-08 vs MIA: 19 (PA9) W
+  Wk? 2026-11-15 vs NE: 35 (PA10) W
+  Wk? 2026-11-22 vs TB: 31 (PA21) W
+  Wk? 2026-11-26 vs CHI: 35 (PA39) L
+  Wk? 2026-12-06 vs ATL: 20 (PA12) W
+  TT O16.5 L5: O5/5 avg28.0 cush+11.5 vals=[19.0, 35.0, 31.0, 35.0, 20.0]
+  TT O16.5 L7: O7/7 avg25.6 cush+9.1 vals=[20.0, 19.0, 19.0, 35.0, 31.0, 35.0, 20.0]
+  TT O16.5 L10: O10/10 avg28.1 cush+11.6 vals=[31.0, 26.0, 45.0, 20.0, 19.0, 19.0, 35.0, 31.0, 35.0, 20.0]
+
+[A1] CHI 2026 PF dated:
+  Wk? 2026-09-13 vs CAR: 59 (PA37) W
+  Wk? 2026-09-20 vs MIN: 3 (PA9) L
+  Wk? 2026-09-29 vs PHI: 27 (PA7) W
+  Wk? 2026-10-04 vs NYJ: 23 (PA12) W
+  Wk? 2026-10-11 vs GB: 7 (PA31) L
+  Wk? 2026-10-18 vs ATL: 31 (PA23) W
+  Wk? 2026-10-23 vs NE: 30 (PA24) W
+  Wk? 2026-11-03 vs SEA: 34 (PA17) W
+  Wk? 2026-11-09 vs TB: 27 (PA24) W
+  Wk? 2026-11-22 vs NO: 21 (PA13) W
+  Wk? 2026-11-26 vs DET: 39 (PA35) W
+  Wk? 2026-12-06 vs JAX: 27 (PA9) W
+  TT O20.5 L5: O5/5 avg29.6 cush+9.1 vals=[34.0, 27.0, 21.0, 39.0, 27.0]
+  TT O20.5 L7: O7/7 avg29.9 cush+9.4 vals=[31.0, 30.0, 34.0, 27.0, 21.0, 39.0, 27.0]
+  TT O20.5 L10: O9/10 avg26.6 cush+6.1 vals=[27.0, 23.0, 7.0, 31.0, 30.0, 34.0, 27.0, 21.0, 39.0, 27.0]
+
+[B1] CIN 2026 PF dated:
+  Wk? 2026-09-13 vs TB: 33 (PA27) W
+  Wk? 2026-09-20 vs HOU: 20 (PA6) W
+  Wk? 2026-09-27 vs PIT: 27 (PA30) L
+  Wk? 2026-10-04 vs JAX: 17 (PA22) L
+  Wk? 2026-10-11 vs MIA: 31 (PA24) W
+  Wk? 2026-10-25 vs BAL: 35 (PA13) W
+  Wk? 2026-11-01 vs TEN: 43 (PA36) W
+  Wk? 2026-11-08 vs ATL: 34 (PA17) W
+  Wk? 2026-11-16 vs PIT: 38 (PA18) W
+  Wk? 2026-11-24 vs WSH: 20 (PA22) L
+  Wk? 2026-11-29 vs NO: 19 (PA9) W
+  Wk? 2026-12-06 vs CLE: 10 (PA27) L
+  TT O16.5 L5: O4/5 avg24.2 cush+7.7 vals=[34.0, 38.0, 20.0, 19.0, 10.0]
+  TT O16.5 L7: O6/7 avg28.4 cush+11.9 vals=[35.0, 43.0, 34.0, 38.0, 20.0, 19.0, 10.0]
+  TT O16.5 L10: O9/10 avg27.4 cush+10.9 vals=[27.0, 17.0, 31.0, 35.0, 43.0, 34.0, 38.0, 20.0, 19.0, 10.0]
+
+[B1] DEN 2026 PF dated:
+  Wk? 2026-09-15 vs KC: 10 (PA31) L
+  Wk? 2026-09-20 vs JAX: 20 (PA13) W
+  Wk? 2026-09-28 vs LAR: 30 (PA26) W
+  Wk? 2026-10-04 vs SF: 14 (PA24) L
+  Wk? 2026-10-11 vs LAC: 23 (PA17) W
+  Wk? 2026-10-16 vs SEA: 17 (PA14) W
+  Wk? 2026-10-25 vs ARI: 30 (PA16) W
+  Wk? 2026-11-01 vs KC: 28 (PA24) W
+  Wk? 2026-11-08 vs CAR: 26 (PA21) W
+  Wk? 2026-11-22 vs LV: 38 (PA24) W
+  Wk? 2026-11-27 vs PIT: 5 (PA27) L
+  Wk? 2026-12-06 vs MIA: 41 (PA10) W
+  TT O16.5 L5: O4/5 avg27.6 cush+11.1 vals=[28.0, 26.0, 38.0, 5.0, 41.0]
+  TT O16.5 L7: O6/7 avg26.4 cush+9.9 vals=[17.0, 30.0, 28.0, 26.0, 38.0, 5.0, 41.0]
+  TT O16.5 L10: O8/10 avg25.2 cush+8.7 vals=[30.0, 14.0, 23.0, 17.0, 30.0, 28.0, 26.0, 38.0, 5.0, 41.0]
+
+[ctx] NYG 2026 PF dated:
+  Wk? 2026-09-14 vs DAL: 28 (PA20) W
+  Wk? 2026-09-22 vs LAR: 6 (PA28) L
+  Wk? 2026-09-27 vs TEN: 12 (PA7) W
+  Wk? 2026-10-04 vs ARI: 36 (PA24) W
+  Wk? 2026-10-11 vs WSH: 27 (PA27) L
+  Wk? 2026-10-18 vs NO: 27 (PA34) L
+  Wk? 2026-10-25 vs HOU: 27 (PA21) W
+  Wk? 2026-11-08 vs PHI: 19 (PA11) W
+  Wk? 2026-11-13 vs WSH: 21 (PA24) L
+  Wk? 2026-11-22 vs JAX: 23 (PA18) W
+  Wk? 2026-11-29 vs IND: 34 (PA30) W
+  Wk? 2026-12-06 vs SF: 23 (PA33) L
+
+[ctx] SEA 2026 PF dated:
+  Wk? 2026-09-10 vs NE: 13 (PA10) W
+  Wk? 2026-09-20 vs ARI: 31 (PA7) W
+  Wk? 2026-09-27 vs WSH: 31 (PA33) L
+  Wk? 2026-10-04 vs LAC: 30 (PA23) W
+  Wk? 2026-10-11 vs SF: 29 (PA32) L
+  Wk? 2026-10-16 vs DEN: 14 (PA17) L
+  Wk? 2026-10-26 vs KC: 20 (PA3) W
+  Wk? 2026-11-03 vs CHI: 17 (PA34) L
+  Wk? 2026-11-08 vs ARI: 17 (PA3) W
+  Wk? 2026-11-15 vs LV: 21 (PA13) W
+  Wk? 2026-11-29 vs SF: 17 (PA20) L
+  Wk? 2026-12-08 vs DAL: 36 (PA10) W
+
+[ctx] LAC 2026 PF dated:
+  Wk? 2026-09-13 vs ARI: 14 (PA26) L
+  Wk? 2026-09-20 vs LV: 14 (PA26) L
+  Wk? 2026-09-27 vs BUF: 16 (PA24) L
+  Wk? 2026-10-04 vs SEA: 23 (PA30) L
+  Wk? 2026-10-11 vs DEN: 17 (PA23) L
+  Wk? 2026-10-18 vs KC: 6 (PA22) L
+  Wk? 2026-11-01 vs LAR: 9 (PA24) L
+  Wk? 2026-11-08 vs HOU: 22 (PA44) L
+  Wk? 2026-11-17 vs BAL: 23 (PA20) W
+  Wk? 2026-11-22 vs NYJ: 24 (PA27) L
+  Wk? 2026-11-29 vs NE: 10 (PA35) L
+  Wk? 2026-12-06 vs TB: 12 (PA20) L
+
+[ctx] MIA 2026 PF dated:
+  Wk? 2026-09-13 vs LV: 13 (PA27) L
+  Wk? 2026-09-20 vs SF: 13 (PA35) L
+  Wk? 2026-09-27 vs KC: 10 (PA24) L
+  Wk? 2026-10-04 vs MIN: 10 (PA15) L
+  Wk? 2026-10-11 vs CIN: 24 (PA31) L
+  Wk? 2026-10-25 vs NYJ: 28 (PA25) W
+  Wk? 2026-11-01 vs NE: 19 (PA24) L
+  Wk? 2026-11-08 vs DET: 9 (PA19) L
+  Wk? 2026-11-15 vs IND: 22 (PA24) L
+  Wk? 2026-11-22 vs BUF: 9 (PA26) L
+  Wk? 2026-11-29 vs NYJ: 12 (PA23) L
+  Wk? 2026-12-06 vs DEN: 10 (PA41) L
+
+[ctx] TEN 2026 PF dated:
+  Wk? 2026-09-13 vs NYJ: 10 (PA23) L
+  Wk? 2026-09-20 vs PHI: 20 (PA24) L
+  Wk? 2026-09-27 vs NYG: 7 (PA12) L
+  Wk? 2026-10-04 vs BAL: 18 (PA24) L
+  Wk? 2026-10-11 vs HOU: 3 (PA26) L
+  Wk? 2026-10-18 vs IND: 26 (PA20) W
+  Wk? 2026-10-25 vs CLE: 24 (PA27) L
+  Wk? 2026-11-01 vs CIN: 36 (PA43) L
+  Wk? 2026-11-15 vs JAX: 23 (PA40) L
+  Wk? 2026-11-22 vs DAL: 30 (PA51) L
+  Wk? 2026-11-29 vs JAX: 20 (PA37) L
+  Wk? 2026-12-06 vs WSH: 27 (PA20) W
+
+========================================================================
+PLAYER PROPS — ESPN 2026 Regular Season gamelog (dated)
+========================================================================
+
+[A2] Bo Nix O199.5 pass_yds · injury=Active · 2026g=12
+  2026-09-15 wk1 vs KC: 131.0
+  2026-09-20 wk2 vs JAX: 288.0
+  2026-09-28 wk3 vs LAR: 186.0
+  2026-10-04 wk4 vs SF: 214.0
+  2026-10-11 wk5 vs LAC: 123.0
+  2026-10-16 wk6 vs SEA: 107.0
+  2026-10-25 wk7 vs ARI: 222.0
+  2026-11-01 wk8 vs KC: 222.0
+  2026-11-08 wk9 vs CAR: 237.0
+  2026-11-22 wk11 vs LV: 225.0
+  2026-11-27 wk12 vs PIT: 169.0
+  2026-12-06 wk13 vs MIA: 258.0
+  L5: O4/5 avg222.2 cush+22.7 range[169-258] vals=[222.0, 237.0, 225.0, 169.0, 258.0]
+  L7: O5/7 avg205.7 cush+6.2 range[107-258] vals=[107.0, 222.0, 222.0, 237.0, 225.0, 169.0, 258.0]
+  L10: O6/10 avg196.3 cush-3.2 range[107-258] vals=[186.0, 214.0, 123.0, 107.0, 222.0, 222.0, 237.0, 225.0, 169.0, 258.0]
+  SEASON 2026: n=12 avg198.5 med218.0 min107 max288
+
+[A2] Joe Burrow O268.5 pass_yds · injury=Active · 2026g=12
+  2026-09-13 wk1 vs TB: 254.0
+  2026-09-20 wk2 vs HOU: 207.0
+  2026-09-27 wk3 vs PIT: 282.0
+  2026-10-04 wk4 vs JAX: 428.0
+  2026-10-11 wk5 vs MIA: 190.0
+  2026-10-25 wk7 vs BAL: 292.0
+  2026-11-01 wk8 vs TEN: 462.0
+  2026-11-08 wk9 vs ATL: 271.0
+  2026-11-16 wk10 vs PIT: 409.0
+  2026-11-24 wk11 vs WSH: 300.0
+  2026-11-29 wk12 vs NO: 141.0
+  2026-12-06 wk13 vs CLE: 306.0
+  L5: O4/5 avg285.4 cush+16.9 range[141-409] vals=[271.0, 409.0, 300.0, 141.0, 306.0]
+  L7: O6/7 avg311.6 cush+43.1 range[141-462] vals=[292.0, 462.0, 271.0, 409.0, 300.0, 141.0, 306.0]
+  L10: O8/10 avg308.1 cush+39.6 range[141-462] vals=[282.0, 428.0, 190.0, 292.0, 462.0, 271.0, 409.0, 300.0, 141.0, 306.0]
+  SEASON 2026: n=12 avg295.2 med287.0 min141 max462
+
+[A2] Justin Herbert U204.5 pass_yds · injury=Active · 2026g=11
+  2026-09-13 wk1 vs ARI: 209.0
+  2026-09-20 wk2 vs LV: 192.0
+  2026-09-27 wk3 vs BUF: 226.0
+  2026-10-04 wk4 vs SEA: 189.0
+  2026-10-11 wk5 vs DEN: 121.0
+  2026-10-18 wk6 vs KC: 204.0
+  2026-11-01 wk8 vs LAR: 257.0
+  2026-11-08 wk9 vs HOU: 193.0
+  2026-11-17 wk10 vs BAL: 129.0
+  2026-11-22 wk11 vs NYJ: 131.0
+  2026-12-06 wk13 vs TB: 189.0
+  L5: U4/5 avg179.8 cush+24.7 range[129-257] vals=[257.0, 193.0, 129.0, 131.0, 189.0]
+  L7: U6/7 avg174.9 cush+29.6 range[121-257] vals=[121.0, 204.0, 257.0, 193.0, 129.0, 131.0, 189.0]
+  L10: U8/10 avg183.1 cush+21.4 range[121-257] vals=[192.0, 226.0, 189.0, 121.0, 204.0, 257.0, 193.0, 129.0, 131.0, 189.0]
+  SEASON 2026: n=11 avg185.5 med192.0 min121 max257
+
+[B2] Drake London O55.5 rec_yds · injury=— · 2026g=12
+  2026-09-13 wk1 vs PIT: 29.0
+  2026-09-20 wk2 vs CAR: 51.0
+  2026-09-25 wk3 vs GB: 194.0
+  2026-10-06 wk4 vs NO: 96.0
+  2026-10-12 wk5 vs BAL: 118.0
+  2026-10-18 wk6 vs CHI: 62.0
+  2026-10-25 wk7 vs SF: 66.0
+  2026-11-01 wk8 vs TB: 8.0
+  2026-11-08 wk9 vs CIN: 68.0
+  2026-11-15 wk10 vs KC: 109.0
+  2026-11-29 wk12 vs MIN: 108.0
+  2026-12-06 wk13 vs DET: 88.0
+  L5: O4/5 avg76.2 cush+20.7 range[8-109] vals=[8.0, 68.0, 109.0, 108.0, 88.0]
+  L7: O6/7 avg72.7 cush+17.2 range[8-109] vals=[62.0, 66.0, 8.0, 68.0, 109.0, 108.0, 88.0]
+  L10: O9/10 avg91.7 cush+36.2 range[8-194] vals=[194.0, 96.0, 118.0, 62.0, 66.0, 8.0, 68.0, 109.0, 108.0, 88.0]
+  SEASON 2026: n=12 avg83.1 med78.0 min8 max194
+
+[B2] Brock Purdy O254.5 pass_yds · injury=— · 2026g=11
+  2026-09-11 wk1 vs LAR: 205.0
+  2026-09-20 wk2 vs MIA: 287.0
+  2026-09-27 wk3 vs ARI: 297.0
+  2026-10-04 wk4 vs DEN: 218.0
+  2026-10-11 wk5 vs SEA: 189.0
+  2026-10-20 wk6 vs WSH: 264.0
+  2026-10-25 wk7 vs ATL: 288.0
+  2026-11-08 wk9 vs LV: 232.0
+  2026-11-15 wk10 vs DAL: 389.0
+  2026-11-23 wk11 vs MIN: 255.0
+  2026-12-06 wk13 vs NYG: 308.0
+  L5: O4/5 avg294.4 cush+39.9 range[232-389] vals=[288.0, 232.0, 389.0, 255.0, 308.0]
+  L7: O5/7 avg275.0 cush+20.5 range[189-389] vals=[189.0, 264.0, 288.0, 232.0, 389.0, 255.0, 308.0]
+  L10: O7/10 avg272.7 cush+18.2 range[189-389] vals=[287.0, 297.0, 218.0, 189.0, 264.0, 288.0, 232.0, 389.0, 255.0, 308.0]
+  SEASON 2026: n=11 avg266.5 med264.0 min189 max389
+
+[B2] Jordan Love O267.5 pass_yds · injury=Active · 2026g=12
+  2026-09-13 wk1 vs MIN: 387.0
+  2026-09-20 wk2 vs NYJ: 145.0
+  2026-09-25 wk3 vs ATL: 312.0
+  2026-10-04 wk4 vs TB: 197.0
+  2026-10-11 wk5 vs CHI: 367.0
+  2026-10-19 wk6 vs DAL: 276.0
+  2026-10-25 wk7 vs DET: 274.0
+  2026-10-30 wk8 vs CAR: 288.0
+  2026-11-08 wk9 vs NE: 372.0
+  2026-11-15 wk10 vs MIN: 220.0
+  2026-11-26 wk12 vs LAR: 198.0
+  2026-12-06 wk13 vs NO: 344.0
+  L5: O3/5 avg284.4 cush+16.9 range[198-372] vals=[288.0, 372.0, 220.0, 198.0, 344.0]
+  L7: O5/7 avg281.7 cush+14.2 range[198-372] vals=[276.0, 274.0, 288.0, 372.0, 220.0, 198.0, 344.0]
+  L10: O7/10 avg284.8 cush+17.3 range[197-372] vals=[312.0, 197.0, 367.0, 276.0, 274.0, 288.0, 372.0, 220.0, 198.0, 344.0]
+  SEASON 2026: n=12 avg281.7 med282.0 min145 max387
+
+[CARD] Sam Darnold U217.5 pass_yds · injury=Active · 2026g=9
+  2026-09-10 wk1 vs NE: 13.0
+  2026-09-27 wk3 vs WSH: 379.0
+  2026-10-04 wk4 vs LAC: 168.0
+  2026-10-11 wk5 vs SF: 195.0
+  2026-10-16 wk6 vs DEN: 278.0
+  2026-10-26 wk7 vs KC: 257.0
+  2026-11-03 wk8 vs CHI: 188.0
+  2026-11-29 wk12 vs SF: 211.0
+  2026-12-08 wk13 vs DAL: 137.0
+  L5: U3/5 avg214.2 cush+3.3 range[137-278] vals=[278.0, 257.0, 188.0, 211.0, 137.0]
+  L7: U5/7 avg204.9 cush+12.6 range[137-278] vals=[168.0, 195.0, 278.0, 257.0, 188.0, 211.0, 137.0]
+  L10: U6/9 avg202.9 cush+14.6 range[13-379] vals=[13.0, 379.0, 168.0, 195.0, 278.0, 257.0, 188.0, 211.0, 137.0]
+  SEASON 2026: n=9 avg202.9 med195.0 min13 max379
+
+[CARD] Ashton Jeanty U42.5 rush_yds · injury=Active · 2026g=12
+  2026-09-13 wk1 vs MIA: 102.0
+  2026-09-20 wk2 vs LAC: 48.0
+  2026-09-27 wk3 vs NO: 56.0
+  2026-10-04 wk4 vs KC: 58.0
+  2026-10-11 wk5 vs NE: 27.0
+  2026-10-18 wk6 vs BUF: 22.0
+  2026-10-25 wk7 vs LAR: 15.0
+  2026-11-01 wk8 vs NYJ: 9.0
+  2026-11-08 wk9 vs SF: 25.0
+  2026-11-15 wk10 vs SEA: 18.0
+  2026-11-22 wk11 vs DEN: 79.0
+  2026-11-30 wk12 vs CLE: 42.0
+  L5: U4/5 avg34.6 cush+7.9 range[9-79] vals=[9.0, 25.0, 18.0, 79.0, 42.0]
+  L7: U6/7 avg30.0 cush+12.5 range[9-79] vals=[22.0, 15.0, 9.0, 25.0, 18.0, 79.0, 42.0]
+  L10: U7/10 avg35.1 cush+7.4 range[9-79] vals=[56.0, 58.0, 27.0, 22.0, 15.0, 9.0, 25.0, 18.0, 79.0, 42.0]
+  SEASON 2026: n=12 avg41.8 med34.5 min9 max102
+
+[SLIP] Ashton Jeanty O24.5 rec_yds · injury=Active · 2026g=12
+  2026-09-13 wk1 vs MIA: 45.0
+  2026-09-20 wk2 vs LAC: 15.0
+  2026-09-27 wk3 vs NO: 37.0
+  2026-10-04 wk4 vs KC: 68.0
+  2026-10-11 wk5 vs NE: 50.0
+  2026-10-18 wk6 vs BUF: 36.0
+  2026-10-25 wk7 vs LAR: 61.0
+  2026-11-01 wk8 vs NYJ: 64.0
+  2026-11-15 wk10 vs SEA: 46.0
+  2026-11-22 wk11 vs DEN: 90.0
+  2026-11-30 wk12 vs CLE: 66.0
+  L5: O5/5 avg65.4 cush+40.9 range[46-90] vals=[61.0, 64.0, 46.0, 90.0, 66.0]
+  L7: O7/7 avg59.0 cush+34.5 range[36-90] vals=[50.0, 36.0, 61.0, 64.0, 46.0, 90.0, 66.0]
+  L10: O9/10 avg53.3 cush+28.8 range[15-90] vals=[15.0, 37.0, 68.0, 50.0, 36.0, 61.0, 64.0, 46.0, 90.0, 66.0]
+  SEASON 2026: n=11 avg52.5 med50.0 min15 max90
+
+[POSTED] Ashton Jeanty O25.5 rec_yds · injury=Active · 2026g=12
+  2026-09-13 wk1 vs MIA: 45.0
+  2026-09-20 wk2 vs LAC: 15.0
+  2026-09-27 wk3 vs NO: 37.0
+  2026-10-04 wk4 vs KC: 68.0
+  2026-10-11 wk5 vs NE: 50.0
+  2026-10-18 wk6 vs BUF: 36.0
+  2026-10-25 wk7 vs LAR: 61.0
+  2026-11-01 wk8 vs NYJ: 64.0
+  2026-11-15 wk10 vs SEA: 46.0
+  2026-11-22 wk11 vs DEN: 90.0
+  2026-11-30 wk12 vs CLE: 66.0
+  L5: O5/5 avg65.4 cush+39.9 range[46-90] vals=[61.0, 64.0, 46.0, 90.0, 66.0]
+  L7: O7/7 avg59.0 cush+33.5 range[36-90] vals=[50.0, 36.0, 61.0, 64.0, 46.0, 90.0, 66.0]
+  L10: O9/10 avg53.3 cush+27.8 range[15-90] vals=[15.0, 37.0, 68.0, 50.0, 36.0, 61.0, 64.0, 46.0, 90.0, 66.0]
+  SEASON 2026: n=11 avg52.5 med50.0 min15 max90
+
+[SLIP] Rome Odunze O39.5 rec_yds · injury=Active · 2026g=12
+  2026-09-13 wk1 vs CAR: 52.0
+  2026-09-20 wk2 vs MIN: 43.0
+  2026-09-29 wk3 vs PHI: 44.0
+  2026-10-04 wk4 vs NYJ: 94.0
+  2026-10-11 wk5 vs GB: 40.0
+  2026-10-18 wk6 vs ATL: 39.0
+  2026-10-23 wk7 vs NE: 69.0
+  2026-11-03 wk8 vs SEA: 87.0
+  2026-11-09 wk9 vs TB: 60.0
+  2026-11-22 wk11 vs NO: 45.0
+  2026-11-26 wk12 vs DET: 87.0
+  2026-12-06 wk13 vs JAX: 129.0
+  L5: O5/5 avg81.6 cush+42.1 range[45-129] vals=[87.0, 60.0, 45.0, 87.0, 129.0]
+  L7: O6/7 avg73.7 cush+34.2 range[39-129] vals=[39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0]
+  L10: O9/10 avg69.4 cush+29.9 range[39-129] vals=[44.0, 94.0, 40.0, 39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0]
+  SEASON 2026: n=12 avg65.8 med56.0 min39 max129
+
+[POSTED] Rome Odunze O51.5 rec_yds · injury=Active · 2026g=12
+  2026-09-13 wk1 vs CAR: 52.0
+  2026-09-20 wk2 vs MIN: 43.0
+  2026-09-29 wk3 vs PHI: 44.0
+  2026-10-04 wk4 vs NYJ: 94.0
+  2026-10-11 wk5 vs GB: 40.0
+  2026-10-18 wk6 vs ATL: 39.0
+  2026-10-23 wk7 vs NE: 69.0
+  2026-11-03 wk8 vs SEA: 87.0
+  2026-11-09 wk9 vs TB: 60.0
+  2026-11-22 wk11 vs NO: 45.0
+  2026-11-26 wk12 vs DET: 87.0
+  2026-12-06 wk13 vs JAX: 129.0
+  L5: O4/5 avg81.6 cush+30.1 range[45-129] vals=[87.0, 60.0, 45.0, 87.0, 129.0]
+  L7: O5/7 avg73.7 cush+22.2 range[39-129] vals=[39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0]
+  L10: O6/10 avg69.4 cush+17.9 range[39-129] vals=[44.0, 94.0, 40.0, 39.0, 69.0, 87.0, 60.0, 45.0, 87.0, 129.0]
+  SEASON 2026: n=12 avg65.8 med56.0 min39 max129
+
+[SLIP] George Kittle O29.5 rec_yds · injury=Active · 2026g=12
+  2026-09-11 wk1 vs LAR: 12.0
+  2026-09-20 wk2 vs MIA: 80.0
+  2026-09-27 wk3 vs ARI: 82.0
+  2026-10-04 wk4 vs DEN: 70.0
+  2026-10-11 wk5 vs SEA: 24.0
+  2026-10-20 wk6 vs WSH: 69.0
+  2026-10-25 wk7 vs ATL: 88.0
+  2026-11-08 wk9 vs LV: 58.0
+  2026-11-15 wk10 vs DAL: 74.0
+  2026-11-23 wk11 vs MIN: 34.0
+  2026-11-29 wk12 vs SEA: 55.0
+  2026-12-06 wk13 vs NYG: 58.0
+  L5: O5/5 avg55.8 cush+26.3 range[34-74] vals=[58.0, 74.0, 34.0, 55.0, 58.0]
+  L7: O7/7 avg62.3 cush+32.8 range[34-88] vals=[69.0, 88.0, 58.0, 74.0, 34.0, 55.0, 58.0]
+  L10: O9/10 avg61.2 cush+31.7 range[24-88] vals=[82.0, 70.0, 24.0, 69.0, 88.0, 58.0, 74.0, 34.0, 55.0, 58.0]
+  SEASON 2026: n=12 avg58.7 med63.5 min12 max88
+
+[POSTED] George Kittle O49.5 rec_yds · injury=Active · 2026g=12
+  2026-09-11 wk1 vs LAR: 12.0
+  2026-09-20 wk2 vs MIA: 80.0
+  2026-09-27 wk3 vs ARI: 82.0
+  2026-10-04 wk4 vs DEN: 70.0
+  2026-10-11 wk5 vs SEA: 24.0
+  2026-10-20 wk6 vs WSH: 69.0
+  2026-10-25 wk7 vs ATL: 88.0
+  2026-11-08 wk9 vs LV: 58.0
+  2026-11-15 wk10 vs DAL: 74.0
+  2026-11-23 wk11 vs MIN: 34.0
+  2026-11-29 wk12 vs SEA: 55.0
+  2026-12-06 wk13 vs NYG: 58.0
+  L5: O4/5 avg55.8 cush+6.3 range[34-74] vals=[58.0, 74.0, 34.0, 55.0, 58.0]
+  L7: O6/7 avg62.3 cush+12.8 range[34-88] vals=[69.0, 88.0, 58.0, 74.0, 34.0, 55.0, 58.0]
+  L10: O8/10 avg61.2 cush+11.7 range[24-88] vals=[82.0, 70.0, 24.0, 69.0, 88.0, 58.0, 74.0, 34.0, 55.0, 58.0]
+  SEASON 2026: n=12 avg58.7 med63.5 min12 max88
+
+[SLIP] Cam Skattebo O29.5 rush_yds · injury=Active · 2026g=10
+  2026-09-14 wk1 vs DAL: 81.0
+  2026-09-22 wk2 vs LAR: 36.0
+  2026-09-27 wk3 vs TEN: 60.0
+  2026-10-04 wk4 vs ARI: 58.0
+  2026-10-11 wk5 vs WSH: 59.0
+  2026-10-18 wk6 vs NO: 0.0
+  2026-10-25 wk7 vs HOU: 124.0
+  2026-11-13 wk10 vs WSH: 78.0
+  2026-11-22 wk11 vs JAX: 34.0
+  2026-11-29 wk12 vs IND: 53.0
+  L5: O4/5 avg57.8 cush+28.3 range[0-124] vals=[0.0, 124.0, 78.0, 34.0, 53.0]
+  L7: O6/7 avg58.0 cush+28.5 range[0-124] vals=[58.0, 59.0, 0.0, 124.0, 78.0, 34.0, 53.0]
+  L10: O9/10 avg58.3 cush+28.8 range[0-124] vals=[81.0, 36.0, 60.0, 58.0, 59.0, 0.0, 124.0, 78.0, 34.0, 53.0]
+  SEASON 2026: n=10 avg58.3 med58.5 min0 max124
+
+[SLIP] Chuba Hubbard O2.5 rec · injury=Active · 2026g=12
+  2026-09-13 wk1 vs CHI: 3.0
+  2026-09-20 wk2 vs ATL: 2.0
+  2026-09-27 wk3 vs CLE: 4.0
+  2026-10-05 wk4 vs DET: 1.0
+  2026-10-18 wk6 vs PHI: 1.0
+  2026-10-25 wk7 vs TB: 4.0
+  2026-10-30 wk8 vs GB: 7.0
+  2026-11-08 wk9 vs DEN: 4.0
+  2026-11-15 wk10 vs NO: 5.0
+  2026-11-22 wk11 vs BAL: 0.0
+  2026-12-01 wk12 vs TB: 4.0
+  2026-12-06 wk13 vs MIN: 4.0
+  L5: O4/5 avg3.4 cush+0.9 range[0-5] vals=[4.0, 5.0, 0.0, 4.0, 4.0]
+  L7: O6/7 avg4.0 cush+1.5 range[0-7] vals=[4.0, 7.0, 4.0, 5.0, 0.0, 4.0, 4.0]
+  L10: O7/10 avg3.4 cush+0.9 range[0-7] vals=[4.0, 1.0, 1.0, 4.0, 7.0, 4.0, 5.0, 0.0, 4.0, 4.0]
+  SEASON 2026: n=12 avg3.2 med4.0 min0 max7
+
+[SLIP-CUT] Bryce Young O1.5 pass_td · injury=Active · 2026g=12
+  2026-09-13 wk1 vs CHI: 3.0
+  2026-09-20 wk2 vs ATL: 3.0
+  2026-09-27 wk3 vs CLE: 1.0
+  2026-10-05 wk4 vs DET: 2.0
+  2026-10-18 wk6 vs PHI: 2.0
+  2026-10-25 wk7 vs TB: 1.0
+  2026-10-30 wk8 vs GB: 1.0
+  2026-11-08 wk9 vs DEN: 3.0
+  2026-11-15 wk10 vs NO: 0.0
+  2026-11-22 wk11 vs BAL: 2.0
+  2026-12-01 wk12 vs TB: 2.0
+  2026-12-06 wk13 vs MIN: 2.0
+  L5: O4/5 avg1.8 cush+0.3 range[0-3] vals=[3.0, 0.0, 2.0, 2.0, 2.0]
+  L7: O4/7 avg1.6 cush+0.1 range[0-3] vals=[1.0, 1.0, 3.0, 0.0, 2.0, 2.0, 2.0]
+  L10: O6/10 avg1.6 cush+0.1 range[0-3] vals=[1.0, 2.0, 2.0, 1.0, 1.0, 3.0, 0.0, 2.0, 2.0, 2.0]
+  SEASON 2026: n=12 avg1.8 med2.0 min0 max3
+
+[SLIP-CUT] Brock Purdy O1.5 pass_td · injury=— · 2026g=11
+  2026-09-11 wk1 vs LAR: 3.0
+  2026-09-20 wk2 vs MIA: 2.0
+  2026-09-27 wk3 vs ARI: 4.0
+  2026-10-04 wk4 vs DEN: 2.0
+  2026-10-11 wk5 vs SEA: 2.0
+  2026-10-20 wk6 vs WSH: 1.0
+  2026-10-25 wk7 vs ATL: 1.0
+  2026-11-08 wk9 vs LV: 2.0
+  2026-11-15 wk10 vs DAL: 3.0
+  2026-11-23 wk11 vs MIN: 3.0
+  2026-12-06 wk13 vs NYG: 4.0
+  L5: O4/5 avg2.6 cush+1.1 range[1-4] vals=[1.0, 2.0, 3.0, 3.0, 4.0]
+  L7: O5/7 avg2.3 cush+0.8 range[1-4] vals=[2.0, 1.0, 1.0, 2.0, 3.0, 3.0, 4.0]
+  L10: O8/10 avg2.4 cush+0.9 range[1-4] vals=[2.0, 4.0, 2.0, 2.0, 1.0, 1.0, 2.0, 3.0, 3.0, 4.0]
+  SEASON 2026: n=11 avg2.5 med2.0 min1 max4
+
+[ATD-proxy] Christian McCaffrey O0.5 rush_yds · injury=— · 2026g=12
+  2026-09-11 wk1 vs LAR: 68.0
+  2026-09-20 wk2 vs MIA: 23.0
+  2026-09-27 wk3 vs ARI: 75.0
+  2026-10-04 wk4 vs DEN: 52.0
+  2026-10-11 wk5 vs SEA: 68.0
+  2026-10-20 wk6 vs WSH: 64.0
+  2026-10-25 wk7 vs ATL: 39.0
+  2026-11-08 wk9 vs LV: 68.0
+  2026-11-15 wk10 vs DAL: 62.0
+  2026-11-23 wk11 vs MIN: 49.0
+  2026-11-29 wk12 vs SEA: 55.0
+  2026-12-06 wk13 vs NYG: 95.0
+  L5: O5/5 avg65.8 cush+65.3 range[49-95] vals=[68.0, 62.0, 49.0, 55.0, 95.0]
+  L7: O7/7 avg61.7 cush+61.2 range[39-95] vals=[64.0, 39.0, 68.0, 62.0, 49.0, 55.0, 95.0]
+  L10: O10/10 avg62.7 cush+62.2 range[39-95] vals=[75.0, 52.0, 68.0, 64.0, 39.0, 68.0, 62.0, 49.0, 55.0, 95.0]
+  SEASON 2026: n=12 avg59.8 med63.0 min23 max95
+
+[CARD] Bijan Robinson U89.5 rush_yds · injury=— · 2026g=12
+  2026-09-13 wk1 vs PIT: 83.0
+  2026-09-20 wk2 vs CAR: 72.0
+  2026-09-25 wk3 vs GB: 194.0
+  2026-10-06 wk4 vs NO: 145.0
+  2026-10-12 wk5 vs BAL: 86.0
+  2026-10-18 wk6 vs CHI: 61.0
+  2026-10-25 wk7 vs SF: 63.0
+  2026-11-01 wk8 vs TB: 76.0
+  2026-11-08 wk9 vs CIN: 100.0
+  2026-11-15 wk10 vs KC: 71.0
+  2026-11-29 wk12 vs MIN: 151.0
+  2026-12-06 wk13 vs DET: 18.0
+  L5: U3/5 avg83.2 cush+6.3 range[18-151] vals=[76.0, 100.0, 71.0, 151.0, 18.0]
+  L7: U5/7 avg77.1 cush+12.4 range[18-151] vals=[61.0, 63.0, 76.0, 100.0, 71.0, 151.0, 18.0]
+  L10: U6/10 avg96.5 cush-7.0 range[18-194] vals=[194.0, 145.0, 86.0, 61.0, 63.0, 76.0, 100.0, 71.0, 151.0, 18.0]
+  SEASON 2026: n=12 avg93.3 med79.5 min18 max194
+
+[CARD] Denzel Boston U49.5 rec_yds · injury=Active · 2026g=11
+  2026-09-13 wk1 vs JAX: 59.0
+  2026-09-20 wk2 vs TB: 95.0
+  2026-09-27 wk3 vs CAR: 41.0
+  2026-10-02 wk4 vs PIT: 89.0
+  2026-10-11 wk5 vs NYJ: 46.0
+  2026-10-18 wk6 vs BAL: 15.0
+  2026-10-25 wk7 vs TEN: 27.0
+  2026-11-01 wk8 vs PIT: 37.0
+  2026-11-08 wk9 vs NO: 98.0
+  2026-11-15 wk10 vs HOU: 16.0
+  2026-12-06 wk13 vs CIN: 19.0
+  L5: U4/5 avg39.4 cush+10.1 range[16-98] vals=[27.0, 37.0, 98.0, 16.0, 19.0]
+  L7: U6/7 avg36.9 cush+12.6 range[15-98] vals=[46.0, 15.0, 27.0, 37.0, 98.0, 16.0, 19.0]
+  L10: U7/10 avg48.3 cush+1.2 range[15-98] vals=[95.0, 41.0, 89.0, 46.0, 15.0, 27.0, 37.0, 98.0, 16.0, 19.0]
+  SEASON 2026: n=11 avg49.3 med41.0 min15 max98
+
+[Q] Jahmyr Gibbs O89.5 rush_yds · injury=Questionable · 2026g=12
+  2026-09-13 wk1 vs NO: 156.0
+  2026-09-18 wk2 vs BUF: 52.0
+  2026-09-27 wk3 vs NYJ: 99.0
+  2026-10-05 wk4 vs CAR: 46.0
+  2026-10-11 wk5 vs ARI: 151.0
+  2026-10-25 wk7 vs GB: 116.0
+  2026-11-01 wk8 vs MIN: 153.0
+  2026-11-08 wk9 vs MIA: 74.0
+  2026-11-15 wk10 vs NE: 153.0
+  2026-11-22 wk11 vs TB: 98.0
+  2026-11-26 wk12 vs CHI: 205.0
+  2026-12-06 wk13 vs ATL: 34.0
+  L5: O3/5 avg112.8 cush+23.3 range[34-205] vals=[74.0, 153.0, 98.0, 205.0, 34.0]
+  L7: O5/7 avg119.0 cush+29.5 range[34-205] vals=[116.0, 153.0, 74.0, 153.0, 98.0, 205.0, 34.0]
+  L10: O7/10 avg112.9 cush+23.4 range[34-205] vals=[99.0, 46.0, 151.0, 116.0, 153.0, 74.0, 153.0, 98.0, 205.0, 34.0]
+  SEASON 2026: n=12 avg111.4 med107.5 min34 max205
+
+[Q] Brock Bowers O64.5 rec_yds · injury=Questionable · 2026g=8
+  2026-09-27 wk3 vs NO: 116.0
+  2026-10-04 wk4 vs KC: 86.0
+  2026-10-11 wk5 vs NE: 110.0
+  2026-10-18 wk6 vs BUF: 70.0
+  2026-10-25 wk7 vs LAR: 73.0
+  2026-11-01 wk8 vs NYJ: 92.0
+  2026-11-08 wk9 vs SF: 111.0
+  2026-11-15 wk10 vs SEA: 18.0
+  L5: O4/5 avg72.8 cush+8.3 range[18-111] vals=[70.0, 73.0, 92.0, 111.0, 18.0]
+  L7: O6/7 avg80.0 cush+15.5 range[18-111] vals=[86.0, 110.0, 70.0, 73.0, 92.0, 111.0, 18.0]
+  L10: O7/8 avg84.5 cush+20.0 range[18-116] vals=[116.0, 86.0, 110.0, 70.0, 73.0, 92.0, 111.0, 18.0]
+  SEASON 2026: n=8 avg84.5 med89.0 min18 max116
+
+========================================================================
+TOTALS — 2026 PF+PF (current season)
+========================================================================
+
+[A3] NYG@SEA O/U39.5
+  NYG 2026 PF L7 [27.0, 27.0, 19.0, 21.0, 23.0, 34.0, 23.0] dates ['2026-10-18', '2026-10-25', '2026-11-08', '2026-11-13', '2026-11-22', '2026-11-29', '2026-12-06']
+  SEA 2026 PF L7 [14.0, 20.0, 17.0, 17.0, 21.0, 17.0, 36.0] dates ['2026-10-16', '2026-10-26', '2026-11-03', '2026-11-08', '2026-11-15', '2026-11-29', '2026-12-08']
+  season PF means 23.6+23.0=46.6 edge+7.1
+  synthetic L7 PF+PF [41.0, 47.0, 36.0, 38.0, 44.0, 51.0, 59.0] O5/7 avg45.1
+
+[B3] LAR@SF O/U46.5
+  LAR 2026 PF L7 [16.0, 35.0, 24.0, 20.0, 34.0, 26.0, 10.0] dates ['2026-10-18', '2026-10-25', '2026-11-01', '2026-11-08', '2026-11-15', '2026-11-26', '2026-12-04']
+  SF 2026 PF L7 [23.0, 20.0, 38.0, 46.0, 35.0, 20.0, 33.0] dates ['2026-10-20', '2026-10-25', '2026-11-08', '2026-11-15', '2026-11-23', '2026-11-29', '2026-12-06']
+  season PF means 23.7+30.8=54.4 edge+7.9
+  synthetic L7 PF+PF [39.0, 55.0, 62.0, 66.0, 69.0, 46.0, 43.0] O4/7 avg54.3
+
+[ctx] DEN@NYJ O/U43.5
+  DEN 2026 PF L7 [17.0, 30.0, 28.0, 26.0, 38.0, 5.0, 41.0] dates ['2026-10-16', '2026-10-25', '2026-11-01', '2026-11-08', '2026-11-22', '2026-11-27', '2026-12-06']
+  NYJ 2026 PF L7 [19.0, 25.0, 33.0, 12.0, 12.0, 27.0, 23.0] dates ['2026-10-18', '2026-10-25', '2026-11-01', '2026-11-08', '2026-11-15', '2026-11-22', '2026-11-29']
+  season PF means 23.5+20.3=43.8 edge+0.3
+  synthetic L7 PF+PF [36.0, 55.0, 61.0, 38.0, 50.0, 32.0, 64.0] O4/7 avg48.0
+
+[ctx] KC@CIN O/U48.5
+  KC 2026 PF L7 [3.0, 24.0, 35.0, 35.0, 34.0, 10.0, 17.0] dates ['2026-10-26', '2026-11-01', '2026-11-08', '2026-11-15', '2026-11-22', '2026-11-27', '2026-12-04']
+  CIN 2026 PF L7 [35.0, 43.0, 34.0, 38.0, 20.0, 19.0, 10.0] dates ['2026-10-25', '2026-11-01', '2026-11-08', '2026-11-16', '2026-11-24', '2026-11-29', '2026-12-06']
+  season PF means 24.8+27.2=52.1 edge+3.6
+  synthetic L7 PF+PF [38.0, 67.0, 69.0, 73.0, 54.0, 29.0, 27.0] O4/7 avg51.0
+
+[ctx] LAC@LV O/U43.5
+  LAC 2026 PF L7 [6.0, 9.0, 22.0, 23.0, 24.0, 10.0, 12.0] dates ['2026-10-18', '2026-11-01', '2026-11-08', '2026-11-17', '2026-11-22', '2026-11-29', '2026-12-06']
+  LV 2026 PF L7 [30.0, 21.0, 38.0, 17.0, 13.0, 24.0, 16.0] dates ['2026-10-18', '2026-10-25', '2026-11-01', '2026-11-08', '2026-11-15', '2026-11-22', '2026-11-30']
+  season PF means 15.8+24.2=40.1 edge-3.4
+  synthetic L7 PF+PF [36.0, 30.0, 60.0, 40.0, 37.0, 34.0, 28.0] O1/7 avg37.9
+
+[ctx] CHI@MIA O/U39.5
+  CHI 2026 PF L7 [31.0, 30.0, 34.0, 27.0, 21.0, 39.0, 27.0] dates ['2026-10-18', '2026-10-23', '2026-11-03', '2026-11-09', '2026-11-22', '2026-11-26', '2026-12-06']
+  MIA 2026 PF L7 [28.0, 19.0, 9.0, 22.0, 9.0, 12.0, 10.0] dates ['2026-10-25', '2026-11-01', '2026-11-08', '2026-11-15', '2026-11-22', '2026-11-29', '2026-12-06']
+  season PF means 27.3+14.9=42.2 edge+2.8
+  synthetic L7 PF+PF [59.0, 49.0, 43.0, 49.0, 30.0, 51.0, 37.0] O5/7 avg45.4
+
+========================================================================
+POSTED MAINS confirm (Betravon pull 20261213)
+========================================================================
+  Bo Nix DEN vs NYJ PASS_YD 199.5
+  Bo Nix DEN vs NYJ RUSH_YD 8.5
+  Joe Burrow CIN vs KC PASS_YD 268.5
+  Joe Burrow CIN vs KC RUSH_YD 7.5
+  Justin Herbert LAC vs LV PASS_YD 204.5
+  Justin Herbert LAC vs LV RUSH_YD 24.5
+  George Kittle SF vs LAR REC_YD 49.5
+  George Kittle SF vs LAR REC 3.5
+  Rome Odunze CHI vs MIA REC_YD 51.5
+  Rome Odunze CHI vs MIA REC 3.5
+  Ashton Jeanty LV vs LAC RUSH_YD 42.5
+  Ashton Jeanty LV vs LAC REC_YD 25.5
+  Ashton Jeanty LV vs LAC REC 3.5
+  Drake London ATL vs CLE REC_YD 55.5
+  Drake London ATL vs CLE REC 4.5
+
+========================================================================
+VERDICT REFRESH (2026-only)
+========================================================================
+  A1 SF TT O16.5: L7 O7/7 avg30.7 cush+14.2 2026-dated 2026-12-06
+  A1 DET TT O16.5: L7 O7/7 avg25.6 cush+9.1 2026-dated 2026-12-06
+  A1 CHI TT O20.5: L7 O7/7 avg29.9 cush+9.4 2026-dated 2026-12-06
+  A2 Justin Herbert U204.5 pass_yds: KEEP L7 6/7 avg174.9 cush+29.6
+  A2 Bo Nix O199.5 pass_yds: KEEP-thin/RISK L7 5/7 avg205.7 cush+6.2
+  A2 Joe Burrow O268.5 pass_yds: RISK-smash L7 6/7 avg311.6 cush+43.1
+  B2 Drake London O55.5 rec_yds: KEEP L7 6/7 avg72.7 cush+17.2
+  salvage Cam Skattebo O29.5 rush_yds: RISK-smash L7 6/7 avg58.0 cush+28.5
+  slip-floor Rome Odunze O39.5 rec_yds: RISK-smash L7 6/7 avg73.7 cush+34.2
+  posted Rome Odunze O51.5 rec_yds: RISK-smash L7 5/7 avg73.7 cush+22.2
+  slip-floor George Kittle O29.5 rec_yds: RISK-smash L7 7/7 avg62.3 cush+32.8
+  posted George Kittle O49.5 rec_yds: KEEP L7 6/7 avg62.3 cush+12.8
+  CUT Bryce Young O1.5 pass_td: CUT L7 4/7 cush+0.1
+  CUT Brock Purdy O1.5 pass_td: KEEP-thin/RISK L7 5/7 avg2.3 cush+0.8
+  card Ashton Jeanty U42.5 rush_yds: KEEP L7 6/7 avg30.0 cush+12.5
+  posted Ashton Jeanty O25.5 rec_yds: RISK-smash L7 7/7 avg59.0 cush+33.5
+  Kenneth Walker III on SEA roster? None
+  Jonah Coleman on NYJ roster? None
